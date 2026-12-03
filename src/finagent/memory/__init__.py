@@ -7,10 +7,13 @@ from typing import Any, Optional
 from finagent.llm import ChatModel, UsageLog
 from finagent.memory.base import MemoryStrategy, Turn
 from finagent.memory.full_history import FullHistory
+from finagent.memory.retrieval import TranscriptRetrieval
 from finagent.memory.rolling_summary import RollingSummary
+from finagent.memory.structured import StructuredMemory
 from finagent.schema import MemoryMethod
 
-__all__ = ["FullHistory", "MemoryStrategy", "RollingSummary", "Turn", "make_memory"]
+__all__ = ["FullHistory", "MemoryStrategy", "RollingSummary", "StructuredMemory", "TranscriptRetrieval", "Turn",
+           "make_memory"]
 
 
 def make_memory(
@@ -21,4 +24,8 @@ def make_memory(
         return FullHistory.load(state) if state else FullHistory()
     if method is MemoryMethod.rolling_summary:
         return RollingSummary.load(state, model, log) if state else RollingSummary(model, log=log)
+    if method is MemoryMethod.transcript_retrieval:
+        return TranscriptRetrieval.load(state) if state else TranscriptRetrieval()
+    if method is MemoryMethod.structured_temporal:
+        return StructuredMemory.load(state) if state else StructuredMemory()
     raise ValueError(f"Unknown memory method: {method}")

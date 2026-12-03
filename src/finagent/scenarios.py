@@ -13,7 +13,7 @@ A check is one of:
 Item values are compared as JSON (dates are "YYYY-MM-DD"); nested fields use dots ("contribution.value").
 Items are matched by values, not names, because the model may name them differently.
 
-Run against a real model:  python -m finagent.scenarios [paths ...] [--memory full_history|rolling_summary|both]
+Run against a real model:  python -m finagent.scenarios [paths ...] [--memory <method>|all]
 """
 
 from __future__ import annotations
@@ -110,10 +110,10 @@ def run_scenario(
 def main(argv: Optional[Sequence[str]] = None) -> int:
     p = argparse.ArgumentParser(prog="python -m finagent.scenarios", description="Run input-phase scenarios live.")
     p.add_argument("paths", nargs="*", type=Path, help="Scenario files (default: all in examples/scenarios).")
-    p.add_argument("--memory", choices=[*(m.value for m in MemoryMethod), "both"], default="both")
+    p.add_argument("--memory", choices=[*(m.value for m in MemoryMethod), "all"], default="all")
     p.add_argument("--out", type=Path, help="Write each run's results as JSON into this directory.")
     args = p.parse_args(argv)
-    methods = list(MemoryMethod) if args.memory == "both" else [MemoryMethod(args.memory)]
+    methods = list(MemoryMethod) if args.memory == "all" else [MemoryMethod(args.memory)]
     try:
         model = resolve_model(None)
     except InputPhaseUnavailable as exc:

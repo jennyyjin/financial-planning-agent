@@ -185,7 +185,7 @@ def main(argv=None):
     p.add_argument("--scenarios", nargs="+", default=[str(SCENARIOS)])
     p.add_argument("--systems", default="deterministic")
     p.add_argument("--mode", choices=["profile", "episode"], default="profile")
-    p.add_argument("--memory", default="full_history,rolling_summary")
+    p.add_argument("--memory", default="full_history,rolling_summary,transcript_retrieval,structured_temporal")
     p.add_argument("--judge", action="store_true")
     p.add_argument("--samples", type=int, default=1, help="judge samples per dimension")
     p.add_argument("--no-examples", action="store_true", help="judge without the worked examples")

@@ -35,7 +35,7 @@ ASKS_ABOUT = {"income.is_net": ["take-home", "take home", "after tax", "before t
 class RunConfig:
     systems: list = field(default_factory=lambda: ["deterministic"])
     mode: str = "profile"
-    memory_methods: list = field(default_factory=lambda: ["full_history", "rolling_summary"])
+    memory_methods: list = field(default_factory=lambda: [m.value for m in MemoryMethod])
     agent_model: Optional[ChatModel] = None
     baseline_model: Optional[ChatModel] = None
     judge: Optional[Judge] = None

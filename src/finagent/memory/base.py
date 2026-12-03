@@ -64,6 +64,9 @@ class MemoryStrategy(ABC):
     def state(self) -> dict[str, Any]:
         """JSON-serializable state for persistence; `load(state)` restores it."""
 
+    def observe_profile(self, profile: Any) -> None:
+        """Called with each extracted profile. Only structured memory uses it."""
+
     def stats(self) -> dict[str, Any]:
         """Facts about the last extraction context, reported to evaluation (e.g. its size)."""
         return {}

@@ -85,6 +85,8 @@ class Priority(str, Enum):
 class MemoryMethod(str, Enum):
     full_history = "full_history"
     rolling_summary = "rolling_summary"
+    transcript_retrieval = "transcript_retrieval"
+    structured_temporal = "structured_temporal"
 
 
 class SavingsAmountType(str, Enum):

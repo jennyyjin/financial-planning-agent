@@ -129,6 +129,7 @@ def process_message(
         meta = Meta(user_id=user_id, as_of=timestamp, profile_version=(versions[-1] + 1 if versions else 1),
                     memory_method=method)
         profile = extract_profile(model, memory.extraction_context(), meta, log=log)
+        memory.observe_profile(profile)
         memory_stats = memory.stats()
         diff = diff_profiles(base, profile) if base is not None else None
 

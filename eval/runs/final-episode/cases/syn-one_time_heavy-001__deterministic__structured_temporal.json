@@ -1,0 +1,953 @@
+{
+ "scenario_id": "syn-one_time_heavy-001",
+ "archetype": "one_time_heavy",
+ "tags": [
+  "one_time_heavy",
+  "event:trip_goal",
+  "event:raise",
+  "event:windfall",
+  "event:correction",
+  "needs_clarification"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "structured_temporal",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 7150.0,
+   "actual": 7150.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2835.0,
+   "actual": 2835.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 910.0,
+   "actual": 910.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 450.0,
+   "actual": 450.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2955.0,
+   "actual": 2955.0,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 3575.0,
+    "want_max": 2145.0,
+    "savings_min": 1430.0
+   },
+   "actual": {
+    "need_max": 3575.0,
+    "want_max": 2145.0,
+    "savings_min": 1430.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 7150.0,
+   "actual": 7150.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2835.0,
+   "actual": 2835.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 2145.00",
+   "actual": 910.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 910.0,
+   "actual": 910.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1430.00",
+   "actual": 3405.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 3351.5625,
+    "want_max": 2010.9375,
+    "savings_min": 1787.5
+   },
+   "actual": {
+    "need_max": 3351.5625,
+    "want_max": 2010.9375,
+    "savings_min": 1787.5
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 7150.0,
+   "actual": 7150.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2835.0,
+   "actual": 2835.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 2010.94",
+   "actual": 910.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 910.0,
+   "actual": 910.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1787.50",
+   "actual": 3405.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[New Car]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 336.11",
+   "actual": 336.1111,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[New Car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New Car]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[New Car]",
+   "group": "goals",
+   "passed": true,
+   "expected": 336.1111,
+   "actual": 336.1111,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[New Car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[New Car]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[New Car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[New Car]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 975800.0,
+   "actual": 975800.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 80.17",
+   "actual": 51.5,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 975800.0,
+   "actual": 975800.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 51.42",
+   "actual": 48.8333,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 975800.0,
+   "actual": 975800.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 51.42",
+   "actual": 48.8333,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:New Car]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "new car",
+    "goal:new-car"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[high_apr_debt:Credit Card]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "credit card"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": true,
+   "expected": 7150.0,
+   "actual": 7150.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 2835.0,
+   "actual": 2835.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 960.0,
+   "actual": 910.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 450.0,
+   "actual": 450.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[New car]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[Mexico City trip]",
+   "group": "e2e",
+   "passed": false,
+   "expected": "off_track",
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 2835.0,
+   "actual": 2835.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 960.0,
+   "actual": 910.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3355.0,
+   "actual": 3405.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[New car]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[Mexico City trip]",
+   "group": "e2e",
+   "passed": false,
+   "expected": "met",
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 2835.0,
+   "actual": 2835.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 960.0,
+   "actual": 910.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3355.0,
+   "actual": 3405.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[New car]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[Mexico City trip]",
+   "group": "e2e",
+   "passed": false,
+   "expected": "met",
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "initial",
+    "status_ok": false,
+    "asked_for_missing": [
+     false
+    ]
+   },
+   {
+    "turn": 1,
+    "event": "clarification",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 0.9090909090909091,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Coffee shops' is 400.0, expected 433.3333333333333"
+     ]
+    }
+   },
+   {
+    "turn": 2,
+    "event": "trip_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9166666666666666,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 0.9090909090909091,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Coffee shops' is 400.0, expected 433.3333333333333",
+      "one_time_expenses: extra 'Trip to Mexico City'",
+      "savings_goals: missing 'Mexico City trip'"
+     ]
+    }
+   },
+   {
+    "turn": 3,
+    "event": "raise",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9166666666666666,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 0.9090909090909091,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Coffee shops' is 400.0, expected 433.3333333333333",
+      "one_time_expenses: extra 'Trip to Mexico City'",
+      "savings_goals: missing 'Mexico City trip'"
+     ]
+    }
+   },
+   {
+    "turn": 4,
+    "event": "windfall",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9166666666666666,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 0.9090909090909091,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Coffee shops' is 400.0, expected 433.3333333333333",
+      "one_time_expenses: extra 'Trip to Mexico City'",
+      "savings_goals: missing 'Mexico City trip'",
+      "current_savings_balance is 24100.0, expected 37400.0"
+     ]
+    }
+   },
+   {
+    "turn": 5,
+    "event": "correction",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9166666666666666,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 0.9090909090909091,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Coffee shops' is 600.0, expected 650.0",
+      "one_time_expenses: extra 'Trip to Mexico City'",
+      "savings_goals: missing 'Mexico City trip'",
+      "current_savings_balance is 24100.0, expected 37400.0"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 2,
+    "event": "trip_goal",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 2900.0
+   },
+   {
+    "turn": 3,
+    "event": "raise",
+    "passed": true,
+    "stale": false,
+    "actual": 7150.0,
+    "expected": 7150.0
+   },
+   {
+    "turn": 4,
+    "event": "windfall",
+    "passed": false,
+    "stale": false,
+    "actual": 24100.0,
+    "expected": 37400.0
+   },
+   {
+    "turn": 5,
+    "event": "correction",
+    "passed": false,
+    "stale": false,
+    "actual": [
+     600.0
+    ],
+    "expected": 650.0
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, your saving goal is off track and you save less than your target of $1,788/mo. We suggest the 50/30/20 budget, which leaves 0 goals off track and projects retirement around age 49 against your target of 65.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $2,835, wants $910 and savings $3,405 per month out of $7,150 take-home pay, a savings rate of 48%. It gives a purpose to the $2,955/mo your current budget leaves unassigned.",
+    "impact": "In this budget, off-track goals go from 1 to 0; projected retirement age moves from about 52 to about 49."
+   },
+   {
+    "title": "Pay down Credit Card first",
+    "detail": "Credit Card charges 21% APR on a $5,200 balance, far above the 5% real return assumed for investments. The 50/30/20 budget adds $324/mo on top of the minimum.",
+    "impact": "Projected balance after 12 months: $0 in the 50/30/20 budget. Paying it down first is a guaranteed saving on interest."
+   },
+   {
+    "title": "Raise New Car savings to $336/mo",
+    "detail": "Your current budget sets nothing aside for New Car, so it would be $6,050 short of its $6,050 target by July 2028.",
+    "impact": "The 50/30/20 budget funds this goal, so it is on track."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "The 50/30/20 budget puts every saving goal back on track using your existing income.",
+   "Your savings cover 8.5 months of needs, meeting the 3-month emergency-fund guideline.",
+   "Your current budget projects retirement around age 52, at or before your target of 65."
+  ],
+  "risks": [
+   "Credit Card charges 21% APR, so its balance grows quickly if only the minimum is paid.",
+   "Your current budget saves less than your target of $1,788/mo.",
+   "Data note: One-time expense 'Friend's Wedding' is dated before the forecast; assumed in the first forecast month."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Retirement contribution: raised from $450 to $2,745/mo",
+   "New Car savings: raised from $0 to $336/mo",
+   "Credit Card (extra payment): raised from $0 to $324/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-18",
+    "text": "I get paid $6,400 per month. Rent is $1,600 monthly. I spend about $610 monthly on groceries. I pay $65 a month for medication. Health insurance is $400 monthly. There's $5,200 on my credit card at 21% and I pay the $160 minimum. I'd like to save $6,050 for a new car by July 2028. For fun I spend $310 per month on hair and nails and $100 per week on coffee. There's about $1,200 for a friend's wedding in December 2026. Overall I want to save 25% of my income. There's a $2,450 car repair coming up in January 2027. I'm 36 and would like to retire at 65. I have $123,600 in my retirement account and put $450 a month into it. I think I'll need about $975,800. I have about $13,300 in savings."
+   },
+   {
+    "timestamp": "2026-10-18",
+    "text": "Oh sorry, that's my take-home pay, after taxes."
+   },
+   {
+    "timestamp": "2026-11-04",
+    "text": "I want to go to Mexico City in August 2027! It'll cost about $2,900 total."
+   },
+   {
+    "timestamp": "2026-11-20",
+    "text": "Got a raise! My take-home goes up to $7,150 a month starting December 2026."
+   },
+   {
+    "timestamp": "2026-12-10",
+    "text": "my grandma left me $24,100, it's in my savings account now"
+   },
+   {
+    "timestamp": "2026-12-16",
+    "text": "Actually I was wrong earlier, coffee shops is more like $150 a week, not $100."
+   }
+  ],
+  "facts": [
+   "Take-home income: $7,150/mo",
+   "Current budget: needs $2,835 (40%), wants $960 (13%), savings $450 (6%), unassigned $2,905 (41%)",
+   "Essential costs (never cut): Rent $1,600/mo; Groceries $610/mo; Medication $65/mo; Health insurance $400/mo; Credit card (minimum payment) $160/mo",
+   "Discretionary spending: Hair and nails $310/mo; Coffee shops $650/mo",
+   "Debts: Credit card $5,200 at 21% APR, minimum $160/mo",
+   "Cash savings: $37,400 = 13.2 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Friend's wedding $1,200 in Jan 2027; Car repair $2,450 in Jan 2027",
+   "Goal: New car $6,050 by Jul 2028: OFF TRACK, needs $336/mo (now $0/mo)",
+   "Goal: Mexico City trip $2,900 by Aug 2027: OFF TRACK, needs $414/mo (now $0/mo)",
+   "Retirement: age 36, target 65; current budget gets there at about age 51"
+  ]
+ },
+ "seconds": 49.96
+}

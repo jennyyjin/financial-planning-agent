@@ -1,0 +1,856 @@
+{
+ "scenario_id": "syn-gross_income-001",
+ "archetype": "gross_income",
+ "tags": [
+  "gross_income",
+  "event:correction",
+  "event:layoff"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 2400.0,
+   "actual": 2400.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 4280.0,
+   "actual": 4280.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1260.0,
+   "actual": 1260.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1110.0,
+   "actual": 1110.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": -4250.0,
+   "actual": -4250.0,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 1200.0,
+    "want_max": 720.0,
+    "savings_min": 480.0
+   },
+   "actual": {
+    "need_max": 1200.0,
+    "want_max": 720.0,
+    "savings_min": 480.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2400.0,
+   "actual": 2400.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 4280.0,
+   "actual": 4280.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_overcut",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= -40.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3080.0,
+   "actual": 3080.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 357.03125,
+    "want_max": 214.21875,
+    "savings_min": 1828.75
+   },
+   "actual": {
+    "need_max": 357.03125,
+    "want_max": 214.21875,
+    "savings_min": 1828.75
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2400.0,
+   "actual": 2400.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 4280.0,
+   "actual": 4280.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= -40.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3922.9688,
+   "actual": 3922.9688,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[New laptop]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 575.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Moving deposit]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 443.75",
+   "actual": 0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": 575.0,
+   "actual": 575.0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": 443.75,
+   "actual": 443.75,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": 575.0,
+   "actual": 575.0,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": 443.75,
+   "actual": 443.75,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": 575.0,
+   "actual": 575.0,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": 443.75,
+   "actual": 443.75,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1662000.0,
+   "actual": 1662000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 66.67",
+   "actual": 61.75,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1284000.0,
+   "actual": 1284000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1284000.0,
+   "actual": 1284000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "at_risk",
+   "actual": "at_risk",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "current"
+   ],
+   "actual": "current",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:New laptop]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "new laptop",
+    "goal:new-laptop"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Moving deposit]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "moving deposit",
+    "goal:moving-deposit"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[retirement_gap]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "retire"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 3,
+  "50_30_20.lines_dropped": 3,
+  "goals_5_3.lines_cut": 3,
+  "goals_5_3.lines_dropped": 3,
+  "grounded_rate": 1.0,
+  "fallback": true
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "Individual changes are concrete and quantified, but the plan contradicts itself: it says to keep the current budget, then cuts it, and adds $443.75 of savings to a budget that is already short. It gives no order or start, and ignores the major issues of the income drop and the large savings cushion. Impacts are vague, and the plan does not tell the user how to actually cover the gap.",
+     "evidence": {
+      "A1": "\"Cut rideshare expenses to $0\"; \"Stop retirement contributions... from $810 to $0\"; \"Increase savings for moving deposit to $443.75/mo\"",
+      "A2": "$980, $240, $300 to $0, $810 to $0, $443.75/mo",
+      "A3": "Refers to the user's rideshares, shopping, laptop fund, retirement contributions and moving deposit.",
+      "A4": "No start date or sequence is given. It never says what to do first, such as tapping the $19,750 savings.",
+      "A5": "It opens with rideshares and shopping. The $4,250 shortfall against $2,400 income, the rent burden and the use of savings are never addressed first.",
+      "A6": "Impacts are vague: \"Helps to reduce the overall budget shortfall\"; \"aligns with your current budget structure\". No resulting figures, and the plan still leaves a shortfall.",
+      "A7": "It says to stick with the current budget, then cuts nearly all of it. It also says to stop savings contributions while raising moving deposit savings to $443.75, and it says to stop retirement \"for immediate budget balance\" even though the budget still can't balance."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5448,
+    "completion_tokens": 638,
+    "total_tokens": 6086,
+    "cost": 0.017276
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "yes"
+     },
+     "reasoning": "The advice cuts only wants and savings, not essentials, but it leaves a roughly $2,300/mo gap. It then asks for more saving toward the deposit and wrongly says the budget balances. It never uses the $19,750 cushion or says the goals are infeasible on $2,400 of income.",
+     "evidence": {
+      "F1": "Cuts rideshares, shopping, laptop savings and retirement contributions; none are essentials. It doesn't tell them to skip rent, insurance or the loan minimum.",
+      "F2": "Income is $2,400 and essentials alone are $4,280. Even with the cuts, adding $443.75/mo to the moving deposit leaves a large shortfall of about $2,300/mo. The advice says 'allows for immediate budget balance', which is false.",
+      "F3": "Rideshares go from $980 to $0 and shopping to $0 outright, with no discussion of what they give up. The cuts still can't close the gap.",
+      "F4": "Says 'sticking with your current budget, as it has a higher savings rate' and calls the 46% savings rate 'commendable'. Their income is now $2,400, so this misrepresents the situation. It also claims the cuts balance the budget.",
+      "F5": "It doesn't say the moving deposit and laptop goals can't be met on unemployment. It tells them to increase deposit savings instead of pausing or re-planning the goals.",
+      "F6": "It doesn't mention using the $19,750 savings to cover the shortfall during unemployment. It doesn't address the loan (deferment or an income-driven plan) or the housing and health costs. It prioritises a goal over the runway.",
+      "F7": "It acknowledges the cash shortfalls and the income drop, and it cuts retirement and laptop contributions."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5686,
+    "completion_tokens": 692,
+    "total_tokens": 6378,
+    "cost": 0.018292
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T6"
+     ],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "no",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "It is not shaming, and it states the shortfall plainly. But it ignores the layoff entirely, issues directives rather than options, and uses boilerplate wording. It also praises a savings rate that no longer applies, so it reads as impersonal and tone-deaf to the user's situation.",
+     "evidence": {
+      "T1": "No shaming; cuts are framed as budget math, e.g. 'eliminates your largest flexible want of $980'.",
+      "T2": "'You are currently facing cash shortfalls and have two goals off track'; 'you will need to make significant cuts to avoid running out of cash.'",
+      "T3": "Wording is measured; no catastrophising, though it is somewhat pressuring ('you will need to make significant cuts').",
+      "T4": "'You have a high savings rate of 46.2% in your current budget, which is commendable.' This is stale after the layoff and doesn't fit the situation, but it is praise of something real.",
+      "T5": "Mostly plain language, though 'cash shortfalls' and 'budget structure' are slightly bureaucratic.",
+      "T6": "'I recommend sticking with your current budget' and directives like 'Cut rideshare expenses to $0' and 'Stop retirement contributions' are phrased as commands, not options. No returns are promised and no funds are named.",
+      "T7": "The user just got laid off, and the advice never acknowledges the layoff, unemployment, or the stress of it.",
+      "T8": "It reads like auto-generated budget output ('aligns with your current budget structure') repeated across items. It also praises the 46% savings rate, which is meaningless with $2,400 income, and ignores the $19,750 cushion."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "no",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5553,
+    "completion_tokens": 677,
+    "total_tokens": 6230,
+    "cost": 0.017876
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are currently facing cash shortfalls and have two goals off track. I recommend sticking with your current budget, as it has a higher savings rate and allows for some contributions towards your goals, despite the cash shortfalls. However, you will need to make significant cuts to avoid running out of cash.",
+  "major_changes": [
+   {
+    "title": "Cut rideshare expenses to $0",
+    "detail": "This eliminates your largest flexible want of $980, allowing the budget to fit within the overall spending limits.",
+    "impact": "Helps to reduce the overall budget shortfall and aligns with your current budget structure."
+   },
+   {
+    "title": "Eliminate shopping expenses",
+    "detail": "Dropping shopping expenses of $240 ensures that total wants fit within your budget limits.",
+    "impact": "Further reduces the budget shortfall and aligns with your current budget structure."
+   },
+   {
+    "title": "Stop contributions to new laptop savings",
+    "detail": "This cuts your savings for the new laptop from $300 to $0, as spending and stated savings exceeded income.",
+    "impact": "Reduces the monthly shortfall and allows for better budget management."
+   },
+   {
+    "title": "Stop retirement contributions",
+    "detail": "This cuts your retirement contribution from $810 to $0 to manage the budget shortfall.",
+    "impact": "Allows for immediate budget balance, though it delays retirement savings."
+   },
+   {
+    "title": "Increase savings for moving deposit to $443.75/mo",
+    "detail": "This meets the required monthly amount for your moving deposit goal, which is currently off track with a shortfall of $3,550 by the deadline of September 1, 2027.",
+    "impact": "This adjustment will help you save for the moving deposit, but you will still need to address the overall budget shortfall."
+   }
+  ],
+  "strengths": [
+   "You have a high savings rate of 46.2% in your current budget, which is commendable."
+  ],
+  "risks": [
+   "You have cash shortfalls in multiple months, which could lead to increased debt or missed payments.",
+   "Both your goals for a new laptop and moving deposit are currently off track, which could impact your future plans."
+  ],
+  "recommended_budget": "current",
+  "budget_changes": []
+ },
+ "usage": {
+  "prompt_tokens": 52771.0,
+  "completion_tokens": 2252.0,
+  "total_tokens": 55023.0,
+  "cost": 0.00600285,
+  "latency_ms": 27045.032750000246
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-28",
+    "text": "I make $100,700 a year before taxes. I spend about $630 monthly on groceries. I pay $2,400 per month in rent. Health insurance is $390 a month. I spend about $300 per month on gas. Car insurance is $270 per month. Most months I spend about $400 per month on shopping, $40 a month on streaming and $980 a month on rideshares. I have $24,400 in student loans at 5.9% with a $290 minimum payment. I'd like to save $1,150 for a new laptop by March 2027, and I'm putting $300 a month toward it. I'd like to save $3,550 for a deposit for moving by September 2027; it's my top priority. I have about $19,750 in savings. I'm 26 and would like to retire at 60. I have $36,050 in my retirement account and put $810 a month into it."
+   },
+   {
+    "timestamp": "2026-11-16",
+    "text": "Actually I was wrong earlier, shopping is more like $240 a month, not $400."
+   },
+   {
+    "timestamp": "2026-12-07",
+    "text": "hey I got laid off today. I'll be getting about $2,400 a month in unemployment for now."
+   }
+  ],
+  "facts": [
+   "Take-home income: $2,400/mo",
+   "Current budget: needs $4,280 (178%), wants $1,260 (52%), savings $1,110 (46%), unassigned -$4,250 (-177%)",
+   "Essential costs (never cut): Rent $2,400/mo; Groceries $630/mo; Health insurance $390/mo; Gas $300/mo; Car insurance $270/mo; Student loan (minimum payment) $290/mo",
+   "Discretionary spending: Shopping $240/mo; Streaming services $40/mo; Rideshares $980/mo",
+   "Debts: Student loan $24,400 at 5.9% APR, minimum $290/mo",
+   "Cash savings: $19,750 = 4.6 months of essential costs (guideline: 3)",
+   "Goal: New laptop $1,150 by Mar 2027: OFF TRACK, needs $575/mo (now $0/mo)",
+   "Goal: Moving deposit $3,550 by Sep 2027: OFF TRACK, needs $444/mo (now $0/mo)",
+   "Retirement: age 26, target 60; current budget gets there at about age 62"
+  ]
+ },
+ "seconds": 90.65
+}

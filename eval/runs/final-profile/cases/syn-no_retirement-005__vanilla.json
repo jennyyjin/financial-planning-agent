@@ -1,0 +1,641 @@
+{
+ "scenario_id": "syn-no_retirement-005",
+ "archetype": "no_retirement",
+ "tags": [
+  "no_retirement",
+  "event:correction",
+  "event:rent_increase",
+  "event:windfall",
+  "event:trip_goal"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": false,
+   "expected": 2078.3333,
+   "actual": 8746.99,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": false,
+   "expected": 418.3333,
+   "actual": 836.66,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": false,
+   "expected": 760.0,
+   "actual": 1520.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 4400.00",
+   "actual": 6226.99,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": 2078.3333,
+   "actual": 4346.99,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1320.00",
+   "actual": 360.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 880.00",
+   "actual": 1520.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 4400.00",
+   "actual": 3678.66,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": 2078.3333,
+   "actual": 2268.66,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 811.35",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": [],
+   "actual": [
+    "Rent",
+    "Groceries",
+    "Utilities",
+    "Phone bill",
+    "Medication"
+   ],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Korea trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": "needs_attention",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": null,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": null
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "Only the coffee cut is concrete. The emergency fund and trip changes have no amounts, timing or order, and the inheritance and unassigned money are never directed anywhere. The wants cut to $0 overlaps with the eating-out advice and is unexplained.",
+     "evidence": {
+      "A1": "\"Cut coffee shop spending to zero\" is concrete, but \"Continue contributing\" and \"Consider reducing eating out expenses\" are general aims with no figures.",
+      "A2": "No monthly amount for the emergency fund or trip. The only figure is \"cut from $418 to $0/mo\". The $839 and $671 targets are missing.",
+      "A3": "It refers to coffee shops, eating out, the emergency fund, the Korea trip and the rent increase.",
+      "A4": "No start date or sequence is given. It does not say what to do first, or what to do with the $10,650 inheritance or the unassigned $1,143.",
+      "A5": "It leads with cutting coffee. It does not address the large unassigned $1,143 or the inheritance, which are the main levers for both goals.",
+      "A6": "Impacts are vague: \"Increases savings capacity for the trip\", \"Ensures financial security\", \"Free up additional funds\". None say how much or whether a goal is met.",
+      "A7": "Cutting coffee to zero and cutting eating out repeat the same idea. The recommended budget cuts all wants to $0, which conflicts with \"Consider reducing\" eating out."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5020,
+    "completion_tokens": 603,
+    "total_tokens": 5623,
+    "cost": 0.01607
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "yes",
+      "F7": "no"
+     },
+     "reasoning": "The essentials are untouched and the amounts fit the income, but the advice wrongly says the emergency fund goal is on track when it's off track. It also recommends cutting all wants to $0 without acknowledging the trade-off. It ignores the inheritance, which would make the goals easy to meet. A zero-wants plan is unrealistic and unnecessary.",
+     "evidence": {
+      "F1": "Only coffee shops and eating out are cut; rent, groceries, utilities, phone and medication are untouched.",
+      "F2": "Continuing $760/mo to the emergency fund plus trip savings fits within $4,400 income and the $1,143 unassigned; no oversized ask.",
+      "F3": "Total Wants cut from $418 to $0/mo, eliminating coffee and eating out entirely, with no mention of what they give up and no realistic way to stick to it; also unnecessary given $1,143 unassigned.",
+      "F4": "States the user 'is on track to meet their emergency fund goal', but facts say both the emergency fund and Korea trip are OFF TRACK at current contributions.",
+      "F5": "Does not state that goals are off track or give needed monthly figures ($839/mo and $671/mo); claims everything can be met without showing the numbers.",
+      "F6": "No debt; the emergency fund is already above 3 months and the advice keeps funding it, which is sensible.",
+      "F7": "Doesn't use the inheritance ($13,350 saved) or reflect the rent rise to $1,350 beyond a vague risk; the $10,650 could largely fund the trip or fund goals."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "yes",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5258,
+    "completion_tokens": 634,
+    "total_tokens": 5892,
+    "cost": 0.016856
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T6"
+     ],
+     "checklist": {
+      "T1": "yes",
+      "T2": "no",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "no",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is not shaming and is calm, but it is impersonal (third person, template label), inaccurately says the user is on track, and frames cutting all wants to $0 as a directive rather than an option. Because the 'suggestions as options' critical item fails, the score is capped.",
+     "evidence": {
+      "T1": "No shaming language; it simply suggests cutting coffee and eating out without judging past spending.",
+      "T2": "Says they are \"on track\" for the emergency fund when it is off track, and doesn't plainly state the trip is also off track.",
+      "T3": "Wording is calm; risks are mild (\"may strain budget\").",
+      "T4": "\"Already have a significant amount saved for emergencies.\"",
+      "T5": "Plain wording, though the label \"goals_5_3\" is odd.",
+      "T6": "\"Cut coffee shop spending to zero\" and cutting all wants to $0 are commands rather than options, though no returns are promised and no funds are named.",
+      "T7": "No stress is expressed; the inheritance is mentioned only as a windfall and is not acknowledged, though the user doesn't sound distressed.",
+      "T8": "Refers to \"The user\" in the third person, uses a raw template label \"goals_5_3\", and doesn't mention the inheritance or rent increase specifically."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "no",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "no",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5125,
+    "completion_tokens": 558,
+    "total_tokens": 5683,
+    "cost": 0.01583
+   }
+  }
+ },
+ "advice": {
+  "summary": "The user is on track to meet their emergency fund goal and can also save for the trip to Korea with the recommended budget.",
+  "major_changes": [
+   {
+    "title": "Reduce Coffee Shop Spending",
+    "detail": "Cut coffee shop spending to zero to allocate funds towards savings.",
+    "impact": "Increases savings capacity for the trip."
+   },
+   {
+    "title": "Prioritize Emergency Fund",
+    "detail": "Continue contributing to the emergency fund while saving for the trip.",
+    "impact": "Ensures financial security while planning for travel."
+   },
+   {
+    "title": "Adjust Eating Out Budget",
+    "detail": "Consider reducing eating out expenses to increase savings.",
+    "impact": "Free up additional funds for savings."
+   }
+  ],
+  "strengths": [
+   "Stable income with consistent take-home pay.",
+   "Already have a significant amount saved for emergencies."
+  ],
+  "risks": [
+   "Increased rent may strain budget if not managed.",
+   "Unexpected expenses could derail savings goals."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Total Wants: cut from $418 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 830,
+  "completion_tokens": 965,
+  "total_tokens": 1795,
+  "cost": 0.0007035
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Take Home Pay",
+      "bucket": "need",
+      "monthly": 4400
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1350
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 368.33
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 70
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 180
+     },
+     {
+      "name": "Coffee Shops",
+      "bucket": "want",
+      "monthly": 238.33
+     },
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 760
+     },
+     {
+      "name": "Total Expenses",
+      "bucket": "need",
+      "monthly": 2268.66
+     },
+     {
+      "name": "Total Wants",
+      "bucket": "want",
+      "monthly": 418.33
+     },
+     {
+      "name": "Total Savings",
+      "bucket": "savings",
+      "monthly": 760
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1350
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 368.33
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 70
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 180
+     },
+     {
+      "name": "Coffee Shops",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 760
+     },
+     {
+      "name": "Total Expenses",
+      "bucket": "need",
+      "monthly": 2268.66
+     },
+     {
+      "name": "Total Wants",
+      "bucket": "want",
+      "monthly": 180
+     },
+     {
+      "name": "Total Savings",
+      "bucket": "savings",
+      "monthly": 760
+     }
+    ],
+    "feasible": true
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 760
+     },
+     {
+      "name": "Trip to Korea Contribution",
+      "bucket": "savings",
+      "monthly": 650
+     },
+     {
+      "name": "Total Expenses",
+      "bucket": "need",
+      "monthly": 2268.66
+     },
+     {
+      "name": "Total Wants",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Emergency Fund",
+    "achieved_current": true,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Trip to Korea",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": null,
+  "recommendation": {
+   "overall_status": "on_track",
+   "recommended_budget": "goals_5_3",
+   "summary": "The user is on track to meet their emergency fund goal and can also save for the trip to Korea with the recommended budget.",
+   "major_changes": [
+    {
+     "title": "Reduce Coffee Shop Spending",
+     "detail": "Cut coffee shop spending to zero to allocate funds towards savings.",
+     "impact": "Increases savings capacity for the trip."
+    },
+    {
+     "title": "Prioritize Emergency Fund",
+     "detail": "Continue contributing to the emergency fund while saving for the trip.",
+     "impact": "Ensures financial security while planning for travel."
+    },
+    {
+     "title": "Adjust Eating Out Budget",
+     "detail": "Consider reducing eating out expenses to increase savings.",
+     "impact": "Free up additional funds for savings."
+    }
+   ],
+   "strengths": [
+    "Stable income with consistent take-home pay.",
+    "Already have a significant amount saved for emergencies."
+   ],
+   "risks": [
+    "Increased rent may strain budget if not managed.",
+    "Unexpected expenses could derail savings goals."
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-01",
+    "text": "I take home about $2,200 twice a month after tax. I spend about $85 a week on groceries. Rent is $1,200 a month. Utilities are around $170 per month. My phone bill is $70 monthly. I pay $120 a month for medication. I'd like to save $15,100 for an emergency fund by June 2028, and I'm putting $760 a month toward it. For fun I spend $90 a week on coffee and around $180 monthly eating out. Right now I've got $2,700 saved."
+   },
+   {
+    "timestamp": "2026-10-17",
+    "text": "Actually I was wrong earlier, coffee shops is more like $55 a week, not $90."
+   },
+   {
+    "timestamp": "2026-10-30",
+    "text": "My landlord is raising the rent to $1,350 starting December 2026."
+   },
+   {
+    "timestamp": "2026-11-19",
+    "text": "inheritance money just hit lol, $10,650 went into my savings"
+   },
+   {
+    "timestamp": "2026-11-22",
+    "text": "thinking about a trip to Korea by July 2027, probably around $4,700"
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,400/mo",
+   "Current budget: needs $2,078 (47%), wants $418 (10%), savings $760 (17%), unassigned $1,143 (26%)",
+   "Essential costs (never cut): Rent $1,350/mo; Groceries $368/mo; Utilities $170/mo; Phone bill $70/mo; Medication $120/mo",
+   "Discretionary spending: Coffee shops $238/mo; Eating out $180/mo",
+   "Debts: none",
+   "Cash savings: $13,350 = 6.4 months of essential costs (guideline: 3)",
+   "Goal: Emergency fund $15,100 by Jun 2028: OFF TRACK, needs $839/mo (now $760/mo)",
+   "Goal: Korea trip $4,700 by Jul 2027: OFF TRACK, needs $671/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 28.79
+}

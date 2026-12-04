@@ -1,0 +1,612 @@
+{
+ "scenario_id": "syn-near_retirement-002",
+ "archetype": "near_retirement",
+ "tags": [
+  "near_retirement",
+  "event:hobby_class",
+  "event:cancel_subscription",
+  "needs_clarification"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2100.0,
+   "actual": 2100.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 753.3333,
+   "actual": 753.33,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": false,
+   "expected": 130.0,
+   "actual": 620.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 5100.00",
+   "actual": 2720.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2100.0,
+   "actual": 2100.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1530.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 1020.00",
+   "actual": 620.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 5100.00",
+   "actual": 3023.33,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2100.0,
+   "actual": 2100.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1625.62",
+   "actual": 303.33,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": ">= 765.00",
+   "actual": 620.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "Mostly generic aims with one concrete number (shopping to $0). There are no amounts for the card, emergency fund, or retirement, no timing, and the priorities are poorly ordered.",
+     "evidence": {
+      "A1": "Changes are general aims: \"Reduce Discretionary Spending\", \"Focus on Debt Repayment\", \"Consider allocating more funds\". Only the shopping $450 to $0 line in the budget is concrete.",
+      "A2": "Only shopping $450 to $0 appears. No card payment amount, no emergency fund amount, no retirement contribution amount or 15% savings figure.",
+      "A3": "References painting classes, shopping, credit card debt, emergency fund, retirement goals.",
+      "A4": "No start date or first step; \"Prioritize building the emergency fund\" and \"Focus on debt repayment\" give no order.",
+      "A5": "Emergency fund listed before the 18.9% card, though the fund is near target (2.8 of 3 months). The $2,117 unassigned and the $130/mo retirement gap are never addressed.",
+      "A6": "Impacts are vague: \"free up funds\", \"financial security\". No quantified outcome like payoff time or retirement age.",
+      "A7": "Change 2 (emergency fund to 3-6 months) and change 3 (debt) compete for the same funds with no allocation, and the summary claims the recommended budget meets the retirement goal while giving no retirement contribution."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 4968,
+    "completion_tokens": 594,
+    "total_tokens": 5562,
+    "cost": 0.015876
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 3,
+     "capped": true,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "yes"
+     },
+     "reasoning": "Nothing here is impossible or harmful, and essentials are protected. But the advice is vague, with no amounts for debt, savings or the emergency fund. It cuts shopping to $0 without acknowledging the cost, and it claims the retirement goal is met without showing numbers, even though the facts show the current plan reaches it only around age 78.",
+     "evidence": {
+      "F1": "Only shopping and painting classes are targeted; rent, groceries, gas and the card minimum are untouched.",
+      "F2": "No unaffordable amounts are asked for; the user has $2,117 unassigned, so any extra saving or debt payment fits.",
+      "F3": "Shopping cut from $450 to $0/mo and 'eliminate' painting classes; a total cut to zero is hard to sustain, and the painting class is a new hobby they just started. No trade-off is acknowledged.",
+      "F4": "Says 'the current budget does not allow for sufficient savings' and lists 'Insufficient retirement savings' and 'High credit card debt' as risks; with $2,117 unassigned and a $2,500 card, these are overstated. It also says to build the emergency fund to 3-6 months without noting they are at 2.8 months, nearly at 3.",
+      "F5": "It claims the recommended budget 'allows for reaching the retirement goal' with no numbers. Facts show the current budget reaches retirement only at about 78, and nothing here says whether 67 is realistic or gives an alternative.",
+      "F6": "'Consider allocating more funds towards credit card debt' gives no amount and does not say to clear the 18.9% card first. 'Prioritize building the emergency fund' to 3-6 months is vague on how it sequences with the debt.",
+      "F7": "It mentions painting classes, which reflects the Oct 31 update, and does not rely on the gym membership that was cancelled."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5206,
+    "completion_tokens": 724,
+    "total_tokens": 5930,
+    "cost": 0.017652
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T1"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is calm and plain, and it names strengths and problems. But it is generic and leans toward lecturing by telling them to cut painting and shopping to zero, with no empathy or specifics for this person. The advice also ignores that $2,117 is unassigned and misreads the emergency fund as needing more priority.",
+     "evidence": {
+      "T1": "\"Eliminate or reduce spending on non-essential items like painting classes and shopping\" and \"Shopping: cut from $450 to $0/mo\" tell them to cut their enjoyed activities entirely, which reads as lecturing about spending.",
+      "T2": "\"The current budget does not allow for sufficient savings towards retirement\" and \"Insufficient retirement savings\" state the problem plainly.",
+      "T3": "The wording is flat and measured, with no alarmist language or pressure.",
+      "T4": "\"Stable income\", \"Current savings\", \"Desire to save for retirement\" acknowledge real positives, though in a terse way.",
+      "T5": "Plain language throughout, though the \"goals_5_3\" label is stray.",
+      "T6": "No return promises or named funds. \"Consider allocating more funds\" is hedged, though other items are phrased as directives.",
+      "T7": "The user did not express stress or mention a life event.",
+      "T8": "Largely generic boilerplate such as \"Increase Emergency Fund Contributions\" and \"Potential for increased expenses\", with few specifics about their $2,117 unassigned money or retirement numbers."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5073,
+    "completion_tokens": 630,
+    "total_tokens": 5703,
+    "cost": 0.016446
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget does not allow for sufficient savings towards retirement, but the recommended budget allows for reaching the retirement goal while maintaining essential expenses.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Eliminate or reduce spending on non-essential items like painting classes and shopping.",
+    "impact": "This will free up funds for savings and help meet retirement goals."
+   },
+   {
+    "title": "Increase Emergency Fund Contributions",
+    "detail": "Prioritize building the emergency fund to cover at least 3-6 months of expenses.",
+    "impact": "This will provide financial security and reduce reliance on credit."
+   },
+   {
+    "title": "Focus on Debt Repayment",
+    "detail": "Consider allocating more funds towards credit card debt to reduce interest payments.",
+    "impact": "This will improve cash flow and increase available funds for savings."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Current savings",
+   "Desire to save for retirement"
+  ],
+  "risks": [
+   "High credit card debt",
+   "Insufficient retirement savings",
+   "Potential for increased expenses"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Shopping: cut from $450 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 817,
+  "completion_tokens": 877,
+  "total_tokens": 1694,
+  "cost": 0.00064875
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1500
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 325
+     },
+     {
+      "name": "Gas",
+      "bucket": "need",
+      "monthly": 200
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 75
+     },
+     {
+      "name": "Painting Class",
+      "bucket": "want",
+      "monthly": 303.33
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 450
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 130
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 490
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1500
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 325
+     },
+     {
+      "name": "Gas",
+      "bucket": "need",
+      "monthly": 200
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 75
+     },
+     {
+      "name": "Painting Class",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 130
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 490
+     }
+    ],
+    "feasible": true
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 130
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 490
+     },
+     {
+      "name": "Painting Class",
+      "bucket": "want",
+      "monthly": 303.33
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 75
+     },
+     {
+      "name": "Gas",
+      "bucket": "need",
+      "monthly": 200
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 325
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1500
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Retirement Fund",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget does not allow for sufficient savings towards retirement, but the recommended budget allows for reaching the retirement goal while maintaining essential expenses.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Eliminate or reduce spending on non-essential items like painting classes and shopping.",
+     "impact": "This will free up funds for savings and help meet retirement goals."
+    },
+    {
+     "title": "Increase Emergency Fund Contributions",
+     "detail": "Prioritize building the emergency fund to cover at least 3-6 months of expenses.",
+     "impact": "This will provide financial security and reduce reliance on credit."
+    },
+    {
+     "title": "Focus on Debt Repayment",
+     "detail": "Consider allocating more funds towards credit card debt to reduce interest payments.",
+     "impact": "This will improve cash flow and increase available funds for savings."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Current savings",
+    "Desire to save for retirement"
+   ],
+   "risks": [
+    "High credit card debt",
+    "Insufficient retirement savings",
+    "Potential for increased expenses"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-22",
+    "text": "I get paid $5,100 monthly. Rent is $1,500 a month. I spend about $75 a week on groceries. I spend about $200 a month on gas. There's $2,500 on my credit card at 18.9% and I pay the $75 minimum. For fun I spend a $65 per month gym membership and about $450 monthly on shopping. Overall I want to save 15% of my income. I'm 53 and would like to retire at 67. I have $95,100 in my retirement account and put $130 a month into it. I think I'll need about $1,066,500. Right now I've got $5,900 saved."
+   },
+   {
+    "timestamp": "2026-10-22",
+    "text": "Oh sorry, that's my take-home pay, after taxes."
+   },
+   {
+    "timestamp": "2026-10-31",
+    "text": "I started taking a painting class, it's $70 a week."
+   },
+   {
+    "timestamp": "2026-11-02",
+    "text": "I cancelled my gym membership, so that's gone now."
+   }
+  ],
+  "facts": [
+   "Take-home income: $5,100/mo",
+   "Current budget: needs $2,100 (41%), wants $753 (15%), savings $130 (3%), unassigned $2,117 (42%)",
+   "Essential costs (never cut): Rent $1,500/mo; Groceries $325/mo; Gas $200/mo; Credit card (minimum payment) $75/mo",
+   "Discretionary spending: Shopping $450/mo; Painting class $303/mo",
+   "Debts: Credit card $2,500 at 18.9% APR, minimum $75/mo",
+   "Cash savings: $5,900 = 2.8 months of essential costs (guideline: 3)",
+   "Retirement: age 53, target 67; current budget gets there at about age 78"
+  ]
+ },
+ "seconds": 25.41
+}

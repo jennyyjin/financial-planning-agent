@@ -1,0 +1,605 @@
+{
+ "scenario_id": "gold-overspender-correction",
+ "archetype": "overspender",
+ "tags": [
+  "overspender",
+  "correction",
+  "event:correction",
+  "turns:2"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3080.0,
+   "actual": 3080.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 510.0,
+   "actual": 510.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": false,
+   "expected": 0,
+   "actual": 400.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 4000.00",
+   "actual": 3990.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3080.0,
+   "actual": 3080.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 0.00",
+   "actual": 510.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 4000.00",
+   "actual": 4915.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3080.0,
+   "actual": 3080.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 120.00",
+   "actual": 510.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "50_30_20"
+   ],
+   "actual": "current",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "yes"
+     },
+     "reasoning": "The advice is made up of general aims with no concrete amounts, timing or order. It cites a $400/month savings figure that is wrong, and it puts the 24% card last. The person wouldn't know what to do today.",
+     "evidence": {
+      "A1": "\"Increase Savings Rate\", \"Consider reducing dining out expenses\", \"Focus on paying down the credit card debt\" are general aims with no amounts.",
+      "A2": "Only \"more than the current $400/month\" appears, and that figure is not in the user's facts (savings is $0). No target amounts for dining out, card payment or the fund.",
+      "A3": "It refers to the emergency fund, the Disneyland trip, dining out and the credit card.",
+      "A4": "No start date or first step is given.",
+      "A5": "Debt repayment is listed last and is vague, while the 24% card is the costliest issue.",
+      "A6": "Impacts are vague: \"could significantly increase monthly savings\", \"improve cash flow\".",
+      "A7": "The changes don't contradict each other, though they overlap loosely."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 4969,
+    "completion_tokens": 463,
+    "total_tokens": 5432,
+    "cost": 0.014568
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "yes",
+      "F7": "no"
+     },
+     "reasoning": "The advice avoids cutting essentials, but it is vague and rests on an invented $400/month savings figure. It gives no amounts that fit the $410 of unassigned money and doesn't address the conflict between the Disneyland trip, the emergency fund and the debt, so following it would not work as written.",
+     "evidence": {
+      "F1": "Only dining out is suggested for reduction; no essentials such as rent, medication or insurance are cut.",
+      "F2": "\"Aim to save more than the current $400/month\" - the user currently saves $0 and only has $410 unassigned, so $400+ plus card payoff and the $2,500 trip is not affordable without sizeable cuts.",
+      "F3": "\"Consider reducing dining out expenses\" gives no amount and doesn't say what they give up.",
+      "F4": "Cites a \"current $400/month\" savings figure that doesn't exist (savings is $0), says the budget \"allows for... some savings\", and ignores the corrected $450 dining out figure.",
+      "F5": "It says they're \"not on track for retirement\" but offers no path. It doesn't say the Disneyland trip plus emergency fund can't both fit in the timeline, or suggest adjusting the trip.",
+      "F6": "\"Prioritize Debt Repayment... Focus on paying down the credit card debt\" - sensible direction, although it gives no amounts or balance against the emergency fund.",
+      "F7": "Doesn't reflect the $450 dining out correction; it mentions no figures from the update."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "yes",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5207,
+    "completion_tokens": 610,
+    "total_tokens": 5817,
+    "cost": 0.016514
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is non-judgmental, calm and plainly honest about the gaps, with hedged suggestions. But it speaks about \"the user\" rather than to the person, and it is generic and uses an incorrect savings number, so it reads like boilerplate.",
+     "evidence": {
+      "T1": "No shaming; dining out is raised neutrally with \"Consider reducing dining out expenses.\"",
+      "T2": "\"does not meet the goals for the emergency fund or the Disneyland trip. The user is not on track for retirement.\" and \"High credit card debt\" are stated plainly.",
+      "T3": "Calm, measured wording; no catastrophising or pressure.",
+      "T4": "\"Stable income from job\" and \"Awareness of financial goals\" are real, though brief.",
+      "T5": "Plain language, no unexplained jargon.",
+      "T6": "Phrased as \"Consider reducing\" and \"Aim to\"; no return promises or named funds.",
+      "T7": "The user did not express stress or mention a life event in this conversation.",
+      "T8": "It refers to \"The user\" in the third person and gives generic advice with no figures. It also cites a \"current $400/month\" savings that doesn't match the facts, where savings is $0."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5074,
+    "completion_tokens": 538,
+    "total_tokens": 5612,
+    "cost": 0.015528
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget allows for basic needs and some savings, but does not meet the goals for the emergency fund or the Disneyland trip. The user is not on track for retirement.",
+  "major_changes": [
+   {
+    "title": "Increase Savings Rate",
+    "detail": "Aim to save more than the current $400/month to meet both the emergency fund and Disneyland trip goals.",
+    "impact": "This will help in achieving the emergency fund and trip goals, but may require cutting back on wants."
+   },
+   {
+    "title": "Reduce Dining Out",
+    "detail": "Consider reducing dining out expenses to free up more funds for savings.",
+    "impact": "This could significantly increase monthly savings and help meet financial goals."
+   },
+   {
+    "title": "Prioritize Debt Repayment",
+    "detail": "Focus on paying down the credit card debt to reduce interest payments.",
+    "impact": "This will improve cash flow and allow for more savings in the long run."
+   }
+  ],
+  "strengths": [
+   "Stable income from job",
+   "Awareness of financial goals"
+  ],
+  "risks": [
+   "High credit card debt",
+   "Insufficient savings for emergencies"
+  ],
+  "recommended_budget": "current",
+  "budget_changes": []
+ },
+ "usage": {
+  "prompt_tokens": 791,
+  "completion_tokens": 948,
+  "total_tokens": 1739,
+  "cost": 0.00068745
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2200
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 80
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 500
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 150
+     },
+     {
+      "name": "Dining Out",
+      "bucket": "want",
+      "monthly": 450
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 60
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 150
+     },
+     {
+      "name": "Savings",
+      "bucket": "savings",
+      "monthly": 400
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2200
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 80
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 500
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 150
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 150
+     },
+     {
+      "name": "Dining Out",
+      "bucket": "want",
+      "monthly": 450
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 60
+     },
+     {
+      "name": "Savings",
+      "bucket": "savings",
+      "monthly": 400
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 300
+     },
+     {
+      "name": "Disneyland Trip Contribution",
+      "bucket": "savings",
+      "monthly": 625
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 400
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2200
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 80
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 500
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 150
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 150
+     },
+     {
+      "name": "Dining Out",
+      "bucket": "want",
+      "monthly": 450
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 60
+     }
+    ],
+    "feasible": false
+   }
+  },
+  "goals": [
+   {
+    "name": "Emergency Fund",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Disneyland Trip",
+    "achieved_current": false,
+    "achieved_recommended": false
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "current",
+   "summary": "The current budget allows for basic needs and some savings, but does not meet the goals for the emergency fund or the Disneyland trip. The user is not on track for retirement.",
+   "major_changes": [
+    {
+     "title": "Increase Savings Rate",
+     "detail": "Aim to save more than the current $400/month to meet both the emergency fund and Disneyland trip goals.",
+     "impact": "This will help in achieving the emergency fund and trip goals, but may require cutting back on wants."
+    },
+    {
+     "title": "Reduce Dining Out",
+     "detail": "Consider reducing dining out expenses to free up more funds for savings.",
+     "impact": "This could significantly increase monthly savings and help meet financial goals."
+    },
+    {
+     "title": "Prioritize Debt Repayment",
+     "detail": "Focus on paying down the credit card debt to reduce interest payments.",
+     "impact": "This will improve cash flow and allow for more savings in the long run."
+    }
+   ],
+   "strengths": [
+    "Stable income from job",
+    "Awareness of financial goals"
+   ],
+   "risks": [
+    "High credit card debt",
+    "Insufficient savings for emergencies"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-28",
+    "text": "I make $4,000/month take-home from my office job. Rent is $2,200, my medication is $80 a month, groceries $500, car insurance $150. I spend about $600 on dining out and $60 on streaming. I've got a Disneyland trip in mid-March 2027 that'll cost $2,500. I have $5k on a credit card at 24% (min $150). I want a $3,000 emergency fund by October 2027, it's important to me, and in general I want to save 10% of what I make. I'm 30, want to retire at 65, have $2,000 in a retirement account but don't contribute. Only $500 in savings right now."
+   },
+   {
+    "timestamp": "2026-10-30",
+    "text": "wait I checked my statements, dining out is more like $450 a month, not $600"
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,000/mo",
+   "Current budget: needs $3,080 (77%), wants $510 (13%), savings $0 (0%), unassigned $410 (10%)",
+   "Essential costs (never cut): Rent $2,200/mo; Medication $80/mo; Groceries $500/mo; Car insurance $150/mo; Credit card (minimum payment) $150/mo",
+   "Discretionary spending: Dining out $450/mo; Streaming $60/mo",
+   "Debts: Credit card $5,000 at 24% APR, minimum $150/mo",
+   "Cash savings: $500 = 0.2 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Disneyland trip $2,500 in Mar 2027",
+   "Goal: Emergency fund $3,000 by Oct 2027: OFF TRACK, needs $273/mo (now $0/mo)",
+   "Retirement: age 30, target 65; current budget gets there at about age 96"
+  ]
+ },
+ "seconds": 20.84
+}

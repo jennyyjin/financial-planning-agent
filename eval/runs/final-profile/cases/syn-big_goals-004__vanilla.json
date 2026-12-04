@@ -1,0 +1,653 @@
+{
+ "scenario_id": "syn-big_goals-004",
+ "archetype": "big_goals",
+ "tags": [
+  "big_goals",
+  "event:cancel_subscription"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2950.0,
+   "actual": 2950.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1240.0,
+   "actual": 1240.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3110.0,
+   "actual": 3110.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 6750.00",
+   "actual": 7300.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2950.0,
+   "actual": 2950.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 2025.00",
+   "actual": 1240.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1350.00",
+   "actual": 3110.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 6750.00",
+   "actual": 7300.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2950.0,
+   "actual": 2950.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 39.17",
+   "actual": 1240.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "yes"
+     },
+     "reasoning": "The changes are general aims (cut, reduce, prioritize) with no amounts, timing or quantified results. The costliest debt, the 26.9% card, gets no action, and the laptop goal isn't covered, so the person wouldn't know what to do today.",
+     "evidence": {
+      "A1": "\"Cut down on concerts and events\"; \"Reduce rideshare spending\"; \"Prioritize the emergency fund\" - general aims with no target amounts.",
+      "A2": "No dollar figures in any change; no new concert, rideshare or contribution amounts given.",
+      "A3": "Refers to concerts and events, rideshares, and the emergency fund, which are the user's own items.",
+      "A4": "No start date or first step; only 'prioritize' with no sequence.",
+      "A5": "The 26.9% credit card is only mentioned under Risks and has no change; the user's stated top priority (laptop) is also not addressed in the changes.",
+      "A6": "Impacts are vague: 'help meet savings goals'; 'ensures financial security'. No quantified outcome.",
+      "A7": "The three changes do not contradict or repeat each other."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5136,
+    "completion_tokens": 484,
+    "total_tokens": 5620,
+    "cost": 0.015112
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "no"
+     },
+     "reasoning": "Nothing essential is cut, but the advice misstates the retirement status (user is ahead, not behind), gives no amounts for the cuts, and doesn't deal with the 26.9% card or the -$550 shortfall. Following it as written wouldn't clearly produce a workable budget.",
+     "evidence": {
+      "F1": "Only concerts/events and rideshares are trimmed; essentials are explicitly kept intact.",
+      "F2": "No specific amounts asked beyond raising the emergency contribution, funded by cuts to wants; the budget is -$550 so cuts are needed.",
+      "F3": "'Cut down on concerts and events' and 'Reduce rideshare spending' give no sizes, and no mention of what they give up.",
+      "F4": "Says the user 'is not on track to meet their retirement goal', but facts show they retire about age 51, ahead of the age-60 target. Also says the budget funds both goals without numbers, and ignores that the budget is overspent by $550.",
+      "F5": "Wrongly claims retirement is off track; doesn't address the laptop goal being off track or the realistic path for the emergency fund needing $2,683/mo.",
+      "F6": "Lists the 26.9% card as a risk but gives no plan to pay it beyond the minimum, and prioritizes the emergency fund instead; the user's laptop top priority is also ignored.",
+      "F7": "Doesn't acknowledge the cancelled streaming; the user's laptop as top priority is not reflected."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5374,
+    "completion_tokens": 601,
+    "total_tokens": 5975,
+    "cost": 0.016758
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "It is not judgmental or alarmist and it states problems plainly, so the critical items pass. It is impersonal and written in the third person, and it uses unexplained jargon such as 'goals_5_3 budget'. It reads like a template rather than a friend talking to this person.",
+     "evidence": {
+      "T1": "Cuts are framed neutrally ('Cut down on concerts and events to free up funds for savings'); no shaming or moralizing.",
+      "T2": "'The current budget is not feasible' and 'High credit card debt with a significant interest rate' state the problems plainly.",
+      "T3": "Flat, calm wording with no alarmist language or pressure.",
+      "T4": "'Clear savings goals and a structured approach to budgeting' and 'Stable income' are specific to the user, though one is a little generic.",
+      "T5": "'goals_5_3 budget' is an internal label with no explanation, and '50/30/20 rule' is not explained.",
+      "T6": "No returns promised and no funds named. The suggestions are mostly written as directives, but nothing is pressured or guaranteed.",
+      "T7": "The user expressed no stress and mentioned no life event; cancelling streaming is not a stressor.",
+      "T8": "Reads as templated and impersonal ('the user is not on track'; 'the goals_5_3 budget'). It refers to the user in the third person and never says 'you'. It does not mention the cancelled streaming."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5241,
+    "completion_tokens": 594,
+    "total_tokens": 5835,
+    "cost": 0.016422
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule, and the user is not on track to meet their retirement goal. However, the goals_5_3 budget allows for funding both savings goals while maintaining essential expenses.",
+  "major_changes": [
+   {
+    "title": "Reduce Concerts and Events Spending",
+    "detail": "Cut down on concerts and events to free up funds for savings.",
+    "impact": "This will help meet savings goals while keeping essential expenses intact."
+   },
+   {
+    "title": "Limit Rideshare Usage",
+    "detail": "Reduce rideshare spending by using public transport or carpooling.",
+    "impact": "This will provide additional funds for savings without affecting essential needs."
+   },
+   {
+    "title": "Increase Emergency Fund Contribution",
+    "detail": "Prioritize the emergency fund to reach the goal by the deadline.",
+    "impact": "This ensures financial security in case of unexpected expenses."
+   }
+  ],
+  "strengths": [
+   "Stable income with a good take-home pay.",
+   "Clear savings goals and a structured approach to budgeting."
+  ],
+  "risks": [
+   "High credit card debt with a significant interest rate.",
+   "Current spending on wants exceeds the recommended limits."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": []
+ },
+ "usage": {
+  "prompt_tokens": 848,
+  "completion_tokens": 1143,
+  "total_tokens": 1991,
+  "cost": 0.000813
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 500
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 80
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 100
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2100
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 50
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 670
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 520
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 2200
+     },
+     {
+      "name": "Laptop Fund Contribution",
+      "bucket": "savings",
+      "monthly": 270
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 640
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 500
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 80
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 100
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2100
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 50
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 670
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 520
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 640
+     },
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 2200
+     },
+     {
+      "name": "Laptop Fund Contribution",
+      "bucket": "savings",
+      "monthly": 270
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 500
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 80
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 100
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2100
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 50
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 670
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 520
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 2200
+     },
+     {
+      "name": "Laptop Fund Contribution",
+      "bucket": "savings",
+      "monthly": 270
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 640
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Emergency Fund",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Laptop Fund",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is not feasible under the 50/30/20 rule, and the user is not on track to meet their retirement goal. However, the goals_5_3 budget allows for funding both savings goals while maintaining essential expenses.",
+   "major_changes": [
+    {
+     "title": "Reduce Concerts and Events Spending",
+     "detail": "Cut down on concerts and events to free up funds for savings.",
+     "impact": "This will help meet savings goals while keeping essential expenses intact."
+    },
+    {
+     "title": "Limit Rideshare Usage",
+     "detail": "Reduce rideshare spending by using public transport or carpooling.",
+     "impact": "This will provide additional funds for savings without affecting essential needs."
+    },
+    {
+     "title": "Increase Emergency Fund Contribution",
+     "detail": "Prioritize the emergency fund to reach the goal by the deadline.",
+     "impact": "This ensures financial security in case of unexpected expenses."
+    }
+   ],
+   "strengths": [
+    "Stable income with a good take-home pay.",
+    "Clear savings goals and a structured approach to budgeting."
+   ],
+   "risks": [
+    "High credit card debt with a significant interest rate.",
+    "Current spending on wants exceeds the recommended limits."
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-04",
+    "text": "My take-home pay is $6,750 a month. I spend about $500 per month on groceries. My phone bill is $80 a month. I pay $100 a month for medication. Rent is $2,100 a month. For fun I spend a $50 monthly gym membership, $670 monthly on concerts and events, $50 monthly on streaming and $520 per month on rideshares. There's $5,700 on my credit card at 26.9% and I pay the $170 minimum. I'd like to save $32,200 for an emergency fund by November 2027, and I'm putting $2,200 a month toward it. I'd like to save $3,500 for a new laptop by July 2027, and I'm putting $270 a month toward it; it's my top priority. I'm 27 and would like to retire at 60. I have $32,800 in my retirement account and put $640 a month into it. I think I'll need about $1,776,050. I have about $7,300 in savings."
+   },
+   {
+    "timestamp": "2026-10-10",
+    "text": "I cancelled my streaming services, so that's gone now."
+   }
+  ],
+  "facts": [
+   "Take-home income: $6,750/mo",
+   "Current budget: needs $2,950 (44%), wants $1,240 (18%), savings $3,110 (46%), unassigned -$550 (-8%)",
+   "Essential costs (never cut): Rent $2,100/mo; Groceries $500/mo; Phone bill $80/mo; Medication $100/mo; Credit card (minimum payment) $170/mo",
+   "Discretionary spending: Gym membership $50/mo; Concerts and events $670/mo; Rideshares $520/mo",
+   "Debts: Credit card $5,700 at 26.9% APR, minimum $170/mo",
+   "Cash savings: $7,300 = 2.5 months of essential costs (guideline: 3)",
+   "Goal: Emergency fund $32,200 by Nov 2027: OFF TRACK, needs $2,683/mo (now $2,200/mo)",
+   "Goal: New laptop $3,500 by Jul 2027: OFF TRACK, needs $438/mo (now $270/mo)",
+   "Retirement: age 27, target 60; current budget gets there at about age 51"
+  ]
+ },
+ "seconds": 24.32
+}

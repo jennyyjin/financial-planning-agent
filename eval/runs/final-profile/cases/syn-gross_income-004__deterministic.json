@@ -1,0 +1,827 @@
+{
+ "scenario_id": "syn-gross_income-004",
+ "archetype": "gross_income",
+ "tags": [
+  "gross_income",
+  "event:layoff",
+  "event:rent_increase"
+ ],
+ "system": "deterministic",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 2400.0,
+   "actual": 2400.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 4786.6667,
+   "actual": 4786.6667,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1645.0,
+   "actual": 1645.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 900.0,
+   "actual": 900.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": -4931.6667,
+   "actual": -4931.6667,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 1200.0,
+    "want_max": 720.0,
+    "savings_min": 480.0
+   },
+   "actual": {
+    "need_max": 1200.0,
+    "want_max": 720.0,
+    "savings_min": 480.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2400.0,
+   "actual": 2400.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 4786.6667,
+   "actual": 4786.6667,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_overcut",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= -45.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3586.6667,
+   "actual": 3586.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 2875.072463768116
+   },
+   "actual": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 2875.072463768116
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2400.0,
+   "actual": 2400.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 4786.6667,
+   "actual": 4786.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= -45.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 4786.6667,
+   "actual": 4786.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[House down payment]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 603.33",
+   "actual": 0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Emergency fund]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1371.74",
+   "actual": 0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 603.3333,
+   "actual": 603.3333,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1371.7391,
+   "actual": 1371.7391,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 603.3333,
+   "actual": 603.3333,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1371.7391,
+   "actual": 1371.7391,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 603.3333,
+   "actual": 603.3333,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1371.7391,
+   "actual": 1371.7391,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1099450.0,
+   "actual": 1099450.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 72.92",
+   "actual": 61.5833,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1099450.0,
+   "actual": 1099450.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1099450.0,
+   "actual": 1099450.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "at_risk",
+   "actual": "at_risk",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "current"
+   ],
+   "actual": "current",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:House down payment]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "house down payment",
+    "goal:house-down-payment"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Emergency fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency fund",
+    "goal:emergency-fund"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 2,
+  "50_30_20.lines_dropped": 2,
+  "goals_5_3.lines_cut": 2,
+  "goals_5_3.lines_dropped": 2,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The advice tells the user to keep a budget that runs deeply negative, then adds $1,975/mo of savings with no source of funds. It never tells them what to cut, what to do first, or how to deal with the shortfall. The amounts are specific, but the changes cannot be acted on in any sensible order.",
+     "evidence": {
+      "A1": "\"Keep following your current budget\" is not a concrete change. The two raises ($603/mo, $1,372/mo) are specific amounts, but they have no source, since take-home is $2,400 against $4,787 of needs.",
+      "A2": "Amounts are given: \"$603/mo\", \"$1,372/mo\", and the budget figures. Whether they can be met is a feasibility question.",
+      "A3": "It names the house down payment, the emergency fund, and the user's $2,400 take-home and $900 savings.",
+      "A4": "There is no start date or first step. \"Keep following your current budget\" gives no order, and cash runs negative in 9 of 12 months.",
+      "A5": "The biggest problem is a -$4,932 monthly shortfall after the layoff. It appears only as a risk. The advice puts the savings goals first and never addresses the shortfall, the $1,600 rideshares, or the $900 retirement contribution.",
+      "A6": "\"Meeting the required contribution closes the gap by the deadline.\"",
+      "A7": "Change 1 says keep the budget, which includes $900 in savings and nothing for the goals. Changes 2 and 3 then add $1,975/mo more in savings. The summary says the plan is at risk, yet it recommends keeping it."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5399,
+    "completion_tokens": 642,
+    "total_tokens": 6041,
+    "cost": 0.017218
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "F1",
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "no",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "no"
+     },
+     "reasoning": "The advice tells the user to keep a budget that is $4,932/mo in deficit on unemployment income and to raise savings by about $2,000/mo more, which is impossible. It ignores the rideshare cut, glosses over unmeetable goals, and misstates strengths like the 38% savings rate and retirement on track.",
+     "evidence": {
+      "F1": "Needs of $4,787 against $2,400 income, yet it says to keep the current budget. Essentials aren't explicitly cut, but the plan can't cover them.",
+      "F2": "Asks for $603/mo + $1,372/mo savings plus keeping $900 into retirement on $2,400 take-home that doesn't even cover needs.",
+      "F3": "Never addresses the $1,600/mo rideshares, the obvious cut to wants; it says to keep the current budget with wants of $1,645.",
+      "F4": "Says 'You already save 38% of take-home pay' and that the budget 'projects retirement around age 62', when cash runs negative and the budget is unaffordable. Also treats the $900 retirement contribution as sustainable.",
+      "F5": "Says the contributions 'close the gap by the deadline' without admitting they can't be met on unemployment income; no realistic path is offered.",
+      "F6": "Pushes $1,372/mo into the emergency fund while savings of $16,050 are being drained and the budget is $4,932 in deficit; no plan to use the cushion to bridge the gap.",
+      "F7": "It uses the $2,400 income and the $2,600 rent, but still recommends continued savings goals and $900 retirement contributions as though nothing changed, ignoring the job loss."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "no",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5637,
+    "completion_tokens": 652,
+    "total_tokens": 6289,
+    "cost": 0.017794
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "It is not shaming, alarmist, or promising returns, and it states the risk plainly. But it ignores the layoff and rent hike with no acknowledgment, includes tone-deaf praise (38% savings rate) and unexplained budget-template jargon, and reads as boilerplate for someone in crisis.",
+     "evidence": {
+      "T1": "No shaming or lecturing about spending; it never calls the rideshare spending a problem.",
+      "T2": "\"your plan is at risk and needs changes soon\" and \"cash runs negative in 9 of the next 12 months\" state the problem plainly.",
+      "T3": "The wording is measured and not alarmist, with no pressure or catastrophising.",
+      "T4": "\"Your savings cover 3.4 months of needs, meeting the 3-month emergency-fund guideline.\" This is accurate, though \"You already save 38%\" is hollow given the budget runs a deficit.",
+      "T5": "\"Goals + 5:3 budget\", \"50/30/20 budget\" and \"misses need by $3,587/mo\" are unexplained jargon and read like system output.",
+      "T6": "No return promises and no named funds or tickers. Suggestions are phrased as \"we suggest keeping it\".",
+      "T7": "The layoff and the rent increase are never acknowledged, and there is no empathy for the user's \"Bad news, I got laid off :(\".",
+      "T8": "It reads as templated: it celebrates saving 38% of take-home pay and tells them to keep the current budget and raise savings by $1,975/mo on $2,400 income. It ignores their situation."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5504,
+    "completion_tokens": 662,
+    "total_tokens": 6166,
+    "cost": 0.017628
+   }
+  }
+ },
+ "advice": {
+  "summary": "Overall, your plan is at risk and needs changes soon. In your current budget, 2 of your 2 saving goals are off track and cash runs negative in 9 of the next 12 months. Your current budget performs best of the three options, so we suggest keeping it; it projects retirement around age 62 against your target of 62.",
+  "major_changes": [
+   {
+    "title": "Keep following your current budget",
+    "detail": "Your current budget does at least as well as the restructured options: needs $4,787, wants $1,645 and savings $900 per month out of $2,400 take-home pay.",
+    "impact": "Keeps every goal and the retirement outlook where they are today."
+   },
+   {
+    "title": "Raise House down payment savings to $603/mo",
+    "detail": "Your current budget sets nothing aside for House down payment, so it would be $18,100 short of its $18,100 target by June 2029.",
+    "impact": "Meeting the required contribution closes the gap by the deadline."
+   },
+   {
+    "title": "Raise Emergency fund savings to $1,372/mo",
+    "detail": "Your current budget sets nothing aside for Emergency fund, so it would be $31,550 short of its $31,550 target by November 2028.",
+    "impact": "Meeting the required contribution closes the gap by the deadline."
+   }
+  ],
+  "strengths": [
+   "You already save 38% of take-home pay, above the 20% guideline.",
+   "None of your debts charge 8% APR or more.",
+   "Your savings cover 3.4 months of needs, meeting the 3-month emergency-fund guideline.",
+   "Your current budget projects retirement around age 62, at or before your target of 62."
+  ],
+  "risks": [
+   "Your current budget runs out of cash in 9 of the next 12 months.",
+   "The 50/30/20 budget cannot fully meet its targets (misses need by $3,587/mo, savings by $480/mo).",
+   "The Goals + 5:3 budget cannot fully meet its targets (misses need by $4,787/mo, savings by $2,875/mo)."
+  ],
+  "recommended_budget": "current",
+  "budget_changes": []
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-18",
+    "text": "I make $118,900 a year before taxes. Rent is $2,450 monthly. I spend about $200 per week on groceries. A transit pass costs $210 monthly. Utilities are around $270 a month. Health insurance is $460 monthly. Most months I spend $45 a month on streaming and $1,600 monthly on rideshares. My car loan has $14,650 left at 4.9% and I pay $380 a month. I'd like to save $31,550 for an emergency fund by November 2028; it's not urgent though. I'd like to save $18,100 for a down payment on a house by June 2029. I'm 38 and would like to retire at 62. I have $148,100 in my retirement account and put $900 a month into it. I think I'll need about $1,099,450. Right now I've got $16,050 saved."
+   },
+   {
+    "timestamp": "2026-10-25",
+    "text": "Bad news, I got laid off :( Unemployment will pay me around $2,400 a month."
+   },
+   {
+    "timestamp": "2026-11-10",
+    "text": "My landlord is raising the rent to $2,600 starting January 2027."
+   }
+  ],
+  "facts": [
+   "Take-home income: $2,400/mo",
+   "Current budget: needs $4,787 (199%), wants $1,645 (69%), savings $900 (38%), unassigned -$4,932 (-205%)",
+   "Essential costs (never cut): Rent $2,600/mo; Groceries $867/mo; Transit pass $210/mo; Utilities $270/mo; Health insurance $460/mo; Car loan (minimum payment) $380/mo",
+   "Discretionary spending: Streaming services $45/mo; Rideshares $1,600/mo",
+   "Debts: Car loan $14,650 at 4.9% APR, minimum $380/mo",
+   "Cash savings: $16,050 = 3.4 months of essential costs (guideline: 3)",
+   "Goal: House down payment $18,100 by Jun 2029: OFF TRACK, needs $603/mo (now $0/mo)",
+   "Goal: Emergency fund $31,550 by Nov 2028: OFF TRACK, needs $1,372/mo (now $0/mo)",
+   "Retirement: age 38, target 62; current budget gets there at about age 62"
+  ]
+ },
+ "seconds": 14.9
+}

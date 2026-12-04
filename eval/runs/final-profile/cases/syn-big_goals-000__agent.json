@@ -1,0 +1,1078 @@
+{
+ "scenario_id": "syn-big_goals-000",
+ "archetype": "big_goals",
+ "tags": [
+  "big_goals",
+  "event:trip_goal",
+  "event:rent_increase",
+  "event:cancel_subscription",
+  "event:car_repair"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 6000.0,
+   "actual": 6000.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3120.0,
+   "actual": 3120.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1115.0,
+   "actual": 1115.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2350.0,
+   "actual": 2350.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": -585.0,
+   "actual": -585.0,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 3000.0,
+    "want_max": 1800.0,
+    "savings_min": 1200.0
+   },
+   "actual": {
+    "need_max": 3000.0,
+    "want_max": 1800.0,
+    "savings_min": 1200.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 6000.0,
+   "actual": 6000.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1370.0,
+   "actual": 220.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3120.0,
+   "actual": 3120.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 310.00",
+   "actual": 310.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_overcut",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 309.99",
+   "actual": 310.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 120.0,
+   "actual": 120.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 6748.084163898117
+   },
+   "actual": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 6748.084163898117
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 6000.0,
+   "actual": 6000.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1370.0,
+   "actual": 530.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3120.0,
+   "actual": 3120.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= -55.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3120.0,
+   "actual": 3120.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[House down payment]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1710.47",
+   "actual": 1150.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Moving deposit]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1840.00",
+   "actual": 870.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[New car]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 2303.33",
+   "actual": 0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Portugal trip]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 564.29",
+   "actual": 0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1710.4651,
+   "actual": 1710.4651,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1840.0,
+   "actual": 1840.0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": 2303.3333,
+   "actual": 2303.3333,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Portugal trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Portugal trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Portugal trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 564.2857,
+   "actual": 564.2857,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1710.4651,
+   "actual": 1710.4651,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1840.0,
+   "actual": 1840.0,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": 2303.3333,
+   "actual": 2303.3333,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Portugal trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Portugal trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[Portugal trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 564.2857,
+   "actual": 564.2857,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1710.4651,
+   "actual": 1710.4651,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1840.0,
+   "actual": 1840.0,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": 2303.3333,
+   "actual": 2303.3333,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Portugal trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Portugal trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[Portugal trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 564.2857,
+   "actual": 564.2857,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1301700.0,
+   "actual": 1301700.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 64.83",
+   "actual": 54.0833,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1301700.0,
+   "actual": 1301700.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 62.08",
+   "actual": 52.9167,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1301700.0,
+   "actual": 1301700.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 59.00",
+   "actual": 51.5,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "at_risk",
+   "actual": "at_risk",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:House down payment]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "house down payment",
+    "goal:house-down-payment"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Moving deposit]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "moving deposit",
+    "goal:moving-deposit"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:New car]",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "new car",
+    "goal:new-car"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Portugal trip]",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "portugal trip",
+    "goal:portugal-trip"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[recommended_cuts]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "gym membership",
+    "shopping",
+    "concerts and events",
+    "rideshares"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 3,
+  "50_30_20.lines_dropped": 1,
+  "goals_5_3.lines_cut": 4,
+  "goals_5_3.lines_dropped": 4,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "The changes are concrete and quantified, which meets the critical item. But there is no order or start timing, the impacts are vague or wrong, and the savings increases and cuts don't add up. It also skips the car repair, the Portugal trip and the car goal.",
+     "evidence": {
+      "A1": "Increase savings for the moving deposit to $1,840/mo; Cut shopping expenses to $0; Drop rideshare expenses to $0",
+      "A2": "$1,840/mo, $1,710.47/mo, and cuts to $0 with starting amounts given",
+      "A3": "Refers to the moving deposit, house down payment, shopping, concerts, rideshares and gym",
+      "A4": "No start date or sequencing is given. It never says what to do first, and the $2,000 car repair next month is not addressed.",
+      "A5": "The user's top priority, the moving deposit, is listed first, but the $585 cash shortfall and the $630 emergency savings are never tackled. The advice also leaves out the car repair and the Portugal trip.",
+      "A6": "Impacts are vague, such as 'Improves cash flow' and 'Maintains a balance'. 'Reduces the shortfall by $1,710.47' is wrong, because that figure is the full monthly amount, not the shortfall.",
+      "A7": "It raises savings to $1,840 + $1,710 = $3,550/mo while the budget is already -$585 unassigned. The cuts free only about $1,115, and the plan does not reconcile these. It also says concerts are cut to $0 'while still allowing for some entertainment'."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5730,
+    "completion_tokens": 631,
+    "total_tokens": 6361,
+    "cost": 0.01777
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "no"
+     },
+     "reasoning": "The plan asks for roughly $3,550/mo of goal savings that the budget can't support even after zeroing every want, misstates the retirement age, and ignores the car repair, rent increase and other goals. Essentials are not cut, but large parts wouldn't work as written.",
+     "evidence": {
+      "F1": "Cuts are only to gym, shopping, concerts and rideshares; no essentials (rent, insurance, phone, groceries) are cut.",
+      "F2": "Asks for $1,840 + $1,710 = $3,550/mo toward two goals, plus existing $330 retirement, against $6,000 income with $3,120+ needs; the cuts free only ~$1,115, so it doesn't fit, and the other goals and the $2,000 repair get no funding.",
+      "F3": "Cuts all four wants categories to $0 (gym, shopping, concerts, rideshares) with no acknowledgement of what they give up; rideshares may be needed for transport, and the detail even says 'still allowing for some entertainment' while cutting it to $0.",
+      "F4": "States 'projected retirement age is 51.5, well ahead of target' while facts say about 54; also ignores the $2,000 car repair and rent increase to $1,950, and calls savings rate healthy while there's a deficit.",
+      "F5": "Doesn't say the car and Portugal goals can't be met with the money available, nor offer a prioritized or delayed path; just raises two goals and ignores the rest.",
+      "F6": "The $630 emergency cushion (0.2 months) is not addressed, and the $2,000 repair isn't planned for; no emergency fund step is suggested.",
+      "F7": "No mention of the January repair of $2,000, the Portugal trip, the new $1,950 rent, or the cancelled streaming; the moving deposit is treated at $1,840 without regard to the later updates."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5968,
+    "completion_tokens": 722,
+    "total_tokens": 6690,
+    "cost": 0.019156
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T6"
+     ],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "no",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The tone is calm and non-shaming and it states the problem plainly, but it reads as templated, with unexplained jargon and zero-out cuts presented as directives. It ignores the user's recent life events like the car repair and rent increase, and gives a misleading retirement-age claim as comfort. The critical T6 fails because suggestions are not framed as options.",
+     "evidence": {
+      "T1": "No shaming language; it frames cuts as budget fit, e.g. 'allowing you to allocate more funds towards your savings goals.'",
+      "T2": "'You are currently facing challenges with cash shortfalls and multiple off-track goals.'",
+      "T3": "Wording stays measured; 'could impact your financial stability' is not alarmist or pressuring.",
+      "T4": "'You have a healthy savings rate of 39.2%' is a real strength, though the retirement-age praise is inaccurate.",
+      "T5": "'Goals + 5:3 budget' and 'goals_5_3' are never explained; the 'wants limit' is also unexplained.",
+      "T6": "'I recommend switching to the Goals + 5:3 budget' and 'Cut shopping expenses to $0' are directives, not options; no returns are promised or funds named.",
+      "T7": "The user said 'ugh my car needs a $2,000 repair' and mentioned a rent hike and moving; none of this is acknowledged.",
+      "T8": "Generic wording, e.g. 'Helps to fit your budget within the Goals + 5:3 framework'; it ignores the car repair, rent raise, and Portugal trip."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "no",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5835,
+    "completion_tokens": 648,
+    "total_tokens": 6483,
+    "cost": 0.01815
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are currently facing challenges with cash shortfalls and multiple off-track goals. I recommend switching to the Goals + 5:3 budget, which allows for better cash management and a more feasible path to your savings goals. Your projected retirement age is 51.5, which is well ahead of your target of 65.",
+  "major_changes": [
+   {
+    "title": "Increase savings for the moving deposit to $1,840/mo",
+    "detail": "This change will help you meet the June 2027 deadline for the moving deposit, which is currently off track.",
+    "impact": "Meets the deadline instead of missing it by $4,850."
+   },
+   {
+    "title": "Raise house down payment savings to $1,710.47/mo",
+    "detail": "This adjustment will help you close the gap for the house down payment goal, which is currently off track.",
+    "impact": "Reduces the shortfall by $1,710.47, making it more achievable by the August 2030 deadline."
+   },
+   {
+    "title": "Cut shopping expenses to $0",
+    "detail": "This will eliminate discretionary spending, allowing you to allocate more funds towards your savings goals.",
+    "impact": "Helps to fit your budget within the Goals + 5:3 framework, improving cash flow."
+   },
+   {
+    "title": "Reduce concerts and events spending to $0",
+    "detail": "This cut will help you stay within the wants limit while still allowing for some entertainment.",
+    "impact": "Maintains a balance between needs and wants, improving overall budget feasibility."
+   },
+   {
+    "title": "Drop rideshare expenses to $0",
+    "detail": "This will significantly reduce your wants spending, allowing for better alignment with your savings goals.",
+    "impact": "Improves cash flow and helps meet your budget targets."
+   }
+  ],
+  "strengths": [
+   "You have a healthy savings rate of 39.2% across all budgets.",
+   "Your projected retirement age is well ahead of your target age of 65."
+  ],
+  "risks": [
+   "You have multiple off-track goals that need attention to avoid further delays.",
+   "Cash shortfalls are projected for several months, which could impact your financial stability."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Gym membership: cut from $55 to $0/mo",
+   "Shopping: cut from $390 to $0/mo",
+   "Concerts and events: cut from $250 to $0/mo",
+   "Rideshares: cut from $420 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 43944.0,
+  "completion_tokens": 1852.0,
+  "total_tokens": 45796.0,
+  "cost": 0.005178,
+  "latency_ms": 20009.541790990625
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-28",
+    "text": "My take-home pay is $3,000 twice a month. I spend about $510 a month on groceries. Rent is $1,850 monthly. My phone bill is $100 monthly. Health insurance is $370 a month. Car insurance is $190 a month. I'd like to save $73,550 for a down payment on a house by August 2030, and I'm putting $1,150 a month toward it; it's not urgent though. Most months I spend a $55 per month gym membership, about $390 a month on shopping, $250 monthly on concerts and events, $50 a month on streaming and $420 monthly on rideshares. I'd like to save $34,550 for a new car by April 2028. I'm 30 and would like to retire at 65. I have $59,050 in my retirement account and put $330 a month into it. I think I'll need about $1,301,700. Right now I've got $630 saved. I'd like to save $9,200 for a deposit for moving by June 2027, and I'm putting $870 a month toward it; it's my top priority."
+   },
+   {
+    "timestamp": "2026-11-15",
+    "text": "thinking about a trip to Portugal by August 2027, probably around $3,950"
+   },
+   {
+    "timestamp": "2026-11-17",
+    "text": "My landlord is raising the rent to $1,950 starting January 2027."
+   },
+   {
+    "timestamp": "2026-11-29",
+    "text": "I cancelled my streaming services, so that's gone now."
+   },
+   {
+    "timestamp": "2026-12-14",
+    "text": "ugh my car needs a $2,000 repair next month"
+   }
+  ],
+  "facts": [
+   "Take-home income: $6,000/mo",
+   "Current budget: needs $3,120 (52%), wants $1,115 (19%), savings $2,350 (39%), unassigned -$585 (-10%)",
+   "Essential costs (never cut): Rent $1,950/mo; Groceries $510/mo; Phone bill $100/mo; Health insurance $370/mo; Car insurance $190/mo",
+   "Discretionary spending: Gym membership $55/mo; Shopping $390/mo; Concerts and events $250/mo; Rideshares $420/mo",
+   "Debts: none",
+   "Cash savings: $630 = 0.2 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Car repair $2,000 in Jan 2027",
+   "Goal: House down payment $73,550 by Aug 2030: OFF TRACK, needs $1,710/mo (now $1,150/mo)",
+   "Goal: Moving deposit $9,200 by Jun 2027: OFF TRACK, needs $1,840/mo (now $0/mo)",
+   "Goal: New car $34,550 by Apr 2028: OFF TRACK, needs $2,303/mo (now $0/mo)",
+   "Goal: Portugal trip $3,950 by Aug 2027: OFF TRACK, needs $564/mo (now $0/mo)",
+   "Retirement: age 30, target 65; current budget gets there at about age 54"
+  ]
+ },
+ "seconds": 54.09
+}

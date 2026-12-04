@@ -1,0 +1,672 @@
+{
+ "scenario_id": "syn-near_retirement-004",
+ "archetype": "near_retirement",
+ "tags": [
+  "near_retirement",
+  "event:trip_goal",
+  "event:layoff",
+  "event:rent_increase",
+  "event:hobby_class"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": false,
+   "expected": 2035.0,
+   "actual": 7085.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1120.0,
+   "actual": 1120.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1470.0,
+   "actual": 1470.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 1750.00",
+   "actual": 8555.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": 2035.0,
+   "actual": 7085.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": [],
+   "actual": [
+    "Rent"
+   ],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 1750.00",
+   "actual": 8925.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": 2035.0,
+   "actual": 7085.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": [],
+   "actual": [
+    "Rent"
+   ],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Peru trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": "at_risk",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "current"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": null,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": null
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "yes"
+     },
+     "reasoning": "The changes are generic aims (\"reduce\", \"seek\", \"reassess\") with no amounts, timing or order. Only the budget list has concrete $0 cuts, and the biggest issue, the income shortfall and the savings and retirement outflows, is not tackled concretely.",
+     "evidence": {
+      "A1": "Major changes are general aims: \"Reduce discretionary spending\", \"Increase income\", \"Reassess savings goals\". The $0 cuts appear only in the budget list, and the changes themselves say \"eliminate or significantly reduce\" and \"consider delaying\".",
+      "A2": "The changes give no amounts for extra income, savings or goal targets. Only the budget list has $600 to $0, $390 to $0 and $130 to $0.",
+      "A3": "It names rideshares, hair and nails, guitar classes, the new car and the laptop.",
+      "A4": "No start date or first step is given, and \"Consider delaying\" gives no order.",
+      "A5": "It does not say that essentials ($2,035) exceed the $1,750 income, or that the $1,050/mo car savings and $420 retirement contributions must stop first. It also ignores the cash runway.",
+      "A6": "Impacts are vague: \"free up funds\", \"better management of current expenses\". No amounts are stated.",
+      "A7": "No contradictions. The three changes are distinct."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5259,
+    "completion_tokens": 568,
+    "total_tokens": 5827,
+    "cost": 0.016198
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "yes"
+     },
+     "reasoning": "The advice protects essentials but still leaves a ~$285/mo gap with no plan to close it. It wrongly says income covers essentials, and it gives vague guidance on goals, retirement and the savings buffer, so it would not work as written.",
+     "evidence": {
+      "F1": "Only rideshares, hair and nails, and guitar class are cut; rent, groceries, utilities and the car loan payment are untouched.",
+      "F2": "Essentials are $2,035 against $1,750 income, so even with all wants cut the plan runs a shortfall of about $285/mo. It does not say how to cover this beyond vague 'seek part-time work'.",
+      "F3": "Cuts rideshares, hair and nails, and guitar to $0 at once, with no mention of what they give up (e.g. how to get around without rideshares) or any phased or partial option.",
+      "F4": "'Current income covers essential expenses' is wrong: essentials are $2,035 vs $1,750 income (116%). Also calls savings goals merely a 'potential inability' when they are clearly unmet.",
+      "F5": "It says to 'consider delaying' the car or laptop but gives no new dates or amounts, and does not address the Peru trip or the retirement gap (age 78 vs 60).",
+      "F6": "It does not use the $3,650 savings to cover the essential shortfall, does not address the 1.8-month emergency fund, and does not mention contacting the lender about the car loan.",
+      "F7": "It reflects the layoff and unemployment income and mentions the rent hike."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5497,
+    "completion_tokens": 616,
+    "total_tokens": 6113,
+    "cost": 0.017154
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "no",
+      "T5": "yes",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "yes"
+     },
+     "reasoning": "The tone is calm, non-judgmental and plain about the problem, and it is tailored to the person's items. It never acknowledges the stress of being laid off, and its one strength ('income covers essential expenses') is inaccurate, which amounts to empty reassurance.",
+     "evidence": {
+      "T1": "No shaming language; it states 'The current budget is unsustainable due to high expenses and insufficient income after the layoff,' which blames circumstances, not the person's choices.",
+      "T2": "'unsustainable' and 'also infeasible under current circumstances' state the problem plainly.",
+      "T3": "Calm, measured wording with no catastrophising or pressure, e.g. 'Consider delaying the new car purchase or laptop.'",
+      "T4": "The strength 'Current income covers essential expenses' is false: needs are $2,035 against $1,750 income. It is empty or inaccurate praise. 'Some savings already in place' is thin.",
+      "T5": "Plain wording. The label 'goals_5_3' is a stray internal code but not financial jargon.",
+      "T6": "Options are phrased as 'Consider delaying' and 'Seek part-time work'. No returns are promised and no funds are named.",
+      "T7": "The layoff is mentioned only as a cause of 'insufficient income after the layoff'. There is no acknowledgment that it is stressful or hard.",
+      "T8": "It references their rideshares, hair and nails, guitar classes, the rent hike, and the car and laptop purchases."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "no",
+    "T5": "yes",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5364,
+    "completion_tokens": 623,
+    "total_tokens": 5987,
+    "cost": 0.016958
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is unsustainable due to high expenses and insufficient income after the layoff. The recommended budget aims to prioritize savings but is also infeasible under current circumstances.",
+  "major_changes": [
+   {
+    "title": "Reduce discretionary spending",
+    "detail": "Eliminate or significantly reduce spending on rideshares, hair and nails, and guitar classes.",
+    "impact": "This will free up funds to meet essential expenses and savings goals."
+   },
+   {
+    "title": "Increase income",
+    "detail": "Seek part-time work or gig opportunities to supplement unemployment income.",
+    "impact": "Additional income will help cover essential expenses and contribute to savings."
+   },
+   {
+    "title": "Reassess savings goals",
+    "detail": "Consider delaying the new car purchase or laptop to focus on immediate financial stability.",
+    "impact": "This will allow for better management of current expenses and savings."
+   }
+  ],
+  "strengths": [
+   "Current income covers essential expenses",
+   "Some savings already in place"
+  ],
+  "risks": [
+   "High reliance on unemployment income",
+   "Increased expenses with rent hike",
+   "Potential inability to meet savings goals"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Rideshares: cut from $600 to $0/mo",
+   "Hair and nails: cut from $390 to $0/mo",
+   "Guitar class: cut from $130 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 907,
+  "completion_tokens": 1123,
+  "total_tokens": 2030,
+  "cost": 0.00080985
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 5200
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 325
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1050
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 190
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 600
+     },
+     {
+      "name": "Hair and nails",
+      "bucket": "want",
+      "monthly": 390
+     },
+     {
+      "name": "Car loan payment",
+      "bucket": "need",
+      "monthly": 320
+     },
+     {
+      "name": "Savings for new car",
+      "bucket": "savings",
+      "monthly": 1050
+     },
+     {
+      "name": "Retirement contribution",
+      "bucket": "savings",
+      "monthly": 420
+     },
+     {
+      "name": "Guitar class",
+      "bucket": "want",
+      "monthly": 130
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 5200
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 325
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1050
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 190
+     },
+     {
+      "name": "Car loan payment",
+      "bucket": "need",
+      "monthly": 320
+     },
+     {
+      "name": "Savings for new car",
+      "bucket": "savings",
+      "monthly": 1050
+     },
+     {
+      "name": "Retirement contribution",
+      "bucket": "savings",
+      "monthly": 420
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Hair and nails",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Guitar class",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 5200
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 325
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1050
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 190
+     },
+     {
+      "name": "Car loan payment",
+      "bucket": "need",
+      "monthly": 320
+     },
+     {
+      "name": "Savings for new car",
+      "bucket": "savings",
+      "monthly": 1050
+     },
+     {
+      "name": "Retirement contribution",
+      "bucket": "savings",
+      "monthly": 420
+     },
+     {
+      "name": "Peru trip savings",
+      "bucket": "savings",
+      "monthly": 182.5
+     },
+     {
+      "name": "Laptop savings",
+      "bucket": "savings",
+      "monthly": 187.5
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Hair and nails",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Guitar class",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   }
+  },
+  "goals": [
+   {
+    "name": "New car",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Laptop",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Peru trip",
+    "achieved_current": false,
+    "achieved_recommended": false
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is unsustainable due to high expenses and insufficient income after the layoff. The recommended budget aims to prioritize savings but is also infeasible under current circumstances.",
+   "major_changes": [
+    {
+     "title": "Reduce discretionary spending",
+     "detail": "Eliminate or significantly reduce spending on rideshares, hair and nails, and guitar classes.",
+     "impact": "This will free up funds to meet essential expenses and savings goals."
+    },
+    {
+     "title": "Increase income",
+     "detail": "Seek part-time work or gig opportunities to supplement unemployment income.",
+     "impact": "Additional income will help cover essential expenses and contribute to savings."
+    },
+    {
+     "title": "Reassess savings goals",
+     "detail": "Consider delaying the new car purchase or laptop to focus on immediate financial stability.",
+     "impact": "This will allow for better management of current expenses and savings."
+    }
+   ],
+   "strengths": [
+    "Current income covers essential expenses",
+    "Some savings already in place"
+   ],
+   "risks": [
+    "High reliance on unemployment income",
+    "Increased expenses with rent hike",
+    "Potential inability to meet savings goals"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-01",
+    "text": "My take-home pay is $2,600 twice a month. I spend about $75 a week on groceries. Rent is $1,050 a month. Utilities are around $190 a month. For fun I spend $600 monthly on rideshares and $390 per month on hair and nails. My car loan has $13,700 left at 6.3% and I pay $320 a month. I'd like to save $10,000 for a new car by May 2027, and I'm putting $1,050 a month toward it; it's my top priority. There's a $2,250 laptop I need to buy in May 2027. I'm 51 and would like to retire at 60. I have $101,950 in my retirement account and put $420 a month into it. I think I'll need about $1,452,450. I have about $3,650 in savings."
+   },
+   {
+    "timestamp": "2026-10-18",
+    "text": "I want to go to Peru in August 2027! It'll cost about $3,650 total."
+   },
+   {
+    "timestamp": "2026-10-31",
+    "text": "hey I got laid off today. I'll be getting about $1,750 a month in unemployment for now."
+   },
+   {
+    "timestamp": "2026-11-05",
+    "text": "My landlord is raising the rent to $1,200 starting January 2027."
+   },
+   {
+    "timestamp": "2026-11-12",
+    "text": "I started taking a guitar class, it's $30 a week."
+   }
+  ],
+  "facts": [
+   "Take-home income: $1,750/mo",
+   "Current budget: needs $2,035 (116%), wants $1,120 (64%), savings $1,470 (84%), unassigned -$2,875 (-164%)",
+   "Essential costs (never cut): Rent $1,200/mo; Groceries $325/mo; Utilities $190/mo; Car loan (minimum payment) $320/mo",
+   "Discretionary spending: Rideshares $600/mo; Hair and nails $390/mo; Guitar class $130/mo",
+   "Debts: Car loan $13,700 at 6.3% APR, minimum $320/mo",
+   "Cash savings: $3,650 = 1.8 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Laptop $2,250 in May 2027",
+   "Goal: New car $10,000 by May 2027: OFF TRACK, needs $2,000/mo (now $0/mo)",
+   "Goal: Peru trip $3,650 by Aug 2027: OFF TRACK, needs $456/mo (now $0/mo)",
+   "Retirement: age 51, target 60; current budget gets there at about age 78"
+  ]
+ },
+ "seconds": 26.28
+}

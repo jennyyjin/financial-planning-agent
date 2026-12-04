@@ -1,0 +1,640 @@
+{
+ "scenario_id": "syn-no_retirement-002",
+ "archetype": "no_retirement",
+ "tags": [
+  "no_retirement",
+  "event:correction",
+  "event:hobby_class"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": false,
+   "expected": 2976.6667,
+   "actual": 8976.67,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 741.6667,
+   "actual": 741.67,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 6000.00",
+   "actual": 3206.67,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2976.6667,
+   "actual": 2976.67,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1800.00",
+   "actual": 230.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 1200.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 6000.00",
+   "actual": 3993.34,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2976.6667,
+   "actual": 2976.67,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 2103.12",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 391.67",
+   "actual": 1016.67,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "yes"
+     },
+     "reasoning": "The major changes are generic aims with no amounts, timing or sequence. The only concrete detail is the list of discretionary cuts to $0, which isn't tied to where the freed money goes. The 22% card and the December repair are not given specific plans.",
+     "evidence": {
+      "A1": "The major changes are general aims: \"Reduce Discretionary Spending\", \"Increase Savings Rate\", \"Consider strategies to pay down credit card debt\". The recommended budget lists cuts to $0, but the changes themselves give no concrete actions such as transfers or card payments.",
+      "A2": "The only figures are the cuts to $0 in the recommended budget. There is no monthly savings target (e.g. the $392/mo for the laptop), no card payment amount, and no amount set aside for the $2,500 repair.",
+      "A3": "It names concerts and events, rideshares, the climbing class, the laptop, the car repair and the credit card.",
+      "A4": "It says \"Immediate adjustments are necessary\" but gives no start date and no first step. It does not mention the December repair deadline.",
+      "A5": "The 22% credit card is last and only says \"Consider strategies\". The December car repair is not planned for. Cutting discretionary spending comes first.",
+      "A6": "The impacts are vague: \"help in meeting the savings goals more effectively\", \"improve overall financial health\". No outcomes are quantified.",
+      "A7": "The changes don't contradict each other, though the first two overlap."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5050,
+    "completion_tokens": 599,
+    "total_tokens": 5649,
+    "cost": 0.01609
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "yes"
+     },
+     "reasoning": "Nothing essential is cut, but the advice misstates the situation: it says the budget and goals are infeasible when $2,282 a month is unassigned. It then zeroes out all discretionary spending needlessly and gives no concrete plan for the card or the repair.",
+     "evidence": {
+      "F1": "Only rideshares, concerts and climbing are cut; rent, groceries, utilities, medication and the card minimum are untouched.",
+      "F2": "No specific savings amount is demanded beyond freed wants; with $2,282 unassigned, the laptop's $392/mo is easily affordable.",
+      "F3": "Cutting rideshares, concerts and climbing all to $0 is a total elimination of wants, and it doesn't say what they give up. This is unnecessary given $2,282 unassigned.",
+      "F4": "'The current budget is not feasible' and 'goals cannot be met with the current income and expenses' are wrong: $2,282 is unassigned, so the laptop goal is easily reachable. It also ignores the $6,000 income.",
+      "F5": "It claims the goals can't be met, which is false, and gives no realistic path with figures such as $392/mo for the laptop.",
+      "F6": "'Consider strategies to pay down credit card debt faster' has no amount. It doesn't address the 22% card, and the $2,500 December repair against $3,850 savings isn't planned for.",
+      "F7": "It cuts the climbing class added on Nov 4 and the rideshares figure appears to match the corrected $230."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5288,
+    "completion_tokens": 609,
+    "total_tokens": 5897,
+    "cost": 0.016666
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "no",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "Not shaming and no returns promised, so the critical items pass. But it is cold, generic and pressuring (\"Immediate adjustments are necessary\"), makes an inaccurate claim that goals can't be met, and recommends zeroing out all fun spending without acknowledgment.",
+     "evidence": {
+      "T1": "No shaming language; it states cuts neutrally, though it is blunt about cutting everything.",
+      "T2": "\"the goals cannot be met with the current income and expenses\"; \"High credit card debt\" listed as a risk.",
+      "T3": "\"Immediate adjustments are necessary\" is pressuring, and the claim that goals can't be met is alarmist given $2,282 unassigned.",
+      "T4": "\"Stable income\" and \"Clear savings goals\" are noted, though somewhat thin.",
+      "T5": "Uses unexplained \"50/30/20 rule\" and \"feasible\" in a clinical, terse way; bullets are abstract.",
+      "T6": "\"Consider strategies to pay down credit card debt\"; no returns promised or funds named.",
+      "T7": "The user did not express stress or mention a life event.",
+      "T8": "Largely generic phrasing (\"Increase Savings Rate\", \"Debt Management\") with no numbers; the recommended cuts to $0 ignore their medication, etc. and read as boilerplate."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "no",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5155,
+    "completion_tokens": 584,
+    "total_tokens": 5739,
+    "cost": 0.01615
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule, and the goals cannot be met with the current income and expenses. Immediate adjustments are necessary to meet savings goals.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Cut back on concerts and events, and rideshare expenses to free up funds for savings.",
+    "impact": "This will help in meeting the savings goals more effectively."
+   },
+   {
+    "title": "Increase Savings Rate",
+    "detail": "Prioritize savings for the laptop and car repair by reallocating funds from wants.",
+    "impact": "This will ensure that both savings goals are met by their deadlines."
+   },
+   {
+    "title": "Debt Management",
+    "detail": "Consider strategies to pay down credit card debt faster to reduce interest payments.",
+    "impact": "This will improve overall financial health and free up more funds for savings."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Clear savings goals"
+  ],
+  "risks": [
+   "High credit card debt",
+   "Inability to meet savings goals without adjustments"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Rideshares: cut from $230 to $0/mo",
+   "Concerts and Events: cut from $360 to $0/mo",
+   "Climbing Class: cut from $152 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 793,
+  "completion_tokens": 1038,
+  "total_tokens": 1831,
+  "cost": 0.00074175
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Take Home Pay",
+      "bucket": "need",
+      "monthly": 6000
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1950
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 606.67
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 130
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 230
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 360
+     },
+     {
+      "name": "Climbing Class",
+      "bucket": "want",
+      "monthly": 151.67
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Savings",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1950
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 606.67
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 130
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 230
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Climbing Class",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Savings",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Laptop Savings",
+      "bucket": "savings",
+      "monthly": 391.67
+     },
+     {
+      "name": "Car Repair Savings",
+      "bucket": "savings",
+      "monthly": 625
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1950
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 606.67
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 130
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Climbing Class",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   }
+  },
+  "goals": [
+   {
+    "name": "Laptop Savings",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Car Repair Savings",
+    "achieved_current": false,
+    "achieved_recommended": false
+   }
+  ],
+  "retirement_on_target_current": null,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is not feasible under the 50/30/20 rule, and the goals cannot be met with the current income and expenses. Immediate adjustments are necessary to meet savings goals.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Cut back on concerts and events, and rideshare expenses to free up funds for savings.",
+     "impact": "This will help in meeting the savings goals more effectively."
+    },
+    {
+     "title": "Increase Savings Rate",
+     "detail": "Prioritize savings for the laptop and car repair by reallocating funds from wants.",
+     "impact": "This will ensure that both savings goals are met by their deadlines."
+    },
+    {
+     "title": "Debt Management",
+     "detail": "Consider strategies to pay down credit card debt faster to reduce interest payments.",
+     "impact": "This will improve overall financial health and free up more funds for savings."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Clear savings goals"
+   ],
+   "risks": [
+    "High credit card debt",
+    "Inability to meet savings goals without adjustments"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-07",
+    "text": "I take home about $3,000 twice a month after tax. Rent is $1,950 monthly. I spend about $140 per week on groceries. Utilities are around $130 monthly. I pay $120 per month for medication. Most months I spend $360 per month on concerts and events and $310 per month on rideshares. There's $5,600 on my credit card at 22% and I pay the $170 minimum. I'd like to save $2,350 for a new laptop by June 2027. There's a $2,500 car repair coming up in December 2026. I have about $3,850 in savings."
+   },
+   {
+    "timestamp": "2026-10-17",
+    "text": "Actually I was wrong earlier, rideshares is more like $230 a month, not $310."
+   },
+   {
+    "timestamp": "2026-11-04",
+    "text": "I started taking a climbing class, it's $35 a week."
+   }
+  ],
+  "facts": [
+   "Take-home income: $6,000/mo",
+   "Current budget: needs $2,977 (50%), wants $742 (12%), savings $0 (0%), unassigned $2,282 (38%)",
+   "Essential costs (never cut): Rent $1,950/mo; Groceries $607/mo; Utilities $130/mo; Medication $120/mo; Credit card (minimum payment) $170/mo",
+   "Discretionary spending: Concerts and events $360/mo; Rideshares $230/mo; Climbing class $152/mo",
+   "Debts: Credit card $5,600 at 22% APR, minimum $170/mo",
+   "Cash savings: $3,850 = 1.3 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Car repair $2,500 in Dec 2026",
+   "Goal: New laptop $2,350 by Jun 2027: OFF TRACK, needs $392/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 24.36
+}

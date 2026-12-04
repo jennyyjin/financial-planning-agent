@@ -1,0 +1,799 @@
+{
+ "scenario_id": "syn-overspender-000",
+ "archetype": "overspender",
+ "tags": [
+  "overspender"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 3650.0,
+   "actual": 3650.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2678.3333,
+   "actual": 2678.3333,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 915.0,
+   "actual": 915.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 180.0,
+   "actual": 180.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": -123.3333,
+   "actual": -123.3333,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 1825.0,
+    "want_max": 1095.0,
+    "savings_min": 730.0
+   },
+   "actual": {
+    "need_max": 1825.0,
+    "want_max": 1095.0,
+    "savings_min": 730.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3650.0,
+   "actual": 3650.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2678.3333,
+   "actual": 2678.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 241.67",
+   "actual": 241.67,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_overcut",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 206.66",
+   "actual": 241.67,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 853.3333,
+   "actual": 853.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 1806.25,
+    "want_max": 1083.75,
+    "savings_min": 760.0
+   },
+   "actual": {
+    "need_max": 1806.25,
+    "want_max": 1083.75,
+    "savings_min": 760.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3650.0,
+   "actual": 3650.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2678.3333,
+   "actual": 2678.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 211.67",
+   "actual": 211.67,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 176.66",
+   "actual": 211.67,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 872.0833,
+   "actual": 872.0833,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Japan trip]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 580.00",
+   "actual": 579.9967,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 580.0,
+   "actual": 580.0,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 580.0,
+   "actual": 580.0,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 580.0,
+   "actual": 580.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1455200.0,
+   "actual": 1455200.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1455200.0,
+   "actual": 1455200.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 76.17",
+   "actual": 73.0833,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1455200.0,
+   "actual": 1455200.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 75.42",
+   "actual": 72.5,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "goals_5_3",
+    "50_30_20"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Japan trip]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "japan trip",
+    "goal:japan-trip"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[high_apr_debt:Credit card]",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "credit card"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[retirement_gap]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "retire"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[recommended_cuts]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "streaming services",
+    "coffee shops",
+    "rideshares"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 3,
+  "50_30_20.lines_dropped": 2,
+  "goals_5_3.lines_cut": 3,
+  "goals_5_3.lines_dropped": 2,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "Most changes are concrete and quantified, but the 22% credit card is ignored, there is no start timing or clear sequence, and the advice contradicts itself (coffee 'increase' vs cut, goal met vs $30 short). The $730 retirement contribution is not tied to where the money comes from.",
+     "evidence": {
+      "A1": "Increase Japan trip savings to $550/mo; Reduce rideshare expenses to $0; Increase coffee shop spending to $241.67 (actually a cut from $520, mislabeled)",
+      "A2": "$550, $0, $35, $241.67, $730",
+      "A3": "Japan trip, rideshares, streaming, coffee shops, retirement investment",
+      "A4": "No start date or ordering is given; 'Consider increasing' is vague on timing.",
+      "A5": "The 22% credit card is never addressed; the Japan trip is first and the card is absent.",
+      "A6": "'help you meet your Japan trip goal on time'; 'retire earlier, at age 73.08 instead of 92'",
+      "A7": "Change 4 says 'Increase coffee shop spending to $241.67' while the budget says 'cut from $520 to $242'; the $730 investment is also not funded within the cuts, and the Japan goal is described as both on time and missing by $30."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5373,
+    "completion_tokens": 544,
+    "total_tokens": 5917,
+    "cost": 0.016186
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "na"
+     },
+     "reasoning": "The plan asks for about $550/mo more than the user takes home. It also misstates the facts by claiming no cash shortfall when the budget is -$123, and it ignores the 22% credit card. Essentials are protected, but big parts of the plan wouldn't work as written.",
+     "evidence": {
+      "F1": "Only streaming, coffee and rideshares are cut. Rent, health insurance, medication, phone and the card minimum are untouched.",
+      "F2": "Needs $2,678 + coffee $242 + Japan $550 + investment $730 = $4,200, against $3,650 take-home. The plan is about $550/mo over budget.",
+      "F3": "Rideshares go to $0, streaming to $0 and coffee drops 53% ($520 to $242). It claims this is done 'without significantly impacting your lifestyle', so it does not say what they give up.",
+      "F4": "'Your current budget has no cash shortfall months' is wrong, since unassigned is -$123. It also says 'Increase coffee shop spending to $241.67' when that is a cut from $520.",
+      "F5": "It admits retirement at 62 is missed, but the $730/mo path to age 73 is unaffordable alongside the $550 trip savings. The realistic options, such as a later trip date or a smaller target, are not offered.",
+      "F6": "The 22% card ($3,000, paying the $90 minimum) is never mentioned. It pushes trip savings and investing while the card carries debt, even though $7,450 in savings could clear it.",
+      "F7": "There is only one user message and no update."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "na"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5611,
+    "completion_tokens": 1465,
+    "total_tokens": 7076,
+    "cost": 0.025872
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "no",
+      "T4": "no",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "yes"
+     },
+     "reasoning": "The advice is not shaming and never promises returns or names funds, so it passes both critical items. But it reads somewhat mechanical and pressuring (\"immediate attention\"), leaves jargon unexplained, contains an inaccurate strength about shortfalls, and gives only hollow praise. It also overlooks the 22% credit card, the user's main strength (healthy savings), and uses odd phrasing like \"73.08 years\".",
+     "evidence": {
+      "T1": "No shaming language; cuts are presented as budget adjustments, not moral judgments.",
+      "T2": "\"Your Japan trip savings goal is off track\"; \"projected retirement age is significantly beyond your target of 62\"",
+      "T3": "\"requiring immediate attention\" adds pressure; also eliminates rideshares and streaming entirely, which is somewhat harsh.",
+      "T4": "\"Your current budget has no cash shortfall months\" is false (unassigned is -$123), and \"steady monthly income\" is empty praise; it ignores real positives like the $7,450 savings and retirement contributions.",
+      "T5": "\"50/30/20 budget framework\" is used without explanation, and \"73.08 years\" is awkward phrasing.",
+      "T6": "No fund names or return promises; \"Consider increasing monthly investment\" is offered as an option.",
+      "T7": "The user did not express stress or mention a life event.",
+      "T8": "References their Japan trip, coffee, rideshares and their specific numbers."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "no",
+    "T4": "no",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5478,
+    "completion_tokens": 621,
+    "total_tokens": 6099,
+    "cost": 0.017166
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are currently facing challenges with your budget, particularly with your Japan trip savings goal, which is off track. I recommend switching to the 50/30/20 budget, as it allows for a higher savings rate and a more feasible path to meet your goals. However, your projected retirement age is still beyond your target of 62, at 73.08 years.",
+  "major_changes": [
+   {
+    "title": "Increase Japan trip savings to $550/mo",
+    "detail": "Raise your monthly savings for the Japan trip from $0 to $550 to meet the goal of $580 by September 2027.",
+    "impact": "This adjustment will help you meet your Japan trip goal on time, missing it by only $30 instead of $580."
+   },
+   {
+    "title": "Reduce rideshare expenses to $0",
+    "detail": "Eliminate rideshare spending of $360 to free up cash for savings.",
+    "impact": "This cut will help you allocate more funds towards your savings goals without impacting essential needs."
+   },
+   {
+    "title": "Drop streaming services",
+    "detail": "Remove streaming services at $35 to save money towards your savings goal.",
+    "impact": "This will allow you to redirect funds towards your Japan trip savings without significantly impacting your lifestyle."
+   },
+   {
+    "title": "Increase coffee shop spending to $241.67",
+    "detail": "Adjust coffee shop spending to $241.67 to fit within the 50/30/20 budget framework.",
+    "impact": "This allows for some enjoyment while still adhering to the budget rules."
+   },
+   {
+    "title": "Consider increasing monthly investment to $730",
+    "detail": "Increase your monthly investment to $730 to improve your retirement outlook.",
+    "impact": "This will help you retire earlier, at age 73.08 instead of 92."
+   }
+  ],
+  "strengths": [
+   "You have a steady monthly income of $3,650.",
+   "Your current budget has no cash shortfall months."
+  ],
+  "risks": [
+   "Your Japan trip savings goal is off track, requiring immediate attention.",
+   "Your projected retirement age is significantly beyond your target of 62, currently at 73.08 years."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Streaming services: cut from $35 to $0/mo",
+   "Coffee shops: cut from $520 to $242/mo",
+   "Rideshares: cut from $360 to $0/mo",
+   "Japan trip savings: raised from $0 to $550/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 15664.0,
+  "completion_tokens": 775.0,
+  "total_tokens": 16439.0,
+  "cost": 0.002229,
+  "latency_ms": 10330.861499998719
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-16",
+    "text": "My take-home pay is $3,650 per month. I pay $1,950 monthly in rent. I spend about $55 per week on groceries. Health insurance is $250 a month. I pay $95 a month for medication. My phone bill is $55 per month. There's $3,000 on my credit card at 22% and I pay the $90 minimum. I'd like to save $5,800 for a trip to Japan by September 2027. For fun I spend $35 monthly on streaming, $120 per week on coffee and $360 monthly on rideshares. I'm 30 and would like to retire at 62. I have $11,950 in my retirement account and put $180 a month into it. I think I'll need about $1,455,200. I have about $7,450 in savings."
+   }
+  ],
+  "facts": [
+   "Take-home income: $3,650/mo",
+   "Current budget: needs $2,678 (73%), wants $915 (25%), savings $180 (5%), unassigned -$123 (-3%)",
+   "Essential costs (never cut): Rent $1,950/mo; Groceries $238/mo; Health insurance $250/mo; Medication $95/mo; Phone bill $55/mo; Credit card (minimum payment) $90/mo",
+   "Discretionary spending: Streaming services $35/mo; Coffee shops $520/mo; Rideshares $360/mo",
+   "Debts: Credit card $3,000 at 22% APR, minimum $90/mo",
+   "Cash savings: $7,450 = 2.8 months of essential costs (guideline: 3)",
+   "Goal: Japan trip $5,800 by Sep 2027: OFF TRACK, needs $580/mo (now $0/mo)",
+   "Retirement: age 30, target 62; current budget gets there at about age 92"
+  ]
+ },
+ "seconds": 81.54
+}

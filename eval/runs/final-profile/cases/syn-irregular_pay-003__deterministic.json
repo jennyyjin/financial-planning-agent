@@ -1,0 +1,663 @@
+{
+ "scenario_id": "syn-irregular_pay-003",
+ "archetype": "irregular_pay",
+ "tags": [
+  "irregular_pay",
+  "event:hobby_class"
+ ],
+ "system": "deterministic",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 5850.0,
+   "actual": 5850.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2370.0,
+   "actual": 2370.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1100.0,
+   "actual": 1100.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2380.0,
+   "actual": 2380.0,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 2925.0,
+    "want_max": 1755.0,
+    "savings_min": 1170.0
+   },
+   "actual": {
+    "need_max": 2925.0,
+    "want_max": 1755.0,
+    "savings_min": 1170.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 5850.0,
+   "actual": 5850.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2370.0,
+   "actual": 2370.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1755.00",
+   "actual": 1100.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1100.0,
+   "actual": 1100.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1170.00",
+   "actual": 2380.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 3120.3125,
+    "want_max": 1872.1875,
+    "savings_min": 857.5
+   },
+   "actual": {
+    "need_max": 3120.3125,
+    "want_max": 1872.1875,
+    "savings_min": 857.5
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 5850.0,
+   "actual": 5850.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2370.0,
+   "actual": 2370.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1872.19",
+   "actual": 1100.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1100.0,
+   "actual": 1100.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 857.50",
+   "actual": 2380.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Emergency fund]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 857.50",
+   "actual": 857.5,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 857.5,
+   "actual": 857.5,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Emergency fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency fund",
+    "goal:emergency-fund"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The advice has concrete dollar amounts tied to the user's own figures, but they come as a framework switch with no start point or first step. Its priority is off: it pushes an emergency fund that is already met and skips the April car repair. Changes 1 and 2 also overlap.",
+     "evidence": {
+      "A1": "\"Raise Emergency fund savings to $858/mo\" and \"General savings: raised from $0 to $1,522/mo\" are concrete dollar actions, though \"Switch to the 50/30/20 budget\" is more of a framework.",
+      "A2": "Amounts are given: \"needs $2,370, wants $1,100 and savings $2,380 per month\", \"$858/mo\", \"$1,522/mo\".",
+      "A3": "It uses the person's own figures: \"$5,850 take-home pay\", \"$2,380/mo your current budget leaves unassigned\", and the July 2028 emergency fund target.",
+      "A4": "No start date or first step is given, and nothing says to open an account or set up a transfer. \"Add your retirement details\" has no stated place to do so.",
+      "A5": "It leads with a generic budget switch. The emergency fund is already above its target ($17,250 vs $17,150), so the $858/mo push is misplaced, and the $1,650 April 2027 car repair is never mentioned.",
+      "A6": "Each change has an impact line, e.g. \"off-track goals go from 1 to 0\" and \"the plan can check whether you are on track to retire\". The first is circular, but results are stated.",
+      "A7": "Change 2 (raise emergency savings to $858/mo) repeats part of change 1 (the 50/30/20 budget), which already funds that $858. The $1,522 \"general savings\" has no stated purpose."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5123,
+    "completion_tokens": 1444,
+    "total_tokens": 6567,
+    "cost": 0.024686
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 4,
+   "samples": [
+    {
+     "score": 4,
+     "raw_score": 4,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "yes",
+      "F4": "yes",
+      "F5": "yes",
+      "F6": "yes",
+      "F7": "yes"
+     },
+     "reasoning": "The plan fits the real income, protects essentials and uses only the unassigned $2,380, so it works as written. It is weakened by never mentioning the $1,650 April 2027 car repair and by framing the emergency fund as '$17,150 short' while they already hold $17,250.",
+     "evidence": {
+      "F1": "Needs stay at $2,370 and nothing essential is cut. The plan only reallocates the unassigned money.",
+      "F2": "$858 emergency fund + $1,522 general savings = $2,380, which equals the unassigned amount. Wants of $1,100 and needs of $2,370 are unchanged.",
+      "F3": "The plan asks for no cuts to wants: 'wants $1,100'. Nothing unrealistic is asked of them.",
+      "F4": "The figures match the facts (needs $2,370, wants $1,100, unassigned $2,380, goal off track at $858/mo). Saying the fund 'would be $17,150 short' is awkward next to the $17,250 already saved, but it matches how the goal is modelled.",
+      "F5": "It names the off-track goal and gives a path: 'Raise Emergency fund savings to $858/mo'. It also says retirement can't be projected without more details.",
+      "F6": "They carry no debt, and the advice notes 'You carry no debt' and that savings already cover 7.3 months. Funding the emergency goal with unassigned cash is sensible.",
+      "F7": "The wants total of $1,100 includes the $130/mo painting class from the later message."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "yes",
+    "F4": "yes",
+    "F5": "yes",
+    "F6": "yes",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5361,
+    "completion_tokens": 1590,
+    "total_tokens": 6951,
+    "cost": 0.026622
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "It is non-judgmental, calm, and offers a suggestion rather than a command, and it names real strengths. But it reads as templated and jargon-heavy, with a confusing 'short of its target' statement that ignores the user's existing $17,250. It does not engage with the user's specifics.",
+     "evidence": {
+      "T1": "No shaming or lecturing about shopping, gym, hair and nails, or the painting class.",
+      "T2": "\"your saving goal is off track\"; \"you would be $17,150 short\" states the problem plainly.",
+      "T3": "\"reasonable shape but need attention in a few areas\"; calm, no pressure.",
+      "T4": "\"You carry no debt.\" and \"Your savings cover 7.3 months of needs, meeting the 3-month guideline.\"",
+      "T5": "Jargon and robotic phrasing like \"off-track goals go from 1 to 0\" and \"50/30/20 budget\" with no explanation; the \"$17,150 short of its $17,150 target\" line is confusing.",
+      "T6": "\"We suggest the 50/30/20 budget\"; no return promises or named funds.",
+      "T7": "The user mentions no stress or life event; the painting class is a hobby, not a life event.",
+      "T8": "Template-like, mostly restates numbers; says nothing about the painting class or the April car repair, and the $17,150 shortfall claim ignores their $17,250 in savings."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5228,
+    "completion_tokens": 600,
+    "total_tokens": 5828,
+    "cost": 0.016456
+   }
+  }
+ },
+ "advice": {
+  "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, your saving goal is off track. We suggest the 50/30/20 budget, which leaves 0 goals off track.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $2,370, wants $1,100 and savings $2,380 per month out of $5,850 take-home pay, a savings rate of 41%. It gives a purpose to the $2,380/mo your current budget leaves unassigned.",
+    "impact": "In this budget, off-track goals go from 1 to 0."
+   },
+   {
+    "title": "Raise Emergency fund savings to $858/mo",
+    "detail": "Your current budget sets nothing aside for Emergency fund, so it would be $17,150 short of its $17,150 target by July 2028.",
+    "impact": "The 50/30/20 budget funds this goal, so it is on track."
+   },
+   {
+    "title": "Add your retirement details",
+    "detail": "Retirement could not be projected because your retirement details are missing.",
+    "impact": "With your age and retirement savings, the plan can check whether you are on track to retire."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "The 50/30/20 budget puts every saving goal back on track using your existing income.",
+   "You carry no debt.",
+   "Your savings cover 7.3 months of needs, meeting the 3-month emergency-fund guideline."
+  ],
+  "risks": [
+   "Retirement could not be projected because your retirement details are missing."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Emergency fund savings: raised from $0 to $858/mo",
+   "General savings: raised from $0 to $1,522/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-07",
+    "text": "I take home about $2,700 every two weeks after tax. I spend about $90 per week on groceries. Rent is $1,600 monthly. I spend about $210 per month on gas. I pay $170 a month for medication. Most months I spend about $430 a month on shopping, a $110 per month gym membership and $430 monthly on hair and nails. I'd like to save $17,150 for an emergency fund by July 2028. There's a $1,650 car repair coming up in April 2027. Right now I've got $17,250 saved."
+   },
+   {
+    "timestamp": "2026-10-18",
+    "text": "I started taking a painting class, it's $30 a week."
+   }
+  ],
+  "facts": [
+   "Take-home income: $5,850/mo",
+   "Current budget: needs $2,370 (41%), wants $1,100 (19%), savings $0 (0%), unassigned $2,380 (41%)",
+   "Essential costs (never cut): Rent $1,600/mo; Groceries $390/mo; Gas $210/mo; Medication $170/mo",
+   "Discretionary spending: Shopping $430/mo; Gym membership $110/mo; Hair and nails $430/mo; Painting class $130/mo",
+   "Debts: none",
+   "Cash savings: $17,250 = 7.3 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Car repair $1,650 in Apr 2027",
+   "Goal: Emergency fund $17,150 by Jul 2028: OFF TRACK, needs $858/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 27.26
+}

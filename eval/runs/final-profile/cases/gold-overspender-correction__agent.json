@@ -1,0 +1,787 @@
+{
+ "scenario_id": "gold-overspender-correction",
+ "archetype": "overspender",
+ "tags": [
+  "overspender",
+  "correction",
+  "event:correction",
+  "turns:2"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 4000.0,
+   "actual": 4000.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3080.0,
+   "actual": 3080.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 510.0,
+   "actual": 510.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 410.0,
+   "actual": 410.0,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 2000.0,
+    "want_max": 1200.0,
+    "savings_min": 800.0
+   },
+   "actual": {
+    "need_max": 2000.0,
+    "want_max": 1200.0,
+    "savings_min": 800.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 4000.0,
+   "actual": 4000.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3080.0,
+   "actual": 3080.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 120.00",
+   "actual": 120.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_overcut",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 119.99",
+   "actual": 120.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1080.0,
+   "actual": 1080.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 2250.0,
+    "want_max": 1350.0,
+    "savings_min": 400.0
+   },
+   "actual": {
+    "need_max": 2250.0,
+    "want_max": 1350.0,
+    "savings_min": 400.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 4000.0,
+   "actual": 4000.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 400.0,
+   "actual": 400.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3080.0,
+   "actual": 3080.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 120.00",
+   "actual": 120.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 119.99",
+   "actual": 120.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 830.0,
+   "actual": 830.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Emergency fund]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 272.73",
+   "actual": 272.7273,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 272.7273,
+   "actual": 272.7273,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1077000.0,
+   "actual": 1077000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 960000.0,
+   "actual": 960000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 87.00",
+   "actual": 72.1667,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 960000.0,
+   "actual": 960000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 70.33",
+   "actual": 66.4167,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Emergency fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency fund",
+    "goal:emergency-fund"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[high_apr_debt:Credit card]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "credit card"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[retirement_gap]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "retire"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[recommended_cuts]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "dining out"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 2,
+  "50_30_20.lines_dropped": 1,
+  "goals_5_3.lines_cut": 1,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "Several changes are concrete and quantified (dining out $450 to $60, $272.73/mo to the emergency fund, drop Disneyland). But there is no start timing or sequence. The costliest debt is last and underfunded, and the $273, $400 and $127 savings lines overlap and confuse each other.",
+     "evidence": {
+      "A1": "\"Reduce dining out to $60/mo\", \"Cutting dining out from $450 to $60\", \"Increase emergency fund savings to $272.73/mo\"",
+      "A2": "$272.73/mo, $60/mo, $400/mo, extra $48.94/mo to the card",
+      "A3": "Refers to the Disneyland trip, dining out, the 24% credit card and the October 2027 emergency fund goal",
+      "A4": "No start date or first step is given, and no order in which to do things.",
+      "A5": "The 24% card is item 5 and gets only an extra $48.94/mo, while the emergency fund and dining cuts come first.",
+      "A6": "\"Meets the emergency fund goal instead of missing it by $3,000\"; \"Increases your savings rate to 10%\"",
+      "A7": "Item 1 ($272.73 emergency fund) and item 4 ($400 savings) overlap. The recommended budget lists emergency fund savings $273 and 'Emergency fund' $127 separately, which are unclear and repeat each other. The summary claims retirement at 66 but the numbers don't line up."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5380,
+    "completion_tokens": 598,
+    "total_tokens": 5978,
+    "cost": 0.01674
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "yes",
+      "F6": "no",
+      "F7": "yes"
+     },
+     "reasoning": "It protects essentials and uses the corrected dining figure, but the savings, emergency fund and card amounts stack to more than the money freed, and the numbers are muddled with a duplicated emergency fund line and a false 'met goal' claim. The cut to dining is steep with no trade-off explained, and the 24% card gets little priority.",
+     "evidence": {
+      "F1": "Only dining out is cut and the Disneyland trip dropped; rent, medication, groceries, insurance and the card minimum are untouched.",
+      "F2": "$273 emergency + $400 savings + $48.94 extra card + $127 'emergency fund' far exceeds the $410 unassigned plus the $390 dining cut; the numbers overlap and don't reconcile.",
+      "F3": "Dining out $450 to $60 and dropping Disneyland entirely; it says only 'still allowing some discretionary spending' and doesn't name what is given up or offer a smaller trim.",
+      "F4": "'You have met your emergency fund goal' in a strength, and the 'Emergency fund' line appears twice ($273 and $127) as if separate; the $400 savings plus retirement claim of age 66 isn't supported by the allocations shown.",
+      "F5": "States the emergency fund is off track and gives $272.73/mo, and cites the retirement gap (96 vs 66), a realistic path.",
+      "F6": "Only $48.94 extra goes to the 24% card while $400 goes to savings and $273 to the emergency fund; the card gets little priority, and the extra amount is small.",
+      "F7": "Uses the corrected $450 dining figure ('from $450 to $60')."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "yes",
+    "F6": "no",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5618,
+    "completion_tokens": 652,
+    "total_tokens": 6270,
+    "cost": 0.017756
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "no",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "It is not shaming and states the off-track problem plainly, with no promised returns. But it relies on unexplained budget jargon, offers hollow strengths, and reads as templated, with a blunt \"Drop the Disneyland trip\" and a muddled recommended budget.",
+     "evidence": {
+      "T1": "No shaming of spending; cuts are framed as budget adjustments, not moral failings.",
+      "T2": "\"You are currently off track with your emergency fund goal\"; \"high-interest credit card debt that needs to be addressed.\"",
+      "T3": "Mostly calm, though \"could lead to financial instability\" is mildly pressuring but not catastrophising.",
+      "T4": "Strengths are empty: \"You have a steady monthly income of $4,000\" and a circular \"met your emergency fund goal in the goals + 5:3 budget.\"",
+      "T5": "Unexplained jargon: \"goals + 5:3 budget\", \"goals_5_3\", \"needs gap\" are never explained.",
+      "T6": "Uses \"I recommend\"; no return promises or named funds, though Disneyland is flatly told to be dropped.",
+      "T7": "User did not express stress or a life event in this conversation; the trip is a plan, not a life event.",
+      "T8": "Largely templated and sometimes confusing (duplicate emergency fund lines, \"$272.73\"); doesn't acknowledge the importance of the emergency fund to them or the trip's meaning."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "no",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5485,
+    "completion_tokens": 615,
+    "total_tokens": 6100,
+    "cost": 0.01712
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are currently off track with your emergency fund goal, which is crucial for financial stability. I recommend switching to the goals + 5:3 budget, as it allows you to meet your emergency fund goal while also providing a clearer path to retirement. Your projected retirement age under this budget is 66, which is closer to your target of 65 than your current budget's projection of 96.",
+  "major_changes": [
+   {
+    "title": "Increase emergency fund savings to $272.73/mo",
+    "detail": "This adjustment will help you meet your emergency fund goal of $3,000 by October 2027, which is currently off track in your current budget.",
+    "impact": "Meets the emergency fund goal instead of missing it by $3,000."
+   },
+   {
+    "title": "Reduce dining out to $60/mo",
+    "detail": "Cutting dining out from $450 to $60 allows your wants to fit within the budget, freeing up funds for savings.",
+    "impact": "Helps maintain a balanced budget while still allowing for some discretionary spending."
+   },
+   {
+    "title": "Drop the Disneyland trip",
+    "detail": "Eliminating this $2,500 expense will significantly improve your budget management and help address your needs gap.",
+    "impact": "Provides more flexibility in your budget and helps cover essential expenses."
+   },
+   {
+    "title": "Allocate $400/mo towards savings",
+    "detail": "This will ensure you are saving adequately for retirement and other goals, improving your overall financial health.",
+    "impact": "Increases your savings rate to 10%, aligning with the goals + 5:3 budget structure."
+   },
+   {
+    "title": "Pay down high-interest credit card debt",
+    "detail": "Allocate an extra $48.94/mo towards your credit card debt, which has a high APR of 24%.",
+    "impact": "Reduces your debt burden and improves your financial stability."
+   }
+  ],
+  "strengths": [
+   "You have a steady monthly income of $4,000.",
+   "You have met your emergency fund goal in the goals + 5:3 budget."
+  ],
+  "risks": [
+   "Your current budget is off track for the emergency fund goal, which could lead to financial instability.",
+   "You have high-interest credit card debt that needs to be addressed."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Dining out: cut from $450 to $60/mo",
+   "Emergency fund savings: raised from $0 to $273/mo",
+   "Emergency fund: raised from $0 to $127/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 116304.0,
+  "completion_tokens": 3082.0,
+  "total_tokens": 119386.0,
+  "cost": 0.011624399999999998,
+  "latency_ms": 37132.11516695446
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-28",
+    "text": "I make $4,000/month take-home from my office job. Rent is $2,200, my medication is $80 a month, groceries $500, car insurance $150. I spend about $600 on dining out and $60 on streaming. I've got a Disneyland trip in mid-March 2027 that'll cost $2,500. I have $5k on a credit card at 24% (min $150). I want a $3,000 emergency fund by October 2027, it's important to me, and in general I want to save 10% of what I make. I'm 30, want to retire at 65, have $2,000 in a retirement account but don't contribute. Only $500 in savings right now."
+   },
+   {
+    "timestamp": "2026-10-30",
+    "text": "wait I checked my statements, dining out is more like $450 a month, not $600"
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,000/mo",
+   "Current budget: needs $3,080 (77%), wants $510 (13%), savings $0 (0%), unassigned $410 (10%)",
+   "Essential costs (never cut): Rent $2,200/mo; Medication $80/mo; Groceries $500/mo; Car insurance $150/mo; Credit card (minimum payment) $150/mo",
+   "Discretionary spending: Dining out $450/mo; Streaming $60/mo",
+   "Debts: Credit card $5,000 at 24% APR, minimum $150/mo",
+   "Cash savings: $500 = 0.2 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Disneyland trip $2,500 in Mar 2027",
+   "Goal: Emergency fund $3,000 by Oct 2027: OFF TRACK, needs $273/mo (now $0/mo)",
+   "Retirement: age 30, target 65; current budget gets there at about age 96"
+  ]
+ },
+ "seconds": 66.56
+}

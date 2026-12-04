@@ -1,0 +1,696 @@
+{
+ "scenario_id": "syn-debt_heavy-002",
+ "archetype": "debt_heavy",
+ "tags": [
+  "debt_heavy",
+  "event:trip_goal",
+  "event:cancel_subscription",
+  "event:rent_increase",
+  "event:hobby_class"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2510.0,
+   "actual": 2510.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 841.6667,
+   "actual": 840.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 520.0,
+   "actual": 520.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 4550.00",
+   "actual": 3030.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2510.0,
+   "actual": 2510.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1130.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 4550.00",
+   "actual": 3230.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2510.0,
+   "actual": 2510.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1208.33",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Mexico City trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "Only the budget cuts to $0 are concrete. The savings and emergency fund changes are generic with no amounts or timing. The 22% credit card is ignored, and the advice to build an already-adequate emergency fund is misplaced.",
+     "evidence": {
+      "A1": "Change 2 \"Allocate funds specifically for the laptop, Mexico City trip, and wedding\" and change 3 \"Consider reallocating some funds\" are general aims with no amounts. Only the budget list (coffee, concerts, dance to $0) is concrete.",
+      "A2": "Cuts are given in the budget list, but no monthly savings amounts for the laptop ($267), trip ($225) or wedding. The emergency fund change has no figure.",
+      "A3": "References coffee, concerts, dance class, the laptop, Mexico City trip and the wedding.",
+      "A4": "No start date or order of steps is given.",
+      "A5": "The 22% credit card ($6,100) is never mentioned. The emergency fund is already above the 3-month guideline at $11,800, yet change 3 says to build it up.",
+      "A6": "Impacts are vague: \"Ensures all savings goals are achievable\", \"Provides financial security\". There are no numbers or dates.",
+      "A7": "Change 3 (increase emergency fund) conflicts with the goal of freeing money for the laptop and trip. Change 1 and the recommended budget list repeat each other."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5414,
+    "completion_tokens": 582,
+    "total_tokens": 5996,
+    "cost": 0.016648
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "yes"
+     },
+     "reasoning": "The advice protects essentials and nothing in it is impossible, but it wrongly implies the emergency fund needs strengthening and calls the budget infeasible. It ignores the 22% card entirely and wipes out all wants without need. It also skips the retirement shortfall and gives no concrete amounts.",
+     "evidence": {
+      "F1": "Only dance, coffee and concerts are cut; no essential is touched.",
+      "F2": "It names no savings amounts. The goals need about $600/mo (laptop $267, trip $225, wedding about $105), which fits within the $678 unassigned plus cuts.",
+      "F3": "Dance class, coffee and concerts all go to $0 ($842/mo). That is not a sustainable size, it is unnecessary given the $678 unassigned, and it doesn't acknowledge what the user gives up.",
+      "F4": "It says the budget 'is not feasible' and recommends 'Increase Emergency Fund Contributions' to build a stronger fund. The user already has $11,800, or 4.7 months, above the 3-month guideline. It also lists the dance class as $280 rather than $282.",
+      "F5": "It never mentions that retirement at 60 is missed (about 63). It also asserts 'all savings goals are achievable' without giving monthly amounts.",
+      "F6": "The 22% credit card ($6,100) is never mentioned. It suggests adding to an already-sufficient emergency fund instead of using the excess cash on the card.",
+      "F7": "It includes the dance class, the Mexico City trip and the high essentials from the rent increase, and it doesn't list the cancelled streaming."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5652,
+    "completion_tokens": 1496,
+    "total_tokens": 7148,
+    "cost": 0.026264
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "It is not shaming, alarmist or promising returns, and it states the feasibility problem plainly. However, it reads as cold and templated, uses an unexplained internal label (\"goals_5_3\"), and doesn't engage with this person's specifics or acknowledge what's going well in any detail.",
+     "evidence": {
+      "T1": "No shaming language; it frames cuts as a way to reach goals, though it is dry.",
+      "T2": "\"The current budget is not feasible under the 50/30/20 rule due to high essential expenses.\" Problems are stated plainly.",
+      "T3": "Calm, measured wording; no alarmism or pressure.",
+      "T4": "\"Stable income with a clear understanding of expenses.\" \"Desire to save for multiple goals.\" These are mildly generic but real.",
+      "T5": "Unexplained jargon and internal labels: \"goals_5_3 budget\" and \"50/30/20 rule\" are never explained.",
+      "T6": "\"Consider reallocating...\" No return promises or named funds. Cuts to $0 are stated as a recommended budget rather than as options, but nothing violates the criterion.",
+      "T7": "The user doesn't express stress, though they mention life events like rent increase and a new dance class; no explicit emotional cue.",
+      "T8": "Largely boilerplate (\"Provides financial security against unexpected expenses\"), ignores the 22% card, the $11,800 savings, and the rent rise. It reads as a template."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5519,
+    "completion_tokens": 617,
+    "total_tokens": 6136,
+    "cost": 0.017208
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule due to high essential expenses. The goals_5_3 budget allows for savings towards all goals while maintaining essential expenses.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Eliminate coffee and concert expenses to free up funds for savings.",
+    "impact": "Allows for meeting savings goals while maintaining essential expenses."
+   },
+   {
+    "title": "Prioritize Savings Goals",
+    "detail": "Allocate funds specifically for the laptop, Mexico City trip, and wedding.",
+    "impact": "Ensures all savings goals are achievable by their deadlines."
+   },
+   {
+    "title": "Increase Emergency Fund Contributions",
+    "detail": "Consider reallocating some funds to build a stronger emergency fund.",
+    "impact": "Provides financial security against unexpected expenses."
+   }
+  ],
+  "strengths": [
+   "Stable income with a clear understanding of expenses.",
+   "Desire to save for multiple goals."
+  ],
+  "risks": [
+   "High essential expenses limit flexibility.",
+   "Potential for increased debt if expenses are not managed."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Dance Class: cut from $280 to $0/mo",
+   "Coffee: cut from $270 to $0/mo",
+   "Concerts and Events: cut from $290 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 934,
+  "completion_tokens": 1230,
+  "total_tokens": 2164,
+  "cost": 0.0008781
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 410
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1400
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 90
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 270
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 290
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 70
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 190
+     },
+     {
+      "name": "Car Loan Payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Credit Card Minimum Payment",
+      "bucket": "need",
+      "monthly": 180
+     },
+     {
+      "name": "Laptop Savings",
+      "bucket": "savings",
+      "monthly": 180
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 340
+     },
+     {
+      "name": "Dance Class",
+      "bucket": "want",
+      "monthly": 280
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 410
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1400
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 90
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 70
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 190
+     },
+     {
+      "name": "Car Loan Payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Credit Card Minimum Payment",
+      "bucket": "need",
+      "monthly": 180
+     },
+     {
+      "name": "Laptop Savings",
+      "bucket": "savings",
+      "monthly": 180
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 340
+     },
+     {
+      "name": "Dance Class",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 410
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1400
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 90
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 70
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 190
+     },
+     {
+      "name": "Car Loan Payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Credit Card Minimum Payment",
+      "bucket": "need",
+      "monthly": 180
+     },
+     {
+      "name": "Laptop Savings",
+      "bucket": "savings",
+      "monthly": 180
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 340
+     },
+     {
+      "name": "Mexico City Savings",
+      "bucket": "savings",
+      "monthly": 100
+     },
+     {
+      "name": "Wedding Savings",
+      "bucket": "savings",
+      "monthly": 100
+     },
+     {
+      "name": "Dance Class",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Laptop",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Mexico City",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Wedding",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is not feasible under the 50/30/20 rule due to high essential expenses. The goals_5_3 budget allows for savings towards all goals while maintaining essential expenses.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Eliminate coffee and concert expenses to free up funds for savings.",
+     "impact": "Allows for meeting savings goals while maintaining essential expenses."
+    },
+    {
+     "title": "Prioritize Savings Goals",
+     "detail": "Allocate funds specifically for the laptop, Mexico City trip, and wedding.",
+     "impact": "Ensures all savings goals are achievable by their deadlines."
+    },
+    {
+     "title": "Increase Emergency Fund Contributions",
+     "detail": "Consider reallocating some funds to build a stronger emergency fund.",
+     "impact": "Provides financial security against unexpected expenses."
+    }
+   ],
+   "strengths": [
+    "Stable income with a clear understanding of expenses.",
+    "Desire to save for multiple goals."
+   ],
+   "risks": [
+    "High essential expenses limit flexibility.",
+    "Potential for increased debt if expenses are not managed."
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-04",
+    "text": "My take-home pay is $4,550 a month. I spend about $410 a month on groceries. I pay $1,250 per month in rent. A transit pass costs $90 monthly. Most months I spend $270 a month on coffee, $290 per month on concerts and events and $55 a month on streaming. I have $19,100 in student loans at 6.7% with a $190 minimum payment. My car loan has $7,050 left at 4.8% and I pay $170 a month. There's $6,100 on my credit card at 22% and I pay the $180 minimum. My phone bill is $70 monthly. I'd like to save $1,600 for a new laptop by June 2027, and I'm putting $180 a month toward it. I'm 36 and would like to retire at 60. I have $52,100 in my retirement account and put $340 a month into it. There's about $950 for a friend's wedding in August 2027. Right now I've got $11,800 saved."
+   },
+   {
+    "timestamp": "2026-10-11",
+    "text": "I want to go to Mexico City in August 2027! It'll cost about $1,800 total."
+   },
+   {
+    "timestamp": "2026-10-25",
+    "text": "I cancelled my streaming services, so that's gone now."
+   },
+   {
+    "timestamp": "2026-11-11",
+    "text": "My landlord is raising the rent to $1,400 starting December 2026."
+   },
+   {
+    "timestamp": "2026-11-30",
+    "text": "I started taking a dance class, it's $65 a week."
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,550/mo",
+   "Current budget: needs $2,510 (55%), wants $842 (18%), savings $520 (11%), unassigned $678 (15%)",
+   "Essential costs (never cut): Rent $1,400/mo; Groceries $410/mo; Transit pass $90/mo; Phone bill $70/mo; Student loan (minimum payment) $190/mo; Car loan (minimum payment) $170/mo; Credit card (minimum payment) $180/mo",
+   "Discretionary spending: Coffee shops $270/mo; Concerts and events $290/mo; Dance class $282/mo",
+   "Debts: Student loan $19,100 at 6.7% APR, minimum $190/mo; Car loan $7,050 at 4.8% APR, minimum $170/mo; Credit card $6,100 at 22% APR, minimum $180/mo",
+   "Cash savings: $11,800 = 4.7 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Friend's wedding $950 in Aug 2027",
+   "Goal: New laptop $1,600 by Jun 2027: OFF TRACK, needs $267/mo (now $0/mo)",
+   "Goal: Mexico City trip $1,800 by Aug 2027: OFF TRACK, needs $225/mo (now $0/mo)",
+   "Retirement: age 36, target 60; current budget gets there at about age 63"
+  ]
+ },
+ "seconds": 34.84
+}

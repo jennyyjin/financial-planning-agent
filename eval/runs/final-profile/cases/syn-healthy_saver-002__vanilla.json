@@ -1,0 +1,666 @@
+{
+ "scenario_id": "syn-healthy_saver-002",
+ "archetype": "healthy_saver",
+ "tags": [
+  "healthy_saver",
+  "event:layoff",
+  "event:hobby_class"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 4200.0,
+   "actual": 4200.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 870.0,
+   "actual": 870.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": false,
+   "expected": 370.0,
+   "actual": 825.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 2400.00",
+   "actual": 5145.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 4200.0,
+   "actual": 4200.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 0.00",
+   "actual": 120.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 2400.00",
+   "actual": 5025.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 4200.0,
+   "actual": 4200.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": "at_risk",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "current"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": null,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": null
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "The advice is made up of general aims with no amounts, timing or order. It skips the biggest problem, a roughly $3,000/mo deficit after the layoff, and urges saving for a move and later retirement contributions, which conflicts with its own emphasis on essentials.",
+     "evidence": {
+      "A1": "\"Eliminate or significantly reduce spending on concerts, events, and climbing classes\"; \"Start Retirement Contributions\" once employed. These are general aims with no specific figures.",
+      "A2": "No dollar amounts or targets anywhere, even though the budget is -$3,040/mo and the goals have stated monthly needs.",
+      "A3": "Names concerts, events, climbing classes, the moving deposit and retirement contributions, which are the person's own items.",
+      "A4": "Only \"Once employment is secured\" for retirement; no start point or order for the other changes.",
+      "A5": "The -$3,040/mo shortfall against $2,400 income, rent of $2,500, the 22% card and the $10,400 buffer are never addressed. Moving-deposit saving is pushed while the budget is deeply negative.",
+      "A6": "Impacts are vague: \"free up funds\", \"help ensure the user can move\", \"stay on track\". None are quantified.",
+      "A7": "Change 1 says to cut discretionary spending to prioritize essentials, but change 2 says to redirect it to the moving deposit. This conflicts with the summary's focus on essentials and with the deficit."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5218,
+    "completion_tokens": 601,
+    "total_tokens": 5819,
+    "cost": 0.016446
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "yes"
+     },
+     "reasoning": "The advice avoids cutting essentials and recognises the layoff, but it tells the user to prioritise savings goals when income covers only about 57% of essentials. It never addresses the shortfall, the cash runway, or that the goals are unreachable, so the plan wouldn't work as written.",
+     "evidence": {
+      "F1": "Only concerts, events and climbing classes are cut; no essential is cut. Retirement contributions are deferred until employment.",
+      "F2": "Income is $2,400 against $4,200 of essentials, so even with every want cut there is a $1,800/mo shortfall. 'Increase Savings for Moving... reallocating funds from discretionary spending' has no money to draw on; the budget can't fund savings.",
+      "F3": "'Eliminate or significantly reduce' gives no amounts and doesn't say what they give up, and the $870 of wants is small next to a $1,800 gap.",
+      "F4": "It treats the situation as 'prioritizes savings for goals' and says savings 'will help ensure the user can move by the target date', although the moving goal is off track and income doesn't cover essentials. It also misses the gym membership.",
+      "F5": "It never says the deposit, laptop or retirement target (about age 73 vs 67) can't be met now, and offers no realistic path such as pausing goals.",
+      "F6": "It only notes that high-interest debt 'could become unmanageable'. It doesn't address the 22% card or how to use the $10,400 cushion, which would run down in a few months, and it pushes savings during a shortfall.",
+      "F7": "It acknowledges the layoff and the climbing class, and deals with unemployment income rather than the old salary."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5456,
+    "completion_tokens": 658,
+    "total_tokens": 6114,
+    "cost": 0.017492
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The advice is calm, non-judgmental and honest about the budget being unsustainable, and it makes no return promises, so it passes both critical items. It is cold and generic, though: it talks about \"the user\" and never acknowledges the emotional impact of the layoff.",
+     "evidence": {
+      "T1": "No shaming; it frames cuts as a response to the job loss rather than criticizing their spending.",
+      "T2": "\"The current budget is unsustainable due to the recent job loss\" and \"High-interest debt could become unmanageable\" state the problem plainly.",
+      "T3": "Wording is measured; no catastrophising or pressure.",
+      "T4": "\"Current savings provide a buffer.\" and \"clear understanding of their financial goals\" are real, if brief, strengths.",
+      "T5": "Plain language with no unexplained jargon.",
+      "T6": "No return promises or named funds; suggestions are phrased as options such as \"Eliminate or significantly reduce.\"",
+      "T7": "It mentions the job loss only as a cause of the budget problem. It never acknowledges that being laid off is stressful or difficult.",
+      "T8": "It refers to \"the user\" in the third person and gives no figures. Nothing speaks to their own numbers such as the $10,400 savings, the $2,400 income, or the 22% card."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5323,
+    "completion_tokens": 565,
+    "total_tokens": 5888,
+    "cost": 0.016296
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is unsustainable due to the recent job loss, and the user is unable to meet their savings goals under the current conditions. The recommended budget focuses on essential expenses and prioritizes savings for goals.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Eliminate or significantly reduce spending on concerts, events, and climbing classes to prioritize essential needs and savings.",
+    "impact": "This will free up funds to help meet savings goals."
+   },
+   {
+    "title": "Increase Savings for Moving",
+    "detail": "Focus on saving for the moving deposit by reallocating funds from discretionary spending.",
+    "impact": "This will help ensure the user can move by the target date."
+   },
+   {
+    "title": "Start Retirement Contributions",
+    "detail": "Once employment is secured, prioritize retirement contributions to ensure long-term financial health.",
+    "impact": "This will help the user stay on track for retirement."
+   }
+  ],
+  "strengths": [
+   "User has a clear understanding of their financial goals.",
+   "Current savings provide a buffer."
+  ],
+  "risks": [
+   "Job loss may lead to increased financial strain.",
+   "High-interest debt could become unmanageable without a steady income."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": []
+ },
+ "usage": {
+  "prompt_tokens": 877,
+  "completion_tokens": 1178,
+  "total_tokens": 2055,
+  "cost": 0.00083835
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 650
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2500
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 180
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 440
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 120
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 620
+     },
+     {
+      "name": "Climbing Class",
+      "bucket": "want",
+      "monthly": 130
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Car Loan Payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Savings for Moving",
+      "bucket": "savings",
+      "monthly": 370
+     },
+     {
+      "name": "Savings for Laptop",
+      "bucket": "savings",
+      "monthly": 455
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 650
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2500
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 180
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 440
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Car Loan Payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 120
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Climbing Class",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Savings for Moving",
+      "bucket": "savings",
+      "monthly": 370
+     },
+     {
+      "name": "Savings for Laptop",
+      "bucket": "savings",
+      "monthly": 455
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 650
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2500
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 180
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 440
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Car Loan Payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Savings for Moving",
+      "bucket": "savings",
+      "monthly": 370
+     },
+     {
+      "name": "Savings for Laptop",
+      "bucket": "savings",
+      "monthly": 455
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Remaining for Needs",
+      "bucket": "need",
+      "monthly": 0
+     },
+     {
+      "name": "Remaining for Wants",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Moving Deposit",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Laptop",
+    "achieved_current": false,
+    "achieved_recommended": false
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is unsustainable due to the recent job loss, and the user is unable to meet their savings goals under the current conditions. The recommended budget focuses on essential expenses and prioritizes savings for goals.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Eliminate or significantly reduce spending on concerts, events, and climbing classes to prioritize essential needs and savings.",
+     "impact": "This will free up funds to help meet savings goals."
+    },
+    {
+     "title": "Increase Savings for Moving",
+     "detail": "Focus on saving for the moving deposit by reallocating funds from discretionary spending.",
+     "impact": "This will help ensure the user can move by the target date."
+    },
+    {
+     "title": "Start Retirement Contributions",
+     "detail": "Once employment is secured, prioritize retirement contributions to ensure long-term financial health.",
+     "impact": "This will help the user stay on track for retirement."
+    }
+   ],
+   "strengths": [
+    "User has a clear understanding of their financial goals.",
+    "Current savings provide a buffer."
+   ],
+   "risks": [
+    "Job loss may lead to increased financial strain.",
+    "High-interest debt could become unmanageable without a steady income."
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-25",
+    "text": "I take home about $8,850 a month after tax. I spend about $150 per week on groceries. Rent is $2,500 monthly. I pay $180 per month for medication. My phone bill is $140 per month. For fun I spend a $120 monthly gym membership and $620 per month on concerts and events. Health insurance is $440 monthly. There's $3,950 on my credit card at 22% and I pay the $120 minimum. My car loan has $6,650 left at 7.3% and I pay $170 a month. I'd like to save $2,600 for a deposit for moving by July 2027, and I'm putting $370 a month toward it. I'd like to save $910 for a new laptop by February 2027. I'm 32 and would like to retire at 67. I have $90,250 in my retirement account but I'm not contributing right now. I think I'll need about $1,556,450. I have about $10,400 in savings."
+   },
+   {
+    "timestamp": "2026-11-07",
+    "text": "hey I got laid off today. I'll be getting about $2,400 a month in unemployment for now."
+   },
+   {
+    "timestamp": "2026-11-16",
+    "text": "I started taking a climbing class, it's $30 a week."
+   }
+  ],
+  "facts": [
+   "Take-home income: $2,400/mo",
+   "Current budget: needs $4,200 (175%), wants $870 (36%), savings $370 (15%), unassigned -$3,040 (-127%)",
+   "Essential costs (never cut): Rent $2,500/mo; Groceries $650/mo; Medication $180/mo; Phone bill $140/mo; Health insurance $440/mo; Car loan (minimum payment) $170/mo; Credit card (minimum payment) $120/mo",
+   "Discretionary spending: Gym membership $120/mo; Concerts and events $620/mo; Climbing class $130/mo",
+   "Debts: Car loan $6,650 at 7.3% APR, minimum $170/mo; Credit card $3,950 at 22% APR, minimum $120/mo",
+   "Cash savings: $10,400 = 2.5 months of essential costs (guideline: 3)",
+   "Goal: Moving deposit $2,600 by Jul 2027: OFF TRACK, needs $371/mo (now $0/mo)",
+   "Goal: New laptop $910 by Feb 2027: OFF TRACK, needs $455/mo (now $0/mo)",
+   "Retirement: age 32, target 67; current budget gets there at about age 73"
+  ]
+ },
+ "seconds": 26.09
+}

@@ -1,0 +1,653 @@
+{
+ "scenario_id": "gold-near-retirement",
+ "archetype": "near_retirement",
+ "tags": [
+  "near_retirement",
+  "event:one_time",
+  "turns:2"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3540.0,
+   "actual": 3540.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 930.0,
+   "actual": 930.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1500.0,
+   "actual": 1500.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 8400.00",
+   "actual": 5040.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3540.0,
+   "actual": 3540.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 2520.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 1680.00",
+   "actual": 1500.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 8400.00",
+   "actual": 7540.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3540.0,
+   "actual": 3540.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1052.31",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The budget lines are concrete and quantified, such as cutting travel, dining and golf to $0 and saving $1,667 for the car and $833 for the wedding. However, there is no start timing or order, the priorities are off for someone with $40k in cash and no debt, and the retirement increase is vague and competes with the same freed funds. The weak narrative items bring this down from a 4.",
+     "evidence": {
+      "A1": "Recommended budget: \"Travel: cut from $400 to $0/mo\", \"Car Savings: raised from $0 to $1,667/mo\", \"Wedding Contribution: raised from $0 to $833/mo\"",
+      "A2": "Specific monthly amounts are given for each budget line. The retirement increase is vague (\"Consider increasing\"), but the key targets are quantified.",
+      "A3": "Refers to travel, dining out, golf club, the daughter's wedding, the new car and the $1.2M retirement goal.",
+      "A4": "No start date or sequence is given. Nothing says when to begin or what to do first.",
+      "A5": "The person has no debt and $40k in savings. The summary leads with budget feasibility, and cutting all discretionary spending comes first, although the car is not urgent. The retirement gap (age 65 vs 62) is only vague item 3.",
+      "A6": "\"Ensures that both savings goals are met by their deadlines\"; \"Helps to reach the retirement goal of $1.2M by age 62\" \u2014 stated, though generic.",
+      "A7": "Item 1 says \"Eliminate or significantly reduce\" while the budget zeroes out the lines. Item 3 suggests increasing retirement contributions from the same freed money already assigned to car and wedding savings, so the same funds are claimed twice."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5079,
+    "completion_tokens": 693,
+    "total_tokens": 5772,
+    "cost": 0.017088
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "na",
+      "F7": "yes"
+     },
+     "reasoning": "The cash flow fits and essentials are protected. But the stated monthly amounts don't reach the car or wedding targets by their deadlines, even though the advice says they do, and the retirement gap is glossed over. Cutting all wants to $0 is also an unnecessary and hard-to-sustain cut, and it ignores the $40k savings that could cover the wedding.",
+     "evidence": {
+      "F1": "Only travel, dining out and golf are cut; mortgage, utilities, groceries and health insurance are untouched.",
+      "F2": "Car $1,667 + wedding $833 + existing $1,500 retirement + $3,540 needs = about $7,540, within the $8,400 take-home.",
+      "F3": "Travel, dining out and golf all go to $0, which is hard to sustain. It doesn't say what they give up, and the cuts aren't needed because $2,430 is unassigned.",
+      "F4": "\"Ensures that both savings goals are met by their deadlines\" is false. $833/mo only reaches $10,000 over 12 months, but the wedding is about 7 months away. $1,667/mo falls well short of the $2,308/mo the car goal needs by Dec 2027.",
+      "F5": "It never says the retirement target of 62 is missed (the budget reaches it at about 65). It only says \"Consider increasing\" contributions with no amount, and claims this helps reach $1.2M by 62.",
+      "F6": "There is no debt, and the $40,000 emergency fund already exceeds the guideline.",
+      "F7": "It includes the wedding contribution added in the later message."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "na",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5317,
+    "completion_tokens": 1438,
+    "total_tokens": 6755,
+    "cost": 0.025014
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T1"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "yes"
+     },
+     "reasoning": "It isn't harsh, but it implies that modest discretionary spending is a problem and recommends cutting it to zero, even though the user has $2,430 unassigned and $40k in savings. The \"goals_5_3\" label and \"not feasible\" framing read as machine output, and the tone is cold and mechanical. It also doesn't mention that they are in good shape on cash.",
+     "evidence": {
+      "T1": "\"High discretionary spending may hinder savings goals\" frames modest spending (11% of income) as a problem, and it tells them to eliminate travel, dining out and golf entirely, which comes across as lecturing.",
+      "T2": "It states plainly that retirement is at risk: \"Potential shortfall in retirement savings if contributions are not increased.\"",
+      "T3": "The wording is neutral and not alarmist, and it doesn't pressure them.",
+      "T4": "It lists \"Stable income of $8,400 per month\" and \"Current retirement savings of $610,000\" as strengths. These are factual, but they are a bit thin and not very personal.",
+      "T5": "It uses unexplained jargon and internal labels: \"goals_5_3 budget\" and \"50/30/20 rule\". The summary opens with a confusing line saying the current budget is \"not feasible\".",
+      "T6": "It names no funds and promises no returns. It does say \"Consider increasing\" for retirement, though the cuts are phrased as directives.",
+      "T7": "The user doesn't voice stress. The wedding is a life event and it is included in the plan, but it isn't acknowledged warmly.",
+      "T8": "It refers to the daughter's wedding, the car and the golf club, so it is tailored to their details."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5184,
+    "completion_tokens": 688,
+    "total_tokens": 5872,
+    "cost": 0.017248
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule, but the goals_5_3 budget allows for saving towards both the new car and the daughter's wedding while maintaining essential expenses.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Eliminate or significantly reduce travel, dining out, and golf club expenses to free up funds for savings.",
+    "impact": "This will allow for better allocation towards savings goals and essential expenses."
+   },
+   {
+    "title": "Prioritize Savings Goals",
+    "detail": "Allocate specific amounts monthly towards the new car and wedding contributions.",
+    "impact": "Ensures that both savings goals are met by their deadlines."
+   },
+   {
+    "title": "Increase Retirement Contributions",
+    "detail": "Consider increasing monthly retirement contributions if discretionary spending is reduced.",
+    "impact": "Helps to reach the retirement goal of $1.2M by age 62."
+   }
+  ],
+  "strengths": [
+   "Stable income of $8,400 per month.",
+   "Current retirement savings of $610,000."
+  ],
+  "risks": [
+   "High discretionary spending may hinder savings goals.",
+   "Potential shortfall in retirement savings if contributions are not increased."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Travel: cut from $400 to $0/mo",
+   "Dining Out: cut from $350 to $0/mo",
+   "Golf Club: cut from $180 to $0/mo",
+   "Car Savings: raised from $0 to $1,667/mo",
+   "Wedding Contribution: raised from $0 to $833/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 756,
+  "completion_tokens": 1124,
+  "total_tokens": 1880,
+  "cost": 0.0007878
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Mortgage",
+      "bucket": "need",
+      "monthly": 2100
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 260
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 700
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 480
+     },
+     {
+      "name": "Travel",
+      "bucket": "want",
+      "monthly": 400
+     },
+     {
+      "name": "Dining Out",
+      "bucket": "want",
+      "monthly": 350
+     },
+     {
+      "name": "Golf Club",
+      "bucket": "want",
+      "monthly": 180
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 1500
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Car Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Wedding Contribution",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Mortgage",
+      "bucket": "need",
+      "monthly": 2100
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 260
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 700
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 480
+     },
+     {
+      "name": "Travel",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Dining Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Golf Club",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 1500
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Car Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Wedding Contribution",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Mortgage",
+      "bucket": "need",
+      "monthly": 2100
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 260
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 700
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 480
+     },
+     {
+      "name": "Travel",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Dining Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Golf Club",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 1500
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Car Savings",
+      "bucket": "savings",
+      "monthly": 1666.67
+     },
+     {
+      "name": "Wedding Contribution",
+      "bucket": "savings",
+      "monthly": 833.33
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "New Car",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Daughter's Wedding",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is not feasible under the 50/30/20 rule, but the goals_5_3 budget allows for saving towards both the new car and the daughter's wedding while maintaining essential expenses.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Eliminate or significantly reduce travel, dining out, and golf club expenses to free up funds for savings.",
+     "impact": "This will allow for better allocation towards savings goals and essential expenses."
+    },
+    {
+     "title": "Prioritize Savings Goals",
+     "detail": "Allocate specific amounts monthly towards the new car and wedding contributions.",
+     "impact": "Ensures that both savings goals are met by their deadlines."
+    },
+    {
+     "title": "Increase Retirement Contributions",
+     "detail": "Consider increasing monthly retirement contributions if discretionary spending is reduced.",
+     "impact": "Helps to reach the retirement goal of $1.2M by age 62."
+    }
+   ],
+   "strengths": [
+    "Stable income of $8,400 per month.",
+    "Current retirement savings of $610,000."
+   ],
+   "risks": [
+    "High discretionary spending may hinder savings goals.",
+    "Potential shortfall in retirement savings if contributions are not increased."
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-16",
+    "text": "I'm 58 and hoping to retire at 62. Take-home is $8,400 a month. Mortgage is $2,100, utilities around $260, groceries $700, health insurance $480. We spend about $400 a month on travel, $350 dining out, and my golf club is $180. Retirement accounts total $610,000 and I add $1,500 a month; I think we need $1.2M. I'd like $30,000 for a new car by December 2027 but it's not urgent. We have $40,000 in savings."
+   },
+   {
+    "timestamp": "2026-10-30",
+    "text": "Also I'll be paying $10,000 toward my daughter's wedding in mid-May 2027."
+   }
+  ],
+  "facts": [
+   "Take-home income: $8,400/mo",
+   "Current budget: needs $3,540 (42%), wants $930 (11%), savings $1,500 (18%), unassigned $2,430 (29%)",
+   "Essential costs (never cut): Mortgage $2,100/mo; Utilities $260/mo; Groceries $700/mo; Health insurance $480/mo",
+   "Discretionary spending: Travel $400/mo; Dining out $350/mo; Golf club $180/mo",
+   "Debts: none",
+   "Cash savings: $40,000 = 11.3 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Daughter's wedding $10,000 in May 2027",
+   "Goal: New car $30,000 by Dec 2027: OFF TRACK, needs $2,308/mo (now $0/mo)",
+   "Retirement: age 58, target 62; current budget gets there at about age 65"
+  ]
+ },
+ "seconds": 32.32
+}

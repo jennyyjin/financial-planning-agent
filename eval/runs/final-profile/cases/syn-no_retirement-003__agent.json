@@ -1,0 +1,750 @@
+{
+ "scenario_id": "syn-no_retirement-003",
+ "archetype": "no_retirement",
+ "tags": [
+  "no_retirement"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 4750.0,
+   "actual": 4750.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2000.0,
+   "actual": 2000.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 480.0,
+   "actual": 480.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 380.0,
+   "actual": 380.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1890.0,
+   "actual": 1890.0,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 2375.0,
+    "want_max": 1425.0,
+    "savings_min": 950.0
+   },
+   "actual": {
+    "need_max": 2375.0,
+    "want_max": 1425.0,
+    "savings_min": 950.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 4750.0,
+   "actual": 4750.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2000.0,
+   "actual": 2000.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1425.00",
+   "actual": 480.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 480.0,
+   "actual": 480.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 950.00",
+   "actual": 2270.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 2166.840277777778,
+    "want_max": 1300.1041666666665,
+    "savings_min": 1283.0555555555557
+   },
+   "actual": {
+    "need_max": 2166.840277777778,
+    "want_max": 1300.1041666666665,
+    "savings_min": 1283.0555555555557
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 4750.0,
+   "actual": 4750.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2000.0,
+   "actual": 2000.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1300.10",
+   "actual": 480.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 480.0,
+   "actual": 480.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1283.06",
+   "actual": 2270.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[New car]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 427.50",
+   "actual": 427.5,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[House down payment]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 855.56",
+   "actual": 855.5556,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": 427.5,
+   "actual": 427.5,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 855.5556,
+   "actual": 855.5556,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:New car]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "new car",
+    "goal:new-car"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:House down payment]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "house down payment",
+    "goal:house-down-payment"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The core savings amounts are concrete and tied to the user's goals. But there is no start date or first step, the user's stated top priority is not put first, and several changes repeat each other. Changes 4 and 5 are not actions. The budget never says where the $987 comes from or what to cut.",
+     "evidence": {
+      "A1": "Increase new car savings to $427.50/mo; Start saving $855.56/mo for the house down payment",
+      "A2": "$427.50, $855.56, $987/mo general savings, 47.8% savings rate",
+      "A3": "Refers to the new car ($8,550 by July 2028), the house down payment ($23,100 by Feb 2029) and the 5.6-month emergency fund",
+      "A4": "No start date or first step is given; it only says 'Switch to the 50/30/20 budget' without saying when or how to set up transfers",
+      "A5": "Nothing is ranked, although the user said the car is the top priority. The house goal is listed with the car goal and the vague 'maintain a savings rate' item",
+      "A6": "Meets both savings goals on time; funds needed for the car and the house down payment",
+      "A7": "Change 1 repeats changes 2 and 3 (the same $427.50 and $855.56 amounts). Change 4 repeats the savings rate. The 47.8% rate is also inconsistent with the roughly $2,270 of savings listed ($428+$856+$987)"
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5326,
+    "completion_tokens": 578,
+    "total_tokens": 5904,
+    "cost": 0.016432
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 4,
+   "samples": [
+    {
+     "score": 4,
+     "raw_score": 4,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "yes",
+      "F4": "yes",
+      "F5": "na",
+      "F6": "na",
+      "F7": "na"
+     },
+     "reasoning": "The plan fits within take-home pay, touches no essentials, and sets the contribution amounts that meet both goals. Minor flaws: it never mentions the $900 laptop due in Aug 2027, and it calls the plan '50/30/20' when the split is about 42/10/48.",
+     "evidence": {
+      "F1": "Rent, groceries, health insurance, transit and utilities are untouched. The needs total stays at $2,000.",
+      "F2": "$428 + $856 + $987 = $2,271 in savings. Adding $2,000 of needs and $480 of wants gives about $4,751, which fits the $4,750 income.",
+      "F3": "The advice never asks for a cut to gym, rideshares or concerts. The roughly $480 of wants stays as it is.",
+      "F4": "It correctly says both goals are off track, that the emergency fund covers 5.6 months, and that retirement can't be projected. 'Maintain' a 47.8% savings rate is loose wording, since the current rate is about 8%, but the figure is right.",
+      "F5": "Both goals can be met with the amounts given, so there is no unreachable goal to address.",
+      "F6": "They have no debt, and the emergency fund already exceeds the 3-month guideline.",
+      "F7": "There is only one user message, so there is no update to reflect."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "yes",
+    "F4": "yes",
+    "F5": "na",
+    "F6": "na",
+    "F7": "na"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5564,
+    "completion_tokens": 1183,
+    "total_tokens": 6747,
+    "cost": 0.022958
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 4,
+   "samples": [
+    {
+     "score": 4,
+     "raw_score": 4,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "yes"
+     },
+     "reasoning": "The tone is calm, non-judgmental, honest about being off track, and notes real strengths without promising returns. It is somewhat dry and repetitive, with jargon like '50/30/20' and 'savings rate' left unexplained, and it reads a bit templated.",
+     "evidence": {
+      "T1": "No shaming or lecturing about rideshares, gym or concerts; spending is not criticized.",
+      "T2": "\"You are currently off track with your savings goals for a new car and a house down payment.\"",
+      "T3": "Calm, matter-of-fact wording; no alarmism or pressure.",
+      "T4": "\"You have a healthy emergency fund covering 5.6 months of expenses.\" and \"no cash shortfall months\"",
+      "T5": "Uses unexplained terms like \"50/30/20 budget\" and \"savings rate of 47.8%\" with no explanation; reads somewhat mechanical.",
+      "T6": "\"I recommend switching to the 50/30/20 budget\" is an option-style suggestion; no return promises, no named funds or tickers.",
+      "T7": "The user shows no stress and mentions no life event.",
+      "T8": "References their own goals, amounts, dates and 5.6-month emergency fund."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5431,
+    "completion_tokens": 535,
+    "total_tokens": 5966,
+    "cost": 0.016212
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are currently off track with your savings goals for a new car and a house down payment. I recommend switching to the 50/30/20 budget, which allows you to meet both goals on track while maintaining a healthy savings rate of 47.8%. Your retirement projections could not be computed, so it's important to ensure your savings strategy is solid.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "This budget allows you to allocate $427.50 for the new car and $855.56 for the house down payment, ensuring both goals are on track.",
+    "impact": "Meets both savings goals on time instead of missing them."
+   },
+   {
+    "title": "Increase new car savings to $427.50/mo",
+    "detail": "This adjustment meets the required monthly contribution to reach the goal of $8,550 by July 1, 2028.",
+    "impact": "Ensures you will have the funds needed for the new car on time."
+   },
+   {
+    "title": "Start saving $855.56/mo for the house down payment",
+    "detail": "This amount is necessary to reach the target of $23,100 by February 1, 2029.",
+    "impact": "Ensures you will have the funds needed for the house down payment on time."
+   },
+   {
+    "title": "Maintain a savings rate of 47.8%",
+    "detail": "This budget structure allows for a significant savings rate, which is crucial for your financial health.",
+    "impact": "Supports your long-term financial goals and prepares you for retirement."
+   },
+   {
+    "title": "Keep an emergency fund of 5.6 months",
+    "detail": "Your emergency fund is currently sufficient, which provides a safety net for unexpected expenses.",
+    "impact": "Helps you avoid debt in case of emergencies."
+   }
+  ],
+  "strengths": [
+   "You have a healthy emergency fund covering 5.6 months of expenses.",
+   "Your current budget has no cash shortfall months."
+  ],
+  "risks": [
+   "You are off track with your savings goals for a new car and a house down payment.",
+   "Retirement projections could not be computed due to insufficient data."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "New car savings: raised from $380 to $428/mo",
+   "House down payment savings: raised from $0 to $856/mo",
+   "General savings: raised from $0 to $987/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 15603.0,
+  "completion_tokens": 790.0,
+  "total_tokens": 16393.0,
+  "cost": 0.00222885,
+  "latency_ms": 16731.244957016315
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-19",
+    "text": "I take home about $4,750 a month after tax. I spend about $350 monthly on groceries. I pay $1,200 per month in rent. Health insurance is $220 a month. Utilities are around $120 monthly. A transit pass costs $110 per month. Most months I spend a $120 a month gym membership, $230 per month on rideshares and $130 per month on concerts and events. I'd like to save $8,550 for a new car by July 2028, and I'm putting $380 a month toward it; it's my top priority. I'd like to save $23,100 for a down payment on a house by February 2029. I have about $11,200 in savings. There's a $900 laptop I need to buy in August 2027."
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,750/mo",
+   "Current budget: needs $2,000 (42%), wants $480 (10%), savings $380 (8%), unassigned $1,890 (40%)",
+   "Essential costs (never cut): Rent $1,200/mo; Groceries $350/mo; Health insurance $220/mo; Transit pass $110/mo; Utilities $120/mo",
+   "Discretionary spending: Gym membership $120/mo; Rideshares $230/mo; Concerts and events $130/mo",
+   "Debts: none",
+   "Cash savings: $11,200 = 5.6 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Laptop $900 in Aug 2027",
+   "Goal: New car $8,550 by Jul 2028: OFF TRACK, needs $428/mo (now $380/mo)",
+   "Goal: House down payment $23,100 by Feb 2029: OFF TRACK, needs $856/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 38.43
+}

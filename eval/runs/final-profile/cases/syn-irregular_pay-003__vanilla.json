@@ -1,0 +1,622 @@
+{
+ "scenario_id": "syn-irregular_pay-003",
+ "archetype": "irregular_pay",
+ "tags": [
+  "irregular_pay",
+  "event:hobby_class"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": false,
+   "expected": 2370.0,
+   "actual": 8220.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1100.0,
+   "actual": 1100.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 5850.00",
+   "actual": 8220.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": 2370.0,
+   "actual": 8220.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1755.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 1170.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 5850.00",
+   "actual": 8935.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": 2370.0,
+   "actual": 8220.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1872.19",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": ">= 857.50",
+   "actual": 715.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "The budget table has concrete cuts to $0, but the emergency fund and essential-review changes are generic, with no monthly amount, no start date, and no plan for the April car repair. The user already has $17,250 saved and $2,380 unassigned, yet the advice never says where that money goes, so the plan is partly actionable at best.",
+     "evidence": {
+      "A1": "Shopping: cut from $430 to $0/mo; Gym Membership: cut from $110 to $0/mo; Hair and Nails: cut from $430 to $0/mo",
+      "A2": "The cuts are quantified, but the emergency fund advice gives no monthly amount (the $858/mo needed is never stated), and nothing is said about setting aside the $1,650 car repair.",
+      "A3": "Refers to shopping, gym, hair and nails, painting class, emergency fund, and the car repair.",
+      "A4": "No start date or sequencing. 'Prioritize saving' and 'Evaluate if there are any essential expenses' give no first step.",
+      "A5": "The cuts lead, but the actual gap is the $17,150 goal with $0/mo saved. The $2,380 unassigned is never directed anywhere, and the car repair is only mentioned as a risk.",
+      "A6": "Impacts are vague: 'This will free up funds', 'Potentially increases available funds'. No amounts or outcomes are stated.",
+      "A7": "'Review Essential Expenses' repeats the 'Reduce Wants' idea generically. Cutting all wants to $0 also overlaps with the emergency fund step without allocating any amounts."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5000,
+    "completion_tokens": 637,
+    "total_tokens": 5637,
+    "cost": 0.01637
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "na",
+      "F6": "na",
+      "F7": "yes"
+     },
+     "reasoning": "The plan wouldn't harm essentials and fits the income, but it demands eliminating every discretionary item despite $2,380 unassigned monthly and a goal already met by $17,250 saved. It misreads the situation (calling the budget infeasible, ignoring the April car repair), so the cuts are unnecessary and unrealistic.",
+     "evidence": {
+      "F1": "Only discretionary items are cut; 'Review Essential Expenses... evaluate if any can be reduced' is a soft review, not a directive to cut or skip essentials.",
+      "F2": "The plan asks for no specific savings figure above what they have; $2,380 unassigned plus $1,100 freed covers the ~$858/mo the goal needs.",
+      "F3": "Cutting shopping, gym, hair and nails, and the painting class all to $0 is total elimination, and it doesn't say what they give up. Not a sustainable cut when they have $2,380 unassigned.",
+      "F4": "Summary says 'current budget is not feasible under 50/30/20', yet needs are 41% and 41% is unassigned. Also says the 'Already have a significant amount saved' but treats the goal as needing big cuts, and doesn't note they've already got $17,250 vs a $17,150 target, so the goal is effectively met. The car repair is not planned for.",
+      "F5": "The goal is effectively already met by current savings, so there is no unmet target to address.",
+      "F6": "No debt, and the emergency fund is already above guideline.",
+      "F7": "Painting class is included in the cuts, reflecting the Oct 18 update."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "na",
+    "F6": "na",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5238,
+    "completion_tokens": 633,
+    "total_tokens": 5871,
+    "cost": 0.016806
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T1",
+      "T6"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "no",
+      "T3": "no",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "no",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The advice tells someone with no debt and a fully funded emergency fund to cut all enjoyable spending, which is preachy, alarmist and prescriptive. It also uses unexplained jargon and an internal label, and it reads as generic. The strengths it names are real but understated.",
+     "evidence": {
+      "T1": "\"High discretionary spending may hinder savings goals\" and the advice to eliminate all shopping, gym, hair and nails, and painting class reads as a lecture on spending, even though the facts show $2,380 unassigned and $17,250 already saved.",
+      "T2": "It says the current budget is \"not feasible\" and that the car repair \"could strain finances\", which overstates the problem. The person has 7.3 months of essentials saved and no debt, and the plain fact that the fund is already nearly at target is not stated.",
+      "T3": "\"Eliminate all discretionary spending\" is a drastic, pressuring demand, and the framing that the budget is not feasible is alarmist for someone in a strong position.",
+      "T4": "\"Already have a significant amount saved for the emergency fund.\" and \"Stable income with consistent take-home pay.\" These are genuine strengths, though they are understated.",
+      "T5": "\"50/30/20 rule\", \"goals-based budget\" and \"goals_5_3\" are unexplained jargon and an internal label.",
+      "T6": "Commands such as \"Eliminate all discretionary spending\" and \"Prioritize saving\" are directives rather than options. There are no return promises or named funds, but the options-based framing is missing.",
+      "T7": "The user does not express stress or mention a life event. The painting class is a hobby, not a life event.",
+      "T8": "The advice is largely boilerplate (\"Review Essential Expenses\"), and it ignores the user's specific situation of already having $17,250 saved against a $17,150 goal."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "no",
+    "T3": "no",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "no",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5105,
+    "completion_tokens": 744,
+    "total_tokens": 5849,
+    "cost": 0.01765
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule, but the goals-based budget allows for saving towards the emergency fund while covering essential expenses.",
+  "major_changes": [
+   {
+    "title": "Reduce Wants",
+    "detail": "Eliminate all discretionary spending on shopping, gym, hair and nails, and painting class.",
+    "impact": "This will free up funds to meet savings goals."
+   },
+   {
+    "title": "Emergency Fund Focus",
+    "detail": "Prioritize saving for the emergency fund to reach the target by July 2028.",
+    "impact": "Ensures financial security in case of unexpected expenses."
+   },
+   {
+    "title": "Review Essential Expenses",
+    "detail": "Evaluate if there are any essential expenses that can be reduced.",
+    "impact": "Potentially increases available funds for savings."
+   }
+  ],
+  "strengths": [
+   "Stable income with consistent take-home pay.",
+   "Already have a significant amount saved for the emergency fund."
+  ],
+  "risks": [
+   "High discretionary spending may hinder savings goals.",
+   "Upcoming car repair could strain finances if not planned for."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Shopping: cut from $430 to $0/mo",
+   "Gym Membership: cut from $110 to $0/mo",
+   "Hair and Nails: cut from $430 to $0/mo",
+   "Painting Class: cut from $130 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 752,
+  "completion_tokens": 959,
+  "total_tokens": 1711,
+  "cost": 0.0006882
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 5850
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1600
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 390
+     },
+     {
+      "name": "Gas",
+      "bucket": "need",
+      "monthly": 210
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 430
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 110
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 430
+     },
+     {
+      "name": "Painting Class",
+      "bucket": "want",
+      "monthly": 130
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 5850
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1600
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 390
+     },
+     {
+      "name": "Gas",
+      "bucket": "need",
+      "monthly": 210
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Painting Class",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 715
+     },
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 5850
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1600
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 390
+     },
+     {
+      "name": "Gas",
+      "bucket": "need",
+      "monthly": 210
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Painting Class",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Emergency Fund",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": null,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is not feasible under the 50/30/20 rule, but the goals-based budget allows for saving towards the emergency fund while covering essential expenses.",
+   "major_changes": [
+    {
+     "title": "Reduce Wants",
+     "detail": "Eliminate all discretionary spending on shopping, gym, hair and nails, and painting class.",
+     "impact": "This will free up funds to meet savings goals."
+    },
+    {
+     "title": "Emergency Fund Focus",
+     "detail": "Prioritize saving for the emergency fund to reach the target by July 2028.",
+     "impact": "Ensures financial security in case of unexpected expenses."
+    },
+    {
+     "title": "Review Essential Expenses",
+     "detail": "Evaluate if there are any essential expenses that can be reduced.",
+     "impact": "Potentially increases available funds for savings."
+    }
+   ],
+   "strengths": [
+    "Stable income with consistent take-home pay.",
+    "Already have a significant amount saved for the emergency fund."
+   ],
+   "risks": [
+    "High discretionary spending may hinder savings goals.",
+    "Upcoming car repair could strain finances if not planned for."
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-07",
+    "text": "I take home about $2,700 every two weeks after tax. I spend about $90 per week on groceries. Rent is $1,600 monthly. I spend about $210 per month on gas. I pay $170 a month for medication. Most months I spend about $430 a month on shopping, a $110 per month gym membership and $430 monthly on hair and nails. I'd like to save $17,150 for an emergency fund by July 2028. There's a $1,650 car repair coming up in April 2027. Right now I've got $17,250 saved."
+   },
+   {
+    "timestamp": "2026-10-18",
+    "text": "I started taking a painting class, it's $30 a week."
+   }
+  ],
+  "facts": [
+   "Take-home income: $5,850/mo",
+   "Current budget: needs $2,370 (41%), wants $1,100 (19%), savings $0 (0%), unassigned $2,380 (41%)",
+   "Essential costs (never cut): Rent $1,600/mo; Groceries $390/mo; Gas $210/mo; Medication $170/mo",
+   "Discretionary spending: Shopping $430/mo; Gym membership $110/mo; Hair and nails $430/mo; Painting class $130/mo",
+   "Debts: none",
+   "Cash savings: $17,250 = 7.3 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Car repair $1,650 in Apr 2027",
+   "Goal: Emergency fund $17,150 by Jul 2028: OFF TRACK, needs $858/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 26.75
+}

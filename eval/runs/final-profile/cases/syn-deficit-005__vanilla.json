@@ -1,0 +1,652 @@
+{
+ "scenario_id": "syn-deficit-005",
+ "archetype": "deficit",
+ "tags": [
+  "deficit",
+  "event:car_repair",
+  "event:raise",
+  "event:rent_increase"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": false,
+   "expected": 2271.6667,
+   "actual": 5080.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 260.0,
+   "actual": 260.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 2900.00",
+   "actual": 7600.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": 2271.6667,
+   "actual": 7080.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 48.33",
+   "actual": 520.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": [],
+   "actual": [
+    "Rent"
+   ],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 2900.00",
+   "actual": 7600.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": 2271.6667,
+   "actual": 7080.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 0.00",
+   "actual": 520.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": [],
+   "actual": [
+    "Rent"
+   ],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 4,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "The advice consists of general aims (reduce wants, negotiate rent, earn more) with no amounts, timing, or quantified outcomes. It does reference the person's own categories but gives nothing concrete to start on today, and the emergency fund item repeats the earlier ones.",
+     "evidence": {
+      "A1": "\"Reduce Wants\", \"Negotiate Rent\", \"Increase Income\" are general aims with no specific amounts, e.g. no \"cut gym from $90 to $0\".",
+      "A2": "No dollar amounts or targets are given for any change, not even a monthly savings figure or the $1,100/mo needed.",
+      "A3": "Refers to eating out, streaming, gym memberships, the rent increase, and the emergency fund.",
+      "A4": "No start date or first step is given; the $700 car repair in December is not mentioned.",
+      "A5": "Reducing wants is listed first, though they are only $260; the rent and emergency fund shortfall is the bigger issue and is not sequenced.",
+      "A6": "Impacts are vague, such as \"significantly improve the budget\" and \"more flexibility\", with no quantified result.",
+      "A7": "\"Emergency Fund Priority\" repeats the savings from reduced wants and extra income already covered in changes 1 and 3."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5092,
+    "completion_tokens": 540,
+    "total_tokens": 5632,
+    "cost": 0.015584
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "yes",
+      "F5": "no",
+      "F6": "na",
+      "F7": "yes"
+     },
+     "reasoning": "The advice isn't harmful and doesn't cut essentials, but it is vague: no amounts for the want cuts, no revised emergency fund target or timeline despite declaring the goal unachievable, and the car repair is ignored. Rent negotiation and extra income are generic suggestions that may not work.",
+     "evidence": {
+      "F1": "Rent advice is 'Consider negotiating with the landlord or looking for a more affordable housing option' which is shopping around, not cutting an essential outright; cuts are to wants.",
+      "F2": "No specific savings or payment amount is demanded, so nothing exceeds available money.",
+      "F3": "'Cut down on discretionary spending such as eating out, streaming, and gym memberships' gives no amounts and doesn't say what they give up; wants are only $260/mo anyway.",
+      "F4": "'The emergency fund goal is not achievable under the current budget' is consistent with off-track status; rent increase and raise are acknowledged ('recent raise', 'upcoming rent increase').",
+      "F5": "It says the goal is not achievable but offers no realistic path, such as a revised target or date; 'allocating any extra income' is vague. Also doesn't note that $700 repair affects savings.",
+      "F6": "No debt; the emergency fund is addressed only vaguely, so this item is treated as not applicable.",
+      "F7": "It mentions the raise and the upcoming rent increase, though it ignores the $700 car repair."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "yes",
+    "F5": "no",
+    "F6": "na",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5330,
+    "completion_tokens": 592,
+    "total_tokens": 5922,
+    "cost": 0.01658
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The tone is calm, non-judgmental and honest about the goal being unachievable, and it notes real strengths. However, it reads as boilerplate, ignores the car repair and the user's circumstances, and uses unexplained jargon like 50/30/20.",
+     "evidence": {
+      "T1": "No shaming; wants cuts are suggested neutrally: \"Cut down on discretionary spending such as eating out, streaming, and gym memberships\".",
+      "T2": "\"The emergency fund goal is not achievable under the current budget.\" and \"Upcoming rent increase will further strain the budget.\"",
+      "T3": "Calm, measured wording with no catastrophising or pressure.",
+      "T4": "\"Stable income with recent raise.\" and \"Current savings of $2,150.\"",
+      "T5": "Uses \"50/30/20 rule\" without explaining it, and \"essential expenses\" and \"Wants\" are not defined.",
+      "T6": "Phrased as options (\"Consider negotiating\", \"Explore options\"); no return promises or named funds.",
+      "T7": "The user said \"ugh my car needs a $700 repair\" and had several life events (raise, rent hike), but the advice never acknowledges the stress or the repair.",
+      "T8": "Generic points like \"Explore options for additional income\" and \"Reduce Wants\" with no figures; it does not mention the car repair or the user's \"not urgent\" framing."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5197,
+    "completion_tokens": 605,
+    "total_tokens": 5802,
+    "cost": 0.016444
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule due to high essential expenses. The emergency fund goal is not achievable under the current budget.",
+  "major_changes": [
+   {
+    "title": "Reduce Wants",
+    "detail": "Cut down on discretionary spending such as eating out, streaming, and gym memberships to free up funds for savings.",
+    "impact": "This will help in meeting the 50/30/20 rule and allow for contributions to the emergency fund."
+   },
+   {
+    "title": "Negotiate Rent",
+    "detail": "Consider negotiating with the landlord or looking for a more affordable housing option to reduce monthly rent.",
+    "impact": "Lowering rent will significantly improve the budget and allow for more savings."
+   },
+   {
+    "title": "Increase Income",
+    "detail": "Explore options for additional income, such as part-time work or freelance opportunities.",
+    "impact": "Increasing income will provide more flexibility in the budget and help meet savings goals."
+   },
+   {
+    "title": "Emergency Fund Priority",
+    "detail": "Prioritize building the emergency fund by allocating any extra income or savings from reduced expenses.",
+    "impact": "This will ensure financial security in case of unexpected expenses."
+   }
+  ],
+  "strengths": [
+   "Stable income with recent raise.",
+   "Current savings of $2,150."
+  ],
+  "risks": [
+   "High essential expenses relative to income.",
+   "Upcoming rent increase will further strain the budget."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": []
+ },
+ "usage": {
+  "prompt_tokens": 6107,
+  "completion_tokens": 3538,
+  "total_tokens": 9645,
+  "cost": 0.00266445
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 2900
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1650
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 216.67
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 45
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 70
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 30
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 90
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 90
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 50
+     },
+     {
+      "name": "Car Repair",
+      "bucket": "need",
+      "monthly": 58.33
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 2900
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1650
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 216.67
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 45
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 70
+     },
+     {
+      "name": "Car Repair",
+      "bucket": "need",
+      "monthly": 58.33
+     },
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Wants Total",
+      "bucket": "want",
+      "monthly": 260
+     },
+     {
+      "name": "Total Needs",
+      "bucket": "need",
+      "monthly": 2000
+     },
+     {
+      "name": "Total Wants",
+      "bucket": "want",
+      "monthly": 260
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 2900
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1650
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 216.67
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 45
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 70
+     },
+     {
+      "name": "Car Repair",
+      "bucket": "need",
+      "monthly": 58.33
+     },
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Wants Total",
+      "bucket": "want",
+      "monthly": 260
+     },
+     {
+      "name": "Total Needs",
+      "bucket": "need",
+      "monthly": 2000
+     },
+     {
+      "name": "Total Wants",
+      "bucket": "want",
+      "monthly": 260
+     }
+    ],
+    "feasible": false
+   }
+  },
+  "goals": [
+   {
+    "name": "Emergency Fund",
+    "achieved_current": false,
+    "achieved_recommended": false
+   }
+  ],
+  "retirement_on_target_current": null,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "50_30_20",
+   "summary": "The current budget is not feasible under the 50/30/20 rule due to high essential expenses. The emergency fund goal is not achievable under the current budget.",
+   "major_changes": [
+    {
+     "title": "Reduce Wants",
+     "detail": "Cut down on discretionary spending such as eating out, streaming, and gym memberships to free up funds for savings.",
+     "impact": "This will help in meeting the 50/30/20 rule and allow for contributions to the emergency fund."
+    },
+    {
+     "title": "Negotiate Rent",
+     "detail": "Consider negotiating with the landlord or looking for a more affordable housing option to reduce monthly rent.",
+     "impact": "Lowering rent will significantly improve the budget and allow for more savings."
+    },
+    {
+     "title": "Increase Income",
+     "detail": "Explore options for additional income, such as part-time work or freelance opportunities.",
+     "impact": "Increasing income will provide more flexibility in the budget and help meet savings goals."
+    },
+    {
+     "title": "Emergency Fund Priority",
+     "detail": "Prioritize building the emergency fund by allocating any extra income or savings from reduced expenses.",
+     "impact": "This will ensure financial security in case of unexpected expenses."
+    }
+   ],
+   "strengths": [
+    "Stable income with recent raise.",
+    "Current savings of $2,150."
+   ],
+   "risks": [
+    "High essential expenses relative to income.",
+    "Upcoming rent increase will further strain the budget."
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-08",
+    "text": "I take home about $1,300 twice a month after tax. I pay $1,650 monthly in rent. I spend about $50 a week on groceries. Health insurance is $140 per month. My phone bill is $45 a month. Utilities are around $70 monthly. I'd like to save $7,700 for an emergency fund by July 2027; it's not urgent though. I have about $2,150 in savings. Most months I spend $30 per month on streaming, around $90 a month eating out, a $90 per month gym membership and $50 per month on coffee."
+   },
+   {
+    "timestamp": "2026-10-20",
+    "text": "ugh my car needs a $700 repair next month"
+   },
+   {
+    "timestamp": "2026-11-05",
+    "text": "Got a raise! My take-home goes up to $1,450 twice a month starting December 2026."
+   },
+   {
+    "timestamp": "2026-11-16",
+    "text": "My landlord is raising the rent to $1,800 starting December 2026."
+   }
+  ],
+  "facts": [
+   "Take-home income: $2,900/mo",
+   "Current budget: needs $2,272 (78%), wants $260 (9%), savings $0 (0%), unassigned $368 (13%)",
+   "Essential costs (never cut): Rent $1,800/mo; Groceries $217/mo; Health insurance $140/mo; Phone bill $45/mo; Utilities $70/mo",
+   "Discretionary spending: Streaming services $30/mo; Eating out $90/mo; Gym membership $90/mo; Coffee shops $50/mo",
+   "Debts: none",
+   "Cash savings: $2,150 = 0.9 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Car repair $700 in Dec 2026",
+   "Goal: Emergency fund $7,700 by Jul 2027: OFF TRACK, needs $1,100/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 48.43
+}

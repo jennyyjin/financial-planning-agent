@@ -1,0 +1,893 @@
+{
+ "scenario_id": "syn-gross_income-002",
+ "archetype": "gross_income",
+ "tags": [
+  "gross_income",
+  "event:trip_goal",
+  "event:hobby_class",
+  "event:car_repair",
+  "event:correction"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "rolling_summary",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 8454.0,
+   "actual": 8454.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3440.0,
+   "actual": 3440.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1335.0,
+   "actual": 1335.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 550.0,
+   "actual": 550.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3129.0,
+   "actual": 3129.0,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 4227.0,
+    "want_max": 2536.2,
+    "savings_min": 1690.8000000000002
+   },
+   "actual": {
+    "need_max": 4227.0,
+    "want_max": 2536.2,
+    "savings_min": 1690.8000000000002
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 8454.0,
+   "actual": 8454.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 61.1111,
+   "actual": 61.1111,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3440.0,
+   "actual": 3440.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 2536.20",
+   "actual": 1335.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1335.0,
+   "actual": 1335.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1690.80",
+   "actual": 3617.8889,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 4755.375,
+    "want_max": 2853.2250000000004,
+    "savings_min": 845.4000000000001
+   },
+   "actual": {
+    "need_max": 4755.375,
+    "want_max": 2853.2250000000004,
+    "savings_min": 845.4
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 8454.0,
+   "actual": 8454.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 61.1111,
+   "actual": 61.1111,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3440.0,
+   "actual": 3440.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 2853.23",
+   "actual": 1335.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1335.0,
+   "actual": 1335.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 845.40",
+   "actual": 3617.8889,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Deposit for moving]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 683.33",
+   "actual": 683.3333,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Deposit for moving]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Deposit for moving]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Deposit for moving]",
+   "group": "goals",
+   "passed": true,
+   "expected": 683.3333,
+   "actual": 683.3333,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Deposit for moving]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Deposit for moving]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Deposit for moving]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Deposit for moving]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 4,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Deposit for moving]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "deposit for moving",
+    "goal:deposit-for-moving"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[high_apr_debt:Credit card]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "credit card"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": true,
+   "expected": 8454.1667,
+   "actual": 8454.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3440.0,
+   "actual": 3440.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1346.6667,
+   "actual": 1335.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 550.0,
+   "actual": 550.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[Moving deposit]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[Peru trip]",
+   "group": "e2e",
+   "passed": false,
+   "expected": "off_track",
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3440.0,
+   "actual": 3440.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1346.6667,
+   "actual": 1335.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3667.5,
+   "actual": 3617.8889,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[Moving deposit]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[Peru trip]",
+   "group": "e2e",
+   "passed": false,
+   "expected": "met",
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3440.0,
+   "actual": 3440.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1346.6667,
+   "actual": 1335.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3667.5,
+   "actual": 3617.8889,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[Moving deposit]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[Peru trip]",
+   "group": "e2e",
+   "passed": false,
+   "expected": "met",
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "initial",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 1,
+    "event": "trip_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.9230769230769231,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.971414489889329e-05,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Trip to Peru'",
+      "savings_goals: missing 'Peru trip'"
+     ]
+    }
+   },
+   {
+    "turn": 2,
+    "event": "hobby_class",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9285714285714286,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.9285714285714286,
+     "amount_acc": 0.9230769230769231,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.971414489889329e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Dance class' is 140.0, expected 151.66666666666666",
+      "one_time_expenses: extra 'Trip to Peru'",
+      "savings_goals: missing 'Peru trip'"
+     ]
+    }
+   },
+   {
+    "turn": 3,
+    "event": "car_repair",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9333333333333333,
+     "item_recall": 0.9333333333333333,
+     "item_f1": 0.9333333333333333,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.971414489889329e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Dance class' is 140.0, expected 151.66666666666666",
+      "one_time_expenses: extra 'Trip to Peru'",
+      "savings_goals: missing 'Peru trip'"
+     ]
+    }
+   },
+   {
+    "turn": 4,
+    "event": "correction",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9333333333333333,
+     "item_recall": 0.9333333333333333,
+     "item_f1": 0.9333333333333333,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.971414489889329e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Dance class' is 140.0, expected 151.66666666666666",
+      "one_time_expenses: extra 'Trip to Peru'",
+      "savings_goals: missing 'Peru trip'"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 1,
+    "event": "trip_goal",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 3250.0
+   },
+   {
+    "turn": 2,
+    "event": "hobby_class",
+    "passed": false,
+    "stale": false,
+    "actual": [
+     140.0
+    ],
+    "expected": 151.66666666666666
+   },
+   {
+    "turn": 2,
+    "event": "hobby_class",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     "want"
+    ],
+    "expected": "want"
+   },
+   {
+    "turn": 3,
+    "event": "car_repair",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     2300.0
+    ],
+    "expected": 2300.0
+   },
+   {
+    "turn": 4,
+    "event": "correction",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     480.0
+    ],
+    "expected": 480.0
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, your saving goal is off track and you save less than your target of $845/mo. We suggest the 50/30/20 budget, which leaves 0 goals off track.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $3,440, wants $1,335 and savings $3,618 per month out of $8,454 take-home pay, a savings rate of 43%. It also keeps $61/mo in cash for upcoming one-time costs. It gives a purpose to the $3,129/mo your current budget leaves unassigned.",
+    "impact": "In this budget, off-track goals go from 1 to 0."
+   },
+   {
+    "title": "Pay down Credit card first",
+    "detail": "Credit card charges 24% APR on a $8,650 balance, far above the 5% real return assumed for investments. The 50/30/20 budget adds $558/mo on top of the minimum.",
+    "impact": "Projected balance after 12 months: $0 in the 50/30/20 budget. Paying it down first is a guaranteed saving on interest."
+   },
+   {
+    "title": "Raise Deposit for moving savings to $683/mo",
+    "detail": "At $550/mo in your current budget, Deposit for moving reaches $3,300 of its $4,100 target by June 2027, $800 short.",
+    "impact": "The 50/30/20 budget funds this goal, so it is met."
+   },
+   {
+    "title": "Build a 3-month emergency fund",
+    "detail": "Your $6,950 of savings covers 2.0 months of needs; the guideline is 3 months, or $10,320. The 50/30/20 budget sets aside $281/mo toward it.",
+    "impact": "A cash cushion keeps an unexpected bill from turning into high-interest debt."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "The 50/30/20 budget puts every saving goal back on track using your existing income."
+  ],
+  "risks": [
+   "Retirement could not be projected because your retirement details are missing.",
+   "Credit card charges 24% APR, so its balance grows quickly if only the minimum is paid.",
+   "Your current budget saves less than your target of $845/mo.",
+   "Your savings cover only 2.0 months of needs."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Deposit for moving savings: raised from $550 to $683/mo",
+   "Emergency fund: raised from $0 to $281/mo",
+   "Credit card (extra payment): raised from $0 to $558/mo",
+   "General savings: raised from $0 to $2,096/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-16",
+    "text": "I make $101,450 a year before taxes. Rent is $2,250 per month. My phone bill is $100 per month. Car insurance is $310 per month. I spend about $520 per month on groceries. For fun I spend $290 monthly on rideshares, $390 per month on hair and nails, $370 per month on video games and $35 per month on streaming. There's $8,650 on my credit card at 24% and I pay the $260 minimum. Overall I want to save 10% of my income. I'd like to save $4,100 for a deposit for moving by June 2027, and I'm putting $550 a month toward it. There's a $1,950 laptop I need to buy in August 2027. I have about $6,950 in savings."
+   },
+   {
+    "timestamp": "2026-10-28",
+    "text": "thinking about a trip to Peru by April 2027, probably around $3,250"
+   },
+   {
+    "timestamp": "2026-11-12",
+    "text": "I started taking a dance class, it's $35 a week."
+   },
+   {
+    "timestamp": "2026-11-19",
+    "text": "ugh my car needs a $2,300 repair next month"
+   },
+   {
+    "timestamp": "2026-11-30",
+    "text": "Actually I was wrong earlier, video games is more like $480 a month, not $370."
+   }
+  ],
+  "facts": [
+   "Take-home income: $8,454/mo",
+   "Some income may be before-tax pay, so real take-home pay is probably lower",
+   "Current budget: needs $3,440 (41%), wants $1,347 (16%), savings $550 (7%), unassigned $3,117 (37%)",
+   "Essential costs (never cut): Rent $2,250/mo; Groceries $520/mo; Phone bill $100/mo; Car insurance $310/mo; Credit card (minimum payment) $260/mo",
+   "Discretionary spending: Rideshares $290/mo; Hair and nails $390/mo; Video games $480/mo; Streaming services $35/mo; Dance class $152/mo",
+   "Debts: Credit card $8,650 at 24% APR, minimum $260/mo",
+   "Cash savings: $6,950 = 2.0 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Laptop $1,950 in Aug 2027; Car repair $2,300 in Dec 2026",
+   "Goal: Moving deposit $4,100 by Jun 2027: OFF TRACK, needs $683/mo (now $0/mo)",
+   "Goal: Peru trip $3,250 by Apr 2027: OFF TRACK, needs $812/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 63.59
+}

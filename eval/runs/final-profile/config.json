@@ -1,0 +1,22 @@
+{
+ "args": {
+  "cmd": "run",
+  "scenarios": [
+   "/Users/jennyjin/Financial-Planning-Agent/eval/scenarios"
+  ],
+  "systems": "deterministic,agent,vanilla",
+  "mode": "profile",
+  "memory": "full_history,rolling_summary,transcript_retrieval,structured_temporal",
+  "judge": true,
+  "samples": 1,
+  "no_examples": false,
+  "limit": null,
+  "filter": null,
+  "workers": 6,
+  "overwrite": false,
+  "out": "eval/runs/final-profile",
+  "fn": null
+ },
+ "agent_model": "openai/gpt-4o-mini",
+ "judge_model": "anthropic/claude-sonnet-5.5"
+}

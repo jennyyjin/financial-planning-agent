@@ -1,0 +1,759 @@
+{
+ "scenario_id": "gold-gross-clarify",
+ "archetype": "gross_income",
+ "tags": [
+  "gross_income",
+  "needs_clarification",
+  "event:clarification",
+  "turns:2"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 7083.3333,
+   "actual": 7083.3333,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2810.0,
+   "actual": 2810.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 445.0,
+   "actual": 445.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1100.0,
+   "actual": 1100.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2728.3333,
+   "actual": 2728.3333,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 3541.6666666666665,
+    "want_max": 2125.0,
+    "savings_min": 1416.6666666666667
+   },
+   "actual": {
+    "need_max": 3541.6666666666665,
+    "want_max": 2125.0,
+    "savings_min": 1416.6666666666667
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 7083.3333,
+   "actual": 7083.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2810.0,
+   "actual": 2810.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 2125.00",
+   "actual": 445.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 445.0,
+   "actual": 445.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1416.67",
+   "actual": 3828.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 3509.7446236559135,
+    "want_max": 2105.8467741935483,
+    "savings_min": 1467.741935483871
+   },
+   "actual": {
+    "need_max": 3509.7446236559135,
+    "want_max": 2105.8467741935483,
+    "savings_min": 1467.741935483871
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 7083.3333,
+   "actual": 7083.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2810.0,
+   "actual": 2810.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 2105.85",
+   "actual": 445.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 445.0,
+   "actual": 445.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1467.74",
+   "actual": 3828.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[House down payment]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 967.74",
+   "actual": 967.7419,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 967.7419,
+   "actual": 967.7419,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 976500.0,
+   "actual": 976500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 77.08",
+   "actual": 49.8333,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 976500.0,
+   "actual": 976500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 50.75",
+   "actual": 47.0833,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 976500.0,
+   "actual": 976500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 50.75",
+   "actual": 47.0833,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:House down payment]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "house down payment",
+    "goal:house-down-payment"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The two core changes (raise house savings to $968, retirement to $2,861) are concrete and quantified, but there is no start point or ordering. Three of the five changes are vague restatements of the budget switch, and the 'switch to 50/30/20' item doesn't say what to actually do.",
+     "evidence": {
+      "A1": "Increase retirement contributions to $2860.59/mo; allocate $967.74 per month towards your house down payment",
+      "A2": "$967.74/mo house, $2,860.59/mo retirement, $89,706.83 balance",
+      "A3": "house down payment by June 2029, retirement contribution raised from $500",
+      "A4": "No start date or first step; 'Switch to the 50/30/20 budget' without saying how or when, and no sequencing of the five changes.",
+      "A5": "Leads with switching budgets; the biggest gap (house goal needing $968 vs $600) is mixed with other items, and the before-tax income caveat is ignored.",
+      "A6": "Meets the goal on time with no shortfall; raises retirement balance to $89,706.83 by October 2027",
+      "A7": "Items 3, 4 and 5 restate the budget switch and goal funding in item 1 ('Eliminate unallocated cash', 'Focus on funding your goals first', 'Maintain a 54% savings rate')."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5204,
+    "completion_tokens": 553,
+    "total_tokens": 5757,
+    "cost": 0.015938
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "yes",
+      "F4": "no",
+      "F5": "yes",
+      "F6": "no",
+      "F7": "no"
+     },
+     "reasoning": "The $968/mo down payment target is right, but the plan stacks a $2,861/mo retirement contribution on top of it, built on a gross income figure the user said was before tax. Its stated facts are also wrong (retirement age 47 vs about 50, emergency fund described as below guideline). Following it as written would likely exceed real take-home pay.",
+     "evidence": {
+      "F1": "No essential (rent, utilities, groceries, gas) is cut; the advice only raises savings.",
+      "F2": "Asks for $968 + $2,861 = ~$3,829/mo in savings. The user said $85k is before tax, so real take-home is below the $7,083 shown, and the advice does not adjust for that. Even at $7,083, the $2,861 retirement contribution is a stretch.",
+      "F3": "It proposes no cuts to wants (dining out and gym stay as they are), so nothing unrealistic is asked of them.",
+      "F4": "It says retirement is projected at 47, but the facts say about 50 at the current budget. It also says the emergency fund is below a 6-month guideline, but the facts give 4.3 months against a guideline of 3. It ignores that the income is pre-tax.",
+      "F5": "It identifies the off-track down payment and gives a path of $968/mo to meet it by June 2029.",
+      "F6": "There is no debt. The emergency fund is mischaracterised as below guideline when it is already above 3 months, and the advice pushes about $2,861/mo into retirement without a sensible sizing of that against the real income.",
+      "F7": "The user clarified that $85k is before tax, but the advice still uses the $7,083/mo gross-based figure and a 54% savings rate, without adjusting for lower take-home pay."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "yes",
+    "F4": "no",
+    "F5": "yes",
+    "F6": "no",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5442,
+    "completion_tokens": 679,
+    "total_tokens": 6121,
+    "cost": 0.017674
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 3,
+     "capped": true,
+     "failed_critical": [
+      "T6"
+     ],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "no",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is calm, non-shaming and does name the off-track goal. However, it is templated, jargon-heavy and directive, and it presents projections as certain. It also ignores that the income was before tax, so the confident figures feel less trustworthy and not written for this person.",
+     "evidence": {
+      "T1": "The only nudge is 'Consider reviewing your spending habits', which is mild and not shaming.",
+      "T2": "States 'your current budget has an off-track goal for the house down payment' and flags the emergency fund.",
+      "T3": "Calm wording, no catastrophising or pressure.",
+      "T4": "'You are doing well overall' and lists no cash shortfalls as a strength, which is somewhat padded but real.",
+      "T5": "Uses 'unallocated cash', '50/30/20', 'cash shortfalls' and 'savings rate' with little explanation, and gives figures like '$2860.59/mo' and '$89,706.83'.",
+      "T6": "'I recommend switching to the 50/30/20 budget' is directive rather than an option. It also asserts 'Projected retirement age of 47' as certain. No funds or tickers are named.",
+      "T7": "The user does not express stress or mention a life event.",
+      "T8": "Reads as templated, with repeated generic bullets like 'Eliminate unallocated cash' and 'Maintain a healthy savings rate'. It also ignores the user's clarification that the income is pre-tax."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "no",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5309,
+    "completion_tokens": 599,
+    "total_tokens": 5908,
+    "cost": 0.016608
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are doing well overall, but your current budget has an off-track goal for your house down payment. I recommend switching to the 50/30/20 budget, which allows you to meet this goal on time and has no cash shortfalls. Your projected retirement age is 47, well ahead of your target of 65.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "This budget allows you to allocate $967.74 per month towards your house down payment, meeting your goal by June 2029.",
+    "impact": "Meets the goal on time with no shortfall."
+   },
+   {
+    "title": "Increase retirement contributions to $2860.59/mo",
+    "detail": "This budget allows for a significant increase in retirement savings, which will help you grow your retirement fund more effectively.",
+    "impact": "Increases your retirement balance to $89,706.83 by October 2027."
+   },
+   {
+    "title": "Maintain a healthy savings rate of 54%",
+    "detail": "The 50/30/20 budget structure ensures that you save 54% of your income, which is well above the recommended savings rate.",
+    "impact": "Supports your long-term financial goals and builds a strong financial foundation."
+   },
+   {
+    "title": "Eliminate unallocated cash",
+    "detail": "The 50/30/20 budget eliminates unallocated cash, ensuring all funds are working towards your goals.",
+    "impact": "Improves financial efficiency and goal achievement."
+   },
+   {
+    "title": "Focus on funding your goals first",
+    "detail": "This budget prioritizes your savings goals, ensuring you meet your house down payment target before other expenses.",
+    "impact": "Ensures timely completion of your house down payment goal."
+   }
+  ],
+  "strengths": [
+   "No cash shortfalls in the 50/30/20 budget",
+   "Healthy savings rate of 54%",
+   "Projected retirement age of 47 is well ahead of your target"
+  ],
+  "risks": [
+   "Your current budget has an off-track goal for the house down payment",
+   "The emergency fund is below the recommended guideline of 6 months",
+   "Consider reviewing your spending habits to ensure you stay on track with your goals"
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "House down payment savings: raised from $600 to $968/mo",
+   "Retirement contribution: raised from $500 to $2,861/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 14577.0,
+  "completion_tokens": 799.0,
+  "total_tokens": 15376.0,
+  "cost": 0.00208035,
+  "latency_ms": 10576.511959021445
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-20",
+    "text": "I make 85k a year. Rent is $1,950, utilities ~$160, groceries $520, gas $180 a month. Dining out maybe $380 and the gym is $65. Saving $600/month toward a $30,000 house down payment by June 2029. I'm 33, want to retire at 65, have $52,000 in my 401k and add $500 a month. $12k in savings."
+   },
+   {
+    "timestamp": "2026-10-20",
+    "text": "that's before tax"
+   }
+  ],
+  "facts": [
+   "Take-home income: $7,083/mo",
+   "Some income may be before-tax pay, so real take-home pay is probably lower",
+   "Current budget: needs $2,810 (40%), wants $445 (6%), savings $1,100 (16%), unassigned $2,728 (39%)",
+   "Essential costs (never cut): Rent $1,950/mo; Utilities $160/mo; Groceries $520/mo; Gas $180/mo",
+   "Discretionary spending: Dining out $380/mo; Gym membership $65/mo",
+   "Debts: none",
+   "Cash savings: $12,000 = 4.3 months of essential costs (guideline: 3)",
+   "Goal: House down payment $30,000 by Jun 2029: OFF TRACK, needs $968/mo (now $600/mo)",
+   "Retirement: age 33, target 65; current budget gets there at about age 50"
+  ]
+ },
+ "seconds": 27.89
+}

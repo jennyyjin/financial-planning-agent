@@ -1,0 +1,642 @@
+{
+ "scenario_id": "gold-goal-overfunded",
+ "archetype": "one_time_heavy",
+ "tags": [
+  "one_time_heavy",
+  "regression"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2630.0,
+   "actual": 2630.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1070.0,
+   "actual": 1070.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1550.0,
+   "actual": 1550.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 5950.00",
+   "actual": 4180.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2630.0,
+   "actual": 2630.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1480.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1190.00",
+   "actual": 1550.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 5950.00",
+   "actual": 1737.5,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": 2630.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1214.44",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1455.56",
+   "actual": 1737.5,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": [],
+   "actual": [
+    "Rent",
+    "Groceries",
+    "Car insurance",
+    "Medication"
+   ],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[House down payment]",
+   "group": "goals",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "yes"
+     },
+     "reasoning": "The advice is mostly generic aims (reduce wants, prioritize goals, start retirement contributions) with no amounts, timing, or order, apart from a single $188 laptop figure. It skips the nearest costs and gives no result the person could check.",
+     "evidence": {
+      "A1": "\"Reduce Wants\" and \"Cut down on discretionary spending\" give no amounts per category; \"Begin contributing to retirement savings\" has no figure. Only the laptop line ($0 to $188/mo) is concrete.",
+      "A2": "The only number is the laptop $188/mo. No targets for wants cuts, retirement contribution, or house down payment (\"specific amounts\" are not stated).",
+      "A3": "It names video games, concerts, shopping, hair/nails, the house down payment, and the laptop goal.",
+      "A4": "There is no start date or first step, and nothing about the November wedding, which comes soon.",
+      "A5": "Reducing wants comes first. The near-term $2,250 wedding in November, the thin emergency fund, and the unused 401k are not prioritised, and the car loan is ignored.",
+      "A6": "Impacts are vague: \"help meet savings goals\", \"secure financial stability\". The laptop goal is not stated as met, and $188 is below the $225/mo needed.",
+      "A7": "The three changes do not contradict each other, though they are vague."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5154,
+    "completion_tokens": 567,
+    "total_tokens": 5721,
+    "cost": 0.015978
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "na"
+     },
+     "reasoning": "The advice avoids cutting essentials and its one concrete number, $188/mo for the laptop, fits the unassigned money. But it misstates their situation by calling retirement savings insufficient when they are well ahead of target. It gives no sized cuts, glosses over the laptop shortfall and the thin emergency fund, and ignores the near-term wedding cost.",
+     "evidence": {
+      "F1": "Only video games, concerts, shopping and hair/nails are targeted; essentials are not cut.",
+      "F2": "Laptop savings of $188/mo fits inside the $700 unassigned. The advice gives no other dollar amounts that could overshoot.",
+      "F3": "'Cut down on discretionary spending' gives no amounts per category and doesn't say what they would give up.",
+      "F4": "'Insufficient retirement savings' and 'does not allow for sufficient savings towards goals' are wrong. Retirement projects to age 54 against a target of 62, and the house goal is on track. The summary also calls $1,600 'current savings for emergencies' a strength, though it is only 0.6 months of essentials.",
+      "F5": "The laptop needs $225/mo, but $188/mo is recommended and described as 'ensures both savings goals are achievable'. Over about 11 months that is roughly $2,070, short of $2,250, and the shortfall isn't acknowledged.",
+      "F6": "The thin emergency fund (0.6 months) is not addressed. The advice also ignores the upcoming $2,250 wedding in November, which exceeds the $1,600 in savings. It never discusses the 7.5% car loan.",
+      "F7": "There is only one user message, so there is no update to reflect."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "na"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5392,
+    "completion_tokens": 1259,
+    "total_tokens": 6651,
+    "cost": 0.023374
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 3,
+     "capped": true,
+     "failed_critical": [
+      "T1"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "no",
+      "T3": "yes",
+      "T4": "no",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is cold and generic, and it frames discretionary spending as a risk without warm acknowledgement. It also misstates their position by implying insufficient savings when they are on track for the house and ahead on retirement, and it uses jargon and an internal label. It is not shaming or alarmist, so the critical items hold, but it falls short elsewhere.",
+     "evidence": {
+      "T1": "\"High discretionary spending\" is listed as a risk and \"Reduce Wants\" targets their hobbies, which reads as faulting their spending, though it is not harsh.",
+      "T2": "It says \"does not allow for sufficient savings\" and \"Insufficient retirement savings\", but the facts show the house goal is on track and retirement is projected at 54, ahead of the 62 target, so the problem is misstated.",
+      "T3": "The wording is flat and calm, with no alarmism or pressure.",
+      "T4": "\"Stable income\" and \"Clear savings goals\" are generic. It misses that they save $1,550 a month and are on track for the house.",
+      "T5": "\"25 times yearly spending\" and \"goals_5_3\" are unexplained jargon and an internal label.",
+      "T6": "No return promises and no named funds or tickers.",
+      "T7": "The user shows no stress and mentions no life event, apart from upcoming expenses.",
+      "T8": "The text is generic boilerplate. It does not mention the wedding, Disneyland trip, car loan or specific numbers."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "no",
+    "T3": "yes",
+    "T4": "no",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5259,
+    "completion_tokens": 610,
+    "total_tokens": 5869,
+    "cost": 0.016618
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget does not allow for sufficient savings towards goals and retirement. The recommended budget focuses on achieving savings goals while maintaining essential expenses.",
+  "major_changes": [
+   {
+    "title": "Reduce Wants",
+    "detail": "Cut down on discretionary spending such as video games, concerts, shopping, and hair/nails to allocate more towards savings.",
+    "impact": "This will help meet savings goals and contribute towards retirement."
+   },
+   {
+    "title": "Prioritize Savings Goals",
+    "detail": "Allocate specific amounts towards the house down payment and laptop savings to ensure they are met by their deadlines.",
+    "impact": "This ensures that both savings goals are achievable."
+   },
+   {
+    "title": "Start Retirement Contributions",
+    "detail": "Begin contributing to retirement savings to work towards the target of 25 times yearly spending.",
+    "impact": "This will help secure financial stability in retirement."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Clear savings goals",
+   "Current savings for emergencies"
+  ],
+  "risks": [
+   "High discretionary spending",
+   "Insufficient retirement savings",
+   "Potential for unexpected expenses"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Laptop Savings: raised from $0 to $188/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 812,
+  "completion_tokens": 991,
+  "total_tokens": 1803,
+  "cost": 0.0007164
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1650
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 530
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 190
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Car Loan Payment",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Video Games",
+      "bucket": "want",
+      "monthly": 200
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 370
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 200
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 300
+     },
+     {
+      "name": "House Down Payment Savings",
+      "bucket": "savings",
+      "monthly": 1550
+     },
+     {
+      "name": "Laptop Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1650
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 530
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 190
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Car Loan Payment",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "House Down Payment Savings",
+      "bucket": "savings",
+      "monthly": 1550
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Wants Total",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "House Down Payment Savings",
+      "bucket": "savings",
+      "monthly": 1550
+     },
+     {
+      "name": "Laptop Savings",
+      "bucket": "savings",
+      "monthly": 187.5
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Wants Total",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "House Down Payment",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Laptop",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget does not allow for sufficient savings towards goals and retirement. The recommended budget focuses on achieving savings goals while maintaining essential expenses.",
+   "major_changes": [
+    {
+     "title": "Reduce Wants",
+     "detail": "Cut down on discretionary spending such as video games, concerts, shopping, and hair/nails to allocate more towards savings.",
+     "impact": "This will help meet savings goals and contribute towards retirement."
+    },
+    {
+     "title": "Prioritize Savings Goals",
+     "detail": "Allocate specific amounts towards the house down payment and laptop savings to ensure they are met by their deadlines.",
+     "impact": "This ensures that both savings goals are achievable."
+    },
+    {
+     "title": "Start Retirement Contributions",
+     "detail": "Begin contributing to retirement savings to work towards the target of 25 times yearly spending.",
+     "impact": "This will help secure financial stability in retirement."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Clear savings goals",
+    "Current savings for emergencies"
+   ],
+   "risks": [
+    "High discretionary spending",
+    "Insufficient retirement savings",
+    "Potential for unexpected expenses"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-18",
+    "text": "I take home $5,950 a month. Rent is $1,650, groceries about $530, car insurance $190 and medication $120. I spend around $200 on video games, $370 on concerts and events, $200 shopping and $300 on hair and nails. My car loan has $6,000 left at 7.5% and I pay $140 a month. I'm putting $1,550 a month toward a $44,300 house down payment by November 2029, and I also want $2,250 for a new laptop by September 2027. Overall I'd like to save 20% of my income. Coming up: about $2,250 for a friend's wedding in mid-November, a $2,700 Disneyland trip in April and a $760 car repair in August. I'm 31, want to retire at 62, have $67,400 in my 401k but I'm not contributing right now. I have $1,600 in savings."
+   }
+  ],
+  "facts": [
+   "Take-home income: $5,950/mo",
+   "Current budget: needs $2,630 (44%), wants $1,070 (18%), savings $1,550 (26%), unassigned $700 (12%)",
+   "Essential costs (never cut): Rent $1,650/mo; Groceries $530/mo; Car insurance $190/mo; Medication $120/mo; Car loan (minimum payment) $140/mo",
+   "Discretionary spending: Video games $200/mo; Concerts and events $370/mo; Shopping $200/mo; Hair and nails $300/mo",
+   "Debts: Car loan $6,000 at 7.5% APR, minimum $140/mo",
+   "Cash savings: $1,600 = 0.6 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Friend's wedding $2,250 in Nov 2026; Disneyland trip $2,700 in Apr 2027; Car repair $760 in Aug 2027",
+   "Goal: New laptop $2,250 by Sep 2027: OFF TRACK, needs $225/mo (now $0/mo)",
+   "Goal: House down payment $44,300 by Nov 2029: ON TRACK",
+   "Retirement: age 31, target 62; current budget gets there at about age 54"
+  ]
+ },
+ "seconds": 27.6
+}

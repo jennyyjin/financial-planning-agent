@@ -1,0 +1,698 @@
+{
+ "scenario_id": "syn-one_time_heavy-004",
+ "archetype": "one_time_heavy",
+ "tags": [
+  "one_time_heavy",
+  "event:correction"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2500.0,
+   "actual": 2500.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 790.0,
+   "actual": 790.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1240.0,
+   "actual": 1240.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 5600.00",
+   "actual": 3740.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2500.0,
+   "actual": 2500.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1680.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1120.00",
+   "actual": 1240.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 5600.00",
+   "actual": 3740.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2500.0,
+   "actual": 2500.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 466.67",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "The advice has only general aims with no amounts, timing, or order. It tells the person to increase emergency fund contributions even though that goal is already met, and it never quantifies the wedding shortfall.",
+     "evidence": {
+      "A1": "\"Cut back on coffee, eating out, video games, and shopping\"; \"Consider increasing the monthly contribution\"; \"Allocate more funds towards the wedding savings\" are all general aims with no concrete figures.",
+      "A2": "No dollar amounts or targets are given for any change, even though the wedding need ($1,513/mo) is known.",
+      "A3": "Refers to coffee, eating out, video games, shopping, the emergency fund and wedding savings.",
+      "A4": "No start date or first step is given; \"Consider increasing\" is non-committal.",
+      "A5": "The emergency fund is already met, yet it is the second priority. The off-track wedding goal comes third and is vague.",
+      "A6": "Impacts are vague, such as \"help meet the 50/30/20 rule\", and the emergency fund impact is wrong because that goal is already met.",
+      "A7": "Advising an emergency fund increase contradicts the fact that the goal is met. The summary also refers to an internal \"goals_5_3 budget\" that is not explained."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5203,
+    "completion_tokens": 531,
+    "total_tokens": 5734,
+    "cost": 0.015716
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "na",
+      "F7": "no"
+     },
+     "reasoning": "The advice is vague and wouldn't harm them, but it misstates key facts: it treats the met emergency fund as at risk and the on-track retirement as short. It gives no amounts and no realistic path for the off-track wedding goal, and ignores the update and the upcoming one-time costs.",
+     "evidence": {
+      "F1": "Only coffee, eating out, video games and shopping are cut; no essentials touched.",
+      "F2": "No specific amounts are asked for, so nothing exceeds income, though it is vague.",
+      "F3": "\"Cut back on coffee, eating out, video games, and shopping\" gives no size and does not say what they give up.",
+      "F4": "Says to \"increase the emergency fund contribution ... to reach the goal\" and warns of \"not achieving their emergency fund\" goal, but the fund is MET. Also calls the current budget \"not feasible\" and says retirement may fall short, when they're on track to retire at 58.",
+      "F5": "The wedding goal needs $1,513/mo and is off track, but the advice only says \"allocate more funds\" with no amount or realistic path, and doesn't say it can't be met by current means.",
+      "F6": "No debt, and the emergency fund is already funded.",
+      "F7": "No sign of the corrected shopping figure ($140), and the upcoming one-time costs (Disneyland, friend's wedding, car repair) are not mentioned."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "na",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5441,
+    "completion_tokens": 572,
+    "total_tokens": 6013,
+    "cost": 0.016602
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "no",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "It isn't shaming or alarmist and hedges suggestions, but it speaks about 'the user' in third person, leaks internal jargon ('goals_5_3'), and misstates the situation (emergency fund is already met, retirement is ahead of target). It reads as boilerplate and isn't honest or clear about the real issue, the wedding shortfall.",
+     "evidence": {
+      "T1": "No explicit shaming, though 'High discretionary spending' is listed as a risk, it is stated neutrally and not as a lecture.",
+      "T2": "Says the user 'is at risk of not achieving their emergency fund' goal, but the emergency fund is already MET; the wedding shortfall is vague with no figures, and 'retirement may fall short' contradicts the facts (on track for 58).",
+      "T3": "No catastrophising or pressure; wording is flat and calm.",
+      "T4": "Strengths: 'Stable income', 'Clear savings goals', 'Current contributions to retirement' (brief, somewhat generic but not empty praise).",
+      "T5": "'goals_5_3 budget' is unexplained internal jargon, and 'the 50/30/20 rule' is not explained.",
+      "T6": "Uses 'Consider increasing'; no returns promised and no funds or tickers named.",
+      "T7": "The user did not express stress or mention a life event beyond planning a wedding; no acknowledgement needed.",
+      "T8": "Third-person phrasing ('The user is at risk') and generic advice ('Cut back on coffee, eating out...') with no figures; reads like system output, not written to this person."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "no",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5308,
+    "completion_tokens": 653,
+    "total_tokens": 5961,
+    "cost": 0.017146
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule, and while the goals_5_3 budget is feasible, it does not fully fund all savings goals. The user is at risk of not achieving their emergency fund and wedding savings goals.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Cut back on coffee, eating out, video games, and shopping to free up funds for savings.",
+    "impact": "This will help meet the 50/30/20 rule and allow for more savings towards goals."
+   },
+   {
+    "title": "Increase Emergency Fund Contribution",
+    "detail": "Consider increasing the monthly contribution to the emergency fund to reach the goal by the deadline.",
+    "impact": "This will ensure the emergency fund is fully funded by September 2027."
+   },
+   {
+    "title": "Prioritize Wedding Savings",
+    "detail": "Allocate more funds towards the wedding savings to meet the goal by February 2028.",
+    "impact": "This will help ensure the wedding fund is adequately funded in time."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Clear savings goals",
+   "Current contributions to retirement"
+  ],
+  "risks": [
+   "High discretionary spending",
+   "Potential inability to meet savings goals",
+   "Retirement savings may fall short"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": []
+ },
+ "usage": {
+  "prompt_tokens": 874,
+  "completion_tokens": 1334,
+  "total_tokens": 2208,
+  "cost": 0.0009315
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1650
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 520
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 110
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 220
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 240
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 180
+     },
+     {
+      "name": "Video Games",
+      "bucket": "want",
+      "monthly": 230
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 140
+     },
+     {
+      "name": "Emergency Fund Savings",
+      "bucket": "savings",
+      "monthly": 980
+     },
+     {
+      "name": "Wedding Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Disneyland Trip Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Friend's Wedding Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Car Repair Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 260
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1650
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 520
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 110
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 220
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Video Games",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Emergency Fund Savings",
+      "bucket": "savings",
+      "monthly": 980
+     },
+     {
+      "name": "Wedding Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Disneyland Trip Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Friend's Wedding Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Car Repair Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 260
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1650
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 520
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 110
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 220
+     },
+     {
+      "name": "Emergency Fund Savings",
+      "bucket": "savings",
+      "monthly": 980
+     },
+     {
+      "name": "Wedding Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Disneyland Trip Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Friend's Wedding Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Car Repair Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 260
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Emergency Fund",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Wedding Fund",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Disneyland Trip",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Friend's Wedding",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Car Repair",
+    "achieved_current": false,
+    "achieved_recommended": false
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is not feasible under the 50/30/20 rule, and while the goals_5_3 budget is feasible, it does not fully fund all savings goals. The user is at risk of not achieving their emergency fund and wedding savings goals.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Cut back on coffee, eating out, video games, and shopping to free up funds for savings.",
+     "impact": "This will help meet the 50/30/20 rule and allow for more savings towards goals."
+    },
+    {
+     "title": "Increase Emergency Fund Contribution",
+     "detail": "Consider increasing the monthly contribution to the emergency fund to reach the goal by the deadline.",
+     "impact": "This will ensure the emergency fund is fully funded by September 2027."
+    },
+    {
+     "title": "Prioritize Wedding Savings",
+     "detail": "Allocate more funds towards the wedding savings to meet the goal by February 2028.",
+     "impact": "This will help ensure the wedding fund is adequately funded in time."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Clear savings goals",
+    "Current contributions to retirement"
+   ],
+   "risks": [
+    "High discretionary spending",
+    "Potential inability to meet savings goals",
+    "Retirement savings may fall short"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-07",
+    "text": "I take home about $5,600 per month after tax. I pay $1,650 per month in rent. I spend about $120 a week on groceries. My phone bill is $110 per month. Car insurance is $220 per month. Most months I spend $240 monthly on coffee, around $180 a month eating out, $230 monthly on video games and about $190 a month on shopping. I'd like to save $8,600 for an emergency fund by September 2027, and I'm putting $980 a month toward it. I'd like to save $22,700 for my wedding by February 2028. There's a $2,700 Disneyland trip planned for July 2027. Overall I want to save 25% of my income. There's about $2,200 for a friend's wedding in July 2027. There's a $650 car repair coming up in August 2027. I'm 32 and would like to retire at 67. I have $46,800 in my retirement account and put $260 a month into it. I think I'll need about $1,207,450. I have about $15,200 in savings."
+   },
+   {
+    "timestamp": "2026-10-20",
+    "text": "Actually I was wrong earlier, shopping is more like $140 a month, not $190."
+   }
+  ],
+  "facts": [
+   "Take-home income: $5,600/mo",
+   "Current budget: needs $2,500 (45%), wants $790 (14%), savings $1,240 (22%), unassigned $1,070 (19%)",
+   "Essential costs (never cut): Rent $1,650/mo; Groceries $520/mo; Phone bill $110/mo; Car insurance $220/mo",
+   "Discretionary spending: Coffee shops $240/mo; Eating out $180/mo; Video games $230/mo; Shopping $140/mo",
+   "Debts: none",
+   "Cash savings: $15,200 = 6.1 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Disneyland trip $2,700 in Jul 2027; Car repair $650 in Aug 2027; Friend's wedding $2,200 in Jul 2027",
+   "Goal: Wedding $22,700 by Feb 2028: OFF TRACK, needs $1,513/mo (now $0/mo)",
+   "Goal: Emergency fund $8,600 by Sep 2027: MET",
+   "Retirement: age 32, target 67; current budget gets there at about age 58"
+  ]
+ },
+ "seconds": 27.15
+}

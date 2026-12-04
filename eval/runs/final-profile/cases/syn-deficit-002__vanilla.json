@@ -1,0 +1,673 @@
+{
+ "scenario_id": "syn-deficit-002",
+ "archetype": "deficit",
+ "tags": [
+  "deficit",
+  "event:windfall"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2698.3333,
+   "actual": 2698.33,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 435.0,
+   "actual": 435.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 760.0,
+   "actual": 760.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 3200.00",
+   "actual": 3458.33,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2698.3333,
+   "actual": 2698.33,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 3200.00",
+   "actual": 3458.33,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2698.3333,
+   "actual": 2698.33,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "current"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": null,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": null
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "yes"
+     },
+     "reasoning": "Only the discretionary cuts are concrete. The Japan savings and retirement steps are generic, with no amounts or timing, and the advice ignores the new $19,150 and the loan.",
+     "evidence": {
+      "A1": "Change 1 is concrete (cut video games, hair and nails, gym, coffee to $0), but changes 2 and 3 are general aims: \"allocate more towards the Japan trip savings\" and \"Increase retirement contributions as income allows.\" The critical item is not met overall.",
+      "A2": "The recommended budget gives cut amounts ($130 to $0, etc.), but there is no target for Japan savings or retirement contributions, and nothing on how much of the $19,150 to use.",
+      "A3": "References video games, hair and nails, gym, coffee, and the Japan trip.",
+      "A4": "No start date or order of steps is given.",
+      "A5": "Does not mention the $19,150 inheritance, the 5.8% student loan, or the fact that the Japan goal could be funded from existing savings. It starts by eliminating all fun spending, which is not the biggest issue.",
+      "A6": "Impacts are vague: \"free up funds,\" \"more secure retirement.\" The claim that the trip goal is met is not quantified.",
+      "A7": "The changes do not directly contradict each other, though change 2 depends on change 1 without an amount."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5175,
+    "completion_tokens": 561,
+    "total_tokens": 5736,
+    "cost": 0.01596
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "no"
+     },
+     "reasoning": "The plan eliminates all fun spending and still doesn't balance a -$693 budget, while ignoring the $19,150 inheritance that would solve the trip goal easily. It's vague on amounts, overstates certainty, and misses the updated message.",
+     "evidence": {
+      "F1": "Only video games, hair and nails, gym and coffee are cut; rent, insurance, medication, utilities and the loan minimum are untouched.",
+      "F2": "The budget is already -$693 unassigned, and cutting all $435 of wants still leaves it short. It never uses the $19,150 inheritance.",
+      "F3": "It eliminates all four discretionary lines at once ('Eliminate all non-essential spending') and does not say what they give up. That is not sustainable, and it is unnecessary given $23,300 in savings.",
+      "F4": "It says the trip is 'ensured' by the deadline and calls the budget 'high discretionary spending'. It ignores the stated $19,150 windfall, and the existing $4,150 already covers most of the trip goal.",
+      "F5": "The trip is flagged as off track, but the advice offers no realistic path such as using the existing savings. Retirement is vaguely 'increase as income allows', with no figures.",
+      "F6": "With $23,300 saved (8.6 months of essentials) against a 5.8% student loan, it does not address how to use the surplus cash or weigh loan payoff against investing.",
+      "F7": "The inheritance update from 2026-10-18 is not mentioned. The plan still treats the person as cash-constrained."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5413,
+    "completion_tokens": 620,
+    "total_tokens": 6033,
+    "cost": 0.017026
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T1"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "no",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The tone is neutral and not alarmist, but it frames the person's discretionary spending as a risk and tells them to eliminate every fun expense, which reads as lecturing. It ignores the grandmother's bequest and their real situation, so it feels generic and cold.",
+     "evidence": {
+      "T1": "\"Risks: High discretionary spending\" and \"Eliminate all non-essential spending\" label their spending as the problem and tell them to cut everything fun, which is lecturing.",
+      "T2": "It says the Japan goal is not met, but it misses that they now have $23,300 in savings, which covers the trip. It also calls their low fixed expenses a strength while rent takes more than half of their income. The picture is muddled, not plain.",
+      "T3": "The wording is flat and unalarmed, with no catastrophising or pressure language.",
+      "T4": "\"Stable income\", \"Clear savings goals\" are listed, though they are generic.",
+      "T5": "Plain wording with no unexplained jargon.",
+      "T6": "No return promises and no named funds or tickers. The cuts are phrased as a recommended budget, though they are somewhat directive.",
+      "T7": "It never mentions the grandma's inheritance, which suggests a loss and a life event, and it doesn't acknowledge it at all.",
+      "T8": "It is boilerplate. It ignores the $19,150 inheritance, the $23,300 in savings and the student loan, and offers 'Increase retirement contributions as income allows' with no figures."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "no",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5280,
+    "completion_tokens": 620,
+    "total_tokens": 5900,
+    "cost": 0.01676
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget allows for essential expenses but does not meet the savings goals for the Japan trip under the current plan. The recommended budget allows for the trip savings while maintaining essential expenses.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Eliminate all non-essential spending such as video games, hair and nails, gym membership, and coffee.",
+    "impact": "This will free up funds to meet savings goals."
+   },
+   {
+    "title": "Increase Savings for Japan Trip",
+    "detail": "With reduced discretionary spending, allocate more towards the Japan trip savings.",
+    "impact": "This will ensure the trip savings goal is met by the deadline."
+   },
+   {
+    "title": "Focus on Retirement Contributions",
+    "detail": "Increase retirement contributions as income allows.",
+    "impact": "This will help ensure a more secure retirement."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Clear savings goals",
+   "Low fixed expenses"
+  ],
+  "risks": [
+   "High discretionary spending",
+   "Potential for increased debt if expenses rise",
+   "Inadequate retirement savings"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Video Games: cut from $130 to $0/mo",
+   "Hair and Nails: cut from $100 to $0/mo",
+   "Gym Membership: cut from $45 to $0/mo",
+   "Coffee: cut from $160 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 844,
+  "completion_tokens": 1203,
+  "total_tokens": 2047,
+  "cost": 0.0008484
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1800
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 238.33
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 130
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 50
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 35
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 65
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 380
+     },
+     {
+      "name": "Video Games",
+      "bucket": "want",
+      "monthly": 130
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 100
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 45
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 160
+     },
+     {
+      "name": "Savings for Japan Trip",
+      "bucket": "savings",
+      "monthly": 710
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 50
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1800
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 238.33
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 130
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 50
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 35
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 65
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 380
+     },
+     {
+      "name": "Video Games",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Savings for Japan Trip",
+      "bucket": "savings",
+      "monthly": 710
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 50
+     }
+    ],
+    "feasible": true
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1800
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 238.33
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 130
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 50
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 35
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 65
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 380
+     },
+     {
+      "name": "Video Games",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Savings for Japan Trip",
+      "bucket": "savings",
+      "monthly": 710
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 50
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Japan Trip",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget allows for essential expenses but does not meet the savings goals for the Japan trip under the current plan. The recommended budget allows for the trip savings while maintaining essential expenses.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Eliminate all non-essential spending such as video games, hair and nails, gym membership, and coffee.",
+     "impact": "This will free up funds to meet savings goals."
+    },
+    {
+     "title": "Increase Savings for Japan Trip",
+     "detail": "With reduced discretionary spending, allocate more towards the Japan trip savings.",
+     "impact": "This will ensure the trip savings goal is met by the deadline."
+    },
+    {
+     "title": "Focus on Retirement Contributions",
+     "detail": "Increase retirement contributions as income allows.",
+     "impact": "This will help ensure a more secure retirement."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Clear savings goals",
+    "Low fixed expenses"
+   ],
+   "risks": [
+    "High discretionary spending",
+    "Potential for increased debt if expenses rise",
+    "Inadequate retirement savings"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-01",
+    "text": "My take-home pay is $3,200 per month. I pay $1,800 per month in rent. I spend about $55 a week on groceries. Car insurance is $130 per month. My phone bill is $50 monthly. I pay $35 monthly for medication. Utilities are around $65 monthly. I have $38,300 in student loans at 5.8% with a $380 minimum payment. For fun I spend $130 per month on video games, $100 a month on hair and nails, a $45 monthly gym membership and $160 a month on coffee. Overall I want to save 20% of my income. I'd like to save $5,000 for a trip to Japan by June 2027, and I'm putting $710 a month toward it. Right now I've got $4,150 saved. I'm 22 and would like to retire at 65. I have $5 in my retirement account and put $50 a month into it. I think I'll need about $1,496,550."
+   },
+   {
+    "timestamp": "2026-10-18",
+    "text": "my grandma left me $19,150, it's in my savings account now"
+   }
+  ],
+  "facts": [
+   "Take-home income: $3,200/mo",
+   "Current budget: needs $2,698 (84%), wants $435 (14%), savings $760 (24%), unassigned -$693 (-22%)",
+   "Essential costs (never cut): Rent $1,800/mo; Groceries $238/mo; Car insurance $130/mo; Phone bill $50/mo; Medication $35/mo; Utilities $65/mo; Student loan (minimum payment) $380/mo",
+   "Discretionary spending: Video games $130/mo; Hair and nails $100/mo; Gym membership $45/mo; Coffee shops $160/mo",
+   "Debts: Student loan $38,300 at 5.8% APR, minimum $380/mo",
+   "Cash savings: $23,300 = 8.6 months of essential costs (guideline: 3)",
+   "Goal: Japan trip $5,000 by Jun 2027: OFF TRACK, needs $714/mo (now $0/mo)",
+   "Retirement: age 22, target 65; current budget gets there at about age 64"
+  ]
+ },
+ "seconds": 25.99
+}

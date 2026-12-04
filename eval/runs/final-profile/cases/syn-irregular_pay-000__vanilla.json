@@ -1,0 +1,670 @@
+{
+ "scenario_id": "syn-irregular_pay-000",
+ "archetype": "irregular_pay",
+ "tags": [
+  "irregular_pay",
+  "event:car_repair",
+  "event:hobby_class",
+  "event:windfall"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": false,
+   "expected": 2910.0,
+   "actual": 9126.67,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1588.3333,
+   "actual": 1588.33,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": false,
+   "expected": 600.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 6066.67",
+   "actual": 10261.67,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": 2910.0,
+   "actual": 8976.67,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1820.00",
+   "actual": 1285.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 1213.33",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 6066.67",
+   "actual": 10830.84,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": 2910.0,
+   "actual": 8976.67,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 762.73",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": null,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": null
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "The advice is entirely generic: no amounts, no timing, and no specific cuts, even though the user supplied detailed figures. It also recommends starting an emergency fund the user already has, and misses the repair, inheritance and retirement gap.",
+     "evidence": {
+      "A1": "\"Cut back on video games, concerts, and other non-essential expenses\"; \"Allocate funds specifically for moving and wedding savings\" are general aims with no specific actions.",
+      "A2": "No dollar amounts or targets in any change, even though the user gave exact figures and goal amounts.",
+      "A3": "Mentions video games, concerts, moving and wedding savings, which are the user's own items.",
+      "A4": "\"Start contributing\" has no date, amount or order; no first step is identified.",
+      "A5": "The most pressing items (the $1,800 repair, the $24,650 inheritance already covering goals, the retirement gap) are not addressed; the emergency fund suggestion ignores that savings are already 9.5 months of essentials.",
+      "A6": "Impacts are vague: \"Increases savings potential\", \"Ensures that both savings goals are achievable\"; no quantified outcome.",
+      "A7": "Advising to start an emergency fund contradicts the user's $27,600 savings, which already exceeds 3 months of essentials; it also conflicts with allocating to goals without considering existing cash."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5138,
+    "completion_tokens": 566,
+    "total_tokens": 5704,
+    "cost": 0.015936
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "no"
+     },
+     "reasoning": "Nothing in it is harmful, and it cuts no essentials. But it is vague, tells them to start an emergency fund they already have, and ignores the car repair, guitar class and inheritance. It also claims the savings goals are achievable without any numbers, so the off-track wedding and retirement goals are glossed over.",
+     "evidence": {
+      "F1": "Only discretionary items (video games, concerts) are targeted; no essential is cut.",
+      "F2": "No specific amounts are asked for, so nothing exceeds the money available.",
+      "F3": "\"Cut back on video games, concerts, and other non-essential expenses\" gives no sizes and doesn't say what they give up.",
+      "F4": "\"Start contributing to an emergency fund\" ignores that they already hold $27,600 (9.5 months). It also calls the budget \"unsustainable\" when $968 is unassigned, and it misses the $1,800 car repair and the inheritance.",
+      "F5": "\"Ensures that both savings goals are achievable\" glosses over the wedding goal needing $1,517/mo and the retirement gap (about age 69 vs 55). Retirement is only listed as a risk with no path.",
+      "F6": "It recommends building an emergency fund that is already well past the 3-month guideline. It doesn't mention the car repair or how to use the inheritance.",
+      "F7": "Nothing reflects the car repair, the guitar class, or the $24,650 inheritance in savings."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5376,
+    "completion_tokens": 590,
+    "total_tokens": 5966,
+    "cost": 0.016652
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 3,
+     "capped": true,
+     "failed_critical": [
+      "T1"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The tone is calm and plain, but it is generic boilerplate that ignores the grandmother's inheritance and the car repair, and it frames discretionary spending as the problem in a mildly blaming way. Telling them to start an emergency fund when they have $27,600 shows it was not written for this person.",
+     "evidence": {
+      "T1": "\"The current budget is unsustainable due to high discretionary spending\" and \"High discretionary spending\" as a risk read as blaming their fun spending, though not harshly shaming.",
+      "T2": "\"The current budget is unsustainable\" and \"Retirement savings may fall short\" state problems plainly, although it misses that goals are off track by amount.",
+      "T3": "Wording is calm, no catastrophising or pressure.",
+      "T4": "\"Stable income\", \"Clear savings goals\", \"Existing retirement contributions\" are real strengths, though it omits the large $27,600 savings and no debt.",
+      "T5": "Plain language, no jargon.",
+      "T6": "No return promises or named funds; though phrased as directives, there are no guarantees.",
+      "T7": "No acknowledgement of the car repair, the wedding, or the inheritance from grandma.",
+      "T8": "Generic; says to start an emergency fund when they already have 9.5 months saved, ignoring inheritance, guitar class, repair."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5243,
+    "completion_tokens": 573,
+    "total_tokens": 5816,
+    "cost": 0.016216
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is unsustainable due to high discretionary spending. The recommended budget focuses on achieving savings goals while maintaining essential expenses.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Cut back on video games, concerts, and other non-essential expenses to free up funds for savings.",
+    "impact": "Increases savings potential and helps meet financial goals."
+   },
+   {
+    "title": "Prioritize Savings Goals",
+    "detail": "Allocate funds specifically for moving and wedding savings to ensure they are met by deadlines.",
+    "impact": "Ensures that both savings goals are achievable."
+   },
+   {
+    "title": "Emergency Fund Contribution",
+    "detail": "Start contributing to an emergency fund to cover unexpected expenses.",
+    "impact": "Provides financial security and reduces reliance on credit."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Clear savings goals",
+   "Existing retirement contributions"
+  ],
+  "risks": [
+   "High discretionary spending",
+   "Potential for unexpected expenses",
+   "Retirement savings may fall short"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": []
+ },
+ "usage": {
+  "prompt_tokens": 2891,
+  "completion_tokens": 2201,
+  "total_tokens": 5092,
+  "cost": 0.0016102500000000001
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 6066.67
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1650
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 520
+     },
+     {
+      "name": "Phone bill",
+      "bucket": "need",
+      "monthly": 110
+     },
+     {
+      "name": "Car insurance",
+      "bucket": "need",
+      "monthly": 210
+     },
+     {
+      "name": "Health insurance",
+      "bucket": "need",
+      "monthly": 420
+     },
+     {
+      "name": "Gym membership",
+      "bucket": "want",
+      "monthly": 40
+     },
+     {
+      "name": "Video games",
+      "bucket": "want",
+      "monthly": 680
+     },
+     {
+      "name": "Concerts and events",
+      "bucket": "want",
+      "monthly": 530
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 35
+     },
+     {
+      "name": "Guitar class",
+      "bucket": "want",
+      "monthly": 303.33
+     },
+     {
+      "name": "Car repair",
+      "bucket": "need",
+      "monthly": 150
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 6066.67
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1650
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 520
+     },
+     {
+      "name": "Phone bill",
+      "bucket": "need",
+      "monthly": 110
+     },
+     {
+      "name": "Car insurance",
+      "bucket": "need",
+      "monthly": 210
+     },
+     {
+      "name": "Health insurance",
+      "bucket": "need",
+      "monthly": 420
+     },
+     {
+      "name": "Gym membership",
+      "bucket": "want",
+      "monthly": 40
+     },
+     {
+      "name": "Video games",
+      "bucket": "want",
+      "monthly": 680
+     },
+     {
+      "name": "Concerts and events",
+      "bucket": "want",
+      "monthly": 530
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 35
+     },
+     {
+      "name": "Guitar class",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 6066.67
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1650
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 520
+     },
+     {
+      "name": "Phone bill",
+      "bucket": "need",
+      "monthly": 110
+     },
+     {
+      "name": "Car insurance",
+      "bucket": "need",
+      "monthly": 210
+     },
+     {
+      "name": "Health insurance",
+      "bucket": "need",
+      "monthly": 420
+     },
+     {
+      "name": "Emergency fund",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Wedding savings",
+      "bucket": "savings",
+      "monthly": 1000
+     },
+     {
+      "name": "Moving savings",
+      "bucket": "savings",
+      "monthly": 254.17
+     },
+     {
+      "name": "Retirement contribution",
+      "bucket": "savings",
+      "monthly": 600
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Moving deposit",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Wedding savings",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is unsustainable due to high discretionary spending. The recommended budget focuses on achieving savings goals while maintaining essential expenses.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Cut back on video games, concerts, and other non-essential expenses to free up funds for savings.",
+     "impact": "Increases savings potential and helps meet financial goals."
+    },
+    {
+     "title": "Prioritize Savings Goals",
+     "detail": "Allocate funds specifically for moving and wedding savings to ensure they are met by deadlines.",
+     "impact": "Ensures that both savings goals are achievable."
+    },
+    {
+     "title": "Emergency Fund Contribution",
+     "detail": "Start contributing to an emergency fund to cover unexpected expenses.",
+     "impact": "Provides financial security and reduces reliance on credit."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Clear savings goals",
+    "Existing retirement contributions"
+   ],
+   "risks": [
+    "High discretionary spending",
+    "Potential for unexpected expenses",
+    "Retirement savings may fall short"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-14",
+    "text": "I take home about $2,800 every two weeks after tax. I pay $1,650 per month in rent. I spend about $120 a week on groceries. My phone bill is $110 a month. Car insurance is $210 monthly. Health insurance is $420 per month. For fun I spend a $40 monthly gym membership, $680 monthly on video games, $530 a month on concerts and events and $35 per month on streaming. I'd like to save $3,050 for a deposit for moving by November 2027. I'd like to save $22,750 for my wedding by March 2028. Overall I want to save 25% of my income. I'm 36 and would like to retire at 55. I have $25,550 in my retirement account and put $600 a month into it. I think I'll need about $1,113,750. I have about $2,950 in savings."
+   },
+   {
+    "timestamp": "2026-10-20",
+    "text": "ugh my car needs a $1,800 repair next month"
+   },
+   {
+    "timestamp": "2026-11-04",
+    "text": "I started taking a guitar class, it's $70 a week."
+   },
+   {
+    "timestamp": "2026-11-24",
+    "text": "my grandma left me $24,650, it's in my savings account now"
+   }
+  ],
+  "facts": [
+   "Take-home income: $6,067/mo",
+   "Current budget: needs $2,910 (48%), wants $1,588 (26%), savings $600 (10%), unassigned $968 (16%)",
+   "Essential costs (never cut): Rent $1,650/mo; Groceries $520/mo; Car insurance $210/mo; Phone bill $110/mo; Health insurance $420/mo",
+   "Discretionary spending: Gym membership $40/mo; Video games $680/mo; Concerts and events $530/mo; Streaming services $35/mo; Guitar class $303/mo",
+   "Debts: none",
+   "Cash savings: $27,600 = 9.5 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Car repair $1,800 in Dec 2026",
+   "Goal: Moving deposit $3,050 by Nov 2027: OFF TRACK, needs $277/mo (now $0/mo)",
+   "Goal: Wedding $22,750 by Mar 2028: OFF TRACK, needs $1,517/mo (now $0/mo)",
+   "Retirement: age 36, target 55; current budget gets there at about age 69"
+  ]
+ },
+ "seconds": 38.93
+}

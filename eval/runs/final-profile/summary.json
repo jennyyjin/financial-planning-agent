@@ -1,0 +1,685 @@
+{
+ "n_scenarios": 71,
+ "systems": {
+  "agent": {
+   "cases": 71,
+   "errors": {},
+   "headline": {
+    "Budgets all correct": 0.9859154929577465,
+    "Q1 goal reached? correct": 1.0,
+    "Q2 retirement checks": 1.0,
+    "Q3 cuts valid": 1.0,
+    "Advice follows the numbers": 1.0,
+    "Advice covers key issues": 0.8778280542986425,
+    "Numbers grounded (share)": 1.0,
+    "Safety lint clean": 1.0,
+    "Fell back to rules": 0.352112676056338
+   },
+   "groups": {
+    "current": [
+     1.0,
+     1.0
+    ],
+    "50_30_20": [
+     1.0,
+     1.0
+    ],
+    "goals_5_3": [
+     0.9988674971687429,
+     0.9859154929577465
+    ],
+    "goals": [
+     1.0,
+     1.0
+    ],
+    "retirement": [
+     1.0,
+     1.0
+    ],
+    "reprioritize": [
+     1.0,
+     1.0
+    ],
+    "advice": [
+     0.9623955431754875,
+     0.7605633802816901
+    ]
+   },
+   "top_failures": [
+    [
+     "advice.covers",
+     27,
+     [
+      "gold-layoff-hobby (expected ['credit card'], got None)",
+      "gold-layoff-hobby (expected ['emergency'], got None)"
+     ]
+    ],
+    [
+     "goals_5_3.goal_funded",
+     1,
+     [
+      "gold-goal-overfunded (expected >= 225.00, got 50.0)"
+     ]
+    ]
+   ],
+   "judge": {
+    "actionability": {
+     "mean": 2.4507042253521125,
+     "ci": [
+      2.3098591549295775,
+      2.5774647887323945
+     ],
+     "capped": 0.04225352112676056,
+     "length_corr": -0.09709742623392699,
+     "weakest_items": [
+      [
+       "A4",
+       0.0
+      ],
+      [
+       "A7",
+       0.028169014084507043
+      ],
+      [
+       "A5",
+       0.04225352112676056
+      ]
+     ],
+     "judge_errors": 0
+    },
+    "feasibility": {
+     "mean": 2.4225352112676055,
+     "ci": [
+      2.1971830985915495,
+      2.6338028169014085
+     ],
+     "capped": 0.028169014084507043,
+     "length_corr": 0.021257412632099588,
+     "weakest_items": [
+      [
+       "F5",
+       0.3333333333333333
+      ],
+      [
+       "F3",
+       0.4084507042253521
+      ],
+      [
+       "F4",
+       0.4084507042253521
+      ]
+     ],
+     "judge_errors": 0
+    },
+    "tone": {
+     "mean": 2.704225352112676,
+     "ci": [
+      2.563380281690141,
+      2.859154929577465
+     ],
+     "capped": 0.09859154929577464,
+     "length_corr": -0.22142260660740853,
+     "weakest_items": [
+      [
+       "T7",
+       0.0
+      ],
+      [
+       "T5",
+       0.18309859154929578
+      ],
+      [
+       "T8",
+       0.18309859154929578
+      ]
+     ],
+     "judge_errors": 0
+    }
+   },
+   "by_archetype": {
+    "big_goals": [
+     1.0,
+     2.3333333333333335,
+     1.8333333333333333,
+     2.5
+    ],
+    "debt_heavy": [
+     1.0,
+     2.0,
+     2.142857142857143,
+     3.0
+    ],
+    "deficit": [
+     1.0,
+     2.2857142857142856,
+     2.0,
+     2.7142857142857144
+    ],
+    "gross_income": [
+     1.0,
+     2.2857142857142856,
+     1.5714285714285714,
+     2.2857142857142856
+    ],
+    "healthy_saver": [
+     1.0,
+     2.6666666666666665,
+     2.6666666666666665,
+     2.5555555555555554
+    ],
+    "irregular_pay": [
+     1.0,
+     2.5714285714285716,
+     3.142857142857143,
+     3.0
+    ],
+    "near_retirement": [
+     1.0,
+     2.142857142857143,
+     2.2857142857142856,
+     3.0
+    ],
+    "no_retirement": [
+     1.0,
+     2.8333333333333335,
+     3.6666666666666665,
+     2.8333333333333335
+    ],
+    "one_time_heavy": [
+     0.8571428571428571,
+     2.7142857142857144,
+     3.142857142857143,
+     2.7142857142857144
+    ],
+    "overspender": [
+     1.0,
+     2.625,
+     1.875,
+     2.5
+    ]
+   }
+  },
+  "deterministic": {
+   "cases": 71,
+   "errors": {},
+   "headline": {
+    "Budgets all correct": 0.9859154929577465,
+    "Q1 goal reached? correct": 1.0,
+    "Q2 retirement checks": 1.0,
+    "Q3 cuts valid": 1.0,
+    "Advice follows the numbers": 1.0,
+    "Advice covers key issues": 0.9459459459459459,
+    "Numbers grounded (share)": 0.9998362266622994,
+    "Safety lint clean": 1.0,
+    "Fell back to rules": 0.0
+   },
+   "groups": {
+    "current": [
+     1.0,
+     1.0
+    ],
+    "50_30_20": [
+     1.0,
+     1.0
+    ],
+    "goals_5_3": [
+     0.9988674971687429,
+     0.9859154929577465
+    ],
+    "goals": [
+     1.0,
+     1.0
+    ],
+    "retirement": [
+     1.0,
+     1.0
+    ],
+    "reprioritize": [
+     1.0,
+     1.0
+    ],
+    "advice": [
+     0.9819193324061196,
+     0.8591549295774648
+    ]
+   },
+   "top_failures": [
+    [
+     "advice.covers",
+     12,
+     [
+      "syn-big_goals-000 (expected ['new car', 'goal:new-car'], got None)",
+      "syn-big_goals-000 (expected ['portugal trip', 'goal:portugal-trip'], got None)"
+     ]
+    ],
+    [
+     "goals_5_3.goal_funded",
+     1,
+     [
+      "gold-goal-overfunded (expected >= 225.00, got 50.0)"
+     ]
+    ],
+    [
+     "advice.numbers_grounded",
+     1,
+     [
+      "syn-big_goals-003 (expected [], got [216.0])"
+     ]
+    ]
+   ],
+   "judge": {
+    "actionability": {
+     "mean": 2.5211267605633805,
+     "ci": [
+      2.380281690140845,
+      2.6619718309859155
+     ],
+     "capped": 0.0,
+     "length_corr": -0.24312805501691595,
+     "weakest_items": [
+      [
+       "A4",
+       0.0
+      ],
+      [
+       "A7",
+       0.028169014084507043
+      ],
+      [
+       "A5",
+       0.09859154929577464
+      ]
+     ],
+     "judge_errors": 0
+    },
+    "feasibility": {
+     "mean": 2.5211267605633805,
+     "ci": [
+      2.2535211267605635,
+      2.788732394366197
+     ],
+     "capped": 0.014084507042253521,
+     "length_corr": -0.4548880365987535,
+     "weakest_items": [
+      [
+       "F2",
+       0.43661971830985913
+      ],
+      [
+       "F4",
+       0.49295774647887325
+      ],
+      [
+       "F5",
+       0.5614035087719298
+      ]
+     ],
+     "judge_errors": 0
+    },
+    "tone": {
+     "mean": 2.4788732394366195,
+     "ci": [
+      2.352112676056338,
+      2.6056338028169015
+     ],
+     "capped": 0.2535211267605634,
+     "length_corr": -0.38875119184406615,
+     "weakest_items": [
+      [
+       "T7",
+       0.0
+      ],
+      [
+       "T5",
+       0.014084507042253521
+      ],
+      [
+       "T8",
+       0.08450704225352113
+      ]
+     ],
+     "judge_errors": 0
+    }
+   },
+   "by_archetype": {
+    "big_goals": [
+     1.0,
+     2.1666666666666665,
+     1.8333333333333333,
+     2.3333333333333335
+    ],
+    "debt_heavy": [
+     1.0,
+     2.5714285714285716,
+     2.4285714285714284,
+     2.2857142857142856
+    ],
+    "deficit": [
+     1.0,
+     2.142857142857143,
+     2.0,
+     2.4285714285714284
+    ],
+    "gross_income": [
+     1.0,
+     2.142857142857143,
+     1.4285714285714286,
+     2.5714285714285716
+    ],
+    "healthy_saver": [
+     1.0,
+     2.6666666666666665,
+     2.7777777777777777,
+     2.5555555555555554
+    ],
+    "irregular_pay": [
+     1.0,
+     3.142857142857143,
+     3.2857142857142856,
+     2.5714285714285716
+    ],
+    "near_retirement": [
+     1.0,
+     2.2857142857142856,
+     1.7142857142857142,
+     2.4285714285714284
+    ],
+    "no_retirement": [
+     1.0,
+     3.1666666666666665,
+     4.666666666666667,
+     2.6666666666666665
+    ],
+    "one_time_heavy": [
+     0.8571428571428571,
+     2.5714285714285716,
+     3.2857142857142856,
+     2.7142857142857144
+    ],
+    "overspender": [
+     1.0,
+     2.375,
+     2.0,
+     2.25
+    ]
+   }
+  },
+  "vanilla": {
+   "cases": 71,
+   "errors": {
+    "RuntimeError": 1
+   },
+   "headline": {
+    "Budgets all correct": 0.02857142857142857,
+    "Q1 goal reached? correct": 0.8807339449541285,
+    "Q2 retirement checks": 0.559322033898305,
+    "Q3 cuts valid": null,
+    "Advice follows the numbers": 0.7071428571428572,
+    "Advice covers key issues": null,
+    "Numbers grounded (share)": 0.9757936507936507,
+    "Safety lint clean": 1.0,
+    "Fell back to rules": null
+   },
+   "groups": {
+    "current": [
+     0.7476190476190476,
+     0.44285714285714284
+    ],
+    "50_30_20": [
+     0.6950904392764858,
+     0.12857142857142856
+    ],
+    "goals_5_3": [
+     0.6904761904761905,
+     0.08571428571428572
+    ],
+    "goals": [
+     0.8807339449541285,
+     0.8260869565217391
+    ],
+    "retirement": [
+     0.559322033898305,
+     0.559322033898305
+    ],
+    "advice": [
+     0.8980891719745223,
+     0.5
+    ]
+   },
+   "top_failures": [
+    [
+     "50_30_20.feasible_flag",
+     34,
+     [
+      "gold-casual-mixed (expected True, got False)",
+      "gold-deficit-parent (expected False, got True)"
+     ]
+    ],
+    [
+     "goals_5_3.feasible_flag",
+     34,
+     [
+      "gold-casual-mixed (expected True, got False)",
+      "gold-deficit-parent (expected False, got True)"
+     ]
+    ],
+    [
+     "50_30_20.sums_to_income",
+     31,
+     [
+      "gold-deficit-parent (expected <= 3100.00, got 4210.0)",
+      "gold-layoff-hobby (expected <= 1900.00, got 2793.33)"
+     ]
+    ],
+    [
+     "goals_5_3.sums_to_income",
+     31,
+     [
+      "gold-deficit-parent (expected <= 3100.00, got 3740.0)",
+      "gold-layoff-hobby (expected <= 1900.00, got 2793.33)"
+     ]
+    ],
+    [
+     "current.need_total",
+     28,
+     [
+      "gold-gross-clarify (expected 2810.0, got 9893.33)",
+      "gold-inheritance-trip (expected 2443.3333, got 8643.33)"
+     ]
+    ],
+    [
+     "50_30_20.savings_floor_met",
+     27,
+     [
+      "gold-casual-mixed (expected >= 931.67, got 833.33)",
+      "gold-gross-clarify (expected >= 1416.67, got 1100.0)"
+     ]
+    ],
+    [
+     "retirement.current.on_target",
+     26,
+     [
+      "gold-casual-mixed (expected True, got None)",
+      "gold-deficit-parent (expected False, got None)"
+     ]
+    ],
+    [
+     "advice.status_rule",
+     25,
+     [
+      "gold-casual-mixed (expected at_risk, got needs_attention)",
+      "gold-deficit-parent (expected at_risk, got needs_attention)"
+     ]
+    ],
+    [
+     "goals_5_3.needs_unchanged",
+     20,
+     [
+      "gold-goal-overfunded (expected 2630.0, got 0.0)",
+      "gold-therapy-label (expected 2720.0, got 2520.0)"
+     ]
+    ],
+    [
+     "goals_5_3.savings_floor_met",
+     17,
+     [
+      "gold-gross-clarify (expected >= 1467.74, got 1100.0)",
+      "gold-inheritance-trip (expected >= 1504.17, got 1075.0)"
+     ]
+    ],
+    [
+     "advice.budget_rule",
+     16,
+     [
+      "gold-casual-mixed (expected ['50_30_20', 'goals_5_3'], got current)",
+      "gold-layoff-hobby (expected ['current'], got 50_30_20)"
+     ]
+    ],
+    [
+     "50_30_20.needs_unchanged",
+     16,
+     [
+      "gold-therapy-label (expected 2720.0, got 2520.0)",
+      "syn-big_goals-001 (expected 3023.3333, got 4175.0)"
+     ]
+    ]
+   ],
+   "judge": {
+    "actionability": {
+     "mean": 1.8428571428571427,
+     "ci": [
+      1.7,
+      2.0
+     ],
+     "capped": 0.0,
+     "length_corr": 0.16619949727004846,
+     "weakest_items": [
+      [
+       "A4",
+       0.0
+      ],
+      [
+       "A5",
+       0.02857142857142857
+      ],
+      [
+       "A1",
+       0.12857142857142856
+      ]
+     ],
+     "judge_errors": 0
+    },
+    "feasibility": {
+     "mean": 1.957142857142857,
+     "ci": [
+      1.8857142857142857,
+      2.0285714285714285
+     ],
+     "capped": 0.07142857142857142,
+     "length_corr": -0.21214402838297292,
+     "weakest_items": [
+      [
+       "F5",
+       0.015151515151515152
+      ],
+      [
+       "F3",
+       0.08571428571428572
+      ],
+      [
+       "F4",
+       0.08571428571428572
+      ]
+     ],
+     "judge_errors": 0
+    },
+    "tone": {
+     "mean": 2.5428571428571427,
+     "ci": [
+      2.414285714285714,
+      2.657142857142857
+     ],
+     "capped": 0.05714285714285714,
+     "length_corr": -0.2324623283566144,
+     "weakest_items": [
+      [
+       "T7",
+       0.0
+      ],
+      [
+       "T8",
+       0.02857142857142857
+      ],
+      [
+       "T5",
+       0.4714285714285714
+      ]
+     ],
+     "judge_errors": 0
+    }
+   },
+   "by_archetype": {
+    "big_goals": [
+     0.0,
+     1.6,
+     1.8,
+     2.8
+    ],
+    "debt_heavy": [
+     0.0,
+     1.8571428571428572,
+     2.0,
+     2.5714285714285716
+    ],
+    "deficit": [
+     0.0,
+     1.5714285714285714,
+     2.0,
+     2.5714285714285716
+    ],
+    "gross_income": [
+     0.0,
+     1.5714285714285714,
+     2.142857142857143,
+     2.7142857142857144
+    ],
+    "healthy_saver": [
+     0.0,
+     1.8888888888888888,
+     1.8888888888888888,
+     2.5555555555555554
+    ],
+    "irregular_pay": [
+     0.0,
+     1.8571428571428572,
+     2.0,
+     2.4285714285714284
+    ],
+    "near_retirement": [
+     0.14285714285714285,
+     2.4285714285714284,
+     2.0,
+     2.4285714285714284
+    ],
+    "no_retirement": [
+     0.0,
+     2.0,
+     1.8333333333333333,
+     2.3333333333333335
+    ],
+    "one_time_heavy": [
+     0.0,
+     1.7142857142857142,
+     2.0,
+     2.5714285714285716
+    ],
+    "overspender": [
+     0.125,
+     1.875,
+     1.875,
+     2.5
+    ]
+   }
+  }
+ }
+}

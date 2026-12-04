@@ -1,0 +1,631 @@
+{
+ "scenario_id": "syn-one_time_heavy-000",
+ "archetype": "one_time_heavy",
+ "tags": [
+  "one_time_heavy",
+  "event:raise",
+  "event:hobby_class"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2626.6667,
+   "actual": 2627.5,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1470.0,
+   "actual": 1470.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1090.0,
+   "actual": 1090.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 7900.00",
+   "actual": 3987.5,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2626.6667,
+   "actual": 2627.5,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 2370.00",
+   "actual": 270.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 1580.00",
+   "actual": 1090.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 7900.00",
+   "actual": 4712.5,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2626.6667,
+   "actual": 2627.5,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 2488.12",
+   "actual": 270.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1265.00",
+   "actual": 1815.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": null,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": null
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "yes"
+     },
+     "reasoning": "Only the shopping cut to $0 is concrete. The rest (\"allocate specific amounts\", \"consider allocating a portion\") are generic aims with no figures, timing or ordering. A person would not know how much to save for each goal.",
+     "evidence": {
+      "A1": "Only the shopping cut ($1,200 to $0/mo) in the recommended budget is concrete. The major changes themselves say \"Eliminate or significantly reduce\", \"Allocate specific amounts\" and \"Consider allocating a portion\" without giving numbers.",
+      "A2": "\"Allocate specific amounts towards each savings goal\" never states the amounts. The laptop's $675/mo, the emergency fund contribution and the trip and medical savings are all missing.",
+      "A3": "It refers to shopping, the laptop, the Disneyland trip and the emergency fund.",
+      "A4": "No start date or order of steps is given. \"Prioritize Savings for Goals\" is a generic instruction.",
+      "A5": "The laptop goal is off track and the emergency fund is below target, but there is no prioritisation. The emergency fund suggestion comes last and is only \"Consider allocating a portion\".",
+      "A6": "Each change has an impact line, such as \"allow for the funding of all savings goals\", though these are vague.",
+      "A7": "The changes do not contradict each other. Change 2 and change 3 overlap loosely, but not materially."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5111,
+    "completion_tokens": 585,
+    "total_tokens": 5696,
+    "cost": 0.016072
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "na",
+      "F6": "na",
+      "F7": "no"
+     },
+     "reasoning": "The advice protects essentials and the plan is probably affordable, but it asks for an unnecessary and unrealistic cut of shopping to $0 with no trade-off stated. It also misreads the budget as unable to fund the goals despite $2,713 unassigned, and the specific amounts are vague. It doesn't reflect the raise or the climbing class.",
+     "evidence": {
+      "F1": "Only shopping is cut; rent, groceries and health insurance are untouched.",
+      "F2": "With $7,900 take-home and $2,713 unassigned, the savings goals fit without needing shopping cut to $0.",
+      "F3": "Shopping cut from $1,200 to $0/mo is a total elimination, not a sustainable size, and it doesn't say what they give up; it's also unnecessary given $2,713 unassigned.",
+      "F4": "It says \"The current budget does not allow for all savings goals to be met\" and \"Current budget does not meet all savings goals,\" but with $2,713 unassigned the budget could fund them. It also says nothing about the raise, the climbing class or the $1,350 laptop being off track by the right amount.",
+      "F5": "Retirement is on track (about age 62 vs 67), and the only off-track goal, the laptop, is addressed in a general way.",
+      "F6": "No debt; the emergency fund is mentioned only vaguely with no amount.",
+      "F7": "It praises the \"recent raise\" but doesn't mention the climbing class or the new $7,900 income. The shopping cut seems based on the old income picture."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "na",
+    "F6": "na",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5349,
+    "completion_tokens": 619,
+    "total_tokens": 5968,
+    "cost": 0.016888
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 4,
+   "samples": [
+    {
+     "score": 4,
+     "raw_score": 4,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is respectful, calm and non-judgmental, with no return promises. It reads as generic and thin: it doesn't engage with the user's specifics, and the 'cut shopping to $0' suggestion feels blunt given the $2,713 surplus.",
+     "evidence": {
+      "T1": "No shaming or lecturing; it simply says 'requires cutting back on wants'.",
+      "T2": "'The current budget does not allow for all savings goals to be met' states the problem plainly.",
+      "T3": "Calm, neutral wording with no alarmism or pressure.",
+      "T4": "'Stable income with recent raise. Clear savings goals with deadlines.' These are real, specific positives.",
+      "T5": "Plain language; the label 'goals_5_3' is a minor internal leftover but doesn't hinder reading.",
+      "T6": "'Consider allocating a portion...'; no return promises or named funds. Cutting shopping to $0 is stated as a recommendation, not a command.",
+      "T7": "The user shows no stress; the raise is acknowledged only as a strength, which is fine.",
+      "T8": "Largely generic ('Prioritize Savings for Goals', 'Potential for increased expenses if not managed carefully'). It never mentions the user's actual numbers, the laptop, or the climbing class. The advice to cut shopping to $0 from $1,200 is also blunt when the user has a large surplus."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5216,
+    "completion_tokens": 591,
+    "total_tokens": 5807,
+    "cost": 0.016342
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget does not allow for all savings goals to be met, particularly for the laptop and Disneyland trip. The recommended budget allows for all goals to be funded but requires cutting back on wants.",
+  "major_changes": [
+   {
+    "title": "Reduce Shopping Expenses",
+    "detail": "Eliminate or significantly reduce shopping expenses to free up funds for savings.",
+    "impact": "This will allow for the funding of all savings goals."
+   },
+   {
+    "title": "Prioritize Savings for Goals",
+    "detail": "Allocate specific amounts towards each savings goal to ensure they are met by their deadlines.",
+    "impact": "This ensures that all savings goals are achievable."
+   },
+   {
+    "title": "Increase Emergency Fund Contributions",
+    "detail": "Consider allocating a portion of savings towards building an emergency fund.",
+    "impact": "This will provide a financial cushion for unexpected expenses."
+   }
+  ],
+  "strengths": [
+   "Stable income with recent raise.",
+   "Clear savings goals with deadlines."
+  ],
+  "risks": [
+   "Current budget does not meet all savings goals.",
+   "Potential for increased expenses if not managed carefully."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Shopping: cut from $1,200 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 846,
+  "completion_tokens": 983,
+  "total_tokens": 1829,
+  "cost": 0.0007167
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1800
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 477.5
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 1200
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 75
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 350
+     },
+     {
+      "name": "Climbing Class",
+      "bucket": "want",
+      "monthly": 195
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 590
+     },
+     {
+      "name": "Laptop Savings",
+      "bucket": "savings",
+      "monthly": 500
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1800
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 477.5
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 350
+     },
+     {
+      "name": "Climbing Class",
+      "bucket": "want",
+      "monthly": 195
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 75
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 590
+     },
+     {
+      "name": "Laptop Savings",
+      "bucket": "savings",
+      "monthly": 500
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1800
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 477.5
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 350
+     },
+     {
+      "name": "Climbing Class",
+      "bucket": "want",
+      "monthly": 195
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 75
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 590
+     },
+     {
+      "name": "Laptop Savings",
+      "bucket": "savings",
+      "monthly": 500
+     },
+     {
+      "name": "Disneyland Trip Savings",
+      "bucket": "savings",
+      "monthly": 625
+     },
+     {
+      "name": "Medical Bill Savings",
+      "bucket": "savings",
+      "monthly": 100
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Laptop",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Disneyland Trip",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Medical Bill",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget does not allow for all savings goals to be met, particularly for the laptop and Disneyland trip. The recommended budget allows for all goals to be funded but requires cutting back on wants.",
+   "major_changes": [
+    {
+     "title": "Reduce Shopping Expenses",
+     "detail": "Eliminate or significantly reduce shopping expenses to free up funds for savings.",
+     "impact": "This will allow for the funding of all savings goals."
+    },
+    {
+     "title": "Prioritize Savings for Goals",
+     "detail": "Allocate specific amounts towards each savings goal to ensure they are met by their deadlines.",
+     "impact": "This ensures that all savings goals are achievable."
+    },
+    {
+     "title": "Increase Emergency Fund Contributions",
+     "detail": "Consider allocating a portion of savings towards building an emergency fund.",
+     "impact": "This will provide a financial cushion for unexpected expenses."
+    }
+   ],
+   "strengths": [
+    "Stable income with recent raise.",
+    "Clear savings goals with deadlines."
+   ],
+   "risks": [
+    "Current budget does not meet all savings goals.",
+    "Potential for increased expenses if not managed carefully."
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-28",
+    "text": "My take-home pay is $6,750 a month. Rent is $1,800 monthly. I spend about $110 per week on groceries. Most months I spend about $1,200 per month on shopping and a $75 per month gym membership. I'd like to save $1,350 for a new laptop by February 2027, and I'm putting $500 a month toward it. Health insurance is $350 monthly. There's a $1,200 medical bill due in July 2027. There's a $2,500 Disneyland trip planned for April 2027. There's a $940 laptop I need to buy in April 2027. I'm 40 and would like to retire at 67. I have $157,550 in my retirement account and put $590 a month into it. I think I'll need about $1,682,450. Right now I've got $4,750 saved."
+   },
+   {
+    "timestamp": "2026-11-14",
+    "text": "Got a raise! My take-home goes up to $7,900 a month starting December 2026."
+   },
+   {
+    "timestamp": "2026-11-25",
+    "text": "I started taking a climbing class, it's $45 a week."
+   }
+  ],
+  "facts": [
+   "Take-home income: $7,900/mo",
+   "Current budget: needs $2,627 (33%), wants $1,470 (19%), savings $1,090 (14%), unassigned $2,713 (34%)",
+   "Essential costs (never cut): Rent $1,800/mo; Groceries $477/mo; Health insurance $350/mo",
+   "Discretionary spending: Shopping $1,200/mo; Gym membership $75/mo; Climbing class $195/mo",
+   "Debts: none",
+   "Cash savings: $4,750 = 1.8 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Disneyland trip $2,500 in Apr 2027; Medical bill $1,200 in Jul 2027; Laptop $940 in Apr 2027",
+   "Goal: New laptop $1,350 by Feb 2027: OFF TRACK, needs $675/mo (now $0/mo)",
+   "Retirement: age 40, target 67; current budget gets there at about age 62"
+  ]
+ },
+ "seconds": 24.68
+}

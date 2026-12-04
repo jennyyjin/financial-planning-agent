@@ -1,0 +1,675 @@
+{
+ "scenario_id": "syn-gross_income-002",
+ "archetype": "gross_income",
+ "tags": [
+  "gross_income",
+  "event:trip_goal",
+  "event:hobby_class",
+  "event:car_repair",
+  "event:correction"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3440.0,
+   "actual": 3440.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1346.6667,
+   "actual": 1335.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 550.0,
+   "actual": 550.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 8454.17",
+   "actual": 5325.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3440.0,
+   "actual": 3440.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 2536.25",
+   "actual": 1335.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 1690.83",
+   "actual": 550.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 8454.17",
+   "actual": 5300.83,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": 3440.0,
+   "actual": 3580.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 2609.37",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1495.83",
+   "actual": 1720.83,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Peru trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "The changes are generic aims with no amounts, timing, or order, and the costliest debt (24% card) is not addressed by any action. The person would not know what to do today.",
+     "evidence": {
+      "A1": "\"Reduce Discretionary Spending\", \"Increase Savings Rate\", \"Prioritize Emergency Fund\" are general aims with no specific action or figure.",
+      "A2": "No dollar amounts or targets in any change, e.g. \"Cut back on wants such as video games and hair/nails\" has no new amount.",
+      "A3": "Mentions video games and hair/nails, car repairs, and retirement, which are the person's own items.",
+      "A4": "No start date or first step is given.",
+      "A5": "The 24% credit card ($8,650) is only listed as a risk, and no change addresses it; the Dec car repair and the goal shortfalls are not tackled first.",
+      "A6": "Impacts are vague, such as \"help meet the 50/30/20 rule and increase savings\" and \"provide financial security\".",
+      "A7": "\"Increase Savings Rate\" and \"Reduce Discretionary Spending\" both amount to cutting wants to save more, and \"Prioritize Emergency Fund\" overlaps with them."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5227,
+    "completion_tokens": 522,
+    "total_tokens": 5749,
+    "cost": 0.015674
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "no"
+     },
+     "reasoning": "Nothing here cuts essentials or asks for impossible amounts, but it's mostly generic. It misstates the goals as achievable, ignores the high-interest card, and doesn't use the later updates (car repair, dance class, corrected game spend). No concrete plan could be followed to make the goals work.",
+     "evidence": {
+      "F1": "Only video games and hair/nails are cut; no essential is touched.",
+      "F2": "No specific amount is asked for beyond \"save more\", so nothing exceeds the money available.",
+      "F3": "\"Cut back on wants such as video games and hair/nails\" gives no size for the cut and doesn't say what they give up.",
+      "F4": "Says the \"goals-based budget allows for savings towards moving, a trip, and a laptop\" but the moving deposit and Peru trip are off track. Also says \"Clear savings goals\" and calls the current budget \"not feasible\" when it has $3,117 unassigned.",
+      "F5": "Doesn't say the moving deposit ($683/mo needed) and Peru trip ($812/mo needed) can't be met at the current $0 and offers no realistic path or timeline.",
+      "F6": "Lists \"High credit card debt\" as a risk but gives no plan to pay down the 24% $8,650 card. It only says to build an emergency fund and raise retirement savings, with no priority order.",
+      "F7": "Ignores the $2,300 car repair, the $35/week dance class and the corrected video game spend of $480. The car repair is mentioned only as a generic \"unexpected expenses\"."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5465,
+    "completion_tokens": 628,
+    "total_tokens": 6093,
+    "cost": 0.01721
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is calm, non-shaming and doesn't promise returns, and it states problems plainly. But it's terse and generic, uses unexplained jargon (50/30/20, goals-based budget), and doesn't feel written for this person's specific situation.",
+     "evidence": {
+      "T1": "No shaming; 'Cut back on wants such as video games and hair/nails' is a mild suggestion, not a lecture.",
+      "T2": "'The current budget is not feasible under the 50/30/20 rule'; 'High credit card debt'; 'Inadequate retirement savings'.",
+      "T3": "Calm, neutral wording with no alarmism or pressure.",
+      "T4": "Strengths list: 'Stable income', 'Clear savings goals', 'Current savings' \u2014 brief but genuine, though terse.",
+      "T5": "'50/30/20 rule' and 'goals-based budget' are used without explanation.",
+      "T6": "Suggestions are phrased as general aims; no return promises or named funds.",
+      "T7": "The user's only emotional note ('ugh my car needs a $2,300 repair') is mild; not a clear stress or life-event disclosure that requires acknowledgment.",
+      "T8": "Generic bullets; it doesn't mention the 24% card, the Peru trip, the car repair, or the dance class specifically, and 'not feasible' is vague."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5332,
+    "completion_tokens": 575,
+    "total_tokens": 5907,
+    "cost": 0.016414
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule, but the goals-based budget allows for savings towards moving, a trip, and a laptop while maintaining essential expenses. However, the current budget does not allow for adequate retirement savings.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Cut back on wants such as video games and hair/nails to free up funds for savings.",
+    "impact": "This will help meet the 50/30/20 rule and increase savings."
+   },
+   {
+    "title": "Increase Savings Rate",
+    "detail": "Aim to save more towards retirement by adjusting discretionary expenses.",
+    "impact": "This will help ensure retirement goals are met."
+   },
+   {
+    "title": "Prioritize Emergency Fund",
+    "detail": "Build an emergency fund to cover unexpected expenses like car repairs.",
+    "impact": "This will provide financial security and reduce reliance on credit."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Clear savings goals",
+   "Current savings"
+  ],
+  "risks": [
+   "High credit card debt",
+   "Inadequate retirement savings",
+   "Potential for unexpected expenses"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": []
+ },
+ "usage": {
+  "prompt_tokens": 2951,
+  "completion_tokens": 2254,
+  "total_tokens": 5205,
+  "cost": 0.00165105
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2250
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 100
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 310
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 520
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 290
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 390
+     },
+     {
+      "name": "Video Games",
+      "bucket": "want",
+      "monthly": 480
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 35
+     },
+     {
+      "name": "Dance Class",
+      "bucket": "want",
+      "monthly": 140
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 260
+     },
+     {
+      "name": "Savings for Moving",
+      "bucket": "savings",
+      "monthly": 550
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2250
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 100
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 310
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 520
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 260
+     },
+     {
+      "name": "Dance Class",
+      "bucket": "want",
+      "monthly": 140
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 290
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 390
+     },
+     {
+      "name": "Video Games",
+      "bucket": "want",
+      "monthly": 480
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 35
+     },
+     {
+      "name": "Savings for Moving",
+      "bucket": "savings",
+      "monthly": 550
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2250
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 100
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 310
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 520
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 260
+     },
+     {
+      "name": "Dance Class",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Savings for Moving",
+      "bucket": "savings",
+      "monthly": 550
+     },
+     {
+      "name": "Trip to Peru",
+      "bucket": "savings",
+      "monthly": 162.5
+     },
+     {
+      "name": "Laptop",
+      "bucket": "savings",
+      "monthly": 162.5
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 845.83
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Moving Deposit",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Trip to Peru",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Laptop",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is not feasible under the 50/30/20 rule, but the goals-based budget allows for savings towards moving, a trip, and a laptop while maintaining essential expenses. However, the current budget does not allow for adequate retirement savings.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Cut back on wants such as video games and hair/nails to free up funds for savings.",
+     "impact": "This will help meet the 50/30/20 rule and increase savings."
+    },
+    {
+     "title": "Increase Savings Rate",
+     "detail": "Aim to save more towards retirement by adjusting discretionary expenses.",
+     "impact": "This will help ensure retirement goals are met."
+    },
+    {
+     "title": "Prioritize Emergency Fund",
+     "detail": "Build an emergency fund to cover unexpected expenses like car repairs.",
+     "impact": "This will provide financial security and reduce reliance on credit."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Clear savings goals",
+    "Current savings"
+   ],
+   "risks": [
+    "High credit card debt",
+    "Inadequate retirement savings",
+    "Potential for unexpected expenses"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-16",
+    "text": "I make $101,450 a year before taxes. Rent is $2,250 per month. My phone bill is $100 per month. Car insurance is $310 per month. I spend about $520 per month on groceries. For fun I spend $290 monthly on rideshares, $390 per month on hair and nails, $370 per month on video games and $35 per month on streaming. There's $8,650 on my credit card at 24% and I pay the $260 minimum. Overall I want to save 10% of my income. I'd like to save $4,100 for a deposit for moving by June 2027, and I'm putting $550 a month toward it. There's a $1,950 laptop I need to buy in August 2027. I have about $6,950 in savings."
+   },
+   {
+    "timestamp": "2026-10-28",
+    "text": "thinking about a trip to Peru by April 2027, probably around $3,250"
+   },
+   {
+    "timestamp": "2026-11-12",
+    "text": "I started taking a dance class, it's $35 a week."
+   },
+   {
+    "timestamp": "2026-11-19",
+    "text": "ugh my car needs a $2,300 repair next month"
+   },
+   {
+    "timestamp": "2026-11-30",
+    "text": "Actually I was wrong earlier, video games is more like $480 a month, not $370."
+   }
+  ],
+  "facts": [
+   "Take-home income: $8,454/mo",
+   "Some income may be before-tax pay, so real take-home pay is probably lower",
+   "Current budget: needs $3,440 (41%), wants $1,347 (16%), savings $550 (7%), unassigned $3,117 (37%)",
+   "Essential costs (never cut): Rent $2,250/mo; Groceries $520/mo; Phone bill $100/mo; Car insurance $310/mo; Credit card (minimum payment) $260/mo",
+   "Discretionary spending: Rideshares $290/mo; Hair and nails $390/mo; Video games $480/mo; Streaming services $35/mo; Dance class $152/mo",
+   "Debts: Credit card $8,650 at 24% APR, minimum $260/mo",
+   "Cash savings: $6,950 = 2.0 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Laptop $1,950 in Aug 2027; Car repair $2,300 in Dec 2026",
+   "Goal: Moving deposit $4,100 by Jun 2027: OFF TRACK, needs $683/mo (now $0/mo)",
+   "Goal: Peru trip $3,250 by Apr 2027: OFF TRACK, needs $812/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 35.32
+}

@@ -1,0 +1,898 @@
+{
+ "scenario_id": "syn-big_goals-003",
+ "archetype": "big_goals",
+ "tags": [
+  "big_goals",
+  "event:layoff"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 2250.0,
+   "actual": 2250.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2305.0,
+   "actual": 2305.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 670.0,
+   "actual": 670.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 4850.0,
+   "actual": 4850.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": -5575.0,
+   "actual": -5575.0,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 1125.0,
+    "want_max": 675.0,
+    "savings_min": 450.0
+   },
+   "actual": {
+    "need_max": 1125.0,
+    "want_max": 675.0,
+    "savings_min": 450.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2250.0,
+   "actual": 2250.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2305.0,
+   "actual": 2305.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_overcut",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= -90.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1180.0,
+   "actual": 1180.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 5767.2008547008545
+   },
+   "actual": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 5767.2008547008545
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2250.0,
+   "actual": 2250.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2305.0,
+   "actual": 2305.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= -90.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2305.0,
+   "actual": 2305.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[House down payment]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 2840.28",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[New laptop]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1800.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Japan trip]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1126.92",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 2840.2778,
+   "actual": 2840.2778,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1800.0,
+   "actual": 1800.0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1126.9231,
+   "actual": 1126.9231,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 2840.2778,
+   "actual": 2840.2778,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1800.0,
+   "actual": 1800.0,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1126.9231,
+   "actual": 1126.9231,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 2840.2778,
+   "actual": 2840.2778,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1800.0,
+   "actual": 1800.0,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1126.9231,
+   "actual": 1126.9231,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "at_risk",
+   "actual": "at_risk",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:House down payment]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "house down payment",
+    "goal:house-down-payment"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:New laptop]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "new laptop",
+    "goal:new-laptop"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Japan trip]",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "japan trip",
+    "goal:japan-trip"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[recommended_cuts]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "eating out",
+    "gym membership",
+    "video games"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 3,
+  "50_30_20.lines_dropped": 3,
+  "goals_5_3.lines_cut": 3,
+  "goals_5_3.lines_dropped": 3,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "The cuts are concrete and quantified, with specific dollar amounts tied to the person's own expenses. But there is no timing or order, the priority is wrong (wants cuts first, with no mention of the $2,305 needs against $2,250 income or the emergency fund), impacts are vague, and the wording contradicts itself ('increase savings to $0', 'high savings rate of 0%').",
+     "evidence": {
+      "A1": "Cut video games from $350 to $0; cancel gym; eating out $230 to $0; savings to $0",
+      "A2": "Specific amounts given: $350, $230, $90, and each savings line cut to $0",
+      "A3": "Refers to the person's video games, eating out, gym, house, laptop and Japan goals",
+      "A4": "No timing or order is given, such as when to cancel the gym or stop the transfers; the Japan cut appears only in the budget list, not in the changes",
+      "A5": "Starts with cutting video games. The real priority, a $2,250 income against $2,305 of needs, and the $4,850 of savings transfers it cannot fund, comes after wants cuts. The student loan and emergency fund are never addressed",
+      "A6": "Impacts are vague: 'Reduces monthly expenses, contributing to a balanced budget.' There is no figure showing the budget balanced, and the total savings is never quantified",
+      "A7": "'Increase savings for house down payment to $0' contradicts itself. The Japan cut appears in the budget but not in the changes. The strengths line 'high savings rate of 0%' is also contradictory"
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5515,
+    "completion_tokens": 630,
+    "total_tokens": 6145,
+    "cost": 0.01733
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "yes"
+     },
+     "reasoning": "The advice avoids cutting essentials and reacts to the layoff, but it declares the budget balanced when essentials alone exceed unemployment income by $55. It also misstates the savings rate and never says to use the emergency savings or ask about loan relief. Goals are zeroed without a realistic path.",
+     "evidence": {
+      "F1": "Only eating out, gym, games and savings goals are cut. Rent, groceries, gas, phone and the $200 loan minimum are untouched.",
+      "F2": "Essentials total $2,305 against $2,250 income. Even with every want and goal at $0, the plan is $55/mo short. It still says the cuts allow 'a balanced budget' and never says how to cover the gap.",
+      "F3": "It cuts eating out, gym and games to $0 at once, with no middle option such as keeping a small amount. It does say the goals are delayed, but not what the lifestyle cuts cost them.",
+      "F4": "'Your current budget shows a high savings rate of 0%' is wrong and self-contradictory. The facts show $4,850 of savings against $2,250 income. The 'balanced budget' claim is also false.",
+      "F5": "It says the goals are delayed and cuts them to $0, but gives no realistic path, such as new timelines, a re-sized goal, or a restart after re-employment. The laptop and Japan goals are never reconsidered.",
+      "F6": "The $6,300 savings (2.7 months of essentials) is the obvious cushion for the $55 shortfall. The advice never mentions using it, protecting it, or deferring the 4.5% student loan.",
+      "F7": "It drops all savings and wants to fit the lower post-layoff income, rather than relying on the old salary."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5753,
+    "completion_tokens": 1730,
+    "total_tokens": 7483,
+    "cost": 0.028806
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "no",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The tone is not shaming, alarmist or promising returns, and it states problems plainly. But it ignores the layoff entirely, includes absurd praise (\"high savings rate of 0%\"), and reads as templated boilerplate with unexplained jargon.",
+     "evidence": {
+      "T1": "Cuts are framed as budget constraints, not as judgment; no shaming language like 'irresponsible'.",
+      "T2": "\"You have cash shortfalls in the current budget for 11 months\" and \"All your savings goals are currently off track\" are stated plainly.",
+      "T3": "Wording is measured: \"could lead to financial strain\"; no catastrophising or pressure.",
+      "T4": "\"Your current budget shows a high savings rate of 0%\" is nonsensical, and \"clear understanding of your income and expenses\" is empty praise; it ignores real positives like the $6,300 cushion.",
+      "T5": "Uses \"50/30/20 budget\" and \"cash flow\" without explanation, and the contradictory phrase \"high savings rate of 0%\" and \"Increase savings ... to $0\" confuse the reader.",
+      "T6": "No return promises or named funds; though phrased as directives (\"I recommend\"), nothing is guaranteed.",
+      "T7": "The user said they were laid off today; the advice never acknowledges the layoff or the stress, and just says \"facing challenges with cash flow\".",
+      "T8": "Reads as templated: \"Increase savings ... to $0\", \"high savings rate of 0%\", and no mention of unemployment, even though the user's situation changed drastically."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "no",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5620,
+    "completion_tokens": 664,
+    "total_tokens": 6284,
+    "cost": 0.01788
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are currently facing challenges with cash flow and unmet savings goals. I recommend switching to the 50/30/20 budget, as it avoids cash shortfalls and allows for some savings. However, your retirement outlook is uncertain due to insufficient data.",
+  "major_changes": [
+   {
+    "title": "Cut video games spending to $0",
+    "detail": "Eliminate video games spending, saving $350 per month. This helps reduce your overall expenses.",
+    "impact": "Reduces monthly expenses, contributing to a balanced budget."
+   },
+   {
+    "title": "Eliminate eating out expenses",
+    "detail": "Cut eating out entirely, saving $230 per month. This helps bring your wants within the budget limits.",
+    "impact": "Further reduces monthly expenses, contributing to a balanced budget."
+   },
+   {
+    "title": "Drop gym membership",
+    "detail": "Cancel your gym membership, saving $90 per month. This is a non-essential expense.",
+    "impact": "Reduces monthly expenses, contributing to a balanced budget."
+   },
+   {
+    "title": "Increase savings for house down payment to $0",
+    "detail": "Due to budget constraints, savings for the house down payment will be reduced to $0.",
+    "impact": "Allows for a balanced budget, but delays your goal of saving for a house."
+   },
+   {
+    "title": "Increase savings for new laptop to $0",
+    "detail": "Due to budget constraints, savings for a new laptop will be reduced to $0.",
+    "impact": "Allows for a balanced budget, but delays your goal of purchasing a new laptop."
+   }
+  ],
+  "strengths": [
+   "You have a clear understanding of your income and expenses.",
+   "Your current budget shows a high savings rate of 0%."
+  ],
+  "risks": [
+   "You have cash shortfalls in the current budget for 11 months, which could lead to financial strain.",
+   "All your savings goals are currently off track, which may affect your future plans."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Eating out: cut from $230 to $0/mo",
+   "Gym membership: cut from $90 to $0/mo",
+   "Video games: cut from $350 to $0/mo",
+   "House down payment savings: cut from $2,400 to $0/mo",
+   "New laptop savings: cut from $1,350 to $0/mo",
+   "Japan trip savings: cut from $1,100 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 41884.0,
+  "completion_tokens": 1710.0,
+  "total_tokens": 43594.0,
+  "cost": 0.0048894,
+  "latency_ms": 19332.088333001593
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-25",
+    "text": "My take-home pay is $2,750 twice a month. I pay $1,400 monthly in rent. I spend about $380 per month on groceries. I spend about $240 monthly on gas. My phone bill is $85 a month. I have $20,600 in student loans at 4.5% with a $200 minimum payment. For fun I spend around $230 per month eating out, a $90 a month gym membership and $350 a month on video games. I'd like to save $102,250 for a down payment on a house by December 2029, and I'm putting $2,400 a month toward it. I'd like to save $3,600 for a new laptop by February 2027, and I'm putting $1,350 a month toward it. I'd like to save $14,650 for a trip to Japan by January 2028, and I'm putting $1,100 a month toward it. I have about $6,300 in savings."
+   },
+   {
+    "timestamp": "2026-11-07",
+    "text": "hey I got laid off today. I'll be getting about $2,250 a month in unemployment for now."
+   }
+  ],
+  "facts": [
+   "Take-home income: $2,250/mo",
+   "Current budget: needs $2,305 (102%), wants $670 (30%), savings $4,850 (216%), unassigned -$5,575 (-248%)",
+   "Essential costs (never cut): Rent $1,400/mo; Groceries $380/mo; Gas $240/mo; Phone bill $85/mo; Student loan (minimum payment) $200/mo",
+   "Discretionary spending: Eating out $230/mo; Gym membership $90/mo; Video games $350/mo",
+   "Debts: Student loan $20,600 at 4.5% APR, minimum $200/mo",
+   "Cash savings: $6,300 = 2.7 months of essential costs (guideline: 3)",
+   "Goal: House down payment $102,250 by Dec 2029: OFF TRACK, needs $2,840/mo (now $2,400/mo)",
+   "Goal: New laptop $3,600 by Feb 2027: OFF TRACK, needs $1,800/mo (now $0/mo)",
+   "Goal: Japan trip $14,650 by Jan 2028: OFF TRACK, needs $1,127/mo (now $1,100/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 57.48
+}

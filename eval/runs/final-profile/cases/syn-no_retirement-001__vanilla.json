@@ -1,0 +1,584 @@
+{
+ "scenario_id": "syn-no_retirement-001",
+ "archetype": "no_retirement",
+ "tags": [
+  "no_retirement",
+  "event:hobby_class"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": false,
+   "expected": 2873.3333,
+   "actual": 8575.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1063.3333,
+   "actual": 1063.33,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 5700.00",
+   "actual": 2875.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2873.3333,
+   "actual": 2875.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1686.67",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 5700.00",
+   "actual": 3450.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2873.3333,
+   "actual": 2875.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1952.68",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 492.86",
+   "actual": 575.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": false,
+   "expected": [],
+   "actual": [
+    575.0
+   ],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 0.875
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "yes",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The recommended budget has concrete, quantified cuts and a savings target tied to the person's own spending, with a stated result. It gives no start timing or first step, and the narrative items are vague and inconsistent with the budget ($575 vs $493 needed, 'reduce' vs '$0', a generic 'review essentials'). Mostly concrete with a few gaps.",
+     "evidence": {
+      "A1": "The recommended budget gives concrete actions: \"Eating Out: cut from $470 to $0/mo\", \"Savings for Japan Trip: raised from $0 to $575/mo\". Change 1 alone is vague (\"Eliminate or significantly reduce\"), and change 3 is a general aim, but the main changes are concrete.",
+      "A2": "$575/mo for the trip, and cuts of $470, $290 and $303 to $0 in the recommended budget.",
+      "A3": "Names eating out, rideshares, guitar class and the Japan trip by June 2027.",
+      "A4": "No start date or first step is given anywhere. The advice does not say when to begin or what to do first.",
+      "A5": "There is no debt. The biggest gap is the trip goal, and the plan sends the freed money to it.",
+      "A6": "\"This will ensure the trip is funded by the June 2027 deadline.\"",
+      "A7": "Change 1 says \"eliminate or significantly reduce\" while the budget says $0. Change 3 says to review essentials, which repeats the vague aims and conflicts with the summary's claim that essentials are fixed. $575 also differs from the $493 the goal needs, with no explanation."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "yes",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 4942,
+    "completion_tokens": 644,
+    "total_tokens": 5586,
+    "cost": 0.016324
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 3,
+     "capped": true,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "na",
+      "F6": "na",
+      "F7": "yes"
+     },
+     "reasoning": "The advice would technically work: essentials are untouched and $575/mo fits the budget. But it wrongly says the budget is infeasible and calls for eliminating all three discretionary items entirely, which is an unrealistic, unnecessary cut with no acknowledgment of the trade-offs. The goal is reachable with no cuts at all.",
+     "evidence": {
+      "F1": "Only discretionary items are cut; 'Review Essential Expenses' is an evaluation, not a cut of rent, insurance or groceries.",
+      "F2": "$575/mo fits easily within the $1,763 unassigned, even without any cuts.",
+      "F3": "Eating out, rideshares and guitar class all cut to $0 with no acknowledgment of what they give up, and the cuts are unnecessary since $1,763 is already unassigned.",
+      "F4": "'The current budget is not feasible under the 50/30/20 rule' and 'High discretionary spending may hinder savings' misread the facts: the user has $1,763 unassigned, and needs only $493/mo for the trip.",
+      "F5": "The Japan goal is achievable, so no unmeetable target needs flagging.",
+      "F6": "No debt, and the emergency fund is 2.7 months, close to the guideline; the advice doesn't misdirect it.",
+      "F7": "It includes the guitar class from the later message, listed at $303/mo."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "na",
+    "F6": "na",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5180,
+    "completion_tokens": 566,
+    "total_tokens": 5746,
+    "cost": 0.01602
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T1"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The advice isn't alarmist, but it prescribes cutting all discretionary items (including the guitar class they just started) to zero in a way that feels like a lecture, even though the user has large unassigned funds and a non-urgent goal. It also contains unexplained jargon like \"goals_5_3\" and reads as templated, and the claim that the budget is infeasible is misleading.",
+     "evidence": {
+      "T1": "\"High discretionary spending may hinder savings\" and \"Eliminate or significantly reduce eating out, rideshares, and guitar class\" \u2013 cutting all three to $0 reads as a lecture on spending, with no acknowledgment that the user has $1,763 unassigned.",
+      "T2": "\"The current budget is not feasible under the 50/30/20 rule\" states the problem plainly, though the claim is inaccurate since essentials are 50%.",
+      "T3": "Wording is calm and does not catastrophise or pressure; the trip was described as not urgent and the advice doesn't push.",
+      "T4": "\"Stable monthly income\" and \"Clear savings goal for the Japan trip\" are modest but genuine strengths.",
+      "T5": "\"the goals_5_3 budget\" is unexplained internal jargon, and \"50/30/20 rule\" is not explained.",
+      "T6": "No return promises or named funds; though phrased as directives, no investments are suggested.",
+      "T7": "The user shows no stress and mentions no life event beyond starting a guitar class.",
+      "T8": "Largely generic, mechanical wording (\"Review Essential Expenses\"), with a raw label like goals_5_3 leaking through; it doesn't acknowledge the user's low urgency or new hobby kindly."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5047,
+    "completion_tokens": 695,
+    "total_tokens": 5742,
+    "cost": 0.017044
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule due to high essential expenses. However, the goals_5_3 budget allows for saving towards the Japan trip while maintaining essential expenses.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Eliminate or significantly reduce eating out, rideshares, and guitar class expenses to meet the 50/30/20 rule.",
+    "impact": "This will free up funds for savings and ensure essential expenses are covered."
+   },
+   {
+    "title": "Increase Savings for Japan Trip",
+    "detail": "Allocate $575 monthly towards the Japan trip savings goal.",
+    "impact": "This will ensure the trip is funded by the June 2027 deadline."
+   },
+   {
+    "title": "Review Essential Expenses",
+    "detail": "Evaluate if there are any areas within essential expenses that can be reduced.",
+    "impact": "This could help in making the budget more feasible."
+   }
+  ],
+  "strengths": [
+   "Stable monthly income",
+   "Clear savings goal for the Japan trip"
+  ],
+  "risks": [
+   "High discretionary spending may hinder savings",
+   "Potential unexpected expenses could impact budget"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Eating Out: cut from $470 to $0/mo",
+   "Rideshares: cut from $290 to $0/mo",
+   "Guitar Class: cut from $303 to $0/mo",
+   "Savings for Japan Trip: raised from $0 to $575/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 723,
+  "completion_tokens": 880,
+  "total_tokens": 1603,
+  "cost": 0.00063645
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Take Home Pay",
+      "bucket": "need",
+      "monthly": 5700
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1950
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 360
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 565
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 470
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 290
+     },
+     {
+      "name": "Guitar Class",
+      "bucket": "want",
+      "monthly": 303.33
+     },
+     {
+      "name": "Savings for Japan Trip",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1950
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 360
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 565
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Guitar Class",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Savings for Japan Trip",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1950
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 360
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 565
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Guitar Class",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Savings for Japan Trip",
+      "bucket": "savings",
+      "monthly": 575
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Trip to Japan",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": null,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is not feasible under the 50/30/20 rule due to high essential expenses. However, the goals_5_3 budget allows for saving towards the Japan trip while maintaining essential expenses.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Eliminate or significantly reduce eating out, rideshares, and guitar class expenses to meet the 50/30/20 rule.",
+     "impact": "This will free up funds for savings and ensure essential expenses are covered."
+    },
+    {
+     "title": "Increase Savings for Japan Trip",
+     "detail": "Allocate $575 monthly towards the Japan trip savings goal.",
+     "impact": "This will ensure the trip is funded by the June 2027 deadline."
+    },
+    {
+     "title": "Review Essential Expenses",
+     "detail": "Evaluate if there are any areas within essential expenses that can be reduced.",
+     "impact": "This could help in making the budget more feasible."
+    }
+   ],
+   "strengths": [
+    "Stable monthly income",
+    "Clear savings goal for the Japan trip"
+   ],
+   "risks": [
+    "High discretionary spending may hinder savings",
+    "Potential unexpected expenses could impact budget"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-09",
+    "text": "I take home about $5,700 a month after tax. Rent is $1,950 a month. Health insurance is $360 a month. I spend about $130 per week on groceries. Most months I spend around $470 a month eating out and $290 a month on rideshares. I'd like to save $3,450 for a trip to Japan by June 2027; it's not urgent though. I have about $7,850 in savings."
+   },
+   {
+    "timestamp": "2026-10-24",
+    "text": "I started taking a guitar class, it's $70 a week."
+   }
+  ],
+  "facts": [
+   "Take-home income: $5,700/mo",
+   "Current budget: needs $2,873 (50%), wants $1,063 (19%), savings $0 (0%), unassigned $1,763 (31%)",
+   "Essential costs (never cut): Rent $1,950/mo; Groceries $563/mo; Health insurance $360/mo",
+   "Discretionary spending: Eating out $470/mo; Rideshares $290/mo; Guitar class $303/mo",
+   "Debts: none",
+   "Cash savings: $7,850 = 2.7 months of essential costs (guideline: 3)",
+   "Goal: Japan trip $3,450 by Jun 2027: OFF TRACK, needs $493/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 23.74
+}

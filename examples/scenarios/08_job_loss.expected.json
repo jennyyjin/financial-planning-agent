@@ -1,0 +1,134 @@
+{
+  "scenario": "08_job_loss",
+  "turns": 62,
+  "as_of": "2026-10-19T19:15:00",
+  "expected_profile": {
+    "income": [
+      {
+        "source": "Salary - Halberd Freight",
+        "amount": 3260.0,
+        "frequency": "biweekly",
+        "is_net": true,
+        "effective_date": "2026-09-28"
+      }
+    ],
+    "recurring_expenses": [
+      {
+        "name": "Rent",
+        "amount": 1450.0,
+        "frequency": "monthly",
+        "category": "housing",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Car insurance",
+        "amount": 84.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Netflix",
+        "amount": 17.99,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "Phone",
+        "amount": 70.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Internet",
+        "amount": 65.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Electric",
+        "amount": 95.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Health insurance (Halberd)",
+        "amount": 172.0,
+        "frequency": "biweekly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2026-10-01"
+      },
+      {
+        "name": "Max",
+        "amount": 18.49,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+      {
+        "name": "Lisbon trip",
+        "target_amount": 4500.0,
+        "deadline": "2027-09-30",
+        "contribution": {
+          "type": "amount",
+          "value": 300,
+          "frequency": "monthly"
+        },
+        "priority": "medium"
+      }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+      {
+        "name": "Auto loan",
+        "type": "auto_loan",
+        "balance": 14200.0,
+        "apr": 6.4,
+        "minimum_payment": 389
+      }
+    ],
+    "retirement": {
+      "current_age": 35,
+      "current_balance": 49800,
+      "monthly_contribution": 565
+    },
+    "current_savings_balance": 15512.0
+  },
+  "derived": {
+    "monthly_income": 7063.33,
+    "monthly_income_note": "Every recorded source, as stated (net or gross), as the planner's budgets see it.",
+    "income_not_stated_as_net": [],
+    "income_starting_later": [],
+    "monthly_recurring_expenses": 2173.15,
+    "recurring_starting_later": []
+  },
+  "one_off_spending": {
+    "total": 1380.25,
+    "count": 22,
+    "by_category": {
+      "groceries:need": 744.45,
+      "transport:need": 228.05,
+      "other:need": 210.0,
+      "dining_out:want": 135.75,
+      "fitness:want": 40.0,
+      "personal_care:need": 22.0
+    }
+  },
+  "clarifications": []
+}

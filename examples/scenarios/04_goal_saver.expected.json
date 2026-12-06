@@ -1,0 +1,148 @@
+{
+  "scenario": "04_goal_saver",
+  "turns": 57,
+  "as_of": "2026-10-15T07:55:00",
+  "expected_profile": {
+    "income": [
+      {
+        "source": "Salary (net pay)",
+        "amount": 3276.0,
+        "frequency": "semimonthly",
+        "is_net": true
+      }
+    ],
+    "recurring_expenses": [
+      {
+        "name": "Rent (my share)",
+        "amount": 1350.0,
+        "frequency": "monthly",
+        "category": "housing",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Utilities (my share)",
+        "amount": 60.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Phone",
+        "amount": 30.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Internet (my share)",
+        "amount": 35.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Car insurance",
+        "amount": 142.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2026-08-15"
+      },
+      {
+        "name": "Spotify",
+        "amount": 11.99,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      }
+    ],
+    "one_time_expenses": [
+      {
+        "name": "Wedding venue deposit",
+        "amount": 5600.0,
+        "expected_date": "2026-11-13"
+      }
+    ],
+    "savings_goals": [
+      {
+        "name": "Wedding",
+        "target_amount": 29500.0,
+        "deadline": "2027-06-19",
+        "contribution": {
+          "type": "amount",
+          "value": 1400,
+          "frequency": "monthly"
+        },
+        "priority": "high"
+      },
+      {
+        "name": "Emergency fund",
+        "target_amount": 16800.0,
+        "contribution": {
+          "type": "amount",
+          "value": 300,
+          "frequency": "monthly"
+        },
+        "priority": "medium"
+      },
+      {
+        "name": "House down payment",
+        "target_amount": 80000.0,
+        "deadline": "2029-08-01",
+        "contribution": {
+          "type": "amount",
+          "value": 900,
+          "frequency": "monthly"
+        },
+        "priority": "medium"
+      }
+    ],
+    "overall_savings_target": {
+      "type": "amount",
+      "value": 2300.0,
+      "frequency": "monthly"
+    },
+    "debts": [],
+    "retirement": null,
+    "current_savings_balance": 30145.0
+  },
+  "derived": {
+    "monthly_income": 6552.0,
+    "monthly_income_note": "Every recorded source, as stated (net or gross), as the planner's budgets see it.",
+    "income_not_stated_as_net": [],
+    "income_starting_later": [],
+    "monthly_recurring_expenses": 1628.99,
+    "recurring_starting_later": []
+  },
+  "one_off_spending": {
+    "total": 1647.14,
+    "count": 20,
+    "by_category": {
+      "groceries:need": 685.54,
+      "healthcare:need": 380.0,
+      "gifts_donations:want": 185.0,
+      "other:want": 142.6,
+      "transport:need": 125.05,
+      "dining_out:want": 70.95,
+      "personal_care:need": 58.0
+    }
+  },
+  "clarifications": [
+    {
+      "turn": 17,
+      "ask_about": "Car insurance is changing but no new amount is given. Ask for the new monthly premium (and when it starts).",
+      "missing": "amount"
+    },
+    {
+      "turn": 39,
+      "ask_about": "The venue deposit is changing but the new amount (and due date) is not known yet. Ask for the new deposit amount and due date.",
+      "missing": "amount"
+    }
+  ]
+}

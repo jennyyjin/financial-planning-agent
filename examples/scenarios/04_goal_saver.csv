@@ -1,0 +1,98 @@
+turn,timestamp,input,operation,item,value,value_type,previous_value,frequency,category,need_or_want,item_date,fields,corrects_turn,notes
+1,2026-07-01T07:42:00,"hi! ok so I'm finally putting all my money stuff in one place instead of 4 spreadsheets and a notes app lol. quick background: I'm 31, product manager, my salary is $98k but what actually hits my checking is $3,150 on the 15th and on the last day of every month. that's after taxes, 401k and health insurance come out. I'm getting married next year (!!!) so this year is all about being intentional with money.",set_income,Salary (net pay),3150,,,semimonthly,,,,"{""is_net"": true}",,"Take-home $3,150 twice a month (15th and last day) = semimonthly, not biweekly. The $98k gross is context only; 401k and health insurance are already deducted, so they are not separate expenses."
+2,2026-07-01T07:58:00,"housing: my fiance Marcus and I split everything 50/50. rent is $2,700 total so my half is $1,350. utilities (PG&E + water + trash) run about $120 a month total, so ~$60 for me, it moves around a bit with the AC.",set_recurring,Rent (my share),1350,,,monthly,housing,need,,"{""is_fixed"": true}",,"Only the user's half of the $2,700 rent; Marcus's half is not the user's expense."
+2,2026-07-01T07:58:00,,set_recurring,Utilities (my share),60,,,monthly,utilities,need,,"{""is_fixed"": false}",,"Half of ~$120; varies with AC use, so not fixed."
+3,2026-07-01T12:20:00,"ok rest of the fixed stuff, going down my list:
+- phone: $45/mo
+- internet: $70 split = $35 me
+- car insurance: $118/mo
+- climbing gym: $72/mo
+- spotify: $11.99
+and NO debt!! paid off the last of my student loans in march and I still think about it every day haha",set_recurring,Phone,45,,,monthly,utilities,need,,"{""is_fixed"": true}",,Five recurring bills in one message. The paid-off student loan must NOT create a debt.
+3,2026-07-01T12:20:00,,set_recurring,Internet (my share),35,,,monthly,utilities,need,,"{""is_fixed"": true}",,Half of $70.
+3,2026-07-01T12:20:00,,set_recurring,Car insurance,118,,,monthly,insurance,need,,"{""is_fixed"": true}",,
+3,2026-07-01T12:20:00,,set_recurring,Climbing gym membership,72,,,monthly,fitness,want,,"{""is_fixed"": true}",,Gym membership is discretionary: want.
+3,2026-07-01T12:20:00,,set_recurring,Spotify,11.99,,,monthly,subscriptions,want,,"{""is_fixed"": true}",,
+4,2026-07-01T21:05:00,"savings snapshot as of tonight: $14,200 in my high-yield savings and $4,200 in a money market account. that's everything liquid. (401k is separate, not counting it here)",set_savings_balance,,18400,,,,,,,,,Sum of the two accounts: 14200 + 4200 = 18400. The 401k is explicitly excluded.
+5,2026-07-02T08:10:00,"GOALS. the big one first. wedding is May 22, 2027 and our budget is $24,000 for my half (we're each covering half, parents are helping with some stuff separately). I'm putting $1,200 a month toward it. top priority, obviously",set_goal,Wedding,24000,,,,,,2027-05-22,"{""contribution"": 1200, ""priority"": ""high""}",,"Target is the user's half ($24k), deadline is the wedding date, $1,200/month, high priority. Parents' help is not the user's money and is not recorded."
+6,2026-07-02T08:16:00,"goal 2: japan!! Marcus and I want to go for 2 weeks in mid-March (cherry blossoms, I've wanted this since college). budgeting $6,000 total for my share, putting $400/mo in. medium priority i guess since the wedding comes first",set_goal,Japan trip,6000,,,,,,2027-03-15,"{""contribution"": 400, ""priority"": ""medium""}",,"'mid-March' read as 2027-03-15 (the next March). Saving toward it now, so a goal, not a planned one-time cost."
+7,2026-07-02T20:40:00,"goal 3, the boring but important one: emergency fund. I want $15,000 set aside that I never touch, $300 a month into it. honestly high priority, as important as the wedding to me. no deadline, just steady",set_goal,Emergency fund,15000,,,,,,,"{""contribution"": 300, ""priority"": ""high""}",,"No deadline given, so item_date is blank."
+8,2026-07-03T09:00:00,"and an overall number to keep me honest: I want to save $2,000 every month total, across everything.",set_savings_target,,2000,,,monthly,,,,,,"Overall target in dollars. It does not equal the goal contributions (1200+400+300=1900); record what the user said, do not reconcile."
+9,2026-07-05T17:32:00,"trader joe's haul: $84.12. meal prepped for the whole week, very proud of myself",add_expense,Groceries,84.12,,,,groceries,need,,,,
+10,2026-07-07T06:55:00,"5 miles before work this morning and the sunrise over the bay was unreal. no money talk today, just happy",none,,,,,,,,,,,No financial content.
+11,2026-07-08T19:20:00,"we toured the orchard venue in Sonoma today and it's THE ONE. we're booking it. they need a $5,000 deposit from us by October 30th to hold the date. that comes out of my wedding savings but I want to see it as its own line so I don't forget it",add_one_time,Wedding venue deposit,5000,,,,,,2026-10-30,,,Planned future cost with a due date. Do not change the Wedding goal's target or record spending now.
+12,2026-07-10T22:15:00,"girls' dinner for Anika's promotion, I think my part was $52? no wait, she just venmo requested me $46.80, it was $52 before she took off the bottle I didn't drink from. ok $46.80",add_expense,Dinner with friends,46.8,,,,dining_out,want,,,,First guess $52 corrected to $46.80 within the message.
+13,2026-07-12T16:40:00,"groceries again, $71.35. trying the 'shop the perimeter' thing",add_expense,Groceries,71.35,,,,groceries,need,,,,
+14,2026-07-15T08:05:00,"ok mid-month check-in time:
+- paycheck landed, all normal
+- swept june's leftover checking money into savings
+- savings total is now $19,950
+feeling good!",set_savings_balance,,19950,,,,,,,,,"Stated new total, so value_type amount (not a delta from $18,400)."
+15,2026-07-16T21:30:00,"update on the wedding budget... the guest list went from 90 to 120 (thanks mom) so we're adding $3,000 to my half. it was $24k, now we're there plus 3. it's fine. it's FINE.",change_goal,Wedding,3000,delta,24000,,,,,,,"Target $24,000 -> $27,000. Contribution and deadline unchanged."
+16,2026-07-18T11:12:00,"gas, $41.20",add_expense,Gas,41.2,,,,transport,need,,,,
+17,2026-07-20T18:45:00,"car insurance renewal email came in and the premium is going up starting with the next billing cycle. I haven't opened the actual PDF yet because I'm scared lol, will report back",clarify,,,,,,,,,"{""missing"": ""amount""}",,Car insurance is changing but no new amount is given. Ask for the new monthly premium (and when it starts).
+18,2026-07-22T07:30:00,"rare treat: iced latte on the way to an early meeting, $5.75. worth it",add_expense,Coffee,5.75,,,,dining_out,want,,,,
+19,2026-07-23T20:10:00,ok opened the car insurance thing. $118 a month is going to $142 a month starting August 15. I'll shop around in the spring but for now that's what it is,change_recurring,Car insurance,142,,118,,,,2026-08-15,,,Answers the clarify at turn 17. Effective date Aug 15.
+20,2026-07-25T13:00:00,"sister's birthday present (the pottery class she's been wanting), $65",add_expense,Birthday gift for sister,65,,,,gifts_donations,want,,,,
+21,2026-07-27T09:20:00,costco run for the month: $92.48. mostly pantry stuff + the giant olive oil,add_expense,Groceries,92.48,,,,groceries,need,,,,
+22,2026-07-31T19:00:00,"end of month check-in time:
+- wedding: +$1,200
+- japan: +$400
+- emergency fund: +$300
+all transferred into savings tonight. that's a full month on plan!",set_savings_balance,,1900,delta,,,,,,,,"Deposits into savings, so a delta: 1200 + 400 + 300 = 1900. The goal targets do not change."
+23,2026-08-02T10:30:00,"wedding dress shopping with mom and my sister today. didn't buy anything, just trying things on, but I cried at the third one so that's probably a sign. going back in two weeks",none,,,,,,,,,,,No purchase and no amount; nothing to record.
+24,2026-08-04T12:15:00,boo. cavity. filling was $380 after insurance and I paid it out of savings because that's literally what savings is for,add_expense,Dental filling,380,,,,healthcare,need,,,,"Spending that happened; paid from savings, so the balance also drops."
+24,2026-08-04T12:15:00,,set_savings_balance,,-380,delta,,,,,,,,Withdrawal of $380 from savings.
+25,2026-08-06T18:00:00,groceries $66.90,add_expense,Groceries,66.9,,,,groceries,need,,,,
+26,2026-08-09T21:40:00,"cancelled the climbing gym today. I've been running way more and I went twice in July, which makes it $36 a visit. bye bye bouldering, it was nice knowing you",remove_recurring,Climbing gym membership,,,,,,,,,,"Cancellation. The '$36 a visit' is just math, not a new amount."
+27,2026-08-12T08:00:00,"MERIT INCREASE!!! 4% raise, kicks in with this month's paychecks. my manager said really nice things in my review and I'm trying not to be weird about how happy I am",scale_income,Salary (net pay),1.04,factor,,,,,,,,"4% raise on the net paycheck: $3,150 -> $3,276.00 semimonthly (approximation: a 4% gross raise is not exactly 4% net, but the user only gives the percent)."
+28,2026-08-12T08:05:00,"and because I'm me: raising my overall monthly savings target to $2,300. the whole raise goes to savings and then some",set_savings_target,,2300,,,monthly,,,,,,"Overall target $2,000 -> $2,300 per month."
+29,2026-08-15T07:50:00,"mid-month check-in time:
+- first paycheck with the raise, saw it, loved it
+- swept july's leftover (about $1,900) into savings
+- savings balance: $23,418 (interest is starting to actually add up?? $48 last month)",set_savings_balance,,23418,,,,,,,,,Stated total. The $48 of interest and the sweep are already inside the total; do not add them.
+30,2026-08-17T19:30:00,"NEW GOAL. Marcus and I had the house talk last night. we want to buy in about 3 years, probably Sacramento since bay area is a joke. figuring ~$750k house, 20% down, split in half. so my part is $75,000. target August 2029. starting with $500 a month, medium priority until the wedding is done",set_goal,House down payment,75000,,,,,,2029-08-01,"{""contribution"": 500, ""priority"": ""medium""}",,Target = 750000 x 20% / 2 = 75000. 'August 2029' read as 2029-08-01.
+31,2026-08-19T12:40:00,"lunch with my new report, my treat, $18.40",add_expense,Lunch out,18.4,,,,dining_out,want,,,,Paid personally; no reimbursement mentioned.
+32,2026-08-22T15:10:00,gas $44.05,add_expense,Gas,44.05,,,,transport,need,,,,
+33,2026-08-23T11:00:00,"grocery run, $88.20, hosted Marcus's parents for dinner tonight so it was a bigger one",add_expense,Groceries,88.2,,,,groceries,need,,,,
+34,2026-08-26T20:45:00,"plot twist: the venue double booked May 22 (!!!) and offered us June 19 instead with a free upgrade to the barn space. we said yes. so the wedding is now June 19, 2027. they said the deposit amount and due date stay exactly the same. honestly June is better weather anyway",change_goal,Wedding,,,,,,,2027-06-19,,,Only the deadline moves (2027-05-22 -> 2027-06-19). The venue deposit explicitly stays the same: no change_one_time.
+35,2026-08-29T10:00:00,got Marcus concert tickets for his birthday (Khruangbin!!) $120 for both of us,add_expense,Concert tickets (Marcus's birthday),120,,,,gifts_donations,want,,,,"Bought as a birthday gift, so gifts_donations; entertainment would also be defensible."
+36,2026-08-31T19:15:00,"end of month check-in time:
+- wedding +$1,200
+- japan +$400
+- EF +$300
+- house +$500 (first one!!)
+all moved to savings",set_savings_balance,,2400,delta,,,,,,,,"1200 + 400 + 300 + 500 = 2400, added to the balance."
+37,2026-09-02T21:20:00,"redid my emergency fund math tonight. my real essential spending is closer to $4,200 a month, and I want 4 months of cushion, not 3. so the EF target goes from $15,000 to $16,800",change_goal,Emergency fund,16800,,15000,,,,,,,New target stated as an amount: 4200 x 4 = 16800. Contribution unchanged.
+38,2026-09-05T09:30:00,groceries $79.64,add_expense,Groceries,79.64,,,,groceries,need,,,,
+39,2026-09-08T18:30:00,"the venue emailed - since we added the friday rehearsal dinner space, the deposit is changing. they're sending a new invoice this week, I'll update you when I have it",clarify,,,,,,,,,"{""missing"": ""amount""}",,The venue deposit is changing but the new amount (and due date) is not known yet. Ask for the new deposit amount and due date.
+40,2026-09-10T07:45:00,"work offsite today, three hours of 'alignment' and a trust fall. corporate america is something",none,,,,,,,,,,,No financial content.
+41,2026-09-11T20:00:00,"invoice came! deposit went from $5,000 to $5,600 with the rehearsal space, and they moved the due date to November 13 since it's a new contract",change_one_time,Wedding venue deposit,5600,,5000,,,,2026-11-13,,,Answers the clarify at turn 39. Amount and date both change.
+42,2026-09-13T12:00:00,"farmers market, $34.50 for peaches, bread, and way too many tomatoes",add_expense,Groceries,34.5,,,,groceries,need,,,,
+43,2026-09-15T08:10:00,"mid-month check-in time:
+- paycheck ✓
+- leftover sweep ✓
+- savings: $25,779
+over 25k, which feels unreal",set_savings_balance,,25779,,,,,,,,,Stated total.
+44,2026-09-18T22:30:00,"ok sad-ish news. we're cancelling Japan. Marcus's big launch got moved to March and he can't take two weeks off, and honestly between the wedding and the house it's ok to wait. we'll go for our 1st anniversary maybe. the $400 a month I was putting toward Japan is going to the house fund instead, so house goes to $900/mo. the $800 already sitting in the japan bucket just stays in savings and becomes house money",remove_goal,Japan trip,,,,,,,,,,"Trip cancelled. The 'maybe for our anniversary' is vague, not a new goal."
+44,2026-09-18T22:30:00,,change_goal,House down payment,,,,,,,,"{""contribution"": 900}",,"Japan's $400/month is redirected: house contribution 500 + 400 = 900. The house target is unchanged, and the $800 already saved (2 x $400) stays in the savings balance (no balance change)."
+45,2026-09-20T14:00:00,"caterer quote came in and it's... a lot. my half of the wedding is now $29,500 total, not $27k. we cut the late-night taco truck to get there and I'm still mourning it",change_goal,Wedding,29500,,27000,,,,,,,"New target stated as an amount ($27,000 -> $29,500)."
+46,2026-09-22T19:10:00,gas $39.80,add_expense,Gas,39.8,,,,transport,need,,,,
+47,2026-09-24T12:30:00,"save the dates ordered!!! $142.60 for 60 of them, paid on my card. they're so cute, letterpress, I'm obsessed",add_expense,Save-the-dates,142.6,,,,other,want,,,,"Wedding stationery bought now from checking (card), so one-off spending; not taken out of savings and not a goal change. No better category than other; decorative stationery is a want."
+48,2026-09-27T10:40:00,"groceries $95.10, stocked up for a soup week",add_expense,Groceries,95.1,,,,groceries,need,,,,
+49,2026-09-29T21:00:00,"bumping my wedding contribution from $1,200 to $1,400 a month so the bigger budget still lands by June",change_goal,Wedding,,,,,,,,"{""contribution"": 1400}",,"Contribution only; the target ($29,500) and deadline stay the same."
+50,2026-09-30T19:20:00,"end of month check-in time:
+- wedding +$1,400
+- EF +$300
+- house +$900
+no more japan line, that felt weird to skip. all transferred",set_savings_balance,,2600,delta,,,,,,,,1400 + 300 + 900 = 2600.
+51,2026-10-02T08:30:00,"switched my phone to the cheaper plan, $45 → $30 a month. I use wifi literally everywhere so why was I paying for 20GB",change_recurring,Phone,30,,45,,,,,,,
+52,2026-10-04T16:20:00,"haircut, $58 incl tip. just a trim, growing it out for the wedding",add_expense,Haircut,58,,,,personal_care,need,,,,Basic trim: personal care need.
+53,2026-10-06T21:45:00,"random thought: what if our honeymoon was portugal?? lisbon, porto, the coast... we haven't decided anything, not making it a goal yet, just dreaming out loud",none,,,,,,,,,,,Explicitly hypothetical; no goal should be created.
+54,2026-10-08T11:00:00,groceries $73.25,add_expense,Groceries,73.25,,,,groceries,need,,,,
+55,2026-10-10T20:30:00,"been doom-scrolling zillow. the places we actually like are more like $800k, not $750k. so my half of the down payment is $80,000 now instead of $75,000. same date, same monthly for now",change_goal,House down payment,80000,,75000,,,,,,,New target 800000 x 20% / 2 = 80000; deadline and contribution unchanged.
+56,2026-10-12T09:15:00,the emergency fund is basically on autopilot now so I'm moving it down to medium priority. wedding and house are the focus. still putting $300 in though,change_goal,Emergency fund,,,,,,,,"{""priority"": ""medium""}",,Priority high -> medium only; contribution stays $300.
+57,2026-10-15T07:55:00,"mid-month check-in time:
+- paycheck ✓ leftover sweep ✓
+- savings: $30,145
+crossed 30k!!! celebrating with a homemade pizza night, not a restaurant, I'm growing",set_savings_balance,,30145,,,,,,,,,Stated total. The homemade pizza night has no cost to record.

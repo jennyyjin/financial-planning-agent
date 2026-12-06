@@ -1,0 +1,180 @@
+{
+  "scenario": "07_pre_retiree",
+  "turns": 47,
+  "as_of": "2026-09-26T10:15:00",
+  "expected_profile": {
+    "income": [
+      {
+        "source": "My salary (net)",
+        "amount": 3675.0,
+        "frequency": "biweekly",
+        "is_net": true
+      },
+      {
+        "source": "Carol's pension",
+        "amount": 2310.0,
+        "frequency": "monthly",
+        "is_net": false,
+        "effective_date": "2026-12-01"
+      }
+    ],
+    "recurring_expenses": [
+      {
+        "name": "HOA dues",
+        "amount": 410.0,
+        "frequency": "quarterly",
+        "category": "housing",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2026-10-01"
+      },
+      {
+        "name": "Utilities",
+        "amount": 290.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Phone and internet",
+        "amount": 140.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Groceries",
+        "amount": 850.0,
+        "frequency": "monthly",
+        "category": "groceries",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Car insurance",
+        "amount": 1580.0,
+        "frequency": "annual",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Prescription medications",
+        "amount": 62.0,
+        "frequency": "monthly",
+        "category": "healthcare",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Grandchildren's savings gifts",
+        "amount": 225.0,
+        "frequency": "monthly",
+        "category": "gifts_donations",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "Church pledge",
+        "amount": 200.0,
+        "frequency": "monthly",
+        "category": "gifts_donations",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "Carol's Medigap Plan G",
+        "amount": 159.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2026-11-01"
+      },
+      {
+        "name": "Carol's Part D drug plan",
+        "amount": 32.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2026-11-01"
+      },
+      {
+        "name": "Property tax",
+        "amount": 5640.0,
+        "frequency": "annual",
+        "category": "housing",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Homeowners insurance",
+        "amount": 1680.0,
+        "frequency": "annual",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true
+      }
+    ],
+    "one_time_expenses": [
+      {
+        "name": "Alaska cruise",
+        "amount": 11200.0,
+        "expected_date": "2027-06-14"
+      }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+      "current_age": 58,
+      "target_retirement_age": 64,
+      "current_balance": 750200,
+      "monthly_contribution": 2708.33,
+      "target": 1600000
+    },
+    "current_savings_balance": 74850.0
+  },
+  "derived": {
+    "monthly_income": 10272.5,
+    "monthly_income_note": "Every recorded source, as stated (net or gross), as the planner's budgets see it.",
+    "income_not_stated_as_net": [
+      "Carol's pension"
+    ],
+    "income_starting_later": [
+      {
+        "source": "Carol's pension",
+        "monthly": 2310.0,
+        "effective_date": "2026-12-01"
+      }
+    ],
+    "monthly_recurring_expenses": 2836.33,
+    "recurring_starting_later": [
+      "HOA dues",
+      "Carol's Medigap Plan G",
+      "Carol's Part D drug plan"
+    ]
+  },
+  "one_off_spending": {
+    "total": 1731.65,
+    "count": 16,
+    "by_category": {
+      "healthcare:need": 460.0,
+      "dining_out:want": 374.4,
+      "transport:need": 373.5,
+      "gifts_donations:want": 325.0,
+      "shopping:want": 112.75,
+      "other:need": 86.0
+    }
+  },
+  "clarifications": [
+    {
+      "turn": 25,
+      "ask_about": "HOA dues are changing but the new amount is unknown. Ask for the new quarterly dues and when they start.",
+      "missing": "amount"
+    }
+  ]
+}

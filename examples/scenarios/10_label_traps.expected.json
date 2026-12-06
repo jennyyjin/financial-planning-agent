@@ -1,0 +1,152 @@
+{
+  "scenario": "10_label_traps",
+  "turns": 61,
+  "as_of": "2026-11-29T16:00:00",
+  "expected_profile": {
+    "income": [
+      {
+        "source": "Teacher pension",
+        "amount": 3240.0,
+        "frequency": "monthly",
+        "is_net": true
+      },
+      {
+        "source": "Tutoring",
+        "amount": 45.0,
+        "frequency": "weekly"
+      }
+    ],
+    "recurring_expenses": [
+      {
+        "name": "Electric bill",
+        "amount": 118.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Phone bill",
+        "amount": 72.4,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2026-10-01"
+      },
+      {
+        "name": "Water and sewer",
+        "amount": 138.0,
+        "frequency": "quarterly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Car insurance",
+        "amount": 1140.0,
+        "frequency": "annual",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Medicare and supplemental plan",
+        "amount": 438.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2027-01-01"
+      },
+      {
+        "name": "Blood pressure medication",
+        "amount": 22.0,
+        "frequency": "quarterly",
+        "category": "healthcare",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Sports streaming package",
+        "amount": 39.99,
+        "frequency": "monthly",
+        "category": "entertainment",
+        "need_or_want": "want",
+        "is_fixed": true
+      }
+    ],
+    "one_time_expenses": [
+      {
+        "name": "Caribbean cruise balance",
+        "amount": 2320.0,
+        "expected_date": "2027-01-05"
+      }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+      "type": "percent_of_income",
+      "value": 10.0,
+      "frequency": "monthly"
+    },
+    "debts": [
+      {
+        "name": "Mortgage",
+        "type": "mortgage",
+        "balance": 118000.0,
+        "apr": 3.25,
+        "minimum_payment": 1186.5
+      }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+  },
+  "derived": {
+    "monthly_income": 3435.0,
+    "monthly_income_note": "Every recorded source, as stated (net or gross), as the planner's budgets see it.",
+    "income_not_stated_as_net": [
+      "Tutoring"
+    ],
+    "income_starting_later": [],
+    "monthly_recurring_expenses": 816.72,
+    "recurring_starting_later": [
+      "Medicare and supplemental plan"
+    ]
+  },
+  "one_off_spending": {
+    "total": 11761.84,
+    "count": 29,
+    "by_category": {
+      "housing:need": 7350.0,
+      "healthcare:need": 1413.99,
+      "gifts_donations:want": 1324.5,
+      "travel:want": 912.6,
+      "transport:need": 250.0,
+      "groceries:need": 145.84,
+      "groceries:want": 95.0,
+      "other:want": 66.91,
+      "shopping:need": 64.98,
+      "other:need": 52.47,
+      "dining_out:want": 46.7,
+      "entertainment:want": 38.85,
+      "utilities:need": 0.0
+    }
+  },
+  "clarifications": [
+    {
+      "turn": 15,
+      "ask_about": "Phone bill increased but no new amount given. Ask for the new monthly amount. Answered at turn 17.",
+      "missing": "amount"
+    },
+    {
+      "turn": 23,
+      "ask_about": "New recurring service with no amount or frequency. Ask how much and how often. Answered at turn 24.",
+      "missing": "amount and frequency"
+    },
+    {
+      "turn": 39,
+      "ask_about": "Electric bill increased, amount not given. Ask for the new amount. Answered at turn 40.",
+      "missing": "amount"
+    }
+  ]
+}

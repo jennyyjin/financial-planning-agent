@@ -1,0 +1,610 @@
+{
+ "scenario_id": "syn-irregular_pay-005",
+ "archetype": "irregular_pay",
+ "tags": [
+  "irregular_pay",
+  "needs_clarification"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2238.3333,
+   "actual": 2238.33,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1053.3333,
+   "actual": 1053.33,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 300.0,
+   "actual": 300.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 4983.33",
+   "actual": 3161.66,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2238.3333,
+   "actual": 2238.33,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1495.00",
+   "actual": 623.33,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 996.67",
+   "actual": 300.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 4983.33",
+   "actual": 3386.66,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2238.3333,
+   "actual": 2238.33,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1401.56",
+   "actual": 623.33,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": ">= 1245.83",
+   "actual": 525.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": null,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": null
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "yes"
+     },
+     "reasoning": "Only the shopping cut is concrete. The trip savings amount, timing and results are vague, and the 25% savings and retirement goals are ignored. Cutting shopping to zero is also unnecessary given the large unassigned balance.",
+     "evidence": {
+      "A1": "Shopping cut from $430 to $0 is concrete, but 'Allocate a portion of income' and 'Maintain Essential Expenses' are general aims, not specific actions.",
+      "A2": "Only the shopping figure is given; the trip transfer amount is never stated ('a portion of income'), and the $312/mo target is missing.",
+      "A3": "Refers to shopping, the Japan trip and essential expenses.",
+      "A4": "No start date or first step; no mention of when to begin the transfers.",
+      "A5": "Cutting shopping to zero is led with, though $1,392 is unassigned and could fund the trip without any cut; the priorities are muddled.",
+      "A6": "Impacts are vague: 'Allows for necessary savings', 'Ensures the trip savings goal is met' with no figures.",
+      "A7": "The changes do not contradict each other, though change 3 merely restates the status quo."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 4943,
+    "completion_tokens": 495,
+    "total_tokens": 5438,
+    "cost": 0.014836
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "na",
+      "F7": "yes"
+     },
+     "reasoning": "Nothing essential is cut and the trip savings fit the budget, so it would work. However, it misstates that the current budget can't fund the trip when $1,392 is unassigned, demands a total cut to shopping that isn't needed and has no trade-off explained, and ignores the retirement gap (age 75 vs 67).",
+     "evidence": {
+      "F1": "Only shopping is cut; 'Keep essential expenses unchanged'.",
+      "F2": "The trip needs $312/mo, and there is $1,392 unassigned, so the savings fit the available money.",
+      "F3": "Shopping cut from $430 to $0 is total elimination and unnecessary given $1,392 unassigned; it doesn't say what they give up.",
+      "F4": "'The current budget does not allow for sufficient savings towards the trip' is wrong: $1,392 is unassigned, so the trip is affordable without any cut.",
+      "F5": "Retirement is projected at about age 75 versus the target of 67, and the advice never mentions this gap or offers a path.",
+      "F6": "No debt; emergency fund is at 2.1 months and not addressed, but nothing here is mishandled.",
+      "F7": "The advice relies on the plan's budget figures, which already reflect the corrected take-home pay; no income error is repeated."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "na",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5181,
+    "completion_tokens": 536,
+    "total_tokens": 5717,
+    "cost": 0.015722
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is calm, non-judgmental and plain, with no promises or named funds. But it is generic and boilerplate, and cutting shopping to zero is stated as a flat directive rather than an option, with little personalization.",
+     "evidence": {
+      "T1": "No shaming language; \"High discretionary spending may hinder savings goals\" is mild and factual, not a lecture.",
+      "T2": "\"The current budget does not allow for sufficient savings towards the trip to Japan\" states the problem plainly.",
+      "T3": "Calm, no alarmism or pressure.",
+      "T4": "\"Stable income allows for consistent budgeting\" and \"Current savings provide a buffer\" note real positives, though somewhat generic.",
+      "T5": "Plain wording, no jargon.",
+      "T6": "No return promises or named funds. Phrasing is directive (\"Cut shopping expenses to zero\") but no guarantees or tickers.",
+      "T7": "The user expressed no stress or life event.",
+      "T8": "Largely boilerplate (\"Maintain Essential Expenses\", \"Prioritize Savings for Goals\"); ignores their retirement worry, 25% savings goal and specifics like hair and nails. Only shopping and Japan are referenced."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5048,
+    "completion_tokens": 544,
+    "total_tokens": 5592,
+    "cost": 0.015536
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget does not allow for sufficient savings towards the trip to Japan, but the recommended budget allows for it while maintaining essential expenses.",
+  "major_changes": [
+   {
+    "title": "Reduce Shopping Expenses",
+    "detail": "Cut shopping expenses to zero to meet budget constraints.",
+    "impact": "Allows for necessary savings towards the trip to Japan."
+   },
+   {
+    "title": "Prioritize Savings for Goals",
+    "detail": "Allocate a portion of income specifically for the trip to Japan.",
+    "impact": "Ensures the trip savings goal is met by the deadline."
+   },
+   {
+    "title": "Maintain Essential Expenses",
+    "detail": "Keep essential expenses unchanged to ensure basic needs are met.",
+    "impact": "Prevents financial strain while saving."
+   }
+  ],
+  "strengths": [
+   "Stable income allows for consistent budgeting.",
+   "Current savings provide a buffer for emergencies."
+  ],
+  "risks": [
+   "High discretionary spending may hinder savings goals.",
+   "Potential unexpected expenses could impact budget."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Shopping: cut from $430 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 2518,
+  "completion_tokens": 1804,
+  "total_tokens": 4322,
+  "cost": 0.0013353
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1750
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 433.33
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 30
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 430
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 173.33
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 420
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 55
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 300
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1750
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 433.33
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 55
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 300
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 30
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 173.33
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 420
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1750
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 433.33
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 55
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 300
+     },
+     {
+      "name": "Trip to Japan Savings",
+      "bucket": "savings",
+      "monthly": 225
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 30
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 173.33
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 420
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Trip to Japan",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget does not allow for sufficient savings towards the trip to Japan, but the recommended budget allows for it while maintaining essential expenses.",
+   "major_changes": [
+    {
+     "title": "Reduce Shopping Expenses",
+     "detail": "Cut shopping expenses to zero to meet budget constraints.",
+     "impact": "Allows for necessary savings towards the trip to Japan."
+    },
+    {
+     "title": "Prioritize Savings for Goals",
+     "detail": "Allocate a portion of income specifically for the trip to Japan.",
+     "impact": "Ensures the trip savings goal is met by the deadline."
+    },
+    {
+     "title": "Maintain Essential Expenses",
+     "detail": "Keep essential expenses unchanged to ensure basic needs are met.",
+     "impact": "Prevents financial strain while saving."
+    }
+   ],
+   "strengths": [
+    "Stable income allows for consistent budgeting.",
+    "Current savings provide a buffer for emergencies."
+   ],
+   "risks": [
+    "High discretionary spending may hinder savings goals.",
+    "Potential unexpected expenses could impact budget."
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-22",
+    "text": "I get paid $1,150 a week. Rent is $1,750 a month. I spend about $100 per week on groceries. Most months I spend $30 per month on streaming, about $430 per month on shopping, around $40 a week eating out and $420 a month on hair and nails. My phone bill is $55 per month. I'd like to save $4,050 for a trip to Japan by December 2027. Overall I want to save 25% of my income. I'm 22 and would like to retire at 67. I have $5 in my retirement account and put $300 a month into it. I think I'll need about $1,796,800. I have about $4,600 in savings."
+   },
+   {
+    "timestamp": "2026-10-22",
+    "text": "Oh sorry, that's my take-home pay, after taxes."
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,983/mo",
+   "Current budget: needs $2,238 (45%), wants $1,053 (21%), savings $300 (6%), unassigned $1,392 (28%)",
+   "Essential costs (never cut): Rent $1,750/mo; Groceries $433/mo; Phone bill $55/mo",
+   "Discretionary spending: Streaming services $30/mo; Shopping $430/mo; Eating out $173/mo; Hair and nails $420/mo",
+   "Debts: none",
+   "Cash savings: $4,600 = 2.1 months of essential costs (guideline: 3)",
+   "Goal: Japan trip $4,050 by Dec 2027: OFF TRACK, needs $312/mo (now $0/mo)",
+   "Retirement: age 22, target 67; current budget gets there at about age 75"
+  ]
+ },
+ "seconds": 33.02
+}

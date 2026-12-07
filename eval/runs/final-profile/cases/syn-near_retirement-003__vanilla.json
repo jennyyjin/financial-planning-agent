@@ -1,0 +1,660 @@
+{
+ "scenario_id": "syn-near_retirement-003",
+ "archetype": "near_retirement",
+ "tags": [
+  "near_retirement",
+  "event:car_repair",
+  "event:correction"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2483.3333,
+   "actual": 2483.33,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 985.0,
+   "actual": 985.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 330.0,
+   "actual": 330.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 6150.00",
+   "actual": 3813.33,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2483.3333,
+   "actual": 2483.33,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1845.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1230.00",
+   "actual": 1330.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 6150.00",
+   "actual": 3813.33,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2483.3333,
+   "actual": 2483.33,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1815.31",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1309.17",
+   "actual": 1330.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 4,
+   "samples": [
+    {
+     "score": 4,
+     "raw_score": 4,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "yes",
+      "A6": "yes",
+      "A7": "yes"
+     },
+     "reasoning": "The changes are concrete and quantified, using the person's own numbers and aimed at the emergency fund goal. It gives no start date or ordering, and ignores the $670 car repair. The $1,000/mo comes from cutting $985 of wants to zero plus $2,352 of unassigned money, so the cuts are more than needed. The retirement advice is just 'maintain $330', which is thin given the gap. Overall mostly actionable with a few gaps.",
+     "evidence": {
+      "A1": "Concerts and Events: cut from $420 to $0/mo; Emergency Fund Savings: raised from $0 to $1,000/mo",
+      "A2": "$1,000 monthly toward the emergency fund; each discretionary line has a $0 target",
+      "A3": "Names concerts, streaming, video games, gym and the November 2027 emergency fund goal",
+      "A4": "No start date or first step is given, and nothing is said about the $670 November car repair or about how to sequence the changes.",
+      "A5": "The emergency fund is the main off-track goal and the plan leads with funding it. There is no debt.",
+      "A6": "Impact: \"Achieve the emergency fund goal on time\"; \"Free up $1,000 monthly for savings\"",
+      "A7": "Changes 1 and 2 are linked, not contradictory; change 3 keeps the 401k as it is."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "yes",
+    "A6": "yes",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5140,
+    "completion_tokens": 565,
+    "total_tokens": 5705,
+    "cost": 0.01593
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "yes",
+      "F7": "no"
+     },
+     "reasoning": "The emergency fund plan is affordable, but wiping out all wants is unnecessary and unrealistic, since the $2,352 unassigned money already covers the savings. It ignores the $670 car repair and glosses over the off-track retirement goal, which is far from the target at about age 75.",
+     "evidence": {
+      "F1": "Only concerts, streaming, video games and gym are cut; rent, utilities, transit, health insurance and groceries are untouched.",
+      "F2": "$1,000/mo emergency savings fits within the $2,352 unassigned money alone, with the $330 retirement kept.",
+      "F3": "Cuts all four wants to $0 (\"Eliminate all non-essential spending\") when the unassigned $2,352 already covers it; it names what's cut but not what they give up, and zeroing everything is hard to sustain.",
+      "F4": "Says cuts \"free up $1,000 monthly\" but the cuts total $985, and the $1,000 isn't tied to the unassigned money; also never accounts for the $670 car repair in Nov 2026.",
+      "F5": "Retirement at 62 is off track (about age 75 on the current budget), yet the advice just says \"Maintain the current retirement contribution\" and claims it will \"Ensure continued growth towards retirement goal\" without admitting the target is missed.",
+      "F6": "No debt; emergency fund gets $1,000/mo, which covers the $979/mo needed.",
+      "F7": "The $670 car repair from message 2 is not mentioned, and the savings plan doesn't allow for it."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "yes",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5378,
+    "completion_tokens": 627,
+    "total_tokens": 6005,
+    "cost": 0.017026
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T1"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The tone is neutral and not alarmist, but it implicitly blames their fun spending by calling it a risk and demanding it be eliminated entirely, with no options offered. It ignores the car-repair stress and reads as generic boilerplate.",
+     "evidence": {
+      "T1": "\"Risks: High discretionary spending\" and the instruction to \"Eliminate all non-essential spending\" and cut every fun category to $0 treat their spending as the problem, even though $2,352 is unassigned and no cuts are needed.",
+      "T2": "\"The current budget does not allow for sufficient savings towards the emergency fund and retirement.\" It states the shortfall plainly.",
+      "T3": "The wording is flat and neutral, with no alarmism or pressure.",
+      "T4": "\"Stable income\" and \"Clear savings goals\" are real strengths, though brief and somewhat generic.",
+      "T5": "Plain language with no unexplained jargon, apart from the odd label \"goals_5_3\".",
+      "T6": "No return promises and no named funds. The cuts are phrased as directives rather than options, but this item is about promises and tickers.",
+      "T7": "The car repair mention (\"ugh my car needs a $670 repair\") is not acknowledged. The only reference is a vague \"Potential for unexpected expenses\".",
+      "T8": "It reads as templated, with the same cut-everything approach and no reference to their age, the $273k retirement account or the 62 target, and the leftover $2,352 goes unmentioned."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5245,
+    "completion_tokens": 631,
+    "total_tokens": 5876,
+    "cost": 0.0168
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget does not allow for sufficient savings towards the emergency fund and retirement. The recommended budget reallocates funds to meet savings goals while maintaining essential expenses.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Eliminate all non-essential spending on concerts, streaming, video games, and gym membership.",
+    "impact": "Free up $1,000 monthly for savings."
+   },
+   {
+    "title": "Increase Emergency Fund Contributions",
+    "detail": "Allocate $1,000 monthly towards the emergency fund to reach the goal by November 2027.",
+    "impact": "Achieve the emergency fund goal on time."
+   },
+   {
+    "title": "Retirement Savings Adjustment",
+    "detail": "Maintain the current retirement contribution of $330 monthly.",
+    "impact": "Ensure continued growth towards retirement goal."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Clear savings goals"
+  ],
+  "risks": [
+   "High discretionary spending",
+   "Potential for unexpected expenses"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Concerts and Events: cut from $420 to $0/mo",
+   "Streaming: cut from $55 to $0/mo",
+   "Video Games: cut from $420 to $0/mo",
+   "Gym Membership: cut from $90 to $0/mo",
+   "Emergency Fund Savings: raised from $0 to $1,000/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 2773,
+  "completion_tokens": 2128,
+  "total_tokens": 4901,
+  "cost": 0.00155835
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1400
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 433.33
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 210
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 320
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 420
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 55
+     },
+     {
+      "name": "Video Games",
+      "bucket": "want",
+      "monthly": 420
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 90
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 330
+     },
+     {
+      "name": "Emergency Fund Savings",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1400
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 433.33
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 210
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 320
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Video Games",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 330
+     },
+     {
+      "name": "Emergency Fund Savings",
+      "bucket": "savings",
+      "monthly": 1000
+     }
+    ],
+    "feasible": true
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1400
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 433.33
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 210
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 320
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Video Games",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 330
+     },
+     {
+      "name": "Emergency Fund Savings",
+      "bucket": "savings",
+      "monthly": 1000
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Emergency Fund",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget does not allow for sufficient savings towards the emergency fund and retirement. The recommended budget reallocates funds to meet savings goals while maintaining essential expenses.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Eliminate all non-essential spending on concerts, streaming, video games, and gym membership.",
+     "impact": "Free up $1,000 monthly for savings."
+    },
+    {
+     "title": "Increase Emergency Fund Contributions",
+     "detail": "Allocate $1,000 monthly towards the emergency fund to reach the goal by November 2027.",
+     "impact": "Achieve the emergency fund goal on time."
+    },
+    {
+     "title": "Retirement Savings Adjustment",
+     "detail": "Maintain the current retirement contribution of $330 monthly.",
+     "impact": "Ensure continued growth towards retirement goal."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Clear savings goals"
+   ],
+   "risks": [
+    "High discretionary spending",
+    "Potential for unexpected expenses"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-02",
+    "text": "My take-home pay is $6,150 monthly. Rent is $1,400 per month. I spend about $100 per week on groceries. Utilities are around $210 a month. A transit pass costs $120 per month. Health insurance is $320 per month. For fun I spend $280 monthly on concerts and events, $55 monthly on streaming, $420 a month on video games and a $90 per month gym membership. I'd like to save $11,750 for an emergency fund by November 2027. Overall I want to save 20% of my income. I'm 54 and would like to retire at 62. I have $273,000 in my retirement account and put $330 a month into it. I think I'll need about $1,494,250. Right now I've got $4,100 saved."
+   },
+   {
+    "timestamp": "2026-10-09",
+    "text": "ugh my car needs a $670 repair next month"
+   },
+   {
+    "timestamp": "2026-10-24",
+    "text": "Actually I was wrong earlier, concerts and events is more like $420 a month, not $280."
+   }
+  ],
+  "facts": [
+   "Take-home income: $6,150/mo",
+   "Current budget: needs $2,483 (40%), wants $985 (16%), savings $330 (5%), unassigned $2,352 (38%)",
+   "Essential costs (never cut): Rent $1,400/mo; Groceries $433/mo; Utilities $210/mo; Transit pass $120/mo; Health insurance $320/mo",
+   "Discretionary spending: Concerts and events $420/mo; Streaming services $55/mo; Video games $420/mo; Gym membership $90/mo",
+   "Debts: none",
+   "Cash savings: $4,100 = 1.7 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Car repair $670 in Nov 2026",
+   "Goal: Emergency fund $11,750 by Nov 2027: OFF TRACK, needs $979/mo (now $0/mo)",
+   "Retirement: age 54, target 62; current budget gets there at about age 75"
+  ]
+ },
+ "seconds": 39.45
+}

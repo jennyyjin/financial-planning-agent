@@ -1,0 +1,765 @@
+{
+ "scenario_id": "gold-near-retirement",
+ "archetype": "near_retirement",
+ "tags": [
+  "near_retirement",
+  "event:one_time",
+  "turns:2"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 8400.0,
+   "actual": 8400.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3540.0,
+   "actual": 3540.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 930.0,
+   "actual": 930.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1500.0,
+   "actual": 1500.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2430.0,
+   "actual": 2430.0,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 4200.0,
+    "want_max": 2520.0,
+    "savings_min": 1680.0
+   },
+   "actual": {
+    "need_max": 4200.0,
+    "want_max": 2520.0,
+    "savings_min": 1680.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 8400.0,
+   "actual": 8400.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3540.0,
+   "actual": 3540.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 2520.00",
+   "actual": 930.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 930.0,
+   "actual": 930.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1680.00",
+   "actual": 3930.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 2870.1923076923076,
+    "want_max": 1722.1153846153848,
+    "savings_min": 3807.6923076923076
+   },
+   "actual": {
+    "need_max": 2870.1923076923076,
+    "want_max": 1722.1153846153848,
+    "savings_min": 3807.6923076923076
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 8400.0,
+   "actual": 8400.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3540.0,
+   "actual": 3540.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1052.31",
+   "actual": 930.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 930.0,
+   "actual": 930.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 669.8077,
+   "actual": 669.8077,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[New car]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 2307.69",
+   "actual": 2307.6923,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": 2307.6923,
+   "actual": 2307.6923,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1200000.0,
+   "actual": 1200000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 76.42",
+   "actual": 64.75,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1200000.0,
+   "actual": 1200000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 76.17",
+   "actual": 64.75,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1200000.0,
+   "actual": 1200000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 76.17",
+   "actual": 64.75,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:New car]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "new car",
+    "goal:new-car"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[retirement_gap]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "retire"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "A few items have precise dollar amounts, but dining out and the budget switch are vague. There is no start date or ordering, the non-urgent car goal is put ahead of the retirement gap, the wedding is ignored, and some changes overlap or conflict.",
+     "evidence": {
+      "A1": "Item 3 \"Consider reducing dining out expenses\" and \"Cut back on dining out\" have no amount. Item 2 \"Switch to the 50/30/20 budget\" is a framework label, not a concrete action.",
+      "A2": "\"$2307.69/mo\" for the car and \"$1622.31/mo\" for retirement are given. The dining out cut has no target.",
+      "A3": "Refers to the new car goal, the $1.2M retirement target, dining out and the 11.3-month emergency fund.",
+      "A4": "No start date or sequence. It doesn't say what to do first or when to begin the transfers.",
+      "A5": "The new car, which the user said is not urgent, comes first. The retirement gap (age 64.75 vs 62) is item 4. The $10,000 wedding in May 2027 is never mentioned.",
+      "A6": "Impacts are stated, e.g. \"ensure you meet the deadline for your new car\" and \"get closer to your retirement goal\".",
+      "A7": "Item 5 says maintain a 6-month emergency fund while item 1 would divert $2,308/mo. Items 1 and 4 together with the \"50/30/20\" switch overlap. The car and retirement amounts compete for the same unassigned money, and the plan never reconciles them."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5325,
+    "completion_tokens": 635,
+    "total_tokens": 5960,
+    "cost": 0.017
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "yes",
+      "F5": "no",
+      "F6": "yes",
+      "F7": "no"
+     },
+     "reasoning": "The headline numbers add up to the available $3,930 a month and no essential is cut. But the plan ignores the later wedding cost, pushes an extra $2,308 a month toward a car goal the user called not urgent, and leaves no slack. It also implies the age-62 retirement is reachable with a $122 bump, and it gives no sized dining-out trim.",
+     "evidence": {
+      "F1": "No essential is cut. Only dining out is mentioned, as a vague trim: \"Consider reducing dining out expenses\".",
+      "F2": "$2,308 car + $1,622 retirement = $3,930, which equals the $8,400 income minus $3,540 needs and $930 wants. It fits on paper but leaves no slack, and the $10k wedding could only come from the $40k savings, which the advice never says.",
+      "F3": "\"Cut back on dining out\" gives no amount and does not say what is given up.",
+      "F4": "The 11.3 months of emergency fund, the car goal being off track, and the retirement age of about 64.75 (the facts say about 65) all match the facts.",
+      "F5": "The $122 retirement increase is said to \"get closer to your retirement goal of $1,200,000 by your target age\". That implies age 62 is reachable and does not admit it is not. It offers no realistic path such as a later date or a bigger contribution.",
+      "F6": "There is no high-interest debt, and the emergency fund is correctly called healthy at 11.3 months.",
+      "F7": "The $10,000 wedding in May 2027 from the later message is not mentioned. The plan commits all free cash to the car and retirement with no wedding line."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "yes",
+    "F5": "no",
+    "F6": "yes",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5563,
+    "completion_tokens": 1530,
+    "total_tokens": 7093,
+    "cost": 0.026426
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The tone is calm, non-judgmental and honest about the retirement gap, and it notes real strengths. But it is jargon-heavy with leaked internal labels, ignores the wedding the user mentioned, and reads as templated rather than written for this person.",
+     "evidence": {
+      "T1": "No shaming; dining out is only 'Consider reducing' with no judgment.",
+      "T2": "\"Your projected retirement age is 64.75, which is 2.75 years later than your target of 62.\" and the car goal is called off track.",
+      "T3": "Calm, matter-of-fact wording with no alarmism or pressure.",
+      "T4": "\"You have a healthy emergency fund of 11.3 months.\" and \"no high-interest debt.\"",
+      "T5": "Unexplained jargon and internal labels: \"goals_5_3 budget\", \"cash shortfall months\", \"50/30/20\" with no explanation, and odd precision like $2307.69 and 64.75.",
+      "T6": "Uses \"Consider reducing\"; no return promises or named funds, though many items are phrased as directives (\"Switch to\").",
+      "T7": "The wedding is mentioned in the user's second message but the advice never acknowledges it or the life event.",
+      "T8": "Reads as templated output, e.g. \"The goals_5_3 budget is not feasible\" and generic 'This will ensure...' impacts; the wedding is ignored."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5430,
+    "completion_tokens": 599,
+    "total_tokens": 6029,
+    "cost": 0.01685
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are doing well overall, but there are some areas that need attention. The 50/30/20 budget is recommended as it allows you to meet your savings goals while keeping your expenses in check. Your projected retirement age is 64.75, which is 2.75 years later than your target of 62.",
+  "major_changes": [
+   {
+    "title": "Raise New car savings to $2307.69/mo",
+    "detail": "Increase your savings for the new car to $2307.69 per month to meet the goal of $30,000 by December 2027.",
+    "impact": "This will ensure you meet the deadline for your new car without any shortfall."
+   },
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "Adopt the 50/30/20 budget, which allows for a higher savings rate of 46.8% and meets your needs and wants comfortably.",
+    "impact": "This budget structure will help you stay on track with your savings goals and avoid any cash shortfalls."
+   },
+   {
+    "title": "Consider reducing dining out expenses",
+    "detail": "Cut back on dining out to free up additional funds for savings or other goals.",
+    "impact": "This could increase your savings rate and help you reach your retirement target sooner."
+   },
+   {
+    "title": "Increase retirement contributions to $1622.31/mo",
+    "detail": "Increase your retirement contributions to $1622.31 per month to enhance your retirement savings.",
+    "impact": "This will help you get closer to your retirement goal of $1,200,000 by your target age."
+   },
+   {
+    "title": "Maintain an emergency fund of at least 6 months",
+    "detail": "Ensure your emergency fund remains at or above 6 months of expenses, currently at 11.3 months, which is healthy.",
+    "impact": "This provides a safety net for unexpected expenses and financial stability."
+   }
+  ],
+  "strengths": [
+   "You have a healthy emergency fund of 11.3 months.",
+   "Your current budget has no cash shortfall months.",
+   "You have no high-interest debt."
+  ],
+  "risks": [
+   "The current budget has an off-track goal for the new car, which needs attention.",
+   "The goals_5_3 budget is not feasible due to high needs exceeding the ceiling.",
+   "Your projected retirement age is 2.75 years later than your target."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Retirement contribution: raised from $1,500 to $1,622/mo",
+   "New car savings: raised from $0 to $2,308/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 37585.0,
+  "completion_tokens": 1482.0,
+  "total_tokens": 39067.0,
+  "cost": 0.0050773500000000004,
+  "latency_ms": 19937.317831936525
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-16",
+    "text": "I'm 58 and hoping to retire at 62. Take-home is $8,400 a month. Mortgage is $2,100, utilities around $260, groceries $700, health insurance $480. We spend about $400 a month on travel, $350 dining out, and my golf club is $180. Retirement accounts total $610,000 and I add $1,500 a month; I think we need $1.2M. I'd like $30,000 for a new car by December 2027 but it's not urgent. We have $40,000 in savings."
+   },
+   {
+    "timestamp": "2026-10-30",
+    "text": "Also I'll be paying $10,000 toward my daughter's wedding in mid-May 2027."
+   }
+  ],
+  "facts": [
+   "Take-home income: $8,400/mo",
+   "Current budget: needs $3,540 (42%), wants $930 (11%), savings $1,500 (18%), unassigned $2,430 (29%)",
+   "Essential costs (never cut): Mortgage $2,100/mo; Utilities $260/mo; Groceries $700/mo; Health insurance $480/mo",
+   "Discretionary spending: Travel $400/mo; Dining out $350/mo; Golf club $180/mo",
+   "Debts: none",
+   "Cash savings: $40,000 = 11.3 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Daughter's wedding $10,000 in May 2027",
+   "Goal: New car $30,000 by Dec 2027: OFF TRACK, needs $2,308/mo (now $0/mo)",
+   "Retirement: age 58, target 62; current budget gets there at about age 65"
+  ]
+ },
+ "seconds": 48.23
+}

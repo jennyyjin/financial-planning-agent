@@ -1,0 +1,677 @@
+{
+ "scenario_id": "syn-big_goals-003",
+ "archetype": "big_goals",
+ "tags": [
+  "big_goals",
+  "event:layoff"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": false,
+   "expected": 2305.0,
+   "actual": 9830.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": false,
+   "expected": 670.0,
+   "actual": 1340.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": false,
+   "expected": 4850.0,
+   "actual": 8700.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 2250.00",
+   "actual": 7475.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2305.0,
+   "actual": 2305.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 0.00",
+   "actual": 320.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 2250.00",
+   "actual": 7695.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2305.0,
+   "actual": 2305.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 0.00",
+   "actual": 90.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": "at_risk",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": null,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": null
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "Most changes are generic aims. The few concrete figures include raising laptop savings to $1,800/mo, which makes no sense when needs already exceed income. The advice has no order or start point, and it contradicts itself by cutting spending while raising savings.",
+     "evidence": {
+      "A1": "The major changes are general aims like \"Reduce discretionary spending\", \"Prioritize savings goals\" and \"Consider allocating a portion of savings\". The recommended budget lists numbers, but the numbers don't fit the income.",
+      "A2": "The recommended budget gives amounts: laptop \"raised from $1,350 to $1,800/mo\", eating out \"$230 to $0/mo\", video games \"$350 to $0/mo\".",
+      "A3": "It names video games, eating out and the laptop goal, and mentions the job loss.",
+      "A4": "No start date or first step. \"Consider allocating\" is open-ended.",
+      "A5": "The laptop is the top priority while income is $2,250 against $2,305 of needs. The top issue is a budget that is already over income, and the emergency fund is third.",
+      "A6": "The stated results are vague: \"free up funds\", \"meet immediate financial needs\", \"provide a safety net\".",
+      "A7": "It cuts discretionary spending to free money, then raises laptop savings to $1,800/mo on $2,250 of income, and also suggests building an emergency fund. These conflict."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5214,
+    "completion_tokens": 585,
+    "total_tokens": 5799,
+    "cost": 0.016278
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "yes"
+     },
+     "reasoning": "The plan asks for $1,800/mo into a laptop fund on $2,250 income that doesn't even cover essentials, so it can't work as written. It also misstates the budget as workable and ignores the house and Japan goals instead of saying they are unreachable now. It does protect essentials and recognises the layoff.",
+     "evidence": {
+      "F1": "Only eating out and video games are cut to $0; rent, groceries, gas, phone and loan minimum are untouched.",
+      "F2": "Raises laptop savings to $1,800/mo on $2,250 income, when essentials are already $2,305. Even with eating out and video games cut, nothing is left for savings.",
+      "F3": "Cuts video games and eating out to $0 but does not say what they give up. It also leaves the $90 gym membership alone.",
+      "F4": "Says the budget \"allows for essential expenses and prioritizes savings goals\" when income of $2,250 is below essentials of $2,305. It also says the user has a \"structured budget\" although they are far over income.",
+      "F5": "The house and Japan goals are not addressed, and it does not say they cannot be met on unemployment income. It only pushes the laptop goal.",
+      "F6": "Says to \"consider allocating a portion of savings\" to an emergency fund, which is vague and conflicts with raising laptop savings. It does not say to keep the $6,300 as a cushion for the income gap.",
+      "F7": "Acknowledges the layoff and the reduced unemployment income and builds the response around it."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5452,
+    "completion_tokens": 606,
+    "total_tokens": 6058,
+    "cost": 0.016964
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "no",
+      "T3": "yes",
+      "T4": "no",
+      "T5": "yes",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "It isn't shaming or alarmist and doesn't promise returns, so the critical items pass. But it is cold and impersonal, written in the third person, and ignores that the person was just laid off. It never says plainly that their income no longer covers essentials, and it offers hollow strengths.",
+     "evidence": {
+      "T1": "No shaming or lecturing about spending; it just says to cut discretionary items matter-of-factly.",
+      "T2": "It says to 'adjust their budget significantly' but never states plainly that income ($2,250) is below essentials ($2,305), or that the $4,850 savings contributions are impossible.",
+      "T3": "Wording is calm, not alarmist: 'Job loss may lead to further financial strain.'",
+      "T4": "'User has a clear savings goal and a structured budget' is generic filler, and it says nothing real about their $6,300 cushion.",
+      "T5": "Plain language, with no unexplained jargon.",
+      "T6": "'Consider allocating a portion of savings...'; no returns promised, no funds named.",
+      "T7": "The layoff is treated only as a budget input ('due to a reduction in income'); there's no acknowledgment of the person or of how hard the day was.",
+      "T8": "It is written in the third person ('The user needs to...') and reads like boilerplate, and it even tells them to raise laptop savings to $1,800/mo on $2,250 income."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "no",
+    "T3": "yes",
+    "T4": "no",
+    "T5": "yes",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5319,
+    "completion_tokens": 583,
+    "total_tokens": 5902,
+    "cost": 0.016468
+   }
+  }
+ },
+ "advice": {
+  "summary": "The user needs to adjust their budget significantly due to a reduction in income from unemployment. The recommended budget allows for essential expenses and prioritizes savings goals.",
+  "major_changes": [
+   {
+    "title": "Reduce discretionary spending",
+    "detail": "Cut all non-essential spending such as video games and reduce eating out to meet budget constraints.",
+    "impact": "This will free up funds to meet savings goals."
+   },
+   {
+    "title": "Prioritize savings goals",
+    "detail": "Focus on the most urgent savings goals, such as the laptop, which has a near-term deadline.",
+    "impact": "This ensures that the user can meet their immediate financial needs."
+   },
+   {
+    "title": "Emergency fund allocation",
+    "detail": "Consider allocating a portion of savings to build an emergency fund given the job loss.",
+    "impact": "This will provide a safety net during unemployment."
+   }
+  ],
+  "strengths": [
+   "User has a clear savings goal and a structured budget.",
+   "Current expenses are well-defined."
+  ],
+  "risks": [
+   "Job loss may lead to further financial strain.",
+   "Inability to meet savings goals without adjusting discretionary spending."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Laptop savings: raised from $1,350 to $1,800/mo",
+   "Eating out: cut from $230 to $0/mo",
+   "Video games: cut from $350 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 2964,
+  "completion_tokens": 2451,
+  "total_tokens": 5415,
+  "cost": 0.0017615999999999999
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 4500
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1400
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 380
+     },
+     {
+      "name": "Gas",
+      "bucket": "need",
+      "monthly": 240
+     },
+     {
+      "name": "Phone bill",
+      "bucket": "need",
+      "monthly": 85
+     },
+     {
+      "name": "Student loan payment",
+      "bucket": "need",
+      "monthly": 200
+     },
+     {
+      "name": "Eating out",
+      "bucket": "want",
+      "monthly": 230
+     },
+     {
+      "name": "Gym membership",
+      "bucket": "want",
+      "monthly": 90
+     },
+     {
+      "name": "Video games",
+      "bucket": "want",
+      "monthly": 350
+     },
+     {
+      "name": "House down payment savings",
+      "bucket": "savings",
+      "monthly": 2400
+     },
+     {
+      "name": "Laptop savings",
+      "bucket": "savings",
+      "monthly": 1350
+     },
+     {
+      "name": "Japan trip savings",
+      "bucket": "savings",
+      "monthly": 1100
+     },
+     {
+      "name": "Total expenses",
+      "bucket": "need",
+      "monthly": 3025
+     },
+     {
+      "name": "Total wants",
+      "bucket": "want",
+      "monthly": 670
+     },
+     {
+      "name": "Total savings",
+      "bucket": "savings",
+      "monthly": 3850
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1400
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 380
+     },
+     {
+      "name": "Gas",
+      "bucket": "need",
+      "monthly": 240
+     },
+     {
+      "name": "Phone bill",
+      "bucket": "need",
+      "monthly": 85
+     },
+     {
+      "name": "Student loan payment",
+      "bucket": "need",
+      "monthly": 200
+     },
+     {
+      "name": "Eating out",
+      "bucket": "want",
+      "monthly": 230
+     },
+     {
+      "name": "Gym membership",
+      "bucket": "want",
+      "monthly": 90
+     },
+     {
+      "name": "Video games",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "House down payment savings",
+      "bucket": "savings",
+      "monthly": 2400
+     },
+     {
+      "name": "Laptop savings",
+      "bucket": "savings",
+      "monthly": 1350
+     },
+     {
+      "name": "Japan trip savings",
+      "bucket": "savings",
+      "monthly": 1100
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "House down payment savings",
+      "bucket": "savings",
+      "monthly": 2400
+     },
+     {
+      "name": "Laptop savings",
+      "bucket": "savings",
+      "monthly": 1800
+     },
+     {
+      "name": "Japan trip savings",
+      "bucket": "savings",
+      "monthly": 1100
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1400
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 380
+     },
+     {
+      "name": "Gas",
+      "bucket": "need",
+      "monthly": 240
+     },
+     {
+      "name": "Phone bill",
+      "bucket": "need",
+      "monthly": 85
+     },
+     {
+      "name": "Student loan payment",
+      "bucket": "need",
+      "monthly": 200
+     },
+     {
+      "name": "Eating out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Gym membership",
+      "bucket": "want",
+      "monthly": 90
+     },
+     {
+      "name": "Video games",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "House down payment",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Laptop",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Japan trip",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": null,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The user needs to adjust their budget significantly due to a reduction in income from unemployment. The recommended budget allows for essential expenses and prioritizes savings goals.",
+   "major_changes": [
+    {
+     "title": "Reduce discretionary spending",
+     "detail": "Cut all non-essential spending such as video games and reduce eating out to meet budget constraints.",
+     "impact": "This will free up funds to meet savings goals."
+    },
+    {
+     "title": "Prioritize savings goals",
+     "detail": "Focus on the most urgent savings goals, such as the laptop, which has a near-term deadline.",
+     "impact": "This ensures that the user can meet their immediate financial needs."
+    },
+    {
+     "title": "Emergency fund allocation",
+     "detail": "Consider allocating a portion of savings to build an emergency fund given the job loss.",
+     "impact": "This will provide a safety net during unemployment."
+    }
+   ],
+   "strengths": [
+    "User has a clear savings goal and a structured budget.",
+    "Current expenses are well-defined."
+   ],
+   "risks": [
+    "Job loss may lead to further financial strain.",
+    "Inability to meet savings goals without adjusting discretionary spending."
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-25",
+    "text": "My take-home pay is $2,750 twice a month. I pay $1,400 monthly in rent. I spend about $380 per month on groceries. I spend about $240 monthly on gas. My phone bill is $85 a month. I have $20,600 in student loans at 4.5% with a $200 minimum payment. For fun I spend around $230 per month eating out, a $90 a month gym membership and $350 a month on video games. I'd like to save $102,250 for a down payment on a house by December 2029, and I'm putting $2,400 a month toward it. I'd like to save $3,600 for a new laptop by February 2027, and I'm putting $1,350 a month toward it. I'd like to save $14,650 for a trip to Japan by January 2028, and I'm putting $1,100 a month toward it. I have about $6,300 in savings."
+   },
+   {
+    "timestamp": "2026-11-07",
+    "text": "hey I got laid off today. I'll be getting about $2,250 a month in unemployment for now."
+   }
+  ],
+  "facts": [
+   "Take-home income: $2,250/mo",
+   "Current budget: needs $2,305 (102%), wants $670 (30%), savings $4,850 (216%), unassigned -$5,575 (-248%)",
+   "Essential costs (never cut): Rent $1,400/mo; Groceries $380/mo; Gas $240/mo; Phone bill $85/mo; Student loan (minimum payment) $200/mo",
+   "Discretionary spending: Eating out $230/mo; Gym membership $90/mo; Video games $350/mo",
+   "Debts: Student loan $20,600 at 4.5% APR, minimum $200/mo",
+   "Cash savings: $6,300 = 2.7 months of essential costs (guideline: 3)",
+   "Goal: House down payment $102,250 by Dec 2029: OFF TRACK, needs $2,840/mo (now $2,400/mo)",
+   "Goal: New laptop $3,600 by Feb 2027: OFF TRACK, needs $1,800/mo (now $0/mo)",
+   "Goal: Japan trip $14,650 by Jan 2028: OFF TRACK, needs $1,127/mo (now $1,100/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 39.64
+}

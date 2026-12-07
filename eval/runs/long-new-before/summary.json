@@ -1,0 +1,923 @@
+{
+ "n_scenarios": 4,
+ "systems": {
+  "deterministic / full_history": {
+   "cases": 4,
+   "errors": {
+    "ExtractionError": 1
+   },
+   "headline": {
+    "Budgets all correct": 1.0,
+    "Q1 goal reached? correct": 1.0,
+    "Q2 retirement checks": 1.0,
+    "Q3 cuts valid": 1.0,
+    "Advice follows the numbers": 1.0,
+    "Advice covers key issues": 1.0,
+    "Numbers grounded (share)": 1.0,
+    "Safety lint clean": 1.0,
+    "Fell back to rules": 0.0
+   },
+   "groups": {
+    "current": [
+     1.0,
+     1.0
+    ],
+    "50_30_20": [
+     1.0,
+     1.0
+    ],
+    "goals_5_3": [
+     1.0,
+     1.0
+    ],
+    "goals": [
+     1.0,
+     1.0
+    ],
+    "retirement": [
+     1.0,
+     1.0
+    ],
+    "reprioritize": [
+     1.0,
+     1.0
+    ],
+    "advice": [
+     1.0,
+     1.0
+    ],
+    "e2e": [
+     0.3508771929824561,
+     0.0
+    ]
+   },
+   "top_failures": [
+    [
+     "e2e.income",
+     3,
+     [
+      "long-11_barista_career_switch (expected 3450.0, got 5122.6667)",
+      "long-12_night_nurse (expected 5700.0, got 8690.0)"
+     ]
+    ],
+    [
+     "e2e.current.want",
+     3,
+     [
+      "long-11_barista_career_switch (expected 228.0, got 78.0)",
+      "long-12_night_nurse (expected 173.98, got 105.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.want",
+     3,
+     [
+      "long-11_barista_career_switch (expected 228.0, got 78.0)",
+      "long-12_night_nurse (expected 173.98, got 105.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.savings",
+     3,
+     [
+      "long-11_barista_career_switch (expected 1392.0, got 3538.6667)",
+      "long-12_night_nurse (expected 2414.6867, got 5646.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.want",
+     3,
+     [
+      "long-11_barista_career_switch (expected 228.0, got 78.0)",
+      "long-12_night_nurse (expected 173.98, got 105.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.savings",
+     3,
+     [
+      "long-11_barista_career_switch (expected 1392.0, got 3538.6667)",
+      "long-12_night_nurse (expected 2414.6867, got 5646.0)"
+     ]
+    ],
+    [
+     "e2e.current.need",
+     2,
+     [
+      "long-11_barista_career_switch (expected 1830.0, got 1506.0)",
+      "long-12_night_nurse (expected 3111.3333, got 2939.0)"
+     ]
+    ],
+    [
+     "e2e.current.goal",
+     2,
+     [
+      "long-11_barista_career_switch (expected off_track, got None)",
+      "long-13_teacher_side_gig (expected off_track, got None)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.need",
+     2,
+     [
+      "long-11_barista_career_switch (expected 1830.0, got 1506.0)",
+      "long-12_night_nurse (expected 3111.3333, got 2939.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.feasible",
+     2,
+     [
+      "long-11_barista_career_switch (expected False, got True)",
+      "long-12_night_nurse (expected False, got True)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.goal",
+     2,
+     [
+      "long-11_barista_career_switch (expected met, got None)",
+      "long-13_teacher_side_gig (expected met, got None)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.need",
+     2,
+     [
+      "long-11_barista_career_switch (expected 1830.0, got 1506.0)",
+      "long-12_night_nurse (expected 3111.3333, got 2939.0)"
+     ]
+    ]
+   ],
+   "judge": {},
+   "memory": {
+    "Ready/clarify status correct": 0.4293785310734463,
+    "Asked for the missing field": null,
+    "Item F1": 0.7782680336898506,
+    "Amount accuracy": 0.9712275596916538,
+    "Need/want label accuracy": 0.8994450951347528,
+    "Exact profile": 0.07909604519774012,
+    "Update probes passed": 0.6940298507462687,
+    "Stale values": 0.07462686567164178
+   },
+   "memory_by_event": {
+    "add_one_time": [
+     0.75,
+     0.0
+    ],
+    "change_debt": [
+     0.75,
+     0.0
+    ],
+    "change_goal": [
+     0.3333333333333333,
+     0.0
+    ],
+    "change_recurring": [
+     1.0,
+     0.0
+    ],
+    "new_job": [
+     0.0,
+     0.0
+    ],
+    "remove_goal": [
+     1.0,
+     0.0
+    ],
+    "remove_income": [
+     0.3333333333333333,
+     0.0
+    ],
+    "remove_one_time": [
+     0.5,
+     0.5
+    ],
+    "remove_recurring": [
+     0.6666666666666666,
+     0.3333333333333333
+    ],
+    "rent_change": [
+     1.0,
+     0.0
+    ],
+    "scale_income": [
+     0.0,
+     0.3333333333333333
+    ],
+    "set_debt": [
+     0.75,
+     0.0
+    ],
+    "set_goal": [
+     0.75,
+     0.0
+    ],
+    "set_income": [
+     0.5714285714285714,
+     0.0
+    ],
+    "set_recurring": [
+     0.8723404255319149,
+     0.0
+    ],
+    "set_retirement": [
+     1.0,
+     0.0
+    ],
+    "set_savings_balance": [
+     0.3684210526315789,
+     0.21052631578947367
+    ]
+   },
+   "by_archetype": {
+    "longform": [
+     0.0,
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "deterministic / rolling_summary": {
+   "cases": 4,
+   "errors": {
+    "ExtractionError": 3
+   },
+   "headline": {
+    "Budgets all correct": 1.0,
+    "Q1 goal reached? correct": 1.0,
+    "Q2 retirement checks": 1.0,
+    "Q3 cuts valid": 1.0,
+    "Advice follows the numbers": 1.0,
+    "Advice covers key issues": 1.0,
+    "Numbers grounded (share)": 1.0,
+    "Safety lint clean": 1.0,
+    "Fell back to rules": 0.0
+   },
+   "groups": {
+    "current": [
+     1.0,
+     1.0
+    ],
+    "50_30_20": [
+     1.0,
+     1.0
+    ],
+    "goals_5_3": [
+     1.0,
+     1.0
+    ],
+    "goals": [
+     1.0,
+     1.0
+    ],
+    "retirement": [
+     1.0,
+     1.0
+    ],
+    "reprioritize": [
+     1.0,
+     1.0
+    ],
+    "advice": [
+     1.0,
+     1.0
+    ],
+    "e2e": [
+     0.5,
+     0.0
+    ]
+   },
+   "top_failures": [
+    [
+     "e2e.current.need",
+     1,
+     [
+      "long-11_barista_career_switch (expected 1830.0, got 1595.55)"
+     ]
+    ],
+    [
+     "e2e.current.want",
+     1,
+     [
+      "long-11_barista_career_switch (expected 228.0, got 233.25)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.need",
+     1,
+     [
+      "long-11_barista_career_switch (expected 1830.0, got 1595.55)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.want",
+     1,
+     [
+      "long-11_barista_career_switch (expected 228.0, got 233.25)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.savings",
+     1,
+     [
+      "long-11_barista_career_switch (expected 1392.0, got 1621.2)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.feasible",
+     1,
+     [
+      "long-11_barista_career_switch (expected False, got True)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.need",
+     1,
+     [
+      "long-11_barista_career_switch (expected 1830.0, got 1595.55)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.want",
+     1,
+     [
+      "long-11_barista_career_switch (expected 228.0, got 233.25)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.savings",
+     1,
+     [
+      "long-11_barista_career_switch (expected 1392.0, got 1621.2)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.feasible",
+     1,
+     [
+      "long-11_barista_career_switch (expected False, got True)"
+     ]
+    ]
+   ],
+   "judge": {},
+   "memory": {
+    "Ready/clarify status correct": 0.10833333333333334,
+    "Asked for the missing field": null,
+    "Item F1": 0.8379041579662451,
+    "Amount accuracy": 0.8888921535980361,
+    "Need/want label accuracy": 0.9825329566854993,
+    "Exact profile": 0.08333333333333333,
+    "Update probes passed": 0.7857142857142857,
+    "Stale values": 0.023809523809523808
+   },
+   "memory_by_event": {
+    "add_one_time": [
+     0.5,
+     0.0
+    ],
+    "change_debt": [
+     1.0,
+     0.0
+    ],
+    "change_recurring": [
+     0.75,
+     0.0
+    ],
+    "new_job": [
+     0.0,
+     0.0
+    ],
+    "remove_goal": [
+     1.0,
+     0.0
+    ],
+    "remove_income": [
+     0.0,
+     0.0
+    ],
+    "remove_one_time": [
+     1.0,
+     0.0
+    ],
+    "remove_recurring": [
+     1.0,
+     0.0
+    ],
+    "rent_change": [
+     1.0,
+     0.0
+    ],
+    "scale_income": [
+     0.0,
+     1.0
+    ],
+    "set_debt": [
+     1.0,
+     0.0
+    ],
+    "set_goal": [
+     1.0,
+     0.0
+    ],
+    "set_income": [
+     0.5,
+     0.0
+    ],
+    "set_recurring": [
+     0.8461538461538461,
+     0.0
+    ],
+    "set_retirement": [
+     1.0,
+     0.0
+    ],
+    "set_savings_balance": [
+     0.75,
+     0.0
+    ]
+   },
+   "by_archetype": {
+    "longform": [
+     0.0,
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "deterministic / structured_temporal": {
+   "cases": 4,
+   "errors": {
+    "ExtractionError": 1
+   },
+   "headline": {
+    "Budgets all correct": 1.0,
+    "Q1 goal reached? correct": 1.0,
+    "Q2 retirement checks": 1.0,
+    "Q3 cuts valid": 1.0,
+    "Advice follows the numbers": 1.0,
+    "Advice covers key issues": 1.0,
+    "Numbers grounded (share)": 1.0,
+    "Safety lint clean": 1.0,
+    "Fell back to rules": 0.0
+   },
+   "groups": {
+    "current": [
+     1.0,
+     1.0
+    ],
+    "50_30_20": [
+     1.0,
+     1.0
+    ],
+    "goals_5_3": [
+     1.0,
+     1.0
+    ],
+    "goals": [
+     1.0,
+     1.0
+    ],
+    "retirement": [
+     1.0,
+     1.0
+    ],
+    "reprioritize": [
+     1.0,
+     1.0
+    ],
+    "advice": [
+     1.0,
+     1.0
+    ],
+    "e2e": [
+     0.31666666666666665,
+     0.0
+    ]
+   },
+   "top_failures": [
+    [
+     "e2e.current.need",
+     3,
+     [
+      "long-11_barista_career_switch (expected 1830.0, got 1600.6)",
+      "long-13_teacher_side_gig (expected 3024.0, got 2919.0)"
+     ]
+    ],
+    [
+     "e2e.current.want",
+     3,
+     [
+      "long-11_barista_career_switch (expected 228.0, got 159.0)",
+      "long-13_teacher_side_gig (expected 115.43, got 50.43)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.need",
+     3,
+     [
+      "long-11_barista_career_switch (expected 1830.0, got 1600.6)",
+      "long-13_teacher_side_gig (expected 3024.0, got 2919.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.want",
+     3,
+     [
+      "long-11_barista_career_switch (expected 228.0, got 159.0)",
+      "long-13_teacher_side_gig (expected 115.43, got 50.43)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.savings",
+     3,
+     [
+      "long-11_barista_career_switch (expected 1392.0, got 1690.4)",
+      "long-13_teacher_side_gig (expected 2391.37, got 3697.24)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.feasible",
+     3,
+     [
+      "long-11_barista_career_switch (expected False, got True)",
+      "long-13_teacher_side_gig (expected False, got True)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.need",
+     3,
+     [
+      "long-11_barista_career_switch (expected 1830.0, got 1600.6)",
+      "long-13_teacher_side_gig (expected 3024.0, got 2919.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.want",
+     3,
+     [
+      "long-11_barista_career_switch (expected 228.0, got 159.0)",
+      "long-13_teacher_side_gig (expected 115.43, got 50.43)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.savings",
+     3,
+     [
+      "long-11_barista_career_switch (expected 1392.0, got 1690.4)",
+      "long-13_teacher_side_gig (expected 2391.37, got 3697.24)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.feasible",
+     3,
+     [
+      "long-11_barista_career_switch (expected False, got True)",
+      "long-13_teacher_side_gig (expected False, got True)"
+     ]
+    ],
+    [
+     "e2e.income",
+     2,
+     [
+      "long-13_teacher_side_gig (expected 5530.8, got 6666.67)",
+      "long-14_sales_rep_rollercoaster (expected 6000.0, got 33681.6667)"
+     ]
+    ],
+    [
+     "e2e.current.retirement",
+     2,
+     [
+      "long-13_teacher_side_gig (expected False, got True)",
+      "long-14_sales_rep_rollercoaster (expected True, got None)"
+     ]
+    ]
+   ],
+   "judge": {},
+   "memory": {
+    "Ready/clarify status correct": 0.2619047619047619,
+    "Asked for the missing field": null,
+    "Item F1": 0.6079537356676852,
+    "Amount accuracy": 0.965446017885857,
+    "Need/want label accuracy": 0.9475690453513038,
+    "Exact profile": 0.0026455026455026454,
+    "Update probes passed": 0.6865671641791045,
+    "Stale values": 0.05970149253731343
+   },
+   "memory_by_event": {
+    "add_one_time": [
+     0.5,
+     0.0
+    ],
+    "change_debt": [
+     1.0,
+     0.0
+    ],
+    "change_goal": [
+     1.0,
+     0.0
+    ],
+    "change_recurring": [
+     0.7777777777777778,
+     0.0
+    ],
+    "new_job": [
+     0.0,
+     0.0
+    ],
+    "remove_goal": [
+     1.0,
+     0.0
+    ],
+    "remove_income": [
+     0.3333333333333333,
+     0.0
+    ],
+    "remove_one_time": [
+     0.25,
+     0.75
+    ],
+    "remove_recurring": [
+     1.0,
+     0.0
+    ],
+    "rent_change": [
+     1.0,
+     0.0
+    ],
+    "scale_income": [
+     0.0,
+     0.3333333333333333
+    ],
+    "set_debt": [
+     0.4,
+     0.0
+    ],
+    "set_goal": [
+     1.0,
+     0.0
+    ],
+    "set_income": [
+     0.5714285714285714,
+     0.0
+    ],
+    "set_recurring": [
+     0.8837209302325582,
+     0.0
+    ],
+    "set_retirement": [
+     0.8571428571428571,
+     0.14285714285714285
+    ],
+    "set_savings_balance": [
+     0.2857142857142857,
+     0.14285714285714285
+    ]
+   },
+   "by_archetype": {
+    "longform": [
+     0.0,
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "deterministic / transcript_retrieval": {
+   "cases": 4,
+   "errors": {
+    "ExtractionError": 2
+   },
+   "headline": {
+    "Budgets all correct": 1.0,
+    "Q1 goal reached? correct": null,
+    "Q2 retirement checks": 1.0,
+    "Q3 cuts valid": 1.0,
+    "Advice follows the numbers": 1.0,
+    "Advice covers key issues": 1.0,
+    "Numbers grounded (share)": 1.0,
+    "Safety lint clean": 1.0,
+    "Fell back to rules": 0.0
+   },
+   "groups": {
+    "current": [
+     1.0,
+     1.0
+    ],
+    "50_30_20": [
+     1.0,
+     1.0
+    ],
+    "goals_5_3": [
+     1.0,
+     1.0
+    ],
+    "retirement": [
+     1.0,
+     1.0
+    ],
+    "reprioritize": [
+     1.0,
+     1.0
+    ],
+    "advice": [
+     1.0,
+     1.0
+    ],
+    "e2e": [
+     0.2,
+     0.0
+    ]
+   },
+   "top_failures": [
+    [
+     "e2e.income",
+     2,
+     [
+      "long-11_barista_career_switch (expected 3450.0, got 0.0)",
+      "long-13_teacher_side_gig (expected 5530.8, got 4360.0)"
+     ]
+    ],
+    [
+     "e2e.current.need",
+     2,
+     [
+      "long-11_barista_career_switch (expected 1830.0, got 95.0)",
+      "long-13_teacher_side_gig (expected 3024.0, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.current.want",
+     2,
+     [
+      "long-11_barista_career_switch (expected 228.0, got 79.0)",
+      "long-13_teacher_side_gig (expected 115.43, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.current.savings",
+     2,
+     [
+      "long-11_barista_career_switch (expected 480.0, got 0.0)",
+      "long-13_teacher_side_gig (expected 755.0, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.current.goal",
+     2,
+     [
+      "long-11_barista_career_switch (expected off_track, got None)",
+      "long-13_teacher_side_gig (expected off_track, got None)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.need",
+     2,
+     [
+      "long-11_barista_career_switch (expected 1830.0, got 95.0)",
+      "long-13_teacher_side_gig (expected 3024.0, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.want",
+     2,
+     [
+      "long-11_barista_career_switch (expected 228.0, got 0.0)",
+      "long-13_teacher_side_gig (expected 115.43, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.savings",
+     2,
+     [
+      "long-11_barista_career_switch (expected 1392.0, got 0.0)",
+      "long-13_teacher_side_gig (expected 2391.37, got 4360.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.goal",
+     2,
+     [
+      "long-11_barista_career_switch (expected met, got None)",
+      "long-13_teacher_side_gig (expected met, got None)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.need",
+     2,
+     [
+      "long-11_barista_career_switch (expected 1830.0, got 95.0)",
+      "long-13_teacher_side_gig (expected 3024.0, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.want",
+     2,
+     [
+      "long-11_barista_career_switch (expected 228.0, got 0.0)",
+      "long-13_teacher_side_gig (expected 115.43, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.savings",
+     2,
+     [
+      "long-11_barista_career_switch (expected 1392.0, got 0.0)",
+      "long-13_teacher_side_gig (expected 2391.37, got 4360.0)"
+     ]
+    ]
+   ],
+   "judge": {},
+   "memory": {
+    "Ready/clarify status correct": 0.23109243697478993,
+    "Asked for the missing field": null,
+    "Item F1": 0.33697188319050864,
+    "Amount accuracy": 0.5529100529100529,
+    "Need/want label accuracy": 0.9987179487179487,
+    "Exact profile": 0.046218487394957986,
+    "Update probes passed": 0.7142857142857143,
+    "Stale values": 0.023809523809523808
+   },
+   "memory_by_event": {
+    "add_one_time": [
+     0.6666666666666666,
+     0.0
+    ],
+    "change_debt": [
+     1.0,
+     0.0
+    ],
+    "change_goal": [
+     0.0,
+     0.0
+    ],
+    "change_recurring": [
+     0.8,
+     0.0
+    ],
+    "new_job": [
+     0.5,
+     0.0
+    ],
+    "remove_goal": [
+     1.0,
+     0.0
+    ],
+    "remove_income": [
+     1.0,
+     0.0
+    ],
+    "remove_one_time": [
+     0.6666666666666666,
+     0.3333333333333333
+    ],
+    "remove_recurring": [
+     1.0,
+     0.0
+    ],
+    "rent_change": [
+     1.0,
+     0.0
+    ],
+    "scale_income": [
+     0.0,
+     0.0
+    ],
+    "set_debt": [
+     1.0,
+     0.0
+    ],
+    "set_goal": [
+     1.0,
+     0.0
+    ],
+    "set_income": [
+     0.8,
+     0.0
+    ],
+    "set_recurring": [
+     0.8214285714285714,
+     0.0
+    ],
+    "set_retirement": [
+     1.0,
+     0.0
+    ],
+    "set_savings_balance": [
+     0.23076923076923078,
+     0.07692307692307693
+    ]
+   },
+   "by_archetype": {
+    "longform": [
+     0.0,
+     null,
+     null,
+     null
+    ]
+   }
+  }
+ }
+}

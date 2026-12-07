@@ -107,6 +107,37 @@ def complete(model: ChatModel, messages: list[Message], *, tag: str, log: UsageL
     return LLMResponse(text=turn.text, usage=usage)
 
 
+def _repair_json(text: str) -> str:
+    """Drop // line comments and trailing commas outside strings, the usual ways model JSON is almost valid."""
+    out, i, in_str = [], 0, False
+    while i < len(text):
+        c = text[i]
+        if in_str:
+            out.append(c)
+            if c == "\\" and i + 1 < len(text):
+                out.append(text[i + 1])
+                i += 1
+            elif c == '"':
+                in_str = False
+        elif c == '"':
+            in_str = True
+            out.append(c)
+        elif c == "/" and text[i + 1 : i + 2] == "/":
+            while i < len(text) and text[i] != "\n":
+                i += 1
+            continue
+        elif c in "}]":
+            while out and out[-1].isspace():
+                out.pop()
+            if out and out[-1] == ",":
+                out.pop()
+            out.append(c)
+        else:
+            out.append(c)
+        i += 1
+    return "".join(out)
+
+
 def parse_json(text: str) -> dict[str, Any]:
     """Parse a JSON object from model output, tolerating ```json fences or text around it."""
     match = _FENCE_RE.match(text)
@@ -118,10 +149,14 @@ def parse_json(text: str) -> dict[str, Any]:
         start, end = candidate.find("{"), candidate.rfind("}")
         if start == -1 or end <= start:
             raise LLMError(f"Model output is not JSON: {text[:200]!r}") from None
+        span = candidate[start : end + 1]
         try:
-            value = json.loads(candidate[start : end + 1])
+            value = json.loads(span)
         except json.JSONDecodeError as exc:
-            raise LLMError(f"Model output is not valid JSON ({exc}): {text[:200]!r}") from None
+            try:  # near-JSON: trailing commas or // comments
+                value = json.loads(_repair_json(span))
+            except json.JSONDecodeError:
+                raise LLMError(f"Model output is not valid JSON ({exc}): {text[:200]!r}") from None
     if not isinstance(value, dict):
         raise LLMError(f"Expected a JSON object, got {type(value).__name__}.")
     return value

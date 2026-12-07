@@ -1,0 +1,835 @@
+{
+ "scenario_id": "syn-near_retirement-001",
+ "archetype": "near_retirement",
+ "tags": [
+  "near_retirement",
+  "event:correction",
+  "event:cancel_subscription"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "full_history",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 7850.0,
+   "actual": 7850.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3370.0,
+   "actual": 3370.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1300.0,
+   "actual": 1300.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1920.0,
+   "actual": 1920.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1260.0,
+   "actual": 1260.0,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 3925.0,
+    "want_max": 2355.0,
+    "savings_min": 1570.0
+   },
+   "actual": {
+    "need_max": 3925.0,
+    "want_max": 2355.0,
+    "savings_min": 1570.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 7850.0,
+   "actual": 7850.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3370.0,
+   "actual": 3370.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 2355.00",
+   "actual": 1300.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1300.0,
+   "actual": 1300.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1570.00",
+   "actual": 3180.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 3390.909090909091,
+    "want_max": 2034.5454545454547,
+    "savings_min": 2424.5454545454545
+   },
+   "actual": {
+    "need_max": 3390.909090909091,
+    "want_max": 2034.5454545454547,
+    "savings_min": 2424.5454545454545
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 7850.0,
+   "actual": 7850.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3370.0,
+   "actual": 3370.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 2034.55",
+   "actual": 1300.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1300.0,
+   "actual": 1300.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 2424.55",
+   "actual": 3180.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Wedding]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1704.55",
+   "actual": 1704.5455,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1704.5455,
+   "actual": 1704.5455,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1401000.0,
+   "actual": 1401000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 80.75",
+   "actual": 71.75,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1401000.0,
+   "actual": 1401000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 74.08",
+   "actual": 70.5833,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1401000.0,
+   "actual": 1401000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 74.08",
+   "actual": 70.5833,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Wedding]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "wedding",
+    "goal:wedding"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[retirement_gap]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "retire"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": true,
+   "expected": 7850.0,
+   "actual": 7850.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3370.0,
+   "actual": 3370.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1300.0,
+   "actual": 1300.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1920.0,
+   "actual": 1920.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[Wedding]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3370.0,
+   "actual": 3370.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1300.0,
+   "actual": 1300.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3180.0,
+   "actual": 3180.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[Wedding]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3370.0,
+   "actual": 3370.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1300.0,
+   "actual": 1300.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3180.0,
+   "actual": 3180.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[Wedding]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "initial",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 1,
+    "event": "correction",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 2,
+    "event": "cancel_subscription",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 1,
+    "event": "correction",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     600.0
+    ],
+    "expected": 600.0
+   },
+   {
+    "turn": 2,
+    "event": "cancel_subscription",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, your saving goal is off track. We suggest the 50/30/20 budget, which leaves 0 goals off track and projects retirement around age 71 against your target of 60.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $3,370, wants $1,300 and savings $3,180 per month out of $7,850 take-home pay, a savings rate of 41%. It gives a purpose to the $1,260/mo your current budget leaves unassigned.",
+    "impact": "In this budget, off-track goals go from 1 to 0; projected retirement age moves from about 72 to about 71."
+   },
+   {
+    "title": "Raise Wedding savings to $1,705/mo",
+    "detail": "At $1,200/mo in your current budget, Wedding reaches $13,200 of its $18,750 target by November 2027, $5,550 short.",
+    "impact": "The 50/30/20 budget funds this goal, so it is met."
+   },
+   {
+    "title": "Invest about $16,510/mo more to retire by 60",
+    "detail": "In the 50/30/20 budget you would add about $3,180/mo to retirement savings and reach the retirement number of $1,401,000 around age 71, after your target of 60.",
+    "impact": "Saving about $19,690/mo, with the $16,510 more than today invested, would reach the retirement number by age 60."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "The 50/30/20 budget puts every saving goal back on track using your existing income.",
+   "You already save 24% of take-home pay, above the 20% guideline.",
+   "Your current budget meets your savings target of $1,570/mo.",
+   "You carry no debt.",
+   "Your savings cover 4.8 months of needs, meeting the 3-month emergency-fund guideline."
+  ],
+  "risks": [
+   "Your current budget projects retirement around age 72, later than your target of 60."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Wedding savings: raised from $1,200 to $1,705/mo",
+   "Retirement contribution: raised from $720 to $1,475/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-14",
+    "text": "My take-home pay is $7,850 monthly. I pay $2,350 per month in rent. I spend about $560 a month on groceries. I pay $110 per month for medication. Health insurance is $350 a month. I'd like to save $18,750 for my wedding by November 2027, and I'm putting $1,200 a month toward it. Most months I spend $210 a month on coffee, $460 a month on hair and nails, $490 a month on concerts and events and a $85 monthly gym membership. I'm 55 and would like to retire at 60. I have $258,300 in my retirement account and put $720 a month into it. Overall I want to save 20% of my income. I have about $16,200 in savings."
+   },
+   {
+    "timestamp": "2026-10-27",
+    "text": "Actually I was wrong earlier, hair and nails is more like $600 a month, not $460."
+   },
+   {
+    "timestamp": "2026-11-10",
+    "text": "I cancelled my gym membership, so that's gone now."
+   }
+  ],
+  "facts": [
+   "Take-home income: $7,850/mo",
+   "Current budget: needs $3,370 (43%), wants $1,300 (17%), savings $1,920 (24%), unassigned $1,260 (16%)",
+   "Essential costs (never cut): Rent $2,350/mo; Groceries $560/mo; Medication $110/mo; Health insurance $350/mo",
+   "Discretionary spending: Coffee shops $210/mo; Hair and nails $600/mo; Concerts and events $490/mo",
+   "Debts: none",
+   "Cash savings: $16,200 = 4.8 months of essential costs (guideline: 3)",
+   "Goal: Wedding $18,750 by Nov 2027: OFF TRACK, needs $1,705/mo (now $1,200/mo)",
+   "Retirement: age 55, target 60; current budget gets there at about age 72"
+  ]
+ },
+ "seconds": 24.08
+}

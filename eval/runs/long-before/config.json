@@ -1,0 +1,22 @@
+{
+ "args": {
+  "cmd": "run",
+  "scenarios": [
+   "/Users/jennyjin/Financial-Planning-Agent/eval/scenarios-longform"
+  ],
+  "systems": "deterministic",
+  "mode": "episode",
+  "memory": "full_history,rolling_summary,structured_temporal,transcript_retrieval",
+  "judge": false,
+  "samples": 1,
+  "no_examples": false,
+  "limit": null,
+  "filter": null,
+  "workers": 6,
+  "overwrite": false,
+  "out": "/Users/jennyjin/Financial-Planning-Agent/eval/runs/long-before",
+  "fn": null
+ },
+ "agent_model": null,
+ "judge_model": null
+}

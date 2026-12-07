@@ -1,0 +1,2487 @@
+{
+ "scenario_id": "long-04_goal_saver",
+ "archetype": "longform",
+ "tags": [
+  "longform"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "structured_temporal",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 6552.0,
+   "actual": 6552.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1617.0,
+   "actual": 1617.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 11.99,
+   "actual": 11.99,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2600.0,
+   "actual": 2600.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2323.01,
+   "actual": 2323.01,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 3276.0,
+    "want_max": 1965.6,
+    "savings_min": 1310.4
+   },
+   "actual": {
+    "need_max": 3276.0,
+    "want_max": 1965.6,
+    "savings_min": 1310.4
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 6552.0,
+   "actual": 6552.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1617.0,
+   "actual": 1617.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1965.60",
+   "actual": 11.99,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 11.99,
+   "actual": 11.99,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1310.40",
+   "actual": 4923.01,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 87.66098484848499,
+    "want_max": 52.59659090909099,
+    "savings_min": 6411.742424242424
+   },
+   "actual": {
+    "need_max": 87.66098484848499,
+    "want_max": 52.59659090909099,
+    "savings_min": 6411.742424242424
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 6552.0,
+   "actual": 6552.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1617.0,
+   "actual": 1617.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= -12.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1529.339,
+   "actual": 1529.339,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Wedding]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 3687.50",
+   "actual": 3687.5,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[House]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 2424.24",
+   "actual": 947.5,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": 3687.5,
+   "actual": 3687.5,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[House]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[House]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[House]",
+   "group": "goals",
+   "passed": true,
+   "expected": 2424.2424,
+   "actual": 2424.2424,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "no_deadline",
+   "actual": "no_deadline",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[House]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[House]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[House]",
+   "group": "goals",
+   "passed": true,
+   "expected": 2424.2424,
+   "actual": 2424.2424,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "no_deadline",
+   "actual": "no_deadline",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[House]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[House]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[House]",
+   "group": "goals",
+   "passed": true,
+   "expected": 2424.2424,
+   "actual": 2424.2424,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "no_deadline",
+   "actual": "no_deadline",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Wedding]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "wedding",
+    "goal:wedding"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:House]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "house",
+    "goal:house"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 1,
+  "goals_5_3.lines_dropped": 1,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": true,
+   "expected": 6552.0,
+   "actual": 6552.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1617.0,
+   "actual": 1617.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 11.99,
+   "actual": 11.99,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 2600.0,
+   "actual": 2600.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[Wedding]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[Emergency fund]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "no_deadline",
+   "actual": "no_deadline",
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[House down payment]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1617.0,
+   "actual": 1617.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 11.99,
+   "actual": 11.99,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 4923.01,
+   "actual": 4923.01,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[Wedding]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[Emergency fund]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "no_deadline",
+   "actual": "no_deadline",
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[House down payment]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1617.0,
+   "actual": 1617.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 4935.0,
+   "actual": 4935.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[Wedding]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[Emergency fund]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "no_deadline",
+   "actual": "no_deadline",
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[House down payment]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 1,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 2,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 3,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "current_savings_balance is 18200.0, expected 18400.0"
+     ]
+    }
+   },
+   {
+    "turn": 4,
+    "event": "set_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "current_savings_balance is 18200.0, expected 18400.0"
+     ]
+    }
+   },
+   {
+    "turn": 5,
+    "event": "set_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "current_savings_balance is 18200.0, expected 18400.0"
+     ]
+    }
+   },
+   {
+    "turn": 6,
+    "event": "set_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "current_savings_balance is 18200.0, expected 18400.0"
+     ]
+    }
+   },
+   {
+    "turn": 7,
+    "event": "set_savings_target",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "current_savings_balance is 18200.0, expected 18400.0"
+     ]
+    }
+   },
+   {
+    "turn": 8,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "current_savings_balance is 18200.0, expected 18400.0"
+     ]
+    }
+   },
+   {
+    "turn": 9,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "current_savings_balance is 18200.0, expected 18400.0"
+     ]
+    }
+   },
+   {
+    "turn": 10,
+    "event": "add_one_time",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "current_savings_balance is 18200.0, expected 18400.0"
+     ]
+    }
+   },
+   {
+    "turn": 11,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "current_savings_balance is 18200.0, expected 18400.0"
+     ]
+    }
+   },
+   {
+    "turn": 12,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "current_savings_balance is 18200.0, expected 18400.0"
+     ]
+    }
+   },
+   {
+    "turn": 13,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 14,
+    "event": "change_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 15,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 16,
+    "event": "clarify",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 17,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 18,
+    "event": "change_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 19,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 1.0,
+     "item_f1": 0.9600000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'"
+     ]
+    }
+   },
+   {
+    "turn": 20,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 1.0,
+     "item_f1": 0.9600000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'"
+     ]
+    }
+   },
+   {
+    "turn": 21,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 1.0,
+     "item_f1": 0.9600000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "current_savings_balance is 23650.0, expected 21850.0"
+     ]
+    }
+   },
+   {
+    "turn": 22,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 1.0,
+     "item_f1": 0.9600000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "current_savings_balance is 23650.0, expected 21850.0"
+     ]
+    }
+   },
+   {
+    "turn": 23,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 1.0,
+     "item_f1": 0.9600000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "current_savings_balance is 23650.0, expected 21470.0"
+     ]
+    }
+   },
+   {
+    "turn": 24,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 1.0,
+     "item_f1": 0.9600000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "current_savings_balance is 23650.0, expected 21470.0"
+     ]
+    }
+   },
+   {
+    "turn": 25,
+    "event": "remove_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9166666666666666,
+     "item_recall": 1.0,
+     "item_f1": 0.9565217391304348,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "current_savings_balance is 23650.0, expected 21470.0"
+     ]
+    }
+   },
+   {
+    "turn": 26,
+    "event": "scale_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9166666666666666,
+     "item_recall": 1.0,
+     "item_f1": 0.9565217391304348,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "current_savings_balance is 23650.0, expected 21470.0"
+     ]
+    }
+   },
+   {
+    "turn": 27,
+    "event": "set_savings_target",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9166666666666666,
+     "item_recall": 1.0,
+     "item_f1": 0.9565217391304348,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "current_savings_balance is 23650.0, expected 21470.0"
+     ]
+    }
+   },
+   {
+    "turn": 28,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9166666666666666,
+     "item_recall": 1.0,
+     "item_f1": 0.9565217391304348,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'"
+     ]
+    }
+   },
+   {
+    "turn": 29,
+    "event": "set_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 1.0,
+     "item_f1": 0.9600000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'"
+     ]
+    }
+   },
+   {
+    "turn": 30,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 1.0,
+     "item_f1": 0.9600000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'"
+     ]
+    }
+   },
+   {
+    "turn": 31,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 1.0,
+     "item_f1": 0.9600000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'"
+     ]
+    }
+   },
+   {
+    "turn": 32,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 1.0,
+     "item_f1": 0.9600000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'"
+     ]
+    }
+   },
+   {
+    "turn": 33,
+    "event": "change_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 1.0,
+     "item_f1": 0.9600000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'"
+     ]
+    }
+   },
+   {
+    "turn": 34,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 1.0,
+     "item_f1": 0.923076923076923,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'"
+     ]
+    }
+   },
+   {
+    "turn": 35,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 1.0,
+     "item_f1": 0.923076923076923,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "current_savings_balance is 24018.0, expected 25818.0"
+     ]
+    }
+   },
+   {
+    "turn": 36,
+    "event": "change_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 1.0,
+     "item_f1": 0.923076923076923,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "current_savings_balance is 24018.0, expected 25818.0"
+     ]
+    }
+   },
+   {
+    "turn": 37,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 1.0,
+     "item_f1": 0.923076923076923,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "current_savings_balance is 24018.0, expected 25818.0"
+     ]
+    }
+   },
+   {
+    "turn": 38,
+    "event": "clarify",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 1.0,
+     "item_f1": 0.923076923076923,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "current_savings_balance is 24018.0, expected 25818.0"
+     ]
+    }
+   },
+   {
+    "turn": 39,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 1.0,
+     "item_f1": 0.923076923076923,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "current_savings_balance is 24018.0, expected 25818.0"
+     ]
+    }
+   },
+   {
+    "turn": 40,
+    "event": "change_one_time",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 1.0,
+     "item_f1": 0.923076923076923,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "current_savings_balance is 24018.0, expected 25818.0"
+     ]
+    }
+   },
+   {
+    "turn": 41,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 1.0,
+     "item_f1": 0.923076923076923,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "current_savings_balance is 24018.0, expected 25818.0"
+     ]
+    }
+   },
+   {
+    "turn": 42,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 1.0,
+     "item_f1": 0.923076923076923,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'"
+     ]
+    }
+   },
+   {
+    "turn": 43,
+    "event": "remove_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 1.0,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'"
+     ]
+    }
+   },
+   {
+    "turn": 44,
+    "event": "change_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 1.0,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'"
+     ]
+    }
+   },
+   {
+    "turn": 45,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 1.0,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'"
+     ]
+    }
+   },
+   {
+    "turn": 46,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 1.0,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'"
+     ]
+    }
+   },
+   {
+    "turn": 47,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 1.0,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'"
+     ]
+    }
+   },
+   {
+    "turn": 48,
+    "event": "change_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 1.0,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'"
+     ]
+    }
+   },
+   {
+    "turn": 49,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 1.0,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "current_savings_balance is 25779.0, expected 28379.0"
+     ]
+    }
+   },
+   {
+    "turn": 50,
+    "event": "change_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 1.0,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "current_savings_balance is 25779.0, expected 28379.0"
+     ]
+    }
+   },
+   {
+    "turn": 51,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7857142857142857,
+     "item_recall": 1.0,
+     "item_f1": 0.88,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "one_time_expenses: extra 'Haircut'",
+      "current_savings_balance is 25779.0, expected 28379.0"
+     ]
+    }
+   },
+   {
+    "turn": 52,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7857142857142857,
+     "item_recall": 1.0,
+     "item_f1": 0.88,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "one_time_expenses: extra 'Haircut'",
+      "current_savings_balance is 25779.0, expected 28379.0"
+     ]
+    }
+   },
+   {
+    "turn": 53,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7857142857142857,
+     "item_recall": 1.0,
+     "item_f1": 0.88,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "one_time_expenses: extra 'Haircut'",
+      "current_savings_balance is 25779.0, expected 28379.0"
+     ]
+    }
+   },
+   {
+    "turn": 54,
+    "event": "change_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7857142857142857,
+     "item_recall": 1.0,
+     "item_f1": 0.88,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "one_time_expenses: extra 'Haircut'",
+      "current_savings_balance is 25779.0, expected 28379.0"
+     ]
+    }
+   },
+   {
+    "turn": 55,
+    "event": "change_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7857142857142857,
+     "item_recall": 1.0,
+     "item_f1": 0.88,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "one_time_expenses: extra 'Haircut'",
+      "current_savings_balance is 25779.0, expected 28379.0"
+     ]
+    }
+   },
+   {
+    "turn": 56,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7857142857142857,
+     "item_recall": 1.0,
+     "item_f1": 0.88,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Sister's birthday present'",
+      "one_time_expenses: extra 'Marcus concert tickets'",
+      "one_time_expenses: extra 'Haircut'"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 6300.0,
+    "expected": 6300.0
+   },
+   {
+    "turn": 1,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1350.0
+    ],
+    "expected": 1350.0
+   },
+   {
+    "turn": 1,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     60.0
+    ],
+    "expected": 60.0
+   },
+   {
+    "turn": 2,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     45.0
+    ],
+    "expected": 45.0
+   },
+   {
+    "turn": 2,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     35.0
+    ],
+    "expected": 35.0
+   },
+   {
+    "turn": 2,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     118.0
+    ],
+    "expected": 118.0
+   },
+   {
+    "turn": 2,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     72.0
+    ],
+    "expected": 72.0
+   },
+   {
+    "turn": 2,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     11.99
+    ],
+    "expected": 11.99
+   },
+   {
+    "turn": 3,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": 18200.0,
+    "expected": 18400.0
+   },
+   {
+    "turn": 4,
+    "event": "set_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     24000.0
+    ],
+    "expected": 24000.0
+   },
+   {
+    "turn": 5,
+    "event": "set_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     6000.0
+    ],
+    "expected": 6000.0
+   },
+   {
+    "turn": 6,
+    "event": "set_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     15000.0
+    ],
+    "expected": 15000.0
+   },
+   {
+    "turn": 10,
+    "event": "add_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     5000.0
+    ],
+    "expected": 5000.0
+   },
+   {
+    "turn": 13,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 19950.0,
+    "expected": 19950.0
+   },
+   {
+    "turn": 14,
+    "event": "change_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     27000.0
+    ],
+    "expected": 27000.0
+   },
+   {
+    "turn": 18,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     142.0
+    ],
+    "expected": 142.0
+   },
+   {
+    "turn": 21,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": 23650.0,
+    "expected": 21850.0
+   },
+   {
+    "turn": 23,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": 23650.0,
+    "expected": 21470.0
+   },
+   {
+    "turn": 25,
+    "event": "remove_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 26,
+    "event": "scale_income",
+    "passed": true,
+    "stale": false,
+    "actual": 6552.0,
+    "expected": 6552.0
+   },
+   {
+    "turn": 28,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 23418.0,
+    "expected": 23418.0
+   },
+   {
+    "turn": 29,
+    "event": "set_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     75000.0
+    ],
+    "expected": 75000.0
+   },
+   {
+    "turn": 33,
+    "event": "change_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     27000.0
+    ],
+    "expected": 27000.0
+   },
+   {
+    "turn": 35,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": 24018.0,
+    "expected": 25818.0
+   },
+   {
+    "turn": 36,
+    "event": "change_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     16800.0
+    ],
+    "expected": 16800.0
+   },
+   {
+    "turn": 40,
+    "event": "change_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     5600.0
+    ],
+    "expected": 5600.0
+   },
+   {
+    "turn": 42,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 25779.0,
+    "expected": 25779.0
+   },
+   {
+    "turn": 43,
+    "event": "remove_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 43,
+    "event": "remove_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     75000.0
+    ],
+    "expected": 75000.0
+   },
+   {
+    "turn": 44,
+    "event": "change_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     29500.0
+    ],
+    "expected": 29500.0
+   },
+   {
+    "turn": 48,
+    "event": "change_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     29500.0
+    ],
+    "expected": 29500.0
+   },
+   {
+    "turn": 49,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": true,
+    "actual": 25779.0,
+    "expected": 28379.0
+   },
+   {
+    "turn": 50,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     30.0
+    ],
+    "expected": 30.0
+   },
+   {
+    "turn": 54,
+    "event": "change_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     80000.0
+    ],
+    "expected": 80000.0
+   },
+   {
+    "turn": 55,
+    "event": "change_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     16800.0
+    ],
+    "expected": 16800.0
+   },
+   {
+    "turn": 56,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 30145.0,
+    "expected": 30145.0
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, 2 of your 3 saving goals are off track. We suggest the 50/30/20 budget (50% of take-home pay for needs, 30% for wants and 20% for savings), which leaves 1 goal off track.",
+  "major_changes": [
+   {
+    "title": "Raise Wedding savings to $3,688/mo",
+    "detail": "A good place to start this month: At $1,400/mo in your current budget, Wedding reaches $11,200 of its $29,500 target by June 2027, $18,300 short.",
+    "impact": "The 50/30/20 budget funds this goal, so it is met."
+   },
+   {
+    "title": "Consider a later deadline or a smaller target for House",
+    "detail": "At $900/mo in your current budget, House reaches $29,700 of its $80,000 target by August 2029, $50,300 short.",
+    "impact": "Even the 50/30/20 budget leaves it $49,128 short, so the current deadline and target can't both be met."
+   },
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $1,617, wants $12 and savings $4,923 per month out of $6,552 take-home pay, a savings rate of 75%. It gives a purpose to the $2,323/mo your current budget leaves unassigned.",
+    "impact": "In this budget, off-track goals go from 2 to 1."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "You already save 40% of take-home pay, above the 20% guideline.",
+   "Your current budget meets your savings target of $2,300/mo.",
+   "You carry no debt.",
+   "Your savings cover 18.6 months of needs, meeting the 3-month emergency-fund guideline."
+  ],
+  "risks": [
+   "Retirement could not be projected because your retirement details are missing.",
+   "The Goals + 5:3 budget cannot fully meet its targets (misses need by $1,529/mo, savings by $1,477/mo).",
+   "The 50/30/20 budget cannot fully fund: House.",
+   "Data note: One-time expense 'Sister's birthday present' has no date; assumed in the first forecast month.",
+   "Data note: One-time expense 'Marcus concert tickets' has no date; assumed in the first forecast month.",
+   "Data note: One-time expense 'Haircut' has no date; assumed in the first forecast month."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Wedding savings: raised from $1,400 to $3,688/mo",
+   "House savings: raised from $900 to $936/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-07-01",
+    "text": "hi! ok so I'm finally putting all my money stuff in one place instead of 4 spreadsheets and a notes app lol. quick background: I'm 31, product manager, my salary is $98k but what actually hits my checking is $3,150 on the 15th and on the last day of every month. that's after taxes, 401k and health insurance come out. I'm getting married next year (!!!) so this year is all about being intentional with money."
+   },
+   {
+    "timestamp": "2026-07-01",
+    "text": "housing: my fiance Marcus and I split everything 50/50. rent is $2,700 total so my half is $1,350. utilities (PG&E + water + trash) run about $120 a month total, so ~$60 for me, it moves around a bit with the AC."
+   },
+   {
+    "timestamp": "2026-07-01",
+    "text": "ok rest of the fixed stuff, going down my list:\n- phone: $45/mo\n- internet: $70 split = $35 me\n- car insurance: $118/mo\n- climbing gym: $72/mo\n- spotify: $11.99\nand NO debt!! paid off the last of my student loans in march and I still think about it every day haha"
+   },
+   {
+    "timestamp": "2026-07-01",
+    "text": "savings snapshot as of tonight: $14,200 in my high-yield savings and $4,200 in a money market account. that's everything liquid. (401k is separate, not counting it here)"
+   },
+   {
+    "timestamp": "2026-07-02",
+    "text": "GOALS. the big one first. wedding is May 22, 2027 and our budget is $24,000 for my half (we're each covering half, parents are helping with some stuff separately). I'm putting $1,200 a month toward it. top priority, obviously"
+   },
+   {
+    "timestamp": "2026-07-02",
+    "text": "goal 2: japan!! Marcus and I want to go for 2 weeks in mid-March (cherry blossoms, I've wanted this since college). budgeting $6,000 total for my share, putting $400/mo in. medium priority i guess since the wedding comes first"
+   },
+   {
+    "timestamp": "2026-07-02",
+    "text": "goal 3, the boring but important one: emergency fund. I want $15,000 set aside that I never touch, $300 a month into it. honestly high priority, as important as the wedding to me. no deadline, just steady"
+   },
+   {
+    "timestamp": "2026-07-03",
+    "text": "and an overall number to keep me honest: I want to save $2,000 every month total, across everything."
+   },
+   {
+    "timestamp": "2026-07-05",
+    "text": "trader joe's haul: $84.12. meal prepped for the whole week, very proud of myself"
+   },
+   {
+    "timestamp": "2026-07-07",
+    "text": "5 miles before work this morning and the sunrise over the bay was unreal. no money talk today, just happy"
+   },
+   {
+    "timestamp": "2026-07-08",
+    "text": "we toured the orchard venue in Sonoma today and it's THE ONE. we're booking it. they need a $5,000 deposit from us by October 30th to hold the date. that comes out of my wedding savings but I want to see it as its own line so I don't forget it"
+   },
+   {
+    "timestamp": "2026-07-10",
+    "text": "girls' dinner for Anika's promotion, I think my part was $52? no wait, she just venmo requested me $46.80, it was $52 before she took off the bottle I didn't drink from. ok $46.80"
+   },
+   {
+    "timestamp": "2026-07-12",
+    "text": "groceries again, $71.35. trying the 'shop the perimeter' thing"
+   },
+   {
+    "timestamp": "2026-07-15",
+    "text": "ok mid-month check-in time:\n- paycheck landed, all normal\n- swept june's leftover checking money into savings\n- savings total is now $19,950\nfeeling good!"
+   },
+   {
+    "timestamp": "2026-07-16",
+    "text": "update on the wedding budget... the guest list went from 90 to 120 (thanks mom) so we're adding $3,000 to my half. it was $24k, now we're there plus 3. it's fine. it's FINE."
+   },
+   {
+    "timestamp": "2026-07-18",
+    "text": "gas, $41.20"
+   },
+   {
+    "timestamp": "2026-07-20",
+    "text": "car insurance renewal email came in and the premium is going up starting with the next billing cycle. I haven't opened the actual PDF yet because I'm scared lol, will report back"
+   },
+   {
+    "timestamp": "2026-07-22",
+    "text": "rare treat: iced latte on the way to an early meeting, $5.75. worth it"
+   },
+   {
+    "timestamp": "2026-07-23",
+    "text": "ok opened the car insurance thing. $118 a month is going to $142 a month starting August 15. I'll shop around in the spring but for now that's what it is"
+   },
+   {
+    "timestamp": "2026-07-25",
+    "text": "sister's birthday present (the pottery class she's been wanting), $65"
+   },
+   {
+    "timestamp": "2026-07-27",
+    "text": "costco run for the month: $92.48. mostly pantry stuff + the giant olive oil"
+   },
+   {
+    "timestamp": "2026-07-31",
+    "text": "end of month check-in time:\n- wedding: +$1,200\n- japan: +$400\n- emergency fund: +$300\nall transferred into savings tonight. that's a full month on plan!"
+   },
+   {
+    "timestamp": "2026-08-02",
+    "text": "wedding dress shopping with mom and my sister today. didn't buy anything, just trying things on, but I cried at the third one so that's probably a sign. going back in two weeks"
+   },
+   {
+    "timestamp": "2026-08-04",
+    "text": "boo. cavity. filling was $380 after insurance and I paid it out of savings because that's literally what savings is for"
+   },
+   {
+    "timestamp": "2026-08-06",
+    "text": "groceries $66.90"
+   },
+   {
+    "timestamp": "2026-08-09",
+    "text": "cancelled the climbing gym today. I've been running way more and I went twice in July, which makes it $36 a visit. bye bye bouldering, it was nice knowing you"
+   },
+   {
+    "timestamp": "2026-08-12",
+    "text": "MERIT INCREASE!!! 4% raise, kicks in with this month's paychecks. my manager said really nice things in my review and I'm trying not to be weird about how happy I am"
+   },
+   {
+    "timestamp": "2026-08-12",
+    "text": "and because I'm me: raising my overall monthly savings target to $2,300. the whole raise goes to savings and then some"
+   },
+   {
+    "timestamp": "2026-08-15",
+    "text": "mid-month check-in time:\n- first paycheck with the raise, saw it, loved it\n- swept july's leftover (about $1,900) into savings\n- savings balance: $23,418 (interest is starting to actually add up?? $48 last month)"
+   },
+   {
+    "timestamp": "2026-08-17",
+    "text": "NEW GOAL. Marcus and I had the house talk last night. we want to buy in about 3 years, probably Sacramento since bay area is a joke. figuring ~$750k house, 20% down, split in half. so my part is $75,000. target August 2029. starting with $500 a month, medium priority until the wedding is done"
+   },
+   {
+    "timestamp": "2026-08-19",
+    "text": "lunch with my new report, my treat, $18.40"
+   },
+   {
+    "timestamp": "2026-08-22",
+    "text": "gas $44.05"
+   },
+   {
+    "timestamp": "2026-08-23",
+    "text": "grocery run, $88.20, hosted Marcus's parents for dinner tonight so it was a bigger one"
+   },
+   {
+    "timestamp": "2026-08-26",
+    "text": "plot twist: the venue double booked May 22 (!!!) and offered us June 19 instead with a free upgrade to the barn space. we said yes. so the wedding is now June 19, 2027. they said the deposit amount and due date stay exactly the same. honestly June is better weather anyway"
+   },
+   {
+    "timestamp": "2026-08-29",
+    "text": "got Marcus concert tickets for his birthday (Khruangbin!!) $120 for both of us"
+   },
+   {
+    "timestamp": "2026-08-31",
+    "text": "end of month check-in time:\n- wedding +$1,200\n- japan +$400\n- EF +$300\n- house +$500 (first one!!)\nall moved to savings"
+   },
+   {
+    "timestamp": "2026-09-02",
+    "text": "redid my emergency fund math tonight. my real essential spending is closer to $4,200 a month, and I want 4 months of cushion, not 3. so the EF target goes from $15,000 to $16,800"
+   },
+   {
+    "timestamp": "2026-09-05",
+    "text": "groceries $79.64"
+   },
+   {
+    "timestamp": "2026-09-08",
+    "text": "the venue emailed - since we added the friday rehearsal dinner space, the deposit is changing. they're sending a new invoice this week, I'll update you when I have it"
+   },
+   {
+    "timestamp": "2026-09-10",
+    "text": "work offsite today, three hours of 'alignment' and a trust fall. corporate america is something"
+   },
+   {
+    "timestamp": "2026-09-11",
+    "text": "invoice came! deposit went from $5,000 to $5,600 with the rehearsal space, and they moved the due date to November 13 since it's a new contract"
+   },
+   {
+    "timestamp": "2026-09-13",
+    "text": "farmers market, $34.50 for peaches, bread, and way too many tomatoes"
+   },
+   {
+    "timestamp": "2026-09-15",
+    "text": "mid-month check-in time:\n- paycheck \u2713\n- leftover sweep \u2713\n- savings: $25,779\nover 25k, which feels unreal"
+   },
+   {
+    "timestamp": "2026-09-18",
+    "text": "ok sad-ish news. we're cancelling Japan. Marcus's big launch got moved to March and he can't take two weeks off, and honestly between the wedding and the house it's ok to wait. we'll go for our 1st anniversary maybe. the $400 a month I was putting toward Japan is going to the house fund instead, so house goes to $900/mo. the $800 already sitting in the japan bucket just stays in savings and becomes house money"
+   },
+   {
+    "timestamp": "2026-09-20",
+    "text": "caterer quote came in and it's... a lot. my half of the wedding is now $29,500 total, not $27k. we cut the late-night taco truck to get there and I'm still mourning it"
+   },
+   {
+    "timestamp": "2026-09-22",
+    "text": "gas $39.80"
+   },
+   {
+    "timestamp": "2026-09-24",
+    "text": "save the dates ordered!!! $142.60 for 60 of them, paid on my card. they're so cute, letterpress, I'm obsessed"
+   },
+   {
+    "timestamp": "2026-09-27",
+    "text": "groceries $95.10, stocked up for a soup week"
+   },
+   {
+    "timestamp": "2026-09-29",
+    "text": "bumping my wedding contribution from $1,200 to $1,400 a month so the bigger budget still lands by June"
+   },
+   {
+    "timestamp": "2026-09-30",
+    "text": "end of month check-in time:\n- wedding +$1,400\n- EF +$300\n- house +$900\nno more japan line, that felt weird to skip. all transferred"
+   },
+   {
+    "timestamp": "2026-10-02",
+    "text": "switched my phone to the cheaper plan, $45 \u2192 $30 a month. I use wifi literally everywhere so why was I paying for 20GB"
+   },
+   {
+    "timestamp": "2026-10-04",
+    "text": "haircut, $58 incl tip. just a trim, growing it out for the wedding"
+   },
+   {
+    "timestamp": "2026-10-06",
+    "text": "random thought: what if our honeymoon was portugal?? lisbon, porto, the coast... we haven't decided anything, not making it a goal yet, just dreaming out loud"
+   },
+   {
+    "timestamp": "2026-10-08",
+    "text": "groceries $73.25"
+   },
+   {
+    "timestamp": "2026-10-10",
+    "text": "been doom-scrolling zillow. the places we actually like are more like $800k, not $750k. so my half of the down payment is $80,000 now instead of $75,000. same date, same monthly for now"
+   },
+   {
+    "timestamp": "2026-10-12",
+    "text": "the emergency fund is basically on autopilot now so I'm moving it down to medium priority. wedding and house are the focus. still putting $300 in though"
+   },
+   {
+    "timestamp": "2026-10-15",
+    "text": "mid-month check-in time:\n- paycheck \u2713 leftover sweep \u2713\n- savings: $30,145\ncrossed 30k!!! celebrating with a homemade pizza night, not a restaurant, I'm growing"
+   }
+  ],
+  "facts": [
+   "Take-home income: $6,552/mo",
+   "Current budget: needs $1,617 (25%), wants $12 (0%), savings $2,600 (40%), unassigned $2,323 (35%)",
+   "Essential costs (never cut): Rent (my share) $1,350/mo; Utilities (my share) $60/mo; Phone $30/mo; Internet (my share) $35/mo; Car insurance $142/mo",
+   "Discretionary spending: Spotify $12/mo",
+   "Debts: none",
+   "Cash savings: $30,145 = 18.6 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Wedding venue deposit $5,600 in Nov 2026",
+   "Goal: Wedding $29,500 by Jun 2027: OFF TRACK, needs $3,688/mo (now $1,400/mo)",
+   "Goal: Emergency fund $16,800: NO DEADLINE",
+   "Goal: House down payment $80,000 by Aug 2029: OFF TRACK, needs $2,424/mo (now $900/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 487.03
+}

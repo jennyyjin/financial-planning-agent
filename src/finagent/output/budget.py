@@ -482,26 +482,32 @@ def _allocate_surplus(budget: Budget, norm: NormalizedProfile, config: PlanConfi
             "planned spending, so it does not count toward the savings target."
         ))
 
-    # 1. Shortfalls on goals with deadlines, by priority.
+    # 1. Shortfalls on goals with deadlines, by priority. When the surplus runs out, money another goal gets
+    #    above what its own deadline requires moves to the short goal, so no goal is left short while
+    #    another is over-funded (the same order the deficit step uses).
     for goal in sorted(norm.goals, key=goal_math.goal_priority_key):
         required = goal_math.required_monthly(goal, norm.start_month)
-        if required is None or surplus() <= tol:
+        if required is None:
             continue
         existing = _goal_line(budget, goal, create=False)
         current = existing.monthly_amount if existing is not None else 0.0
-        amount = min(surplus(), required - current)
-        if amount <= tol:
+        if required - current <= tol:
             continue
-        line = _goal_line(budget, goal, create=True)
-        months = goal_math.contribution_months(norm.start_month, goal.deadline)
-        full = amount >= required - current - tol
-        rationale = (
-            f"Raised {goal.name} savings from {_money(current)} to {_money(current + amount)}/mo"
-            + (", the amount" if full else f", toward the {_money(required)}/mo")
-            + f" needed to reach {_money(goal.target_amount)} by {goal.deadline:%B} {goal.deadline.day}, {goal.deadline.year}"
-            f" ({months} monthly contributions)."
-        )
-        _allocate(budget, line, amount, "goal_shortfall", rationale)
+        amount = min(max(0.0, surplus()), required - current)
+        if amount > tol:
+            line = _goal_line(budget, goal, create=True)
+            months = goal_math.contribution_months(norm.start_month, goal.deadline)
+            full = amount >= required - current - tol
+            rationale = (
+                f"Raised {goal.name} savings from {_money(current)} to {_money(current + amount)}/mo"
+                + (", the amount" if full else f", toward the {_money(required)}/mo")
+                + f" needed to reach {_money(goal.target_amount)} by {goal.deadline:%B} {goal.deadline.day}, {goal.deadline.year}"
+                f" ({months} monthly contributions)."
+            )
+            _allocate(budget, line, amount, "goal_shortfall", rationale)
+            current += amount
+        if required - current > tol:
+            _move_goal_excess(budget, norm, goal, required - current, config)
 
     # 2. Emergency fund, built over config.emergency_build_months.
     needs = budget.totals.need
@@ -576,6 +582,46 @@ def _allocate_surplus(budget: Budget, norm: NormalizedProfile, config: PlanConfi
         line = _savings_line(budget, GENERAL_SAVINGS_ID, "General savings", LineKind.general_savings)
         rationale = f"No retirement account was given, so the remaining {_money(amount)}/mo surplus goes to general savings."
     _allocate(budget, line, amount, "retirement", rationale)
+
+
+def _move_goal_excess(budget: Budget, norm: NormalizedProfile, goal: GoalInfo, short: float, config: PlanConfig) -> None:
+    """Move contributions above other goals' deadline requirements to `goal`, lowest-priority donor first."""
+    tol = config.money_tolerance
+    donors = sorted((g for g in norm.goals if g.id != goal.id), key=goal_math.goal_priority_key, reverse=True)
+    for donor in donors:
+        if short <= tol:
+            return
+        need = goal_math.required_monthly(donor, norm.start_month)
+        line = _goal_line(budget, donor, create=False)
+        if need is None or line is None or line.monthly_amount - need <= tol:
+            continue
+        move = min(short, line.monthly_amount - need)
+        before = line.monthly_amount
+        line.monthly_amount = before - move
+        budget.adjustments.append(Adjustment(
+            line_id=line.id, action=AdjustmentAction.reduce, before_monthly=before, after_monthly=line.monthly_amount,
+            rationale=(
+                f"{donor.name} savings go from {_money(before)} to {_money(line.monthly_amount)}/mo, still the "
+                f"{_money(need)}/mo its deadline needs; the {_money(move)}/mo above that moves to {goal.name}, which "
+                "was short."
+            ),
+            rule="surplus.goal_rebalance", decided_by=DecidedBy.policy,
+        ))
+        target = _goal_line(budget, goal, create=True)
+        why = (f"Moved {_money(move)}/mo from {donor.name}, which was saving more than its deadline needs, to "
+               f"{goal.name}, toward the {_money(goal_math.required_monthly(goal, norm.start_month))}/mo it needs by "
+               f"{goal.deadline:%B} {goal.deadline.day}, {goal.deadline.year}.")
+        # One allocate record per goal line: extend the surplus step's record if there is one.
+        earlier = next((a for a in budget.adjustments
+                        if a.line_id == target.id and a.action is AdjustmentAction.allocate), None)
+        if earlier is None:
+            _allocate(budget, target, move, "goal_rebalance", why)
+        else:
+            target.monthly_amount += move
+            earlier.after_monthly = target.monthly_amount
+            earlier.rationale = f"{earlier.rationale} {why}"
+            refresh(budget)
+        short -= move
 
 
 def _unfunded_goals(budget: Budget, norm: NormalizedProfile, config: PlanConfig) -> list[str]:

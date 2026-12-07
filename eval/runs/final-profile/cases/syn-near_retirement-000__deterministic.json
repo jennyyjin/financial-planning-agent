@@ -1,0 +1,843 @@
+{
+ "scenario_id": "syn-near_retirement-000",
+ "archetype": "near_retirement",
+ "tags": [
+  "near_retirement",
+  "event:trip_goal",
+  "event:windfall",
+  "event:correction",
+  "event:layoff"
+ ],
+ "system": "deterministic",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 2400.0,
+   "actual": 2400.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3206.6667,
+   "actual": 3206.6667,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1180.0,
+   "actual": 1180.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 65.0,
+   "actual": 65.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": -2051.6667,
+   "actual": -2051.6667,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 1200.0,
+    "want_max": 720.0,
+    "savings_min": 480.0
+   },
+   "actual": {
+    "need_max": 1200.0,
+    "want_max": 720.0,
+    "savings_min": 480.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2400.0,
+   "actual": 2400.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3206.6667,
+   "actual": 3206.6667,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_overcut",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= -40.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2006.6667,
+   "actual": 2006.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 2696.9444444444443
+   },
+   "actual": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 2696.9444444444443
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2400.0,
+   "actual": 2400.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3206.6667,
+   "actual": 3206.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= -40.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3206.6667,
+   "actual": 3206.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[New car]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1594.44",
+   "actual": 0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Peru trip]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1037.50",
+   "actual": 0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1594.4444,
+   "actual": 1594.4444,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Peru trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Peru trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Peru trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1037.5,
+   "actual": 1037.5,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1594.4444,
+   "actual": 1594.4444,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Peru trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Peru trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[Peru trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1037.5,
+   "actual": 1037.5,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1594.4444,
+   "actual": 1594.4444,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Peru trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Peru trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[Peru trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1037.5,
+   "actual": 1037.5,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1780550.0,
+   "actual": 1780550.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1780550.0,
+   "actual": 1780550.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1780550.0,
+   "actual": 1780550.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "current"
+   ],
+   "actual": "current",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 4,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:New car]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "new car",
+    "goal:new-car"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Peru trip]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "peru trip",
+    "goal:peru-trip"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[retirement_gap]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "retire"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 4,
+  "50_30_20.lines_dropped": 4,
+  "goals_5_3.lines_cut": 4,
+  "goals_5_3.lines_dropped": 4,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The plan says to keep a budget that is $2,052/mo in deficit, then asks for about $13,000/mo of extra savings on $2,400 income. It never deals with the layoff, the shortfall, or where the money would come from. The numbers are specific, but the steps are not usable, are badly ordered and contradict each other.",
+     "evidence": {
+      "A1": "\"Keep following your current budget\" is not a concrete change. The other items, \"Raise New car savings to $1,594/mo\" and \"Invest about $11,399/mo more\", are numeric, but they cannot be done on $2,400 of income, and the plan never says where the money comes from.",
+      "A2": "Amounts are given: $1,594/mo, $1,038/mo, $11,399/mo.",
+      "A3": "It refers to the New car goal, the Peru trip, the retirement number of $1,780,550, and $2,400 take-home pay.",
+      "A4": "There is no start date or first step. Nothing says what to do today, such as cutting hair and nails or using the $47,450 of savings.",
+      "A5": "The biggest issue is a -$2,052/mo shortfall after the layoff. It is not addressed first, and the plan says to keep the current budget.",
+      "A6": "Impacts are stated, for example \"closes the gap by the deadline\" and \"would reach the retirement number by age 60\".",
+      "A7": "\"Keep following your current budget\" contradicts the changes that follow. Those changes raise savings by more than $13,000 a month, and the plan also says the current budget leaves every goal off track."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5578,
+    "completion_tokens": 628,
+    "total_tokens": 6206,
+    "cost": 0.017436
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "yes",
+      "F7": "yes"
+     },
+     "reasoning": "The advice uses the new $2,400 income but then calls the finances reasonable and says the budget never runs out of cash, despite a $2,052 monthly deficit. It asks for savings of $1,594, $1,038 and $11,399 a month, which are impossible on unemployment pay, and it offers no realistic plan to cut wants or reset goals.",
+     "evidence": {
+      "F1": "No essential is cut; it recommends keeping the current budget and does not tell them to skip rent, loan or insurance.",
+      "F2": "Asks for $1,594/mo for the car, $1,038/mo for Peru and $11,399/mo more into retirement on $2,400 take-home pay that is already $2,052 negative.",
+      "F3": "No wants are trimmed despite a -$2,052 monthly gap; 'Keep following your current budget' ignores $1,180 of wants and says nothing of what to give up.",
+      "F4": "'Your current budget never runs out of cash over the next 12 months' and 'finances are in reasonable shape' are wrong, since the budget runs a -$2,052/mo deficit (cash lasts roughly 23 months). Also frames the budget as 'keeps every goal' on track when both are off track.",
+      "F5": "It states retirement at 94 vs 60, but then offers an impossible $11,464/mo path instead of a realistic one, and never suggests dropping or delaying the car, Peru or retirement targets.",
+      "F6": "The 7% car loan is not flagged as high interest and the emergency fund is large (14.8 months), so the guidance on them is acceptable.",
+      "F7": "It uses the $2,400 take-home figure from the layoff and the updated eating out amount in the budget numbers."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "yes",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5816,
+    "completion_tokens": 675,
+    "total_tokens": 6491,
+    "cost": 0.018382
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "no",
+      "T3": "no",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The advice avoids shaming and doesn't promise returns, but it sugar-coats a serious situation (\"reasonable shape\") despite a -$2,052 monthly gap after the layoff. It makes pressuring, unrealistic demands, ignores the layoff, and reads as templated, jargon-heavy output.",
+     "evidence": {
+      "T1": "No shaming or lecturing about spending anywhere in the text.",
+      "T2": "Opens with \"your finances are in reasonable shape but need attention in a few areas\" even though income fell to $2,400 against $3,207 of needs, a -$2,052 monthly gap. The shortfall is never stated plainly.",
+      "T3": "Tells a newly laid-off person to \"Invest about $11,399/mo more to retire by 60\" and \"Raise New car savings to $1,594/mo\". These are unrealistic demands that add pressure.",
+      "T4": "\"Your savings cover 14.8 months of needs, meeting the 3-month emergency-fund guideline.\" This is a real strength, stated without empty praise.",
+      "T5": "Uses unexplained terms such as \"Goals + 5:3 budget\", \"50/30/20 budget\" and \"misses need by $3,207/mo\". The wording is robotic and confusing.",
+      "T6": "No returns are promised and no funds or tickers are named. The suggestions are framed as \"we suggest\".",
+      "T7": "The layoff and the unemployment income are never acknowledged. The advice does not say \"sorry to hear that\" or address the stress of the situation.",
+      "T8": "Template-like text, such as \"2 of your 2 saving goals\" and \"Keeps every goal... where they are today\". It ignores the layoff and the inheritance context."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "no",
+    "T3": "no",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5683,
+    "completion_tokens": 710,
+    "total_tokens": 6393,
+    "cost": 0.018466
+   }
+  }
+ },
+ "advice": {
+  "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, 2 of your 2 saving goals are off track and you save less than your target of $480/mo. Your current budget performs best of the three options, so we suggest keeping it; it projects retirement around age 94 against your target of 60.",
+  "major_changes": [
+   {
+    "title": "Keep following your current budget",
+    "detail": "Your current budget does at least as well as the restructured options: needs $3,207, wants $1,180 and savings $65 per month out of $2,400 take-home pay.",
+    "impact": "Keeps every goal and the retirement outlook where they are today."
+   },
+   {
+    "title": "Raise New car savings to $1,594/mo",
+    "detail": "Your current budget sets nothing aside for New car, so it would be $14,350 short of its $14,350 target by October 2027.",
+    "impact": "Meeting the required contribution closes the gap by the deadline."
+   },
+   {
+    "title": "Raise Peru trip savings to $1,038/mo",
+    "detail": "Your current budget sets nothing aside for Peru trip, so it would be $4,150 short of its $4,150 target by May 2027.",
+    "impact": "Meeting the required contribution closes the gap by the deadline."
+   },
+   {
+    "title": "Invest about $11,399/mo more to retire by 60",
+    "detail": "In the current budget you would add about $65/mo to retirement savings and reach the retirement number of $1,780,550 around age 94, after your target of 60.",
+    "impact": "Saving about $11,464/mo, with the $11,399 more than today invested, would reach the retirement number by age 60."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "None of your debts charge 8% APR or more.",
+   "Your savings cover 14.8 months of needs, meeting the 3-month emergency-fund guideline."
+  ],
+  "risks": [
+   "Your current budget projects retirement around age 94, later than your target of 60.",
+   "Your current budget saves less than your target of $480/mo.",
+   "The 50/30/20 budget cannot fully meet its targets (misses need by $2,007/mo, savings by $480/mo).",
+   "The Goals + 5:3 budget cannot fully meet its targets (misses need by $3,207/mo, savings by $2,697/mo)."
+  ],
+  "recommended_budget": "current",
+  "budget_changes": []
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-24",
+    "text": "My take-home pay is $7,450 per month. Rent is $1,600 per month. Car insurance is $260 a month. I spend about $140 a week on groceries. Utilities are around $240 a month. My car loan has $19,800 left at 7.0% and I pay $500 a month. For fun I spend a $40 per month gym membership, around $620 a month eating out, $530 a month on hair and nails and $240 monthly on concerts and events. I'd like to save $14,350 for a new car by October 2027; it's not urgent though. Overall I want to save 20% of my income. Right now I've got $20,050 saved. I'm 50 and would like to retire at 60. I have $105,000 in my retirement account and put $65 a month into it. I think I'll need about $1,780,550."
+   },
+   {
+    "timestamp": "2026-11-07",
+    "text": "I want to go to Peru in May 2027! It'll cost about $4,150 total."
+   },
+   {
+    "timestamp": "2026-11-15",
+    "text": "my grandma left me $27,400, it's in my savings account now"
+   },
+   {
+    "timestamp": "2026-12-02",
+    "text": "Actually I was wrong earlier, eating out is more like $370 a month, not $620."
+   },
+   {
+    "timestamp": "2026-12-14",
+    "text": "Bad news, I got laid off :( Unemployment will pay me around $2,400 a month."
+   }
+  ],
+  "facts": [
+   "Take-home income: $2,400/mo",
+   "Current budget: needs $3,207 (134%), wants $1,180 (49%), savings $65 (3%), unassigned -$2,052 (-85%)",
+   "Essential costs (never cut): Rent $1,600/mo; Groceries $607/mo; Car insurance $260/mo; Utilities $240/mo; Car loan (minimum payment) $500/mo",
+   "Discretionary spending: Gym membership $40/mo; Eating out $370/mo; Hair and nails $530/mo; Concerts and events $240/mo",
+   "Debts: Car loan $19,800 at 7% APR, minimum $500/mo",
+   "Cash savings: $47,450 = 14.8 months of essential costs (guideline: 3)",
+   "Goal: New car $14,350 by Oct 2027: OFF TRACK, needs $1,594/mo (now $0/mo)",
+   "Goal: Peru trip $4,150 by May 2027: OFF TRACK, needs $1,038/mo (now $0/mo)",
+   "Retirement: age 50, target 60; current budget gets there at about age 94"
+  ]
+ },
+ "seconds": 14.61
+}

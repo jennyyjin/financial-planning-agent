@@ -1,0 +1,26 @@
+{
+ "scenario_id": "syn-deficit-003",
+ "archetype": "deficit",
+ "tags": [
+  "deficit",
+  "event:debt_payoff",
+  "event:raise",
+  "event:windfall",
+  "event:hobby_class",
+  "needs_clarification"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "transcript_retrieval",
+ "status": "error",
+ "error": "ExtractionError: No valid profile after 3 attempts. Last error: The JSON does not match the schema:\n- recurring_expenses/9/category: Input should be 'housing', 'utilities', 'groceries', 'dining_out', 'transport', 'insurance', 'healthcare', 'subscriptions', 'fitness', 'entertainment', 'shopping', 'personal_care', 'education', 'childcare', 'travel', 'gifts_donations' or 'other'",
+ "checks": [],
+ "info": {},
+ "e2e_checks": [],
+ "episode": null,
+ "judge": null,
+ "advice": null,
+ "usage": {},
+ "traceback": "Traceback (most recent call last):\n  File \"/Users/jennyjin/Financial-Planning-Agent/src/finagent/eval/run.py\", line 226, in run_case\n    results = run_input_phase(scenario, memory, process_message)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jennyjin/Financial-Planning-Agent/src/finagent/eval/run.py\", line 167, in run_input_phase\n    res = process_message(user_id, turn.text, MemoryMethod(memory), timestamp=turn.timestamp)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jennyjin/Financial-Planning-Agent/src/finagent/input_pipeline.py\", line 131, in process_message\n    profile = extract_profile(model, memory.extraction_context(), meta, log=log)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jennyjin/Financial-Planning-Agent/src/finagent/extraction.py\", line 96, in extract_profile\n    raise ExtractionError(f\"No valid profile after {max_retries + 1} attempts. Last error: {_describe(last_error)}\")\nfinagent.extraction.ExtractionError: No valid profile after 3 attempts. Last error: The JSON does not match the schema:\n- recurring_expenses/9/category: Input should be 'housing', 'utilities', 'groceries', 'dining_out', 'transport', 'insurance', 'healthcare', 'subscriptions', 'fitness', 'entertainment', 'shopping', 'personal_care', 'education', 'childcare', 'travel', 'gifts_donations' or 'other'\n",
+ "seconds": 73.41
+}

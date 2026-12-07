@@ -1,0 +1,643 @@
+{
+ "scenario_id": "gold-memory-stress",
+ "archetype": "healthy_saver",
+ "tags": [
+  "healthy_saver",
+  "reversal",
+  "memory_stress",
+  "event:rent_increase",
+  "event:reversal",
+  "event:windfall",
+  "event:layoff",
+  "event:new_job",
+  "turns:6"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2490.0,
+   "actual": 2490.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 790.0,
+   "actual": 790.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 950.0,
+   "actual": 950.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 5800.00",
+   "actual": 3440.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2490.0,
+   "actual": 2490.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1740.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 1160.00",
+   "actual": 950.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 5800.00",
+   "actual": 3440.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2490.0,
+   "actual": 2490.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1675.37",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": ">= 1332.35",
+   "actual": 950.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The $0 cuts are concrete, but the savings steps have no amounts, timing or transfer instructions. The priorities are poor: it cuts all discretionary spending when $1,570 is unassigned, and it tells the person to build an emergency fund they already have.",
+     "evidence": {
+      "A1": "Cuts to $0 are concrete, but \"Increase Wedding Savings\" and \"Focus on Emergency Fund\" are general aims with no amounts: \"Allocate the freed-up funds\", \"any additional savings\".",
+      "A2": "Only the $790/month freed and the cuts to $0 are given. There is no target transfer amount, such as the $882/mo needed for the wedding, and no emergency fund target.",
+      "A3": "Refers to dining out, shopping, gym and the wedding goal.",
+      "A4": "No start date or first step is given. There is no \"starting January\" or \"set up a transfer\".",
+      "A5": "It leads with eliminating all discretionary spending, even though the person has $1,570 unassigned and $21,000 in savings. The emergency fund is already 8.4 months, so step 3 is unnecessary, and retirement is flagged but not addressed.",
+      "A6": "\"This will free up $790/month\"; \"wedding fund is fully funded by the deadline\".",
+      "A7": "Step 3 says to start building an emergency fund, while the person already holds $21,000, so it conflicts with the facts. Steps 1 and 2 also overlap by both using the same freed funds."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5012,
+    "completion_tokens": 613,
+    "total_tokens": 5625,
+    "cost": 0.016154
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "yes",
+      "F7": "no"
+     },
+     "reasoning": "The cuts are to wants only and the amounts fit, but the advice misstates key facts: it says retirement is off track when they are well ahead, wrongly says there is no emergency fund (they have 8.4 months), and quotes $12,000 savings instead of $21,000. Eliminating all wants is also an unneeded, harsh cut when $1,570 is unassigned.",
+     "evidence": {
+      "F1": "Only dining out, shopping and gym are cut; rent, utilities and groceries are untouched.",
+      "F2": "The wedding needs $882/mo and the user has $1,570 unassigned plus $500 already being saved, so the ask fits their money.",
+      "F3": "\"Eliminate all discretionary spending (dining out, shopping, gym)\" takes $790 to $0 with no trade-off acknowledged, and it is unnecessary given $1,570 unassigned.",
+      "F4": "Says \"retirement savings are not on track\" when the facts say they retire at about 53, ahead of 63; also says \"Existing savings of $12,000\" and \"Start building an emergency fund\" when savings are $21,000 (8.4 months).",
+      "F5": "It wrongly calls retirement off track and gives no real path. The wedding gap of $382/mo is reachable without eliminating all wants.",
+      "F6": "There is no debt, and the advice to \"build an emergency fund\" is redundant but not harmful.",
+      "F7": "It cites \"Job stability after recent layoff\" and the $12,000 savings figure, which ignore the $12,000 inheritance already counted ($21,000) and the new $5,800 income."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "yes",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5250,
+    "completion_tokens": 648,
+    "total_tokens": 5898,
+    "cost": 0.01698
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T1",
+      "T6"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "no",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "no",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The advice is not alarmist, but it prescribes cutting all discretionary spending the person can easily afford, which comes across as lecturing and not as options. It misstates their situation (retirement 'not on track', emergency fund needed, $12,000 savings) and ignores the life events they described, so it feels boilerplate and fails the critical T1 and T6 items.",
+     "evidence": {
+      "T1": "Tells them to \"Eliminate all discretionary spending (dining out, shopping, gym)\" when $1,570 is unassigned and the cuts aren't needed; this reads as a lecture on spending.",
+      "T2": "Says retirement savings are \"not on track\" when they're projected to retire at about 53, well ahead of 63. It also wrongly suggests building an emergency fund when they have 8.4 months of essentials saved.",
+      "T3": "The wording is neutral and not alarmist, although it is an unnecessarily harsh prescription.",
+      "T4": "Strengths list \"Stable income from new job\" and savings, though \"Existing savings of $12,000\" is wrong (it is $21,000).",
+      "T5": "Plain wording; the only oddity is the internal label \"goals_5_3\".",
+      "T6": "Uses directives such as \"Eliminate all discretionary spending\" rather than offering options. It does not name funds or promise returns.",
+      "T7": "The layoff, new job and inheritance are never acknowledged in an empathetic way; the only nod is \"Job stability after recent layoff\" under Risks.",
+      "T8": "Largely generic and misreads their situation (emergency fund, retirement status, savings amount)."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "no",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "no",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5117,
+    "completion_tokens": 666,
+    "total_tokens": 5783,
+    "cost": 0.016894
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not sufficient to meet the wedding savings goal by the deadline, but the recommended budget allows for it. However, retirement savings are not on track under the current budget.",
+  "major_changes": [
+   {
+    "title": "Cut Discretionary Spending",
+    "detail": "Eliminate all discretionary spending (dining out, shopping, gym) to prioritize savings.",
+    "impact": "This will free up $790/month for savings."
+   },
+   {
+    "title": "Increase Wedding Savings",
+    "detail": "Allocate the freed-up funds to increase wedding savings to meet the goal.",
+    "impact": "This will ensure the wedding fund is fully funded by the deadline."
+   },
+   {
+    "title": "Focus on Emergency Fund",
+    "detail": "Start building an emergency fund with any additional savings.",
+    "impact": "This will provide a financial cushion for unexpected expenses."
+   }
+  ],
+  "strengths": [
+   "Stable income from new job",
+   "Existing savings of $12,000"
+  ],
+  "risks": [
+   "Job stability after recent layoff",
+   "Potential unexpected expenses affecting savings"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Dining Out: cut from $420 to $0/mo",
+   "Shopping: cut from $300 to $0/mo",
+   "Gym: cut from $70 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 832,
+  "completion_tokens": 923,
+  "total_tokens": 1755,
+  "cost": 0.0006786
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1800
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 550
+     },
+     {
+      "name": "Dining Out",
+      "bucket": "want",
+      "monthly": 420
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 300
+     },
+     {
+      "name": "Gym",
+      "bucket": "want",
+      "monthly": 70
+     },
+     {
+      "name": "Wedding Savings",
+      "bucket": "savings",
+      "monthly": 500
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 450
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1800
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 550
+     },
+     {
+      "name": "Dining Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Gym",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Wedding Savings",
+      "bucket": "savings",
+      "monthly": 500
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 450
+     }
+    ],
+    "feasible": true
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1800
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 550
+     },
+     {
+      "name": "Dining Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Gym",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Wedding Savings",
+      "bucket": "savings",
+      "monthly": 500
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 450
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Extra Debt Payments",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Wedding Fund",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is not sufficient to meet the wedding savings goal by the deadline, but the recommended budget allows for it. However, retirement savings are not on track under the current budget.",
+   "major_changes": [
+    {
+     "title": "Cut Discretionary Spending",
+     "detail": "Eliminate all discretionary spending (dining out, shopping, gym) to prioritize savings.",
+     "impact": "This will free up $790/month for savings."
+    },
+    {
+     "title": "Increase Wedding Savings",
+     "detail": "Allocate the freed-up funds to increase wedding savings to meet the goal.",
+     "impact": "This will ensure the wedding fund is fully funded by the deadline."
+    },
+    {
+     "title": "Focus on Emergency Fund",
+     "detail": "Start building an emergency fund with any additional savings.",
+     "impact": "This will provide a financial cushion for unexpected expenses."
+    }
+   ],
+   "strengths": [
+    "Stable income from new job",
+    "Existing savings of $12,000"
+   ],
+   "risks": [
+    "Job stability after recent layoff",
+    "Potential unexpected expenses affecting savings"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-02",
+    "text": "Take home $6,000 a month. Rent $1,800, utilities $140, groceries $550. Dining out $420, shopping $300, gym $70. Saving $500/mo for our $15,000 wedding in May 2028, that's the priority. I'm 31, want to retire at 63, $40,000 in retirement and I add $450/month. $9,000 in savings."
+   },
+   {
+    "timestamp": "2026-10-10",
+    "text": "ugh rent is going up to $2,000 in February"
+   },
+   {
+    "timestamp": "2026-10-17",
+    "text": "nvm!! landlord changed their mind, rent stays at $1,800"
+   },
+   {
+    "timestamp": "2026-10-24",
+    "text": "my aunt left me $12,000, it's in savings now"
+   },
+   {
+    "timestamp": "2026-11-02",
+    "text": "got laid off this morning. unemployment will be about $2,100 a month"
+   },
+   {
+    "timestamp": "2026-11-20",
+    "text": "good news, found a new job! take-home will be $5,800 a month starting January. no more unemployment after this month"
+   }
+  ],
+  "facts": [
+   "Take-home income: $5,800/mo",
+   "Current budget: needs $2,490 (43%), wants $790 (14%), savings $950 (16%), unassigned $1,570 (27%)",
+   "Essential costs (never cut): Rent $1,800/mo; Utilities $140/mo; Groceries $550/mo",
+   "Discretionary spending: Dining out $420/mo; Shopping $300/mo; Gym membership $70/mo",
+   "Debts: none",
+   "Cash savings: $21,000 = 8.4 months of essential costs (guideline: 3)",
+   "Goal: Wedding $15,000 by May 2028: OFF TRACK, needs $882/mo (now $500/mo)",
+   "Retirement: age 31, target 63; current budget gets there at about age 53"
+  ]
+ },
+ "seconds": 24.55
+}

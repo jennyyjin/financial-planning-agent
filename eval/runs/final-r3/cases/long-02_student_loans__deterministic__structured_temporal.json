@@ -1,0 +1,2591 @@
+{
+ "scenario_id": "long-02_student_loans",
+ "archetype": "longform",
+ "tags": [
+  "longform"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "structured_temporal",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 1657.6,
+   "actual": 1657.6,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1328.95,
+   "actual": 1328.95,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 5.99,
+   "actual": 5.99,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 322.66,
+   "actual": 322.66,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 828.8,
+    "want_max": 497.28,
+    "savings_min": 331.52
+   },
+   "actual": {
+    "need_max": 828.8,
+    "want_max": 497.28,
+    "savings_min": 331.52
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1657.6,
+   "actual": 1657.6,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 231.07,
+   "actual": 231.07,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1328.95,
+   "actual": 1328.95,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_overcut",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= -6.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 500.15,
+   "actual": 500.15,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 880.6,
+    "want_max": 528.36,
+    "savings_min": 248.64
+   },
+   "actual": {
+    "need_max": 880.6,
+    "want_max": 528.36,
+    "savings_min": 248.64
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1657.6,
+   "actual": 1657.6,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 231.07,
+   "actual": 231.07,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1328.95,
+   "actual": 1328.95,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= -6.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 448.35,
+   "actual": 448.35,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[recommended_cuts]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "spotify"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 1,
+  "50_30_20.lines_dropped": 1,
+  "goals_5_3.lines_cut": 1,
+  "goals_5_3.lines_dropped": 1,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1555.0,
+   "actual": 1657.6,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1332.0,
+   "actual": 1328.95,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 5.99,
+   "actual": 5.99,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1332.0,
+   "actual": 1328.95,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 223.0,
+   "actual": 97.58,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1332.0,
+   "actual": 1328.95,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 223.0,
+   "actual": 97.58,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 0.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.9166666666666667,
+     "exact": false,
+     "errors": [
+      "income: 'Campus library job' is 73.66666666666666, expected 883.9999999999999"
+     ]
+    }
+   },
+   {
+    "turn": 1,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 0.5,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.916289592760181,
+     "exact": false,
+     "errors": [
+      "income: 'Campus library job' is 74.0, expected 883.9999999999999"
+     ]
+    }
+   },
+   {
+    "turn": 2,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 0.6666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6308411214953271,
+     "exact": false,
+     "errors": [
+      "income: 'Campus library job' is 74.0, expected 883.9999999999999"
+     ]
+    }
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6308411214953271,
+     "exact": false,
+     "errors": [
+      "income: 'Campus library job' is 74.0, expected 883.9999999999999"
+     ]
+    }
+   },
+   {
+    "turn": 4,
+    "event": "set_debt",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.9090909090909091,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6884735202492211,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'"
+     ]
+    }
+   },
+   {
+    "turn": 5,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.625,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7142857142857143,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6884735202492211,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 6,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.625,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7142857142857143,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6884735202492211,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 7,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.625,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7142857142857143,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6884735202492211,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 8,
+    "event": "correct_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.625,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7142857142857143,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6884735202492211,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 9,
+    "event": "set_savings_target",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.625,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7142857142857143,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6884735202492211,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 10,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.8571428571428571,
+     "item_f1": 0.75,
+     "amount_acc": 0.8333333333333334,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6884735202492211,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 11,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7,
+     "item_recall": 0.875,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6884735202492211,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 12,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7,
+     "item_recall": 0.875,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6884735202492211,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 13,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7,
+     "item_recall": 0.875,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6884735202492211,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 14,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7,
+     "item_recall": 0.875,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6884735202492211,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 15,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7,
+     "item_recall": 0.875,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6884735202492211,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 16,
+    "event": "add_one_time",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7272727272727273,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.7999999999999999,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6884735202492211,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 17,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7272727272727273,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.7999999999999999,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.6884735202492211,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 18,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.761904761904762,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.542367601246106,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 19,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.761904761904762,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.542367601246106,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 20,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.761904761904762,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.542367601246106,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 21,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.761904761904762,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.542367601246106,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 22,
+    "event": "correct_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.761904761904762,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.542367601246106,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 23,
+    "event": "scale_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6153846153846154,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.7272727272727274,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 24,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6153846153846154,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.7272727272727274,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 25,
+    "event": "change_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6153846153846154,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.7272727272727274,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'"
+     ]
+    }
+   },
+   {
+    "turn": 26,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.5714285714285714,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.6956521739130435,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'"
+     ]
+    }
+   },
+   {
+    "turn": 27,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.5714285714285714,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.6956521739130435,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'"
+     ]
+    }
+   },
+   {
+    "turn": 28,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.5714285714285714,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.6956521739130435,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'"
+     ]
+    }
+   },
+   {
+    "turn": 29,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.5714285714285714,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.6956521739130435,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'"
+     ]
+    }
+   },
+   {
+    "turn": 30,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.64,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'"
+     ]
+    }
+   },
+   {
+    "turn": 31,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.64,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'"
+     ]
+    }
+   },
+   {
+    "turn": 32,
+    "event": "remove_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.4666666666666667,
+     "item_recall": 0.875,
+     "item_f1": 0.608695652173913,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 45.0, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'"
+     ]
+    }
+   },
+   {
+    "turn": 33,
+    "event": "correct_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.4666666666666667,
+     "item_recall": 0.875,
+     "item_f1": 0.608695652173913,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'"
+     ]
+    }
+   },
+   {
+    "turn": 34,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.4666666666666667,
+     "item_recall": 0.875,
+     "item_f1": 0.608695652173913,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'"
+     ]
+    }
+   },
+   {
+    "turn": 35,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.4666666666666667,
+     "item_recall": 0.875,
+     "item_f1": 0.608695652173913,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'"
+     ]
+    }
+   },
+   {
+    "turn": 36,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.4666666666666667,
+     "item_recall": 0.875,
+     "item_f1": 0.608695652173913,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'"
+     ]
+    }
+   },
+   {
+    "turn": 37,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.4117647058823529,
+     "item_recall": 0.875,
+     "item_f1": 0.56,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'"
+     ]
+    }
+   },
+   {
+    "turn": 38,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.4117647058823529,
+     "item_recall": 0.875,
+     "item_f1": 0.56,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'"
+     ]
+    }
+   },
+   {
+    "turn": 39,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.3888888888888889,
+     "item_recall": 0.875,
+     "item_f1": 0.5384615384615385,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'"
+     ]
+    }
+   },
+   {
+    "turn": 40,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.3888888888888889,
+     "item_recall": 0.875,
+     "item_f1": 0.5384615384615385,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.068172757475083,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'"
+     ]
+    }
+   },
+   {
+    "turn": 41,
+    "event": "scale_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.3888888888888889,
+     "item_recall": 0.875,
+     "item_f1": 0.5384615384615385,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'"
+     ]
+    }
+   },
+   {
+    "turn": 42,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.3888888888888889,
+     "item_recall": 0.875,
+     "item_f1": 0.5384615384615385,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'"
+     ]
+    }
+   },
+   {
+    "turn": 43,
+    "event": "remove_one_time",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.3333333333333333,
+     "item_recall": 0.8571428571428571,
+     "item_f1": 0.48,
+     "amount_acc": 0.8333333333333334,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'"
+     ]
+    }
+   },
+   {
+    "turn": 44,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.3157894736842105,
+     "item_recall": 0.8571428571428571,
+     "item_f1": 0.46153846153846156,
+     "amount_acc": 0.8333333333333334,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'"
+     ]
+    }
+   },
+   {
+    "turn": 45,
+    "event": "change_debt",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3,
+     "item_recall": 0.8571428571428571,
+     "item_f1": 0.4444444444444444,
+     "amount_acc": 0.8333333333333334,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'",
+      "debts: extra 'Loan repayment'"
+     ]
+    }
+   },
+   {
+    "turn": 46,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.2857142857142857,
+     "item_recall": 0.8571428571428571,
+     "item_f1": 0.42857142857142855,
+     "amount_acc": 0.8333333333333334,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'",
+      "one_time_expenses: extra 'Halloween party'",
+      "debts: extra 'Loan repayment'"
+     ]
+    }
+   },
+   {
+    "turn": 47,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.2857142857142857,
+     "item_recall": 0.8571428571428571,
+     "item_f1": 0.42857142857142855,
+     "amount_acc": 0.8333333333333334,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'",
+      "one_time_expenses: extra 'Halloween party'",
+      "debts: extra 'Loan repayment'"
+     ]
+    }
+   },
+   {
+    "turn": 48,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.2857142857142857,
+     "item_recall": 0.8571428571428571,
+     "item_f1": 0.42857142857142855,
+     "amount_acc": 0.8333333333333334,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'",
+      "one_time_expenses: extra 'Halloween party'",
+      "debts: extra 'Loan repayment'"
+     ]
+    }
+   },
+   {
+    "turn": 49,
+    "event": "add_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3181818181818182,
+     "item_recall": 0.875,
+     "item_f1": 0.4666666666666667,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'",
+      "one_time_expenses: extra 'Halloween party'",
+      "debts: extra 'Loan repayment'"
+     ]
+    }
+   },
+   {
+    "turn": 50,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3181818181818182,
+     "item_recall": 0.875,
+     "item_f1": 0.4666666666666667,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'",
+      "one_time_expenses: extra 'Halloween party'",
+      "debts: extra 'Loan repayment'"
+     ]
+    }
+   },
+   {
+    "turn": 51,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3181818181818182,
+     "item_recall": 0.875,
+     "item_f1": 0.4666666666666667,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'",
+      "one_time_expenses: extra 'Halloween party'",
+      "debts: extra 'Loan repayment'"
+     ]
+    }
+   },
+   {
+    "turn": 52,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3181818181818182,
+     "item_recall": 0.875,
+     "item_f1": 0.4666666666666667,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'",
+      "one_time_expenses: extra 'Halloween party'",
+      "debts: extra 'Loan repayment'"
+     ]
+    }
+   },
+   {
+    "turn": 53,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3181818181818182,
+     "item_recall": 0.875,
+     "item_f1": 0.4666666666666667,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'",
+      "one_time_expenses: extra 'Halloween party'",
+      "debts: extra 'Loan repayment'"
+     ]
+    }
+   },
+   {
+    "turn": 54,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.30434782608695654,
+     "item_recall": 0.875,
+     "item_f1": 0.4516129032258065,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'",
+      "one_time_expenses: extra 'Halloween party'",
+      "debts: extra 'Loan repayment'",
+      "debts: extra 'Loan repayment'"
+     ]
+    }
+   },
+   {
+    "turn": 55,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.2692307692307692,
+     "item_recall": 0.875,
+     "item_f1": 0.411764705882353,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'",
+      "one_time_expenses: extra 'Halloween party'",
+      "one_time_expenses: extra 'friendsgiving prep - cheese'",
+      "one_time_expenses: extra 'friendsgiving prep - pasta'",
+      "one_time_expenses: extra 'friendsgiving prep - milk'",
+      "one_time_expenses: extra 'friendsgiving prep - breadcrumbs'",
+      "debts: extra 'Loan repayment'"
+     ]
+    }
+   },
+   {
+    "turn": 56,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.25925925925925924,
+     "item_recall": 0.875,
+     "item_f1": 0.39999999999999997,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'",
+      "one_time_expenses: extra 'Halloween party'",
+      "one_time_expenses: extra 'friendsgiving prep - cheese'",
+      "one_time_expenses: extra 'friendsgiving prep - pasta'",
+      "one_time_expenses: extra 'friendsgiving prep - milk'",
+      "one_time_expenses: extra 'friendsgiving prep - breadcrumbs'",
+      "one_time_expenses: extra 'flight home for thanksgiving'",
+      "debts: extra 'Loan repayment'"
+     ]
+    }
+   },
+   {
+    "turn": 57,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.25925925925925924,
+     "item_recall": 0.875,
+     "item_f1": 0.39999999999999997,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'",
+      "one_time_expenses: extra 'Halloween party'",
+      "one_time_expenses: extra 'friendsgiving prep - cheese'",
+      "one_time_expenses: extra 'friendsgiving prep - pasta'",
+      "one_time_expenses: extra 'friendsgiving prep - milk'",
+      "one_time_expenses: extra 'friendsgiving prep - breadcrumbs'",
+      "one_time_expenses: extra 'flight home for thanksgiving'",
+      "debts: extra 'Loan repayment'"
+     ]
+    }
+   },
+   {
+    "turn": 58,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.25925925925925924,
+     "item_recall": 0.875,
+     "item_f1": 0.39999999999999997,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06598070739549833,
+     "exact": false,
+     "errors": [
+      "income: missing 'Campus library job'",
+      "income: extra 'First paycheck of the semester'",
+      "income: extra 'New job'",
+      "recurring_expenses: 'Utilities' is 46.2, expected 55.0",
+      "one_time_expenses: extra 'Orgo book'",
+      "one_time_expenses: extra 'Used stats book'",
+      "one_time_expenses: extra 'Econ access code'",
+      "one_time_expenses: extra 'Phoebe Bridgers tickets'",
+      "one_time_expenses: extra 'Halloween costume'",
+      "one_time_expenses: extra 'Wig'",
+      "one_time_expenses: extra 'Strep throat copay'",
+      "one_time_expenses: extra 'Amoxicillin'",
+      "one_time_expenses: extra 'Tour tee'",
+      "one_time_expenses: extra 'Macbook Air'",
+      "one_time_expenses: extra 'coupa'",
+      "one_time_expenses: extra 'Halloween party'",
+      "one_time_expenses: extra 'friendsgiving prep - cheese'",
+      "one_time_expenses: extra 'friendsgiving prep - pasta'",
+      "one_time_expenses: extra 'friendsgiving prep - milk'",
+      "one_time_expenses: extra 'friendsgiving prep - breadcrumbs'",
+      "one_time_expenses: extra 'flight home for thanksgiving'",
+      "debts: extra 'Loan repayment'"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "passed": false,
+    "stale": false,
+    "actual": 73.66666666666666,
+    "expected": 884.0
+   },
+   {
+    "turn": 1,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     950.0
+    ],
+    "expected": 950.0
+   },
+   {
+    "turn": 2,
+    "event": "set_income",
+    "passed": false,
+    "stale": false,
+    "actual": 474.0,
+    "expected": 1284.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     55.0
+    ],
+    "expected": 55.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     22.0
+    ],
+    "expected": 22.0
+   },
+   {
+    "turn": 4,
+    "event": "set_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     26840.0
+    ],
+    "expected": 26840.0
+   },
+   {
+    "turn": 10,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     7.99
+    ],
+    "expected": 7.99
+   },
+   {
+    "turn": 11,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     5.99
+    ],
+    "expected": 5.99
+   },
+   {
+    "turn": 12,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 1310.0,
+    "expected": 1310.0
+   },
+   {
+    "turn": 16,
+    "event": "add_one_time",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 999.0
+   },
+   {
+    "turn": 23,
+    "event": "scale_income",
+    "passed": false,
+    "stale": false,
+    "actual": 1607.6,
+    "expected": 1505.0
+   },
+   {
+    "turn": 25,
+    "event": "change_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     27012.0
+    ],
+    "expected": 27012.0
+   },
+   {
+    "turn": 32,
+    "event": "remove_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 41,
+    "event": "scale_income",
+    "passed": false,
+    "stale": false,
+    "actual": 1657.6,
+    "expected": 1555.0
+   },
+   {
+    "turn": 43,
+    "event": "remove_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 45,
+    "event": "change_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     27012.0,
+     null
+    ],
+    "expected": 27012.0
+   },
+   {
+    "turn": 48,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 1410.0,
+    "expected": 1410.0
+   },
+   {
+    "turn": 49,
+    "event": "add_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     85.0
+    ],
+    "expected": 85.0
+   },
+   {
+    "turn": 58,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 1520.0,
+    "expected": 1520.0
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, you save less than your target of $249/mo. We suggest the 50/30/20 budget (50% of take-home pay for needs, 30% for wants and 20% for savings).",
+  "major_changes": [
+   {
+    "title": "Trim Spotify",
+    "detail": "A good place to start this month: The 50/30/20 budget trims spotify from $6 to $0. Anything cut to $0 is given up entirely; keeping a small amount may be easier to stick to.",
+    "impact": "Lowers monthly wants from $6 to $0, freeing $6 per month for savings."
+   },
+   {
+    "title": "Build a 3-month emergency fund",
+    "detail": "Your $1,520 of savings covers 1.1 months of needs; the guideline is 3 months, or $3,987. The 50/30/20 budget sets aside $98/mo toward it.",
+    "impact": "A cash cushion keeps an unexpected bill from turning into high-interest debt."
+   },
+   {
+    "title": "Add your retirement details",
+    "detail": "Retirement could not be projected because your retirement details are missing.",
+    "impact": "With your age and retirement savings, the plan can check whether you are on track to retire."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "None of your debts with a known APR charge 8% APR or more."
+  ],
+  "risks": [
+   "Retirement could not be projected because your retirement details are missing.",
+   "The APR of Loan repayment is unknown, so its interest cost is not included.",
+   "Your current budget saves less than your target of $249/mo.",
+   "Your savings cover only 1.1 months of needs.",
+   "The 50/30/20 budget cannot fully meet its targets (misses need by $500/mo, savings by $234/mo).",
+   "The Goals + 5:3 budget cannot fully meet its targets (misses need by $448/mo, savings by $151/mo).",
+   "Data note: Income 'New job' may be gross pay; budgets assume it is take-home pay.",
+   "Data note: Debt 'Loan repayment' has no APR; interest is not modelled.",
+   "Data note: One-time expense 'Orgo book' has no date; assumed in the first forecast month."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Spotify: cut from $6 to $0/mo",
+   "Emergency fund: raised from $0 to $98/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-08-24",
+    "text": "ok my friend said this thing helps w budgeting so here goes. senior yr starts next week. i work the circ desk at the campus library, 12 hrs a week at $17/hr, paid every friday. thats before taxes"
+   },
+   {
+    "timestamp": "2026-08-24",
+    "text": "rent is $950/mo. 3br off campus w 2 friends, thats my share not the whole thing"
+   },
+   {
+    "timestamp": "2026-08-25",
+    "text": "oh and my mom venmos me $400 on the 1st every month for food n stuff. no taxes on that obv lol"
+   },
+   {
+    "timestamp": "2026-08-25",
+    "text": "utilities split 3 ways, my part is usually ~$55 but it moves around w the AC. wifi is another $22 for my share"
+   },
+   {
+    "timestamp": "2026-08-25",
+    "text": "ok the loans. federal direct loans, just logged into studentaid.gov and its $26,840 total at 6.53%. not paying yet bc im still in school, repayment starts 6 months after i graduate. trying not to think abt it"
+   },
+   {
+    "timestamp": "2026-08-26",
+    "text": "textbooks just destroyed me. orgo book $142.50, a used stats book $38, and the econ access code $89.99. why is the access code not even a book"
+   },
+   {
+    "timestamp": "2026-08-27",
+    "text": "coupa iced latte $5.75 bc 8am lab. non negotiable"
+   },
+   {
+    "timestamp": "2026-08-27",
+    "text": "trader joes run, $54. bag ripped on the walk home rip my eggs"
+   },
+   {
+    "timestamp": "2026-08-28",
+    "text": "wait i misread the receipt from yesterday, it was $45 not $54. the numbers were smudged from the egg situation"
+   },
+   {
+    "timestamp": "2026-08-29",
+    "text": "lowkey want to start saving fr. like 15% of whatever i make. idk if thats realistic but"
+   },
+   {
+    "timestamp": "2026-08-30",
+    "text": "crunchyroll free trial ended and they charged me $7.99. ok fine keeping it for now. its monthly"
+   },
+   {
+    "timestamp": "2026-08-31",
+    "text": "forgot to say spotify student is $5.99/mo"
+   },
+   {
+    "timestamp": "2026-09-01",
+    "text": "savings acct has $1,310 in it rn. basically all my summer internship money"
+   },
+   {
+    "timestamp": "2026-09-02",
+    "text": "overslept AGAIN. missed the free shuttle so lime scooter to class, $4.85"
+   },
+   {
+    "timestamp": "2026-09-03",
+    "text": "coupa. $5.75. i have a problem"
+   },
+   {
+    "timestamp": "2026-09-05",
+    "text": "roommates bday at the kbbq place!! my part was $38 + tip so like $45 total. so full i cant move"
+   },
+   {
+    "timestamp": "2026-09-07",
+    "text": "laptop is officially dying. battery lasts like 40 min and the hinge is cracked. gonna get a macbook air w the edu discount, $999, waiting til black friday tho so nov 27"
+   },
+   {
+    "timestamp": "2026-09-09",
+    "text": "tj's $38.62"
+   },
+   {
+    "timestamp": "2026-09-11",
+    "text": "first paycheck of the semester hit!! $187.60 after taxes. gross is still the 12 x 17 thing"
+   },
+   {
+    "timestamp": "2026-09-12",
+    "text": "haircut $35 + $7 tip. she did the curtain bangs perfectly"
+   },
+   {
+    "timestamp": "2026-09-14",
+    "text": "orgo midterm in 2 wks. im going to fail. goodbye"
+   },
+   {
+    "timestamp": "2026-09-15",
+    "text": "uber eats bc i cried over orgo. $32.18. dont judge me"
+   },
+   {
+    "timestamp": "2026-09-16",
+    "text": "ok correction the uber eats was $23.18 not 32.18, had a promo i forgot about"
+   },
+   {
+    "timestamp": "2026-09-18",
+    "text": "my supervisor asked if i could pick up more shifts and i said yes!! 15 hrs a week starting monday, same $17"
+   },
+   {
+    "timestamp": "2026-09-20",
+    "text": "coupa $5.75. studying for the orgo midterm here all day"
+   },
+   {
+    "timestamp": "2026-09-22",
+    "text": "statement from the loan servicer came. balance is $27,012 now?? i havent borrowed anything. apparently interest accrues on the unsubsidized part even while im in school. cool cool cool"
+   },
+   {
+    "timestamp": "2026-09-25",
+    "text": "got phoebe bridgers tix!!! $68 after fees, the show is oct 17"
+   },
+   {
+    "timestamp": "2026-09-27",
+    "text": "trader joes $41.07"
+   },
+   {
+    "timestamp": "2026-09-28",
+    "text": "lime again $3.90 its 8am and i refuse to walk"
+   },
+   {
+    "timestamp": "2026-10-01",
+    "text": "rent paid, moms venmo came thru. adulting"
+   },
+   {
+    "timestamp": "2026-10-03",
+    "text": "halloween costume from amazon $29.99 plus a wig $14.50. going as a sexy orgo textbook (joke) (maybe)"
+   },
+   {
+    "timestamp": "2026-10-04",
+    "text": "tj's, receipt says $62.40"
+   },
+   {
+    "timestamp": "2026-10-06",
+    "text": "canceled crunchyroll. havent opened it in 3 weeks lol"
+   },
+   {
+    "timestamp": "2026-10-07",
+    "text": "ugh the trader joes from saturday was actually $46.20 not $62.40, i was reading the subtotal w my roommates stuff on it"
+   },
+   {
+    "timestamp": "2026-10-09",
+    "text": "coupa $5.75"
+   },
+   {
+    "timestamp": "2026-10-10",
+    "text": "applied to 4 jobs today. one of them is in seattle,,, manifesting"
+   },
+   {
+    "timestamp": "2026-10-12",
+    "text": "pumpkin patch trip w the girls, venmod my friend $15 for gas since she drove"
+   },
+   {
+    "timestamp": "2026-10-14",
+    "text": "strep throat :( student health copay $20 + amoxicillin $8.40"
+   },
+   {
+    "timestamp": "2026-10-15",
+    "text": "orgo midterm went ok actually?? b+ maybe. crying"
+   },
+   {
+    "timestamp": "2026-10-17",
+    "text": "concert was INSANE. bought a tour tee, $45, worth it"
+   },
+   {
+    "timestamp": "2026-10-19",
+    "text": "trader joes $39.85"
+   },
+   {
+    "timestamp": "2026-10-21",
+    "text": "mom said she can bump it to $450/mo starting in nov bc groceries are insane rn. love her"
+   },
+   {
+    "timestamp": "2026-10-23",
+    "text": "lime $4.10 bc its pouring"
+   },
+   {
+    "timestamp": "2026-10-24",
+    "text": "laptop died for real in the middle of my essay. couldnt wait til black friday. got the macbook air at the campus store today, $949 w edu pricing + some sale they had"
+   },
+   {
+    "timestamp": "2026-10-26",
+    "text": "coupa $5.75"
+   },
+   {
+    "timestamp": "2026-10-28",
+    "text": "got the email from the loan servicer about repayment. estimated payment is $305/mo on the standard 10 yr plan, first one due june 2027. kinda feel sick"
+   },
+   {
+    "timestamp": "2026-10-31",
+    "text": "halloween party, $12 cover at the door"
+   },
+   {
+    "timestamp": "2026-11-02",
+    "text": "trader joes $44.31"
+   },
+   {
+    "timestamp": "2026-11-03",
+    "text": "moved $100 into savings from my paycheck. doing the 15% thing for real now"
+   },
+   {
+    "timestamp": "2026-11-05",
+    "text": "grad stuff already?? cap and gown is $85, they want it paid by dec 10"
+   },
+   {
+    "timestamp": "2026-11-07",
+    "text": "boba w the girls $7.25"
+   },
+   {
+    "timestamp": "2026-11-09",
+    "text": "lime $4.45"
+   },
+   {
+    "timestamp": "2026-11-11",
+    "text": "hulu ad free is $18.99/mo?? absolutely not. sticking w my roommates netflix login"
+   },
+   {
+    "timestamp": "2026-11-13",
+    "text": "follow up at student health for the strep, $20 copay"
+   },
+   {
+    "timestamp": "2026-11-15",
+    "text": "tjs $51.16"
+   },
+   {
+    "timestamp": "2026-11-17",
+    "text": "friendsgiving prep, im bringing mac and cheese. cheese $18.47, pasta $3.29, milk $4.19, breadcrumbs $2.99"
+   },
+   {
+    "timestamp": "2026-11-19",
+    "text": "booked my flight home for thanksgiving, $214 round trip, leaving the 25th"
+   },
+   {
+    "timestamp": "2026-11-21",
+    "text": "last coupa before break, $5.75"
+   },
+   {
+    "timestamp": "2026-11-22",
+    "text": "put another $110 in savings from moms money so its $1,520 now. small wins"
+   }
+  ],
+  "facts": [
+   "Take-home income: $1,555/mo",
+   "Some income may be before-tax pay, so real take-home pay is probably lower",
+   "Current budget: needs $1,332 (86%), wants $6 (0%), savings $0 (0%), unassigned $217 (14%)",
+   "Essential costs (never cut): Rent $950/mo; Utilities $55/mo; Wifi $22/mo; Federal student loan (minimum payment) $305/mo",
+   "Discretionary spending: Spotify Student $6/mo",
+   "Debts: Federal student loan $27,012 at 6.53% APR, minimum $305/mo",
+   "Cash savings: $1,520 = 1.1 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Cap and gown $85 in Dec 2026",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 529.49
+}

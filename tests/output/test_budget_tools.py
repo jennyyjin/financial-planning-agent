@@ -280,6 +280,7 @@ def test_finalize_too_early_rejected_then_accepted(normalized_named, config):
     out, done = run(reg, "finalize", summary_rationale=SUMMARY)
     assert not done and session.finalized is None
     assert "allowance" in out["error"] and "540" in out["error"]
+    assert "Lines that can still be cut" in out["error"] and "rec:dining-out" in out["error"]
 
     run(reg, "adjust_item", line_id="rec:dining-out", new_monthly_amount=200, rationale=RATIONALE)
     out, done = run(reg, "finalize", summary_rationale=SUMMARY)
@@ -403,6 +404,7 @@ def test_finalize_rejects_over_cutting_mislabeled_goals_5_3(normalized_named, co
         run(reg, "adjust_item", line_id=line_id, new_monthly_amount=0, rationale=RATIONALE)
     out, done = run(reg, "finalize", summary_rationale=SUMMARY)
     assert not done and "Too many cuts" in out["error"]
+    assert "puts wants exactly on the allowance" in out["error"]
     run(reg, "adjust_item", line_id="rec:concerts", new_monthly_amount=290, rationale=RATIONALE)
     run(reg, "revert_item", line_id="rec:shopping")
     out, done = run(reg, "finalize", summary_rationale=SUMMARY)
@@ -465,4 +467,24 @@ def test_summary_with_invented_numbers_is_rejected(normalized_named, config):
     assert not done and "47" in out["error"] and session.finalized is None
     out, done = run(reg, "finalize", summary_rationale="Dining out is cut to $60 so wants fit the $120 allowance; "
                     "needs stay $830 above their ceiling.")
+    assert done, out
+
+
+def test_summary_dropped_after_repeated_invented_numbers(normalized_named, config):
+    session, reg = make(normalized_named, config, budget_id=G53)
+    run(reg, "adjust_item", line_id="rec:dining-out", new_monthly_amount=60, rationale=RATIONALE)
+    invented = "This budget now saves 47% of income and meets every target."
+    for _ in range(session.max_summary_retries):
+        out, done = run(reg, "finalize", summary_rationale=invented)
+        assert not done and "47" in out["error"]
+    out, done = run(reg, "finalize", summary_rationale=invented)
+    assert done and "dropped" in out["note"]
+    assert session.finalized is not None and session.finalized.summary_rationale is None
+    assert any(a.line_id == "rec:dining-out" for a in session.finalized.adjustments)  # the cut is kept
+
+
+def test_summary_may_cite_the_total_cut(normalized_named, config):
+    session, reg = make(normalized_named, config, budget_id=G53)
+    run(reg, "adjust_item", line_id="rec:dining-out", new_monthly_amount=60, rationale=RATIONALE)
+    out, done = run(reg, "finalize", summary_rationale="Wants are cut by $540/mo in total so they fit the allowance.")
     assert done, out

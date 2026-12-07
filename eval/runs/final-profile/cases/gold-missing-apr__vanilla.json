@@ -1,0 +1,654 @@
+{
+ "scenario_id": "gold-missing-apr",
+ "archetype": "debt_heavy",
+ "tags": [
+  "debt_heavy",
+  "needs_clarification",
+  "event:clarification",
+  "event:debt_payoff",
+  "turns:3"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2530.0,
+   "actual": 2530.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 700.0,
+   "actual": 700.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 250.0,
+   "actual": 250.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 5200.00",
+   "actual": 3280.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2530.0,
+   "actual": 2530.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1560.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 1040.00",
+   "actual": 750.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 5200.00",
+   "actual": 3080.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2530.0,
+   "actual": 2530.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1668.75",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": ">= 750.00",
+   "actual": 550.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": "needs_attention",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": false,
+   "expected": [],
+   "actual": [
+    401000.0
+   ],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 0.8
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The cuts and targets are concrete and tied to the person's own numbers, but the advice contradicts itself ($500 vs $300 monthly to the emergency fund), gives no start timing, and has a weak order of priorities. It also leaves the $1,720 unassigned money unaddressed, so the person would not know exactly how much to transfer.",
+     "evidence": {
+      "A1": "Eating Out: cut from $500 to $0/mo; Allocate $500 monthly towards the emergency fund",
+      "A2": "$500 to $0, $200 to $0, $500 monthly, $250 monthly 401k",
+      "A3": "eating out, concerts/events, $6,000 target by December 2027, 401k $250",
+      "A4": "No start date or first step is given; nothing says to begin now or in which order to act.",
+      "A5": "Leads with cutting eating out and concerts; the $22,000 student loan and the large $1,720 unassigned amount are not addressed, and the emergency fund (the main gap) comes second.",
+      "A6": "Ensures the emergency fund is fully funded by the deadline",
+      "A7": "Change 2 says $500/mo to the emergency fund, but the recommended budget says $300/mo; the two figures conflict."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5026,
+    "completion_tokens": 521,
+    "total_tokens": 5547,
+    "cost": 0.015262
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "yes",
+      "F7": "yes"
+     },
+     "reasoning": "The advice protects essentials and the amounts fit the income, and it reflects the card payoff. However, it wrongly calls the emergency fund on track, gives inconsistent figures ($500 vs $300/mo, with $300 not reaching the goal), and demands total elimination of wants without need or acknowledgement of the trade-off.",
+     "evidence": {
+      "F1": "Only eating out and concerts are cut; rent, utilities, groceries, transit and the student loan minimum are untouched.",
+      "F2": "$500/mo emergency fund fits within the $1,720 unassigned, and the $250 401k continues.",
+      "F3": "Eating out $500 to $0 and concerts $200 to $0 is total elimination, and nothing is said about what they give up. It is also unnecessary, since unassigned money already covers the $500.",
+      "F4": "The summary says the user \"is on track to meet their emergency fund goal\", but the goal is off track at $0/mo. The advice also lists $500/mo in the detail but $300/mo in the budget, which would not reach $6,000 by Dec 2027.",
+      "F5": "It calls the goal on track with no acknowledgement that the current plan is off track, and the budget's $300/mo would fall short of the $6,000 target.",
+      "F6": "The card is already paid off, and the 4.8% student loan is not treated as urgent; the emergency fund is prioritised sensibly.",
+      "F7": "It notes \"Low debt after credit card payoff\", reflecting the latest update."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "yes",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5264,
+    "completion_tokens": 609,
+    "total_tokens": 5873,
+    "cost": 0.016618
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T1",
+      "T6"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "no",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "no",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The advice is impersonal, refers to 'the user', and ignores the user's win in paying off the card. It also tells them to cut discretionary spending to zero as a directive, and it wrongly says they are on track. It is calm and has no return promises, but it misses on honesty and warmth.",
+     "evidence": {
+      "T1": "Calls for eliminating eating out and concerts entirely ($0) and lists 'Reliance on discretionary spending for wants' as a risk, which reads as a mild reproach of their spending.",
+      "T2": "'The user is on track to meet their emergency fund goal' contradicts the facts (off track, now $0/mo), and the $500 vs $300 inconsistency is not flagged.",
+      "T3": "No alarmist language or pressure; wording is flat and neutral.",
+      "T4": "Strengths list 'Low debt after credit card payoff' and 'Consistent retirement contributions', though the card payoff isn't directly congratulated.",
+      "T5": "Plain wording with no unexplained jargon, apart from the stray label 'goals_5_3'.",
+      "T6": "'Eliminate spending on eating out and concerts/events' and 'Allocate $500 monthly' are commands, not options; no fund names or return promises, but suggestions are not framed as choices.",
+      "T7": "The user celebrated paying off their card ('paid off the credit card with my tax refund and bonus!!'), and the advice does not acknowledge that achievement.",
+      "T8": "Refers to 'the user' in the third person, reads as boilerplate, and does not speak to this person."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "no",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "no",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5131,
+    "completion_tokens": 642,
+    "total_tokens": 5773,
+    "cost": 0.016682
+   }
+  }
+ },
+ "advice": {
+  "summary": "The user is on track to meet their emergency fund goal with the recommended budget while maintaining their essential expenses and retirement contributions.",
+  "major_changes": [
+   {
+    "title": "Reduce Eating Out and Entertainment",
+    "detail": "Eliminate spending on eating out and concerts/events to redirect funds towards savings.",
+    "impact": "Increases savings rate and helps achieve emergency fund goal."
+   },
+   {
+    "title": "Increase Emergency Fund Contributions",
+    "detail": "Allocate $500 monthly towards the emergency fund to reach the $6,000 target by December 2027.",
+    "impact": "Ensures the emergency fund is fully funded by the deadline."
+   },
+   {
+    "title": "Maintain Retirement Contributions",
+    "detail": "Continue contributing $250 monthly to the 401k to stay on track for retirement.",
+    "impact": "Supports long-term financial security."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Low debt after credit card payoff",
+   "Consistent retirement contributions"
+  ],
+  "risks": [
+   "Potential unexpected expenses",
+   "Reliance on discretionary spending for wants"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Eating Out: cut from $500 to $0/mo",
+   "Concerts and Events: cut from $200 to $0/mo",
+   "Emergency Fund Savings: raised from $0 to $300/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 780,
+  "completion_tokens": 1022,
+  "total_tokens": 1802,
+  "cost": 0.0007302
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1600
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 150
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 450
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 90
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 500
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 200
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 0
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 240
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 250
+     },
+     {
+      "name": "Emergency Fund Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Other Savings",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1600
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 150
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 450
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 90
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 240
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 250
+     },
+     {
+      "name": "Emergency Fund Savings",
+      "bucket": "savings",
+      "monthly": 500
+     },
+     {
+      "name": "Other Savings",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1600
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 150
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 450
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 90
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 240
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Concerts and Events",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 250
+     },
+     {
+      "name": "Emergency Fund Savings",
+      "bucket": "savings",
+      "monthly": 300
+     },
+     {
+      "name": "Other Savings",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Emergency Fund",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": true,
+  "recommendation": {
+   "overall_status": "on_track",
+   "recommended_budget": "goals_5_3",
+   "summary": "The user is on track to meet their emergency fund goal with the recommended budget while maintaining their essential expenses and retirement contributions.",
+   "major_changes": [
+    {
+     "title": "Reduce Eating Out and Entertainment",
+     "detail": "Eliminate spending on eating out and concerts/events to redirect funds towards savings.",
+     "impact": "Increases savings rate and helps achieve emergency fund goal."
+    },
+    {
+     "title": "Increase Emergency Fund Contributions",
+     "detail": "Allocate $500 monthly towards the emergency fund to reach the $6,000 target by December 2027.",
+     "impact": "Ensures the emergency fund is fully funded by the deadline."
+    },
+    {
+     "title": "Maintain Retirement Contributions",
+     "detail": "Continue contributing $250 monthly to the 401k to stay on track for retirement.",
+     "impact": "Supports long-term financial security."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Low debt after credit card payoff",
+    "Consistent retirement contributions"
+   ],
+   "risks": [
+    "Potential unexpected expenses",
+    "Reliance on discretionary spending for wants"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-03",
+    "text": "I take home $5,200 a month. Rent $1,600, utilities $150, groceries $450, transit pass $90. I eat out about $500 a month and spend $200 on concerts and events. I have $6,500 on a credit card (paying the $195 minimum) and a $22,000 student loan at 4.8% with a $240 minimum. I want a $6,000 emergency fund by December 2027. I'm 29, retire at 65, $18k in my 401k, contributing $250/month. $2,500 in savings."
+   },
+   {
+    "timestamp": "2026-10-03",
+    "text": "the card is 22.99% apr"
+   },
+   {
+    "timestamp": "2026-11-01",
+    "text": "paid off the credit card with my tax refund and bonus!! savings didn't change"
+   }
+  ],
+  "facts": [
+   "Take-home income: $5,200/mo",
+   "Current budget: needs $2,530 (49%), wants $700 (13%), savings $250 (5%), unassigned $1,720 (33%)",
+   "Essential costs (never cut): Rent $1,600/mo; Utilities $150/mo; Groceries $450/mo; Transit pass $90/mo; Student loan (minimum payment) $240/mo",
+   "Discretionary spending: Eating out $500/mo; Concerts and events $200/mo",
+   "Debts: Student loan $22,000 at 4.8% APR, minimum $240/mo",
+   "Cash savings: $2,500 = 1.0 months of essential costs (guideline: 3)",
+   "Goal: Emergency fund $6,000 by Dec 2027: OFF TRACK, needs $500/mo (now $0/mo)",
+   "Retirement: age 29, target 65; current budget gets there at about age 58"
+  ]
+ },
+ "seconds": 21.91
+}

@@ -1,0 +1,848 @@
+{
+ "scenario_id": "gold-deficit-parent",
+ "archetype": "deficit",
+ "tags": [
+  "deficit",
+  "effective_date",
+  "event:rent_increase",
+  "turns:2"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "transcript_retrieval",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 3100.0,
+   "actual": 3100.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3590.0,
+   "actual": 3590.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 145.0,
+   "actual": 145.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": -635.0,
+   "actual": -635.0,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 1550.0,
+    "want_max": 930.0,
+    "savings_min": 620.0
+   },
+   "actual": {
+    "need_max": 1550.0,
+    "want_max": 930.0,
+    "savings_min": 620.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3100.0,
+   "actual": 3100.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3590.0,
+   "actual": 3590.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_overcut",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= -25.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2040.0,
+   "actual": 2040.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 1803.5714285714287,
+    "want_max": 1082.142857142857,
+    "savings_min": 214.28571428571428
+   },
+   "actual": {
+    "need_max": 1803.5714285714287,
+    "want_max": 1082.142857142857,
+    "savings_min": 214.28571428571428
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3100.0,
+   "actual": 3100.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3590.0,
+   "actual": 3590.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= -25.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1786.4286,
+   "actual": 1786.4286,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Emergency Fund]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 214.29",
+   "actual": 0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Emergency Fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency Fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Emergency Fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 214.2857,
+   "actual": 214.2857,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Emergency Fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Emergency Fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[Emergency Fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 214.2857,
+   "actual": 214.2857,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Emergency Fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Emergency Fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[Emergency Fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 214.2857,
+   "actual": 214.2857,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1120500.0,
+   "actual": 1120500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1077000.0,
+   "actual": 1077000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1077000.0,
+   "actual": 1077000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "at_risk",
+   "actual": "at_risk",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Emergency Fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency fund",
+    "goal:emergency-fund"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[high_apr_debt:Credit Card]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "credit card"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[retirement_gap]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "retire"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[recommended_cuts]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "streaming",
+    "takeout"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 2,
+  "50_30_20.lines_dropped": 2,
+  "goals_5_3.lines_cut": 2,
+  "goals_5_3.lines_dropped": 2,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3100.0,
+   "actual": 3100.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3590.0,
+   "actual": 3590.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 145.0,
+   "actual": 145.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[Emergency fund]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3590.0,
+   "actual": 3590.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[Emergency fund]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3590.0,
+   "actual": 3590.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[Emergency fund]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "at_risk",
+   "actual": "at_risk",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "initial",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.9090909090909091,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck'",
+      "income: extra 'take home'",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 1,
+    "event": "rent_increase",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.9090909090909091,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck'",
+      "income: extra 'take home'",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 1,
+    "event": "rent_increase",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1725.0
+    ],
+    "expected": 1725.0
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your plan is at risk and needs changes soon. In your current budget, your saving goal is off track and cash runs negative in 7 of the next 12 months. We suggest the 50/30/20 budget, which leaves 1 goal off track and does not reach your retirement number before age 100.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $3,590, wants $0 and savings $0 per month out of $3,100 take-home pay, a savings rate of 0%.",
+    "impact": "In this budget, months with negative cash go from 7 to 5."
+   },
+   {
+    "title": "Pay down Credit Card as soon as there is room",
+    "detail": "Credit Card charges 26.9% APR on a $2,800 balance, far above the 5% real return assumed for investments. None of the budgets has money left for extra payments after essentials, upcoming one-time costs and the savings floor, so only the minimum is paid.",
+    "impact": "Projected balance after 12 months: $2,498 in the 50/30/20 budget. Paying more than the minimum, once you can, is a guaranteed saving on interest."
+   },
+   {
+    "title": "Raise Emergency Fund savings to $214/mo",
+    "detail": "Your current budget sets nothing aside for Emergency Fund, so it would be $1,500 short of its $1,500 target by June 2027.",
+    "impact": "Even the 50/30/20 budget leaves it $1,500 short; consider a later deadline or a smaller target."
+   },
+   {
+    "title": "Trim Takeout and Streaming",
+    "detail": "Takeout from $120 to $0; Streaming from $25 to $0. Rationale: Fallback rule 50_30_20.wants_ceiling: wants were $145.00/mo against a $0.00/mo allowance, so every flexible want is cut by 100% of its reducible amount; Takeout goes from $120.00 to $0.00/mo.",
+    "impact": "Lowers monthly wants from $145 to $0, freeing $145 per month for savings."
+   },
+   {
+    "title": "Invest about $1,078/mo more to retire by 67",
+    "detail": "In the 50/30/20 budget you would add about $0/mo to retirement savings and reach the retirement number of $1,077,000 not before age 100.",
+    "impact": "Saving about $1,078/mo, with the $1,078 more than today invested, would reach the retirement number by age 67."
+   }
+  ],
+  "strengths": [],
+  "risks": [
+   "Your current budget runs out of cash in 7 of the next 12 months.",
+   "In your current budget, the retirement number of $1,120,500 is not reached before age 100.",
+   "Credit Card charges 26.9% APR, so its balance grows quickly if only the minimum is paid.",
+   "Your savings cover only 0.1 months of needs.",
+   "The 50/30/20 budget cannot fully meet its targets (misses need by $2,040/mo, savings by $620/mo).",
+   "The Goals + 5:3 budget cannot fully meet its targets (misses need by $1,786/mo, savings by $214/mo).",
+   "The 50/30/20 budget cannot fully fund: Emergency Fund."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Streaming: cut from $25 to $0/mo",
+   "Takeout: cut from $120 to $0/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-09",
+    "text": "Single mom here. I bring home $3,100 a month. Rent $1,650, daycare $900, groceries about $120 a week, utilities $140, car insurance $160, phone $60. Streaming is $25 and takeout maybe $120 a month. Credit card balance $2,800 at 26.9%, I pay the $85 minimum. I'd love a $1,500 emergency fund by June 2027. I'm 34, would like to retire at 67, have $4,000 in an old 401k and I'm not contributing. $300 in savings."
+   },
+   {
+    "timestamp": "2026-10-25",
+    "text": "landlord just told me rent goes up to $1,725 starting January"
+   }
+  ],
+  "facts": [
+   "Take-home income: $3,100/mo",
+   "Current budget: needs $3,590 (116%), wants $145 (5%), savings $0 (0%), unassigned -$635 (-20%)",
+   "Essential costs (never cut): Rent $1,725/mo; Daycare $900/mo; Groceries $520/mo; Utilities $140/mo; Car insurance $160/mo; Phone bill $60/mo; Credit card (minimum payment) $85/mo",
+   "Discretionary spending: Streaming $25/mo; Takeout $120/mo",
+   "Debts: Credit card $2,800 at 26.9% APR, minimum $85/mo",
+   "Cash savings: $300 = 0.1 months of essential costs (guideline: 3)",
+   "Goal: Emergency fund $1,500 by Jun 2027: OFF TRACK, needs $214/mo (now $0/mo)",
+   "Retirement: age 34, target 67; current budget gets there at not reachable by 100"
+  ]
+ },
+ "seconds": 17.55
+}

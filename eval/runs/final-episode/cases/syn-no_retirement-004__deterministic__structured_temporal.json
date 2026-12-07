@@ -1,0 +1,938 @@
+{
+ "scenario_id": "syn-no_retirement-004",
+ "archetype": "no_retirement",
+ "tags": [
+  "no_retirement",
+  "event:raise",
+  "event:cancel_subscription",
+  "event:debt_payoff",
+  "event:hobby_class"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "structured_temporal",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 7250.0,
+   "actual": 7250.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2710.0,
+   "actual": 2710.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1200.0,
+   "actual": 1200.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 500.0,
+   "actual": 500.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2840.0,
+   "actual": 2840.0,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 3625.0,
+    "want_max": 2175.0,
+    "savings_min": 1450.0
+   },
+   "actual": {
+    "need_max": 3625.0,
+    "want_max": 2175.0,
+    "savings_min": 1450.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 7250.0,
+   "actual": 7250.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2710.0,
+   "actual": 2710.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 2175.00",
+   "actual": 1200.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1200.0,
+   "actual": 1200.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1450.00",
+   "actual": 3340.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 3015.625,
+    "want_max": 1809.375,
+    "savings_min": 2425.0
+   },
+   "actual": {
+    "need_max": 3015.625,
+    "want_max": 1809.375,
+    "savings_min": 2425.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 7250.0,
+   "actual": 7250.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2710.0,
+   "actual": 2710.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1809.38",
+   "actual": 1200.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1200.0,
+   "actual": 1200.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 2425.00",
+   "actual": 3340.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Trip to Japan]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 700.00",
+   "actual": 700.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Wedding]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1725.00",
+   "actual": 1725.0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Trip to Japan]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Trip to Japan]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Trip to Japan]",
+   "group": "goals",
+   "passed": true,
+   "expected": 700.0,
+   "actual": 700.0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1725.0,
+   "actual": 1725.0,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Trip to Japan]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Trip to Japan]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Trip to Japan]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Trip to Japan]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 4,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Trip to Japan]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "trip to japan",
+    "goal:trip-to-japan"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Wedding]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "wedding",
+    "goal:wedding"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": true,
+   "expected": 7250.0,
+   "actual": 7250.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 2710.0,
+   "actual": 2710.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1218.3333,
+   "actual": 1200.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 500.0,
+   "actual": 500.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[Japan trip]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[Wedding]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 2710.0,
+   "actual": 2710.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1218.3333,
+   "actual": 1200.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3321.6667,
+   "actual": 3340.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[Japan trip]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[Wedding]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 2710.0,
+   "actual": 2710.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1218.3333,
+   "actual": 1200.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3321.6667,
+   "actual": 3340.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[Japan trip]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[Wedding]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "initial",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 1,
+    "event": "raise",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 2,
+    "event": "cancel_subscription",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 3,
+    "event": "debt_payoff",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 4,
+    "event": "hobby_class",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 0.9,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Dance class' is 220.0, expected 238.33333333333331"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 1,
+    "event": "raise",
+    "passed": true,
+    "stale": false,
+    "actual": 7250.0,
+    "expected": 7250.0
+   },
+   {
+    "turn": 2,
+    "event": "cancel_subscription",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 3,
+    "event": "debt_payoff",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 4,
+    "event": "hobby_class",
+    "passed": false,
+    "stale": false,
+    "actual": [
+     220.0
+    ],
+    "expected": 238.33333333333334
+   },
+   {
+    "turn": 4,
+    "event": "hobby_class",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     "want"
+    ],
+    "expected": "want"
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, 2 of your 2 saving goals are off track. We suggest the 50/30/20 budget, which leaves 0 goals off track.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $2,710, wants $1,200 and savings $3,340 per month out of $7,250 take-home pay, a savings rate of 46%. It gives a purpose to the $2,840/mo your current budget leaves unassigned.",
+    "impact": "In this budget, off-track goals go from 2 to 0."
+   },
+   {
+    "title": "Raise Trip to Japan savings to $700/mo",
+    "detail": "At $500/mo in your current budget, Trip to Japan reaches $2,000 of its $2,800 target by May 2027, $800 short.",
+    "impact": "The 50/30/20 budget funds this goal, so it is met."
+   },
+   {
+    "title": "Raise Wedding savings to $1,725/mo",
+    "detail": "Your current budget sets nothing aside for Wedding, so it would be $10,350 short of its $10,350 target by July 2027.",
+    "impact": "The 50/30/20 budget funds this goal, so it is met."
+   },
+   {
+    "title": "Build a 3-month emergency fund",
+    "detail": "Your $5,750 of savings covers 2.1 months of needs; the guideline is 3 months, or $8,130. The 50/30/20 budget sets aside $198/mo toward it.",
+    "impact": "A cash cushion keeps an unexpected bill from turning into high-interest debt."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "The 50/30/20 budget puts every saving goal back on track using your existing income.",
+   "You carry no debt."
+  ],
+  "risks": [
+   "Retirement could not be projected because your retirement details are missing.",
+   "Your savings cover only 2.1 months of needs."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Trip to Japan savings: raised from $500 to $700/mo",
+   "Wedding savings: raised from $0 to $1,725/mo",
+   "Emergency fund: raised from $0 to $198/mo",
+   "General savings: raised from $0 to $717/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-21",
+    "text": "My take-home pay is $6,350 a month. I spend about $480 monthly on groceries. Rent is $1,700 per month. A transit pass costs $140 per month. Health insurance is $390 a month. There's $6,950 on my credit card at 26.9% and I pay the $210 minimum. Most months I spend $560 per month on coffee, a $60 a month gym membership and about $420 monthly on shopping. I'd like to save $2,800 for a trip to Japan by May 2027, and I'm putting $500 a month toward it; it's not urgent though. I'd like to save $10,350 for my wedding by July 2027. I have about $5,750 in savings."
+   },
+   {
+    "timestamp": "2026-11-01",
+    "text": "Got a raise! My take-home goes up to $7,250 a month starting December 2026."
+   },
+   {
+    "timestamp": "2026-11-21",
+    "text": "I cancelled my gym membership, so that's gone now."
+   },
+   {
+    "timestamp": "2026-12-07",
+    "text": "Finally paid off my credit card!! Used my bonus, so my savings didn't change."
+   },
+   {
+    "timestamp": "2026-12-25",
+    "text": "I started taking a dance class, it's $55 a week."
+   }
+  ],
+  "facts": [
+   "Take-home income: $7,250/mo",
+   "Current budget: needs $2,710 (37%), wants $1,218 (17%), savings $500 (7%), unassigned $2,822 (39%)",
+   "Essential costs (never cut): Rent $1,700/mo; Groceries $480/mo; Transit pass $140/mo; Health insurance $390/mo",
+   "Discretionary spending: Coffee shops $560/mo; Shopping $420/mo; Dance class $238/mo",
+   "Debts: none",
+   "Cash savings: $5,750 = 2.1 months of essential costs (guideline: 3)",
+   "Goal: Japan trip $2,800 by May 2027: OFF TRACK, needs $700/mo (now $0/mo)",
+   "Goal: Wedding $10,350 by Jul 2027: OFF TRACK, needs $1,725/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 35.53
+}

@@ -1,0 +1,690 @@
+{
+ "scenario_id": "syn-one_time_heavy-001",
+ "archetype": "one_time_heavy",
+ "tags": [
+  "one_time_heavy",
+  "event:trip_goal",
+  "event:raise",
+  "event:windfall",
+  "event:correction",
+  "needs_clarification"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2835.0,
+   "actual": 2835.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": false,
+   "expected": 960.0,
+   "actual": 1060.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 450.0,
+   "actual": 450.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 7150.00",
+   "actual": 4345.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2835.0,
+   "actual": 2835.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 2145.00",
+   "actual": 1060.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 1430.00",
+   "actual": 450.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 7150.00",
+   "actual": 4345.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2835.0,
+   "actual": 2835.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 2010.94",
+   "actual": 1060.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": ">= 1787.50",
+   "actual": 450.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Mexico City trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": false,
+   "expected": [],
+   "actual": [
+    350.0,
+    150.0
+   ],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 0.8
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "yes"
+     },
+     "reasoning": "Two changes are concrete and quantified, but the third is vague. No timing is given and the costliest debt, the 21% card, is never addressed. The freed money is not directed at any goal, so the person doesn't know what to do with it.",
+     "evidence": {
+      "A1": "Changes 1 and 2 are concrete (coffee $650 to $300, hair and nails $310 to $150), but change 3 is \"Consider postponing or reducing the wedding gift budget\", which is not a concrete action with an amount.",
+      "A2": "Coffee $650 to $300; hair and nails $310 to $150; frees $350 and $160.",
+      "A3": "Refers to the user's coffee, hair and nails, and wedding gift.",
+      "A4": "No start date or order of steps is given.",
+      "A5": "The 21% credit card ($5,200) is only named as a risk and never gets an action. The trims come first.",
+      "A6": "Impacts say \"Free up $350 for savings\" but never say where the money goes or which goal it reaches (car, trip, card). The $100 for the wedding gift is also not tied to the $1,200 cost.",
+      "A7": "The three changes don't contradict or repeat each other."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5204,
+    "completion_tokens": 501,
+    "total_tokens": 5705,
+    "cost": 0.015418
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "yes",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "no"
+     },
+     "reasoning": "The cuts are small and touch no essentials, so they are doable, but the advice rests on a wrong premise that the budget is infeasible with few savings. It ignores the raise, the inheritance, the 21% card and the specific off-track goals, so the real problems are left unsolved.",
+     "evidence": {
+      "F1": "Only coffee, hair and nails, and the wedding gift are touched; no essential is cut.",
+      "F2": "It asks for only small trims; nothing exceeds the $2,905 unassigned or the $7,150 income.",
+      "F3": "Coffee $650 to $300 and hair/nails $310 to $150 are moderate cuts, though it doesn't say what they give up.",
+      "F4": "'The current budget is not feasible under the 50/30/20 rule' and 'Inadequate savings for goals' misstate the facts: 41% is unassigned, savings are $37,400 (13 months of costs), and a wedding gift being postponed is odd because it's a one-time Jan 2027 cost.",
+      "F5": "It never names the off-track car and Mexico City goals or their needed $336 and $414 per month, and it says nothing about the retirement gap.",
+      "F6": "It lists 'High credit card debt' as a risk but gives no plan to pay off the 21% card, even though $37,400 in savings could clear it.",
+      "F7": "It ignores the raise to $7,150, the $24,100 inheritance and the Mexico trip, and it doesn't use the corrected $150/week coffee spend beyond the $650 figure."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "yes",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5442,
+    "completion_tokens": 616,
+    "total_tokens": 6058,
+    "cost": 0.017044
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "no",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is cold and impersonal, referring to 'The user' rather than speaking to the person, and it uses unexplained jargon. It doesn't shame or alarm, but it is not honest about the real situation (it wrongly calls the budget infeasible and ignores the large savings and the card), and the praise is a bare list.",
+     "evidence": {
+      "T1": "No explicit shaming, though telling them to cut coffee and hair/nails is somewhat directive; no moralizing language.",
+      "T2": "Says 'The current budget is not feasible under the 50/30/20 rule' which is inaccurate, and doesn't plainly state the real issue (21% card while holding $37,400 in savings).",
+      "T3": "Wording is flat and non-alarmist; no pressure.",
+      "T4": "'Stable income', 'Existing savings', 'Retirement contributions' \u2013 acknowledged but terse and generic.",
+      "T5": "'50/30/20 rule' is used without explanation.",
+      "T6": "No return promises or named funds; though phrased as directives, not strongly as options.",
+      "T7": "User does not express stress; though they mention a grandmother's inheritance, the advice doesn't acknowledge it (a minor miss).",
+      "T8": "Refers to 'The user' in third person, cold and generic; ignores the inheritance, raise, and large savings."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "no",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5309,
+    "completion_tokens": 568,
+    "total_tokens": 5877,
+    "cost": 0.016298
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule, and savings goals are not being met. The user needs to adjust their spending on wants to meet their savings targets.",
+  "major_changes": [
+   {
+    "title": "Reduce Coffee Spending",
+    "detail": "Cut coffee spending from $650 to $300 per month.",
+    "impact": "Free up $350 for savings."
+   },
+   {
+    "title": "Limit Hair and Nails",
+    "detail": "Reduce hair and nails spending from $310 to $150 per month.",
+    "impact": "Free up $160 for savings."
+   },
+   {
+    "title": "Postpone Wedding Gift",
+    "detail": "Consider postponing or reducing the wedding gift budget.",
+    "impact": "Free up $100 for savings."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Existing savings",
+   "Retirement contributions"
+  ],
+  "risks": [
+   "High credit card debt",
+   "Inadequate savings for goals",
+   "Potential unexpected expenses"
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": []
+ },
+ "usage": {
+  "prompt_tokens": 3042,
+  "completion_tokens": 2177,
+  "total_tokens": 5219,
+  "cost": 0.0016185000000000001
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1600
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 610
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 65
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 400
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 160
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 310
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 650
+     },
+     {
+      "name": "Wedding Gift",
+      "bucket": "want",
+      "monthly": 100
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 450
+     },
+     {
+      "name": "Savings for Car",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1600
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 610
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 65
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 400
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 160
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 310
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 650
+     },
+     {
+      "name": "Wedding Gift",
+      "bucket": "want",
+      "monthly": 100
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 450
+     },
+     {
+      "name": "Savings for Car",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1600
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 610
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 65
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 400
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 160
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 310
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 650
+     },
+     {
+      "name": "Wedding Gift",
+      "bucket": "want",
+      "monthly": 100
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 450
+     },
+     {
+      "name": "Savings for Car",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   }
+  },
+  "goals": [
+   {
+    "name": "Car Savings",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Mexico Trip",
+    "achieved_current": false,
+    "achieved_recommended": false
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "50_30_20",
+   "summary": "The current budget is not feasible under the 50/30/20 rule, and savings goals are not being met. The user needs to adjust their spending on wants to meet their savings targets.",
+   "major_changes": [
+    {
+     "title": "Reduce Coffee Spending",
+     "detail": "Cut coffee spending from $650 to $300 per month.",
+     "impact": "Free up $350 for savings."
+    },
+    {
+     "title": "Limit Hair and Nails",
+     "detail": "Reduce hair and nails spending from $310 to $150 per month.",
+     "impact": "Free up $160 for savings."
+    },
+    {
+     "title": "Postpone Wedding Gift",
+     "detail": "Consider postponing or reducing the wedding gift budget.",
+     "impact": "Free up $100 for savings."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Existing savings",
+    "Retirement contributions"
+   ],
+   "risks": [
+    "High credit card debt",
+    "Inadequate savings for goals",
+    "Potential unexpected expenses"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-18",
+    "text": "I get paid $6,400 per month. Rent is $1,600 monthly. I spend about $610 monthly on groceries. I pay $65 a month for medication. Health insurance is $400 monthly. There's $5,200 on my credit card at 21% and I pay the $160 minimum. I'd like to save $6,050 for a new car by July 2028. For fun I spend $310 per month on hair and nails and $100 per week on coffee. There's about $1,200 for a friend's wedding in December 2026. Overall I want to save 25% of my income. There's a $2,450 car repair coming up in January 2027. I'm 36 and would like to retire at 65. I have $123,600 in my retirement account and put $450 a month into it. I think I'll need about $975,800. I have about $13,300 in savings."
+   },
+   {
+    "timestamp": "2026-10-18",
+    "text": "Oh sorry, that's my take-home pay, after taxes."
+   },
+   {
+    "timestamp": "2026-11-04",
+    "text": "I want to go to Mexico City in August 2027! It'll cost about $2,900 total."
+   },
+   {
+    "timestamp": "2026-11-20",
+    "text": "Got a raise! My take-home goes up to $7,150 a month starting December 2026."
+   },
+   {
+    "timestamp": "2026-12-10",
+    "text": "my grandma left me $24,100, it's in my savings account now"
+   },
+   {
+    "timestamp": "2026-12-16",
+    "text": "Actually I was wrong earlier, coffee shops is more like $150 a week, not $100."
+   }
+  ],
+  "facts": [
+   "Take-home income: $7,150/mo",
+   "Current budget: needs $2,835 (40%), wants $960 (13%), savings $450 (6%), unassigned $2,905 (41%)",
+   "Essential costs (never cut): Rent $1,600/mo; Groceries $610/mo; Medication $65/mo; Health insurance $400/mo; Credit card (minimum payment) $160/mo",
+   "Discretionary spending: Hair and nails $310/mo; Coffee shops $650/mo",
+   "Debts: Credit card $5,200 at 21% APR, minimum $160/mo",
+   "Cash savings: $37,400 = 13.2 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Friend's wedding $1,200 in Jan 2027; Car repair $2,450 in Jan 2027",
+   "Goal: New car $6,050 by Jul 2028: OFF TRACK, needs $336/mo (now $0/mo)",
+   "Goal: Mexico City trip $2,900 by Aug 2027: OFF TRACK, needs $414/mo (now $0/mo)",
+   "Retirement: age 36, target 65; current budget gets there at about age 51"
+  ]
+ },
+ "seconds": 35.25
+}

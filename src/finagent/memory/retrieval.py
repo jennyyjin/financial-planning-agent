@@ -18,7 +18,7 @@ from finagent.llm import Message
 from finagent.memory.base import MemoryStrategy, Role, Turn, current_date_line, estimate_tokens
 from finagent.schema import MemoryMethod
 
-DEFAULT_TOP_K = 4
+DEFAULT_TOP_K = 16  # tuned on the dev conversations (11-14): 4 lost most of a long profile
 SECTION_QUERIES = {
     "income": "income salary pay paycheck take home net gross job earn raise laid off unemployment",
     "expenses": "rent bill utilities groceries subscription membership spend dining insurance phone class",

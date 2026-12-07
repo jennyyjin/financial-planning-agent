@@ -385,8 +385,22 @@ def test_deficit_trims_goal_excess_above_requirement_first(normalized_named, con
     deficit = [a for a in budget.adjustments if a.rule == "deficit.reduce_savings"]
     assert [a.line_id for a in deficit] == ["goal:house-down-payment:contribution"]
     assert (deficit[0].before_monthly, deficit[0].after_monthly) == pytest.approx((1000, 900))
-    assert line(budget, "goal:wedding:contribution").monthly_amount == pytest.approx(500)
+    # The house's remaining 66.67 above its requirement then moves to the short wedding goal.
+    assert line(budget, "goal:house-down-payment:contribution").monthly_amount == pytest.approx(30000 / 36)
+    assert line(budget, "goal:wedding:contribution").monthly_amount == pytest.approx(500 + 900 - 30000 / 36)
     assert budget.totals.unallocated == pytest.approx(0)
+
+
+def test_surplus_moves_goal_excess_to_short_goal(normalized_named, config):
+    # House stated at 1000 (needs 833.33); with no surplus left, the 166.67 excess goes to the short wedding.
+    norm = _big_goals_with_house_line(normalized_named, 1000, 4810)
+    budget = fallback_restructure(norm, R50, config)
+    assert line(budget, "goal:house-down-payment:contribution").monthly_amount == pytest.approx(30000 / 36)
+    moves = [a for a in budget.adjustments if a.rule == "surplus.goal_rebalance" and a.action.value == "reduce"]
+    assert [a.line_id for a in moves] == ["goal:house-down-payment:contribution"]
+    assert moves[0].after_monthly == pytest.approx(30000 / 36)
+    wedding = [a for a in budget.adjustments if a.line_id == "goal:wedding:contribution"]
+    assert len(wedding) <= 1  # one allocate record per goal line
 
 
 def test_deficit_cuts_same_line_twice_keeps_one_record(normalized_named, config):

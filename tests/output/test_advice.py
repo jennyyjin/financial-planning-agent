@@ -256,7 +256,8 @@ def test_current_recommended_when_it_dominates(complete):
     ctx.retirement[BudgetId.current] = faster
     assert choose_budget(ctx) is BudgetId.current
     rec = fallback_recommendation(ctx)
-    assert rec.major_changes[0].title == "Keep following your current budget"
+    assert "Keep following your current budget" in [c.title for c in rec.major_changes]
+    assert rec.major_changes[0].detail.startswith("A good place to start this month: ")
 
 
 # --- review regressions: advice wording matches the plan -------------------------------------------
@@ -322,3 +323,17 @@ def test_fallback_makes_no_false_claims():
     for name in ALL_PROFILES:
         ctx = build_context(name)
         assert false_claims(ctx, fallback_recommendation(ctx)) == [], name
+
+
+def test_floored_whole_number_is_grounded():
+    """'age 49' for a projected 49.7 is a plain reading of the plan, not an invented number."""
+    assert find_ungrounded(["You could retire at age 49."], [49.6667]) == []
+    assert find_ungrounded(["You could retire at age 47."], [49.6667]) == [47.0]
+
+
+def test_first_change_says_where_to_start(complete):
+    rec = fallback_recommendation(build_context("complete"))
+    assert rec.major_changes[0].detail.startswith("A good place to start this month: ")
+    titles = [c.title for c in rec.major_changes]
+    assert len(set(titles)) == len(titles)
+    assert "50% of take-home pay for needs" in rec.summary

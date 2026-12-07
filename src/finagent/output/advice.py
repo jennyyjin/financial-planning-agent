@@ -46,6 +46,11 @@ SECTIONS: tuple[str, ...] = ("budgets", "forecasts", "retirement", "metrics")
 RULE_CONSTANTS: tuple[float, ...] = (50, 30, 20, 5, 3, 8, 62.5, 37.5, 4, 25, 12)
 MAX_MAJOR_CHANGES = 5
 MIN_MAJOR_CHANGES = 3
+# Plain-words explanation of each restructured budget, given the first time the advice names it.
+BUDGET_EXPLAINED: dict[BudgetId, str] = {
+    BudgetId.rule_50_30_20: "50% of take-home pay for needs, 30% for wants and 20% for savings",
+    BudgetId.goals_5_3: "your goals are funded first, then the rest is split 5 to 3 between needs and wants",
+}
 
 
 # --- Plan context -------------------------------------------------------------------
@@ -298,6 +303,8 @@ def _grounded(value: float, precision: float, allowed: list[float], decade: bool
         return True
     if decade:
         return any(value <= a < value + 10 for a in allowed)
+    if value == int(value) and any(value == math.floor(a) for a in allowed):
+        return True  # a whole number rounded down, e.g. "age 49" for a projected 49.7
     return any(abs(value - a) <= max(0.51, min(precision, 0.05 * a)) for a in allowed)
 
 
@@ -516,10 +523,14 @@ def _cuts_change(ctx: PlanContext, rid: BudgetId, allowed: list[float]) -> Optio
         return None
     cuts = sorted(cuts, key=lambda a: (-(a.before_monthly - a.after_monthly), a.line_id))[:3]
     names = [_line_name(budget, a.line_id) for a in cuts]
-    detail = "; ".join(
-        f"{name} from {_usd(a.before_monthly)} to {_usd(a.after_monthly)}" for a, name in zip(cuts, names)
+    detail = f"The {BUDGET_LABELS[rid]} trims " + "; ".join(
+        f"{name.lower()} from {_usd(a.before_monthly)} to {_usd(a.after_monthly)}" for a, name in zip(cuts, names)
     ) + "."
-    if not find_ungrounded([cuts[0].rationale], allowed):
+    if any(a.after_monthly <= 0.5 for a in cuts):
+        detail += " Anything cut to $0 is given up entirely; keeping a small amount may be easier to stick to."
+    else:
+        detail += " You would give up part of that spending, not all of it."
+    if not cuts[0].rationale.startswith("Fallback rule") and not find_ungrounded([cuts[0].rationale], allowed):
         detail += f" Rationale: {cuts[0].rationale}"
     cur_want, rec_want = ctx.budgets[BudgetId.current].totals.want, budget.totals.want
     if cur_want - rec_want > 0.5:
@@ -541,7 +552,14 @@ def _goal_changes(ctx: PlanContext, rid: BudgetId) -> list[MajorChange]:
     rec_verdicts = {v.goal_id: v for v in ctx.forecasts[rid].goals}
     for v in _off_track(ctx.forecasts[BudgetId.current])[:2]:
         name = _goal_name(ctx, v.goal_id)
-        title = f"Raise {name} savings to {_usd(v.required_monthly)}/mo" if v.required_monthly else f"Close the {name} gap"
+        rec = rec_verdicts.get(v.goal_id)
+        unfunded = rid is not BudgetId.current and rec is not None and rec.status not in (GoalStatus.met, GoalStatus.on_track)
+        if unfunded:  # asking for the full amount would contradict the budget we recommend
+            title = f"Consider a later deadline or a smaller target for {name}"
+        elif v.required_monthly:
+            title = f"Raise {name} savings to {_usd(v.required_monthly)}/mo"
+        else:
+            title = f"Close the {name} gap"
         by = f" by {v.deadline:%B %Y}" if v.deadline else ""
         contribution = _goal_contribution(ctx.budgets[BudgetId.current], v.goal_id)
         if contribution > 0.5:
@@ -551,14 +569,13 @@ def _goal_changes(ctx: PlanContext, rid: BudgetId) -> list[MajorChange]:
         else:
             detail = (f"Your current budget sets nothing aside for {name}, so it would be "
                       f"{_usd(v.shortfall)} short of its {_usd(v.target_amount or 0.0)} target{by}.")
-        rec = rec_verdicts.get(v.goal_id)
         if rid is BudgetId.current or rec is None:
             impact = "Meeting the required contribution closes the gap by the deadline."
         elif rec.status in (GoalStatus.met, GoalStatus.on_track):
             impact = f"The {BUDGET_LABELS[rid]} funds this goal, so it is {rec.status.value.replace('_', ' ')}."
         else:
-            impact = (f"Even the {BUDGET_LABELS[rid]} leaves it {_usd(rec.shortfall)} short; "
-                      "consider a later deadline or a smaller target.")
+            impact = (f"Even the {BUDGET_LABELS[rid]} leaves it {_usd(rec.shortfall)} short, so the "
+                      "current deadline and target can't both be met.")
         refs = [f"forecasts.current.goals.{v.goal_id}"]
         if rid is not BudgetId.current:
             refs.append(f"forecasts.{rid.value}.goals.{v.goal_id}")
@@ -580,7 +597,7 @@ def _debt_change(ctx: PlanContext, rid: BudgetId) -> Optional[MajorChange]:
     if extra is not None:
         detail += f" The {label} adds {_usd(extra.monthly_amount)}/mo on top of the minimum."
         refs.append(f"budgets.{rv}.lines.{extra.id}")
-        title, impact = f"Pay down {debt.name} first", "Paying it down first is a guaranteed saving on interest."
+        title, impact = f"Pay down {debt.name} first", "Every extra dollar paid on it saves interest you would otherwise owe."
     else:
         # The budget itself has no room to prepay it: say so instead of advising what it does not do.
         others = [b for b in RESTRUCTURED if b is not rid and b in ctx.budgets and _debt_extra(ctx.budgets[b], debt.id)]
@@ -593,7 +610,7 @@ def _debt_change(ctx: PlanContext, rid: BudgetId) -> Optional[MajorChange]:
             detail += (" None of the budgets has money left for extra payments after essentials, upcoming one-time "
                        "costs and the savings floor, so only the minimum is paid.")
         title = f"Pay down {debt.name} as soon as there is room"
-        impact = "Paying more than the minimum, once you can, is a guaranteed saving on interest."
+        impact = "Paying more than the minimum, once you can, cuts the interest you pay."
     if end is not None:
         impact = f"Projected balance after 12 months: {_usd(end)} in the {label}. " + impact
         refs.append(f"forecasts.{rv}.end_state.debt_balances.{debt.id}")
@@ -731,7 +748,7 @@ def _summary(ctx: PlanContext, status: OverallStatus, rid: BudgetId) -> str:
     if rid is BudgetId.current:
         rec, lead = "Your current budget performs best of the three options, so we suggest keeping it", "; it "
     else:
-        rec, lead = f"We suggest the {BUDGET_LABELS[rid]}", ", which "
+        rec, lead = f"We suggest the {BUDGET_LABELS[rid]} ({BUDGET_EXPLAINED[rid]})", ", which "
         if any(v.deadline is not None for v in ctx.forecasts[rid].goals):
             rec_off = len(_off_track(ctx.forecasts[rid]))
             clauses.append(f"leaves {rec_off} goal{'s' if rec_off != 1 else ''} off track")
@@ -781,7 +798,8 @@ def _strengths(ctx: PlanContext, rid: BudgetId) -> list[str]:
         if v.status in (GoalStatus.met, GoalStatus.on_track):
             out.append(f"{_goal_name(ctx, v.goal_id)} is {v.status.value.replace('_', ' ')} in your current budget.")
     rate = ctx.metrics.per_budget[cur.value].savings_rate
-    if rate is not None and rate >= 0.2:
+    # Saving more than you earn (or while cash runs out) is a deficit, not a strength.
+    if rate is not None and 0.2 <= rate <= 1 and not forecast.cash_shortfall_months:
         out.append(f"You already save {_pct(rate)} of take-home pay, above the 20% guideline.")
     if ctx.metrics.per_budget[cur.value].savings_target_met and ctx.metrics.savings_target_monthly:
         out.append(f"Your current budget meets your savings target of {_usd(ctx.metrics.savings_target_monthly)}/mo.")
@@ -843,25 +861,64 @@ def _risks(ctx: PlanContext, rid: BudgetId, allowed: list[float]) -> list[str]:
     return out
 
 
+FIRST_STEP = "A good place to start this month: "
+
+
+def mark_first_step(rec: Recommendation) -> Recommendation:
+    """Say plainly that the first major change is the one to start with (once, whoever wrote it)."""
+    if not rec.major_changes:
+        return rec
+    first = rec.major_changes[0]
+    if first.detail.lower().startswith(("start here", FIRST_STEP.lower())):
+        return rec
+    marked = first.model_copy(update={"detail": FIRST_STEP + first.detail})
+    return rec.model_copy(update={"major_changes": [marked, *rec.major_changes[1:]]})
+
+
+def _ordered_changes(ctx: PlanContext, rid: BudgetId, allowed: list[float]) -> list[MajorChange]:
+    """The changes, most urgent first, with no change that only restates the others.
+
+    The order is: stop negative cash, then high-interest debt, a near-empty cushion, off-track goals,
+    the budget's cuts, retirement, and a cushion below the guideline. "Switch to the X budget" is kept only
+    when the budget has no cuts to show for itself, since the cuts and goal changes already say what it does.
+    """
+    cuts = _cuts_change(ctx, rid, allowed)
+    budget_change = cuts if cuts is not None else _switch_change(ctx, rid)
+    emergency = _emergency_change(ctx, rid)
+    months = ctx.metrics.emergency_fund_months
+    thin = emergency is not None and months is not None and months < 1
+    shortfall = bool(ctx.forecasts[BudgetId.current].cash_shortfall_months) and rid is not BudgetId.current
+    candidates: list[Optional[MajorChange]] = [
+        budget_change if shortfall else None,
+        _debt_change(ctx, rid),
+        emergency if thin else None,
+        *_goal_changes(ctx, rid),
+        None if shortfall or rid is BudgetId.current else budget_change,
+        _retirement_change(ctx, rid),
+        None if thin else emergency,
+        budget_change if rid is BudgetId.current else None,
+    ]
+    changes = [c for c in candidates if c is not None]
+    if emergency is not None and any("emergency" in c.title.lower() for c in changes if c is not emergency):
+        changes.remove(emergency)  # an emergency-fund goal already covers it
+        emergency = None
+    if emergency is not None and len(changes) > MAX_MAJOR_CHANGES and emergency in changes[MAX_MAJOR_CHANGES:]:
+        changes.remove(emergency)  # the emergency fund is always one of the changes when it is short
+        changes.insert(MAX_MAJOR_CHANGES - 1, emergency)
+    return changes[:MAX_MAJOR_CHANGES]
+
+
 def fallback_recommendation(context: PlanContext) -> Recommendation:
     """Deterministic templated recommendation (generated_by=fallback); every number comes from the plan."""
     allowed = allowed_values(context)
     status = overall_status(context)
     rid = choose_budget(context)
-    candidates: list[Optional[MajorChange]] = [
-        _switch_change(context, rid),
-        _debt_change(context, rid),
-        *_goal_changes(context, rid),
-        _cuts_change(context, rid, allowed),
-        _retirement_change(context, rid),
-        _emergency_change(context, rid),
-    ]
-    changes = [c for c in candidates if c is not None][:MAX_MAJOR_CHANGES]
+    changes = _ordered_changes(context, rid, allowed)
     for filler in _filler_changes(context, rid):
         if len(changes) >= MIN_MAJOR_CHANGES:
             break
         changes.append(filler)
-    return Recommendation(
+    return mark_first_step(Recommendation(
         overall_status=status,
         summary=_summary(context, status, rid),
         recommended_budget=rid,
@@ -869,4 +926,4 @@ def fallback_recommendation(context: PlanContext) -> Recommendation:
         strengths=_strengths(context, rid),
         risks=_risks(context, rid, allowed),
         generated_by=GeneratedBy.fallback,
-    )
+    ))

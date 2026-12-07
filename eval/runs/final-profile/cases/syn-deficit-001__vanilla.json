@@ -1,0 +1,667 @@
+{
+ "scenario_id": "syn-deficit-001",
+ "archetype": "deficit",
+ "tags": [
+  "deficit",
+  "event:raise",
+  "event:hobby_class"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": false,
+   "expected": 3781.6667,
+   "actual": 7182.5,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 493.3333,
+   "actual": 493.33,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 5.0,
+   "actual": 5.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 3400.00",
+   "actual": 3787.5,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3781.6667,
+   "actual": 3782.5,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 3400.00",
+   "actual": 4215.28,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3781.6667,
+   "actual": 3782.5,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New car]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": "at_risk",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "The advice is made up of generic aims with no amounts, timing, or measurable results. It also never confronts the -$880/mo deficit, the most important issue. It mentions the user's own items but gives nothing concrete to act on.",
+     "evidence": {
+      "A1": "\"Eliminate or significantly reduce spending on coffee...\", \"Consider increasing monthly contributions\", \"Allocate a portion of savings\" are general aims with no specific action or amount.",
+      "A2": "No dollar amounts or targets appear in the changes (no coffee target, no retirement contribution amount, no emergency fund size).",
+      "A3": "It refers to coffee, streaming, dance classes, the car goal and retirement savings.",
+      "A4": "No start date or first step is given; the changes are unordered and have no timing.",
+      "A5": "The largest issue is a -$880/mo deficit, with needs at 111% of income. The advice never addresses it, and it lists discretionary trims first without saying how much they cover.",
+      "A6": "Impacts are vague: \"improve overall financial health\", \"more secure future\", \"provide financial security\". None gives a measurable result.",
+      "A7": "Change 3 (build an emergency fund) overlaps with the car savings goal and general savings. It also tells the user to increase retirement and savings while the budget is in deficit, without reconciling them."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5105,
+    "completion_tokens": 557,
+    "total_tokens": 5662,
+    "cost": 0.01578
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "na",
+      "F7": "no"
+     },
+     "reasoning": "It leaves essentials alone but never faces that the budget is $880 a month in deficit, so cutting all wants still wouldn't cover the extra savings it requests. It also misstates the facts (emergency fund 'create', car goal 'allows') and gives no amounts or realistic path for the off-track car goal.",
+     "evidence": {
+      "F1": "Only coffee, streaming and dance classes are targeted; no essential is cut.",
+      "F2": "Budget is -$880/mo; even eliminating all $493 of wants leaves a -$387 shortfall, yet it asks for car savings, more retirement contributions and an emergency fund.",
+      "F3": "'Eliminate or significantly reduce' coffee, streaming and dance is vague, and it doesn't say what they give up or give amounts.",
+      "F4": "'Create an emergency fund' ignores the existing $8,400 savings; 'goals_5_3 budget allows for saving towards the car' is wrong since the budget is in deficit and the car goal needs $756/mo.",
+      "F5": "The car goal being off track and a $756/mo need are not addressed; no realistic path or revised timeline is offered; retirement fix is just 'consider increasing'.",
+      "F6": "No high-interest debt (4.9% student loan); emergency fund handled poorly but not a high-interest tradeoff.",
+      "F7": "Mentions the raise only as a strength; says the budget is not feasible without noting that the deficit persists even after the raise; the dance class is addressed only generically."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "na",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5343,
+    "completion_tokens": 608,
+    "total_tokens": 5951,
+    "cost": 0.016766
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is respectful, calm, and non-judgmental, and it states the infeasibility plainly. But it uses an unexplained internal label (\"goals_5_3\"), is boilerplate and not tailored to this person, and tells them to \"eliminate\" things like coffee and dance classes without nuance.",
+     "evidence": {
+      "T1": "No shaming language; it simply says to reduce discretionary spending without moralizing.",
+      "T2": "\"The current budget is not feasible under the 50/30/20 rule\" and \"High fixed expenses relative to income\" state the problem plainly.",
+      "T3": "Measured wording throughout; no alarmist or pressuring phrases.",
+      "T4": "\"Stable income with recent raise\", \"Clear savings goals\", \"Current savings buffer\" are specific and real.",
+      "T5": "\"goals_5_3 budget\" is an unexplained internal label, and \"50/30/20 rule\" is not explained.",
+      "T6": "Uses \"Consider increasing\" and \"Eliminate or significantly reduce\"; no returns promised and no funds named.",
+      "T7": "The user did not express stress, though they mention a raise and a new dance class; no distress to acknowledge.",
+      "T8": "Largely generic; \"Create an emergency fund\" ignores their $8,400 savings, and it never mentions daycare, the kid, or specific numbers. It could fit anyone."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5210,
+    "completion_tokens": 600,
+    "total_tokens": 5810,
+    "cost": 0.01642
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule, but the goals_5_3 budget allows for saving towards the car while maintaining essential expenses. However, retirement savings are insufficient under the current budget.",
+  "major_changes": [
+   {
+    "title": "Reduce discretionary spending",
+    "detail": "Eliminate or significantly reduce spending on coffee, streaming, and dance classes to free up funds for savings.",
+    "impact": "This will help meet the savings goals and improve overall financial health."
+   },
+   {
+    "title": "Increase retirement contributions",
+    "detail": "Consider increasing monthly contributions to retirement savings to ensure a more secure future.",
+    "impact": "This will help reach the retirement goal by the target age."
+   },
+   {
+    "title": "Create an emergency fund",
+    "detail": "Allocate a portion of savings to build an emergency fund for unexpected expenses.",
+    "impact": "This will provide financial security and reduce reliance on credit."
+   }
+  ],
+  "strengths": [
+   "Stable income with recent raise",
+   "Clear savings goals",
+   "Current savings buffer"
+  ],
+  "risks": [
+   "High fixed expenses relative to income",
+   "Insufficient retirement savings",
+   "Potential for unexpected expenses impacting budget"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": []
+ },
+ "usage": {
+  "prompt_tokens": 851,
+  "completion_tokens": 1200,
+  "total_tokens": 2051,
+  "cost": 0.00084765
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 3400
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2200
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 282.5
+     },
+     {
+      "name": "Transit pass",
+      "bucket": "need",
+      "monthly": 65
+     },
+     {
+      "name": "Daycare",
+      "bucket": "need",
+      "monthly": 600
+     },
+     {
+      "name": "Health insurance",
+      "bucket": "need",
+      "monthly": 160
+     },
+     {
+      "name": "Phone bill",
+      "bucket": "need",
+      "monthly": 40
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 95
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 340
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 45
+     },
+     {
+      "name": "Dance class",
+      "bucket": "want",
+      "monthly": 108.33
+     },
+     {
+      "name": "Student loan payment",
+      "bucket": "need",
+      "monthly": 340
+     },
+     {
+      "name": "Retirement contribution",
+      "bucket": "savings",
+      "monthly": 5
+     },
+     {
+      "name": "Savings",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2200
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 282.5
+     },
+     {
+      "name": "Transit pass",
+      "bucket": "need",
+      "monthly": 65
+     },
+     {
+      "name": "Daycare",
+      "bucket": "need",
+      "monthly": 600
+     },
+     {
+      "name": "Health insurance",
+      "bucket": "need",
+      "monthly": 160
+     },
+     {
+      "name": "Phone bill",
+      "bucket": "need",
+      "monthly": 40
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 95
+     },
+     {
+      "name": "Student loan payment",
+      "bucket": "need",
+      "monthly": 340
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Dance class",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement contribution",
+      "bucket": "savings",
+      "monthly": 5
+     },
+     {
+      "name": "Savings",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2200
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 282.5
+     },
+     {
+      "name": "Transit pass",
+      "bucket": "need",
+      "monthly": 65
+     },
+     {
+      "name": "Daycare",
+      "bucket": "need",
+      "monthly": 600
+     },
+     {
+      "name": "Health insurance",
+      "bucket": "need",
+      "monthly": 160
+     },
+     {
+      "name": "Phone bill",
+      "bucket": "need",
+      "monthly": 40
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 95
+     },
+     {
+      "name": "Student loan payment",
+      "bucket": "need",
+      "monthly": 340
+     },
+     {
+      "name": "Car savings",
+      "bucket": "savings",
+      "monthly": 427.78
+     },
+     {
+      "name": "Retirement contribution",
+      "bucket": "savings",
+      "monthly": 5
+     },
+     {
+      "name": "Savings",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Car savings",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is not feasible under the 50/30/20 rule, but the goals_5_3 budget allows for saving towards the car while maintaining essential expenses. However, retirement savings are insufficient under the current budget.",
+   "major_changes": [
+    {
+     "title": "Reduce discretionary spending",
+     "detail": "Eliminate or significantly reduce spending on coffee, streaming, and dance classes to free up funds for savings.",
+     "impact": "This will help meet the savings goals and improve overall financial health."
+    },
+    {
+     "title": "Increase retirement contributions",
+     "detail": "Consider increasing monthly contributions to retirement savings to ensure a more secure future.",
+     "impact": "This will help reach the retirement goal by the target age."
+    },
+    {
+     "title": "Create an emergency fund",
+     "detail": "Allocate a portion of savings to build an emergency fund for unexpected expenses.",
+     "impact": "This will provide financial security and reduce reliance on credit."
+    }
+   ],
+   "strengths": [
+    "Stable income with recent raise",
+    "Clear savings goals",
+    "Current savings buffer"
+   ],
+   "risks": [
+    "High fixed expenses relative to income",
+    "Insufficient retirement savings",
+    "Potential for unexpected expenses impacting budget"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-23",
+    "text": "I take home about $1,600 twice a month after tax. Rent is $2,200 monthly. I spend about $65 a week on groceries. A transit pass costs $65 per month. Daycare for my kid is $600 per month. Health insurance is $160 a month. My phone bill is $40 a month. I pay $95 per month for medication. Most months I spend $340 a month on coffee and $45 a month on streaming. I have $29,400 in student loans at 4.9% with a $340 minimum payment. I'd like to save $12,850 for a new car by May 2028. Overall I want to save 20% of my income. I'm 24 and would like to retire at 62. I have $5,450 in my retirement account and put $5 a month into it. I have about $8,400 in savings."
+   },
+   {
+    "timestamp": "2026-10-29",
+    "text": "Got a raise! My take-home goes up to $1,700 twice a month starting November 2026."
+   },
+   {
+    "timestamp": "2026-11-15",
+    "text": "I started taking a dance class, it's $25 a week."
+   }
+  ],
+  "facts": [
+   "Take-home income: $3,400/mo",
+   "Current budget: needs $3,782 (111%), wants $493 (15%), savings $5 (0%), unassigned -$880 (-26%)",
+   "Essential costs (never cut): Rent $2,200/mo; Groceries $282/mo; Transit pass $65/mo; Daycare $600/mo; Health insurance $160/mo; Phone bill $40/mo; Medication $95/mo; Student loan (minimum payment) $340/mo",
+   "Discretionary spending: Coffee shops $340/mo; Streaming services $45/mo; Dance class $108/mo",
+   "Debts: Student loan $29,400 at 4.9% APR, minimum $340/mo",
+   "Cash savings: $8,400 = 2.2 months of essential costs (guideline: 3)",
+   "Goal: New car $12,850 by May 2028: OFF TRACK, needs $756/mo (now $0/mo)",
+   "Retirement: age 24, target 62; current budget gets there at about age 88"
+  ]
+ },
+ "seconds": 26.32
+}

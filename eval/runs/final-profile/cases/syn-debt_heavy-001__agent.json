@@ -1,0 +1,778 @@
+{
+ "scenario_id": "syn-debt_heavy-001",
+ "archetype": "debt_heavy",
+ "tags": [
+  "debt_heavy",
+  "event:trip_goal"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 4500.0,
+   "actual": 4500.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2511.6667,
+   "actual": 2511.6667,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 840.0,
+   "actual": 840.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1148.3333,
+   "actual": 1148.3333,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 2250.0,
+    "want_max": 1350.0,
+    "savings_min": 900.0
+   },
+   "actual": {
+    "need_max": 2250.0,
+    "want_max": 1350.0,
+    "savings_min": 900.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 4500.0,
+   "actual": 4500.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2511.6667,
+   "actual": 2511.6667,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1088.33",
+   "actual": 840.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 840.0,
+   "actual": 840.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 261.6667,
+   "actual": 261.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 2313.9423076923076,
+    "want_max": 1388.3653846153848,
+    "savings_min": 797.6923076923076
+   },
+   "actual": {
+    "need_max": 2313.9423076923076,
+    "want_max": 1388.3653846153848,
+    "savings_min": 797.6923076923076
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 4500.0,
+   "actual": 4500.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2511.6667,
+   "actual": 2511.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1190.64",
+   "actual": 840.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 840.0,
+   "actual": 840.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 197.7244,
+   "actual": 197.7244,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Japan trip]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 407.69",
+   "actual": 407.6923,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Mexico City trip]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 390.00",
+   "actual": 390.0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 407.6923,
+   "actual": 407.6923,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Mexico City trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Mexico City trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Mexico City trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 390.0,
+   "actual": 390.0,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Mexico City trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Mexico City trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Mexico City trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Mexico City trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Japan trip]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "japan trip",
+    "goal:japan-trip"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Mexico City trip]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "mexico city trip",
+    "goal:mexico-city-trip"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[high_apr_debt:Credit card]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "credit card"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 3,
+     "capped": true,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "yes"
+     },
+     "reasoning": "Four of five changes are quantified, but the fifth is a generic 'consider reducing' with no amounts, and there is no timing or ordering. The 26.9% card is placed after trips and the March wedding cost is ignored, so priorities are off.",
+     "evidence": {
+      "A1": "Items 1-4 are concrete ($407.69/mo, $390/mo, $86.25/mo, $264.39/mo), but item 5 \"Consider reducing discretionary spending... such as dining out or shopping\" is a general aim with no amounts. Also, no source of the money is identified.",
+      "A2": "Dollar amounts given for the trips, emergency fund, and extra card payment: $407.69, $390, $86.25, $264.39.",
+      "A3": "References the Japan trip, Mexico City trip, 26.9% card, and dining out/shopping.",
+      "A4": "No start date or ordering of steps; nothing says what to do first or when to begin transfers.",
+      "A5": "The 26.9% card is fourth, after trip savings; the plan funds both trips ahead of the costliest debt. The wedding ($2,800 in March 2027) is also never addressed.",
+      "A6": "Impacts stated: \"Meets the January 2028 deadline\", \"Meets the May 2027 deadline\", though the card and emergency-fund impacts are vague (\"Reduces your debt burden\").",
+      "A7": "No changes contradict. Item 5 is vague but doesn't repeat another change."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5442,
+    "completion_tokens": 602,
+    "total_tokens": 6044,
+    "cost": 0.016904
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "yes",
+      "F5": "no",
+      "F6": "no",
+      "F7": "yes"
+     },
+     "reasoning": "The numbers add up exactly to the unassigned $1,148 and no essentials are cut. But the plan ignores the $2,800 wedding, which would drain the savings it claims to build up. It also puts the trips ahead of the 26.9% card and gives vague advice on cuts.",
+     "evidence": {
+      "F1": "Only 'dining out or shopping' are suggested as cuts; rent, daycare, transit, groceries and the card minimum are untouched.",
+      "F2": "$408 + $390 + $86 + $264 = $1,148, exactly the unassigned amount, so it fits. It leaves no buffer.",
+      "F3": "'Consider reducing discretionary spending' gives no amounts and doesn't say what they would give up. The plan doesn't actually need the cuts.",
+      "F4": "The income, goal amounts and card figures match the facts. However, the emergency fund 'increasing to 3 months' ignores that the $2,800 wedding will likely draw on savings.",
+      "F5": "The $2,800 March 2027 wedding is never mentioned or funded. The stated 10% savings goal is ignored, and the plan does not address how the cushion changes after the wedding.",
+      "F6": "$798/mo goes to two trips versus only $264 extra on a 26.9% card. The emergency fund gets $86/mo, and the plan never weighs the $6,500 in savings against the card.",
+      "F7": "The Mexico City trip from the later message is included at $390/mo."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "yes",
+    "F5": "no",
+    "F6": "no",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5680,
+    "completion_tokens": 1720,
+    "total_tokens": 7400,
+    "cost": 0.02856
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "It is not judgmental or alarmist and it states the problems plainly, with no return promises. It reads as mechanical and generic, with unexplained jargon and awkward phrasing, which makes it less warm and personal.",
+     "evidence": {
+      "T1": "No shaming; 'Consider reducing discretionary spending... such as dining out or shopping' is mild and optional.",
+      "T2": "'You have some off-track goals and a thin emergency fund'; 'you will need to address the high-interest debt'.",
+      "T3": "Wording is measured, with no alarmism or pressure.",
+      "T4": "'You have a healthy income of $4,500/month.' It is a bit hollow, but it is a real fact; 'No months with cash shortfalls' is also real.",
+      "T5": "'50/30/20 budget' is not explained, and phrases like 'missing it by $5300' and 'cash shortfalls in any budget' are confusing.",
+      "T6": "Mostly phrased as recommendations and 'Consider'; no return promises or named funds.",
+      "T7": "The user does not express stress, though they mention a child and a wedding; no life event needs acknowledging.",
+      "T8": "Reads like template output with odd figures ($407.69, 'missing it by $5300'); it does not mention the daycare, the wedding, or the user's own situation."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5547,
+    "completion_tokens": 560,
+    "total_tokens": 6107,
+    "cost": 0.016694
+   }
+  }
+ },
+ "advice": {
+  "summary": "You have some off-track goals and a thin emergency fund. I recommend switching to the 50/30/20 budget, which allows you to meet your savings goals while keeping your needs and wants in check. However, you will need to address the high-interest debt to improve your financial health.",
+  "major_changes": [
+   {
+    "title": "Raise Japan-trip savings to $407.69/mo",
+    "detail": "This amount is needed to reach your goal of $5,300 by January 2028.",
+    "impact": "Meets the January 2028 deadline instead of missing it by $5300."
+   },
+   {
+    "title": "Raise Mexico City trip savings to $390/mo",
+    "detail": "This amount is needed to reach your goal of $1,950 by May 2027.",
+    "impact": "Meets the May 2027 deadline instead of missing it by $1,950."
+   },
+   {
+    "title": "Allocate $86.25/mo to an emergency fund",
+    "detail": "This will help you build a 3-month emergency fund, addressing your current shortfall.",
+    "impact": "Improves your financial security by increasing your emergency fund to 3 months of needs."
+   },
+   {
+    "title": "Pay an extra $264.39/mo toward high-interest credit card debt",
+    "detail": "This will help you pay off your credit card debt, which has a 26.9% APR.",
+    "impact": "Reduces your debt burden and interest payments, improving your overall financial health."
+   },
+   {
+    "title": "Consider reducing discretionary spending",
+    "detail": "Look for areas to cut back on wants, such as dining out or shopping, to free up cash for savings and debt repayment.",
+    "impact": "Improves your cash flow and helps meet your savings goals."
+   }
+  ],
+  "strengths": [
+   "You have a healthy income of $4,500/month.",
+   "No months with cash shortfalls in any budget."
+  ],
+  "risks": [
+   "Your emergency fund is below the recommended 3 months of needs, currently at 2.59 months.",
+   "You have high-interest debt that could impact your financial stability."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Mexico City trip savings: raised from $0 to $390/mo",
+   "Japan trip savings: raised from $0 to $408/mo",
+   "Emergency fund: raised from $0 to $86/mo",
+   "Credit card (extra payment): raised from $0 to $264/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 40338.0,
+  "completion_tokens": 1300.0,
+  "total_tokens": 41638.0,
+  "cost": 0.0045843,
+  "latency_ms": 18518.233209004393
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-13",
+    "text": "I take home about $4,500 a month after tax. I pay $1,200 per month in rent. I spend about $80 per week on groceries. A transit pass costs $95 monthly. For fun I spend about $240 per month on shopping, around $150 monthly eating out, $210 monthly on hair and nails and $240 a month on coffee. Daycare for my kid is $660 a month. There's $6,950 on my credit card at 26.9% and I pay the $210 minimum. I'd like to save $5,300 for a trip to Japan by January 2028. There's about $2,800 for a friend's wedding in March 2027. Overall I want to save 10% of my income. Right now I've got $6,500 saved."
+   },
+   {
+    "timestamp": "2026-11-01",
+    "text": "I want to go to Mexico City in May 2027! It'll cost about $1,950 total."
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,500/mo",
+   "Current budget: needs $2,512 (56%), wants $840 (19%), savings $0 (0%), unassigned $1,148 (26%)",
+   "Essential costs (never cut): Rent $1,200/mo; Groceries $347/mo; Transit pass $95/mo; Daycare $660/mo; Credit card (minimum payment) $210/mo",
+   "Discretionary spending: Shopping $240/mo; Eating out $150/mo; Hair and nails $210/mo; Coffee shops $240/mo",
+   "Debts: Credit card $6,950 at 26.9% APR, minimum $210/mo",
+   "Cash savings: $6,500 = 2.6 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Friend's wedding $2,800 in Mar 2027",
+   "Goal: Japan trip $5,300 by Jan 2028: OFF TRACK, needs $408/mo (now $0/mo)",
+   "Goal: Mexico City trip $1,950 by May 2027: OFF TRACK, needs $390/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 44.94
+}

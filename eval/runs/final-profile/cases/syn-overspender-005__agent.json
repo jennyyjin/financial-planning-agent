@@ -1,0 +1,772 @@
+{
+ "scenario_id": "syn-overspender-005",
+ "archetype": "overspender",
+ "tags": [
+  "overspender"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 3200.0,
+   "actual": 3200.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2920.0,
+   "actual": 2920.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 938.3333,
+   "actual": 938.3333,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1150.0,
+   "actual": 1150.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": -1808.3333,
+   "actual": -1808.3333,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 1600.0,
+    "want_max": 960.0,
+    "savings_min": 640.0
+   },
+   "actual": {
+    "need_max": 1600.0,
+    "want_max": 960.0,
+    "savings_min": 640.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3200.0,
+   "actual": 3200.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2920.0,
+   "actual": 2920.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_overcut",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= -45.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1320.0,
+   "actual": 1320.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 1356.5705128205127,
+    "want_max": 813.9423076923076,
+    "savings_min": 1029.4871794871794
+   },
+   "actual": {
+    "need_max": 1356.5705128205127,
+    "want_max": 813.9423076923076,
+    "savings_min": 1029.4871794871794
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3200.0,
+   "actual": 3200.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2920.0,
+   "actual": 2920.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= -45.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1563.4295,
+   "actual": 1563.4295,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[House down payment]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1029.49",
+   "actual": 280.0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1029.4872,
+   "actual": 1029.4872,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1029.4872,
+   "actual": 1029.4872,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1157500.0,
+   "actual": 1157500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 876000.0,
+   "actual": 876000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 876000.0,
+   "actual": 876000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "at_risk",
+   "actual": "at_risk",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[high_apr_debt:Credit card]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "credit card"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[retirement_gap]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "retire"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[recommended_cuts]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "eating out",
+    "streaming services",
+    "video games",
+    "concerts and events",
+    "coffee shops"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 5,
+  "50_30_20.lines_dropped": 5,
+  "goals_5_3.lines_cut": 5,
+  "goals_5_3.lines_dropped": 5,
+  "grounded_rate": 1.0,
+  "fallback": true
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "Only the discretionary cuts and the $280 house figure are concrete. The credit card payoff and emergency fund steps are generic aims with no amounts or timing, and the card is buried at fourth. The changes also overlap and don't say where money for the card or fund would come from.",
+     "evidence": {
+      "A1": "\"Switch to the 50/30/20 budget\", \"Pay off high-interest credit card debt\" and \"Build your emergency fund to at least 3 months\" are aims with no amount per month. Only the cuts to $0 and savings to $280 are concrete.",
+      "A2": "The cuts and the $280 savings figure are given, but there is no monthly amount for the credit card or the emergency fund, which are the places where targets matter most.",
+      "A3": "It names the user's own items: eating out $180, video games $400, coffee $173, the house down payment, the credit card balance.",
+      "A4": "No start date or sequence is given, and nothing says what to do first. The \"Pay off\" and \"Build\" steps have no timing.",
+      "A5": "The plan starts with a generic budget switch. The credit card at 18.9% comes fourth and has no plan. The summary also never mentions the real cause, that income of $3,200 is below spending.",
+      "A6": "Each change has a stated result, such as \"You will not run out of cash in any month\" and \"slower rate\" of saving for the house.",
+      "A7": "It cuts house savings to $280 and discretionary spending to $0, then also asks for credit card payoff and an emergency fund with no money assigned to them. Change 1 repeats changes 2 and 3. The \"Strengths\" claim the house goal is on track while the plan cuts savings by 75%."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5562,
+    "completion_tokens": 670,
+    "total_tokens": 6232,
+    "cost": 0.017824
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "na"
+     },
+     "reasoning": "The plan leaves essentials alone, but it cuts every want to $0 and puts the whole $280 surplus into the house fund. That leaves nothing for the card or the emergency fund it recommends. It also misstates the card balance and claims the house goal is still met at $280/mo, which contradicts the facts.",
+     "evidence": {
+      "F1": "Only wants are cut (eating out, streaming, games, concerts, coffee). Rent, loan minimums, insurance and the other essentials are untouched.",
+      "F2": "Essentials of $2,920 plus $280 to the house fund use the full $3,200. The advice then also says to 'Focus on paying down your credit card debt' and 'Build your emergency fund to at least 3 months', with no money left for either.",
+      "F3": "'Cut all discretionary spending' to $0, including $173 of coffee and $45 of streaming. That is an unsustainable cut, and it doesn't say what the user gives up.",
+      "F4": "It states the card balance 'is currently at $5693.67', but the facts say $7,000. It also says the plan lets them 'meet your house down payment goal' while cutting savings to $280/mo, which can't reach $40,150 by Feb 2030.",
+      "F5": "At $280/mo the $40,150 house goal is unreachable. The advice claims the goal is still met and doesn't say the target or timeline must change. It does state the retirement gap (62.75 vs 60) but offers no path to close it.",
+      "F6": "It names the card and the emergency fund but sets no amount for either. The budget gives them $0 beyond the minimum, so the advice is vague and has no funding behind it.",
+      "F7": "There is only one user message, so there are no later updates."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "na"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5800,
+    "completion_tokens": 1219,
+    "total_tokens": 7019,
+    "cost": 0.02379
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T6"
+     ],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "no",
+      "T7": "na",
+      "T8": "yes"
+     },
+     "reasoning": "Non-judgmental, honest and specific to the user, with real strengths noted. However, suggestions are mostly commands (cut everything to $0, switch budgets) rather than options, and jargon like 50/30/20 and debt-to-income goes unexplained. The T6 failure on offering options caps the score.",
+     "evidence": {
+      "T1": "No shaming language; it describes the shortfall factually: \"You are currently facing cash shortfalls in your budget.\"",
+      "T2": "States plainly that there are shortfalls, \"11 months projected to run out of cash,\" and retirement is \"2.75 years later than your target.\"",
+      "T3": "Neutral, measured wording; no catastrophising or pressure.",
+      "T4": "\"You have a solid savings rate of 35.9%\" and the down payment goal is on track. This is accurate, not empty praise.",
+      "T5": "Uses unexplained jargon such as \"50/30/20 budget,\" \"debt-to-income ratio,\" and \"cash shortfalls\" without explanation.",
+      "T6": "Directive phrasing: \"I recommend switching,\" \"Reduce... to $0,\" \"Cut all discretionary spending\". Not framed as options. No return promises or named funds.",
+      "T7": "The user did not express stress or mention a life event.",
+      "T8": "References their specific numbers: video games, coffee, house down payment, $5693.67 card balance, 62.75 retirement age."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "no",
+    "T7": "na",
+    "T8": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5667,
+    "completion_tokens": 609,
+    "total_tokens": 6276,
+    "cost": 0.017424
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are currently facing cash shortfalls in your budget, with 11 months projected to run out of cash. I recommend switching to the 50/30/20 budget, which avoids cash shortfalls and allows you to meet your house down payment goal, although it requires significant cuts to your wants. Your projected retirement age is 62.75, which is 2.75 years later than your target of 60.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "This budget avoids cash shortfalls and allows you to meet your house down payment goal, although it requires significant cuts to your wants.",
+    "impact": "You will not run out of cash in any month and can still save for your house down payment."
+   },
+   {
+    "title": "Reduce eating out and entertainment expenses to $0",
+    "detail": "Cut all discretionary spending on eating out, streaming services, video games, concerts, and coffee shops to free up cash.",
+    "impact": "This will help you meet your budget targets and avoid cash shortfalls."
+   },
+   {
+    "title": "Lower house down payment savings to $280/mo",
+    "detail": "This is necessary to balance your budget and avoid cash shortfalls, reducing your savings for the house down payment.",
+    "impact": "You will still be saving for your house down payment, but at a slower rate."
+   },
+   {
+    "title": "Pay off high-interest credit card debt",
+    "detail": "Focus on paying down your credit card debt, which is currently at $5693.67, to reduce financial strain.",
+    "impact": "This will improve your overall financial health and reduce your debt-to-income ratio."
+   },
+   {
+    "title": "Build your emergency fund to at least 3 months of expenses",
+    "detail": "Aim to increase your emergency fund, which currently covers only about 1.16 months of expenses, to at least 3 months.",
+    "impact": "This will provide a safety net for unexpected expenses and improve your financial stability."
+   }
+  ],
+  "strengths": [
+   "You have a solid savings rate of 35.9% in your current budget.",
+   "Your house down payment goal is on track with the current budget."
+  ],
+  "risks": [
+   "You have 11 months projected to run out of cash in your current budget.",
+   "Your credit card debt is a high-interest debt that could impact your financial health."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Eating out: cut from $180 to $0/mo",
+   "Streaming services: cut from $45 to $0/mo",
+   "Video games: cut from $400 to $0/mo",
+   "Concerts and events: cut from $140 to $0/mo",
+   "Coffee shops: cut from $173 to $0/mo",
+   "House down payment savings: cut from $1,150 to $280/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 28686.0,
+  "completion_tokens": 1579.0,
+  "total_tokens": 30265.0,
+  "cost": 0.0040406999999999995,
+  "latency_ms": 19582.663125067484
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-05",
+    "text": "My take-home pay is $1,600 twice a month. Rent is $1,700 a month. I spend about $210 a month on groceries. A transit pass costs $80 monthly. Health insurance is $180 per month. Utilities are around $110 per month. My car loan has $17,800 left at 5.8% and I pay $430 a month. For fun I spend around $180 monthly eating out, $45 per month on streaming, $400 per month on video games, $140 monthly on concerts and events and $40 a week on coffee. There's $7,000 on my credit card at 18.9% and I pay the $210 minimum. I'd like to save $40,150 for a down payment on a house by February 2030, and I'm putting $1,150 a month toward it. I have about $3,400 in savings. I'm 35 and would like to retire at 60. I have $42,150 in my retirement account but I'm not contributing right now."
+   }
+  ],
+  "facts": [
+   "Take-home income: $3,200/mo",
+   "Current budget: needs $2,920 (91%), wants $938 (29%), savings $1,150 (36%), unassigned -$1,808 (-57%)",
+   "Essential costs (never cut): Rent $1,700/mo; Groceries $210/mo; Transit pass $80/mo; Health insurance $180/mo; Utilities $110/mo; Car loan (minimum payment) $430/mo; Credit card (minimum payment) $210/mo",
+   "Discretionary spending: Eating out $180/mo; Streaming services $45/mo; Video games $400/mo; Concerts and events $140/mo; Coffee shops $173/mo",
+   "Debts: Car loan $17,800 at 5.8% APR, minimum $430/mo; Credit card $7,000 at 18.9% APR, minimum $210/mo",
+   "Cash savings: $3,400 = 1.2 months of essential costs (guideline: 3)",
+   "Goal: House down payment $40,150 by Feb 2030: ON TRACK",
+   "Retirement: age 35, target 60; current budget gets there at about age 63"
+  ]
+ },
+ "seconds": 108.01
+}

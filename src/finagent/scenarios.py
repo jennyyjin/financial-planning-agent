@@ -34,7 +34,8 @@ SECTIONS = ("income", "recurring_expenses", "one_time_expenses", "savings_goals"
 
 
 def scenario_paths() -> list[Path]:
-    return sorted(SCENARIOS_DIR.glob("*.json"))
+    # *.expected.json are the answer keys of the long CSV conversations (examples/scenarios/README.md), not scenarios.
+    return sorted(p for p in SCENARIOS_DIR.glob("*.json") if not p.name.endswith(".expected.json"))
 
 
 def load_scenario(path: Path) -> dict[str, Any]:

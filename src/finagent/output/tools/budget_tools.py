@@ -59,6 +59,8 @@ class BudgetSession:
     config: PlanConfig
     budget: Budget
     finalized: Optional[Budget] = None
+    summary_failures: int = 0  # finalize calls rejected for ungrounded numbers in the summary
+    max_summary_retries: int = 2  # after this many, finalize keeps the cuts and drops the summary
 
     @classmethod
     def start(cls, norm: NormalizedProfile, budget_id: BudgetId, config: PlanConfig) -> BudgetSession:
@@ -242,9 +244,13 @@ def _allowed(*states: dict[str, Any], budgets: tuple[Budget, ...] = (), extra: t
     for state in states:
         vals += numeric_leaves(state)
     for budget in budgets:
+        total_cut = 0.0
         for line in budget.lines + budget.one_time:
             cut = line.original_amount - line.monthly_amount
             vals += [cut, cut * 12, line.monthly_amount * 12, line.original_amount * 12]
+            if line.bucket is not Bucket.savings and cut > 0:
+                total_cut += cut
+        vals += [total_cut, total_cut * 12]  # "cutting $493/mo in total"
     return vals
 
 
@@ -387,11 +393,19 @@ def build_budget_tools(session: BudgetSession) -> ToolRegistry:
         tol = config.money_tolerance
         over, room = session.wants_over_allowance(), session.remaining_cuts()
         if over > tol and room > tol:
+            # Name the lines that can still be cut, so the agent does not re-cut lines already at their minimum.
+            left = [
+                f"{line.id} (now {_money(line.monthly_amount)}, can go down to {_money(policy.min_allowed(line, config))}"
+                + (", drop_only: 0 or keep" if line.tier is Tier.drop_only else "") + ")"
+                for line in session.budget.lines
+                if policy.is_adjustable(line) and line.monthly_amount - policy.min_allowed(line, config) > tol
+            ]
             raise ToolError(
                 f"Not finished: wants are {_money(session.budget.totals.want)}/mo, {_money(over)} above the "
                 f"{_money(session.allowance())}/mo wants allowance, and allowed cuts of up to {_money(room)}/mo "
-                "remain (see list_adjustable). Keep cutting until wants fit the allowance, or until no allowed "
-                "cut is left, then call finalize again."
+                "remain. Lines that can still be cut: " + "; ".join(left) + ". Lines already at their minimum "
+                "cannot free more. Keep cutting until wants fit the allowance, or until no allowed cut is left, "
+                "then call finalize again."
             )
         over_cut = _over_cut(session)
         if over_cut:
@@ -407,7 +421,15 @@ def build_budget_tools(session: BudgetSession) -> ToolRegistry:
             session.budget.model_copy(deep=True), session.norm, config, GeneratedBy.agent, summary
         )
         result = _final_result(final)
-        _check_grounded([summary], _allowed(before, result, budgets=(final,)), "summary_rationale")
+        try:
+            _check_grounded([summary], _allowed(before, result, budgets=(final,)), "summary_rationale")
+        except ToolError:
+            session.summary_failures += 1
+            if session.summary_failures <= session.max_summary_retries:
+                raise
+            # The cuts passed every check; only the summary can't be verified, so keep the cuts without it.
+            final.summary_rationale = None
+            result["note"] = "summary_rationale dropped: it kept citing numbers no tool returned."
         session.budget = final
         session.finalized = final
         return result
@@ -443,10 +465,17 @@ def _over_cut(session: BudgetSession) -> Optional[str]:
     if not restorable:
         return None
     names = ", ".join(f"{l.name} ({l.id})" for l in restorable)
+    # The exact fix for one line, so the agent doesn't alternate between reverting and re-cutting.
+    fix = ""
+    scalable = [l for l in restorable if l.tier is Tier.scalable]
+    if scalable:
+        line = max(scalable, key=lambda l: l.original_amount - l.monthly_amount)
+        target = min(line.original_amount, line.monthly_amount + under)
+        fix = f" For example, adjust_item {line.id} to {_money(target)}, which puts wants exactly on the allowance."
     return (
         f"Too many cuts: wants are {_money(b.totals.want)}/mo, {_money(under)} below the "
         f"{_money(session.allowance())}/mo allowance, so some of the cut to {names} is not needed. Restore it "
-        "(adjust_item to a higher amount, or revert_item) so wants land on the allowance, then finalize."
+        "(adjust_item to a higher amount, or revert_item) so wants land on the allowance, then finalize." + fix
     )
 
 

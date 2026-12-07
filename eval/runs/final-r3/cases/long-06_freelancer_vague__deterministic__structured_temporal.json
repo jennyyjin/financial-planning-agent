@@ -1,0 +1,2721 @@
+{
+ "scenario_id": "long-06_freelancer_vague",
+ "archetype": "longform",
+ "tags": [
+  "longform"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "structured_temporal",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2297.0,
+   "actual": 2297.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 261.99,
+   "actual": 261.99,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 500.0,
+   "actual": 500.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": -3058.99,
+   "actual": -3058.99,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 0.0
+   },
+   "actual": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 0.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2297.0,
+   "actual": 2297.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_overcut",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= -250.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2297.0,
+   "actual": 2297.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 1875.0
+   },
+   "actual": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 1875.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2297.0,
+   "actual": 2297.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= -250.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2297.0,
+   "actual": 2297.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Runway fund]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1875.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Runway fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Runway fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Runway fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1875.0,
+   "actual": 1875.0,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Runway fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Runway fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[Runway fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1875.0,
+   "actual": 1875.0,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Runway fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Runway fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[Runway fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1875.0,
+   "actual": 1875.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "at_risk",
+   "actual": "at_risk",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Runway fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "runway fund",
+    "goal:runway-fund"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[recommended_cuts]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "spotify",
+    "coworking"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 2,
+  "50_30_20.lines_dropped": 2,
+  "goals_5_3.lines_cut": 2,
+  "goals_5_3.lines_dropped": 2,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": false,
+   "expected": 4600.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 3119.99,
+   "actual": 2297.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 261.99,
+   "actual": 261.99,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 500.0,
+   "actual": 500.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[Runway fund]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 3119.99,
+   "actual": 2297.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 261.99,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1218.02,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[Runway fund]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 3119.99,
+   "actual": 2297.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1480.01,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[Runway fund]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": false,
+   "expected": "needs_attention",
+   "actual": "at_risk",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 1,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 2,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 5,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 6,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 7,
+    "event": "clarify",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 8,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 9,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.875,
+     "item_f1": 0.9333333333333333,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'"
+     ]
+    }
+   },
+   {
+    "turn": 10,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.875,
+     "item_f1": 0.9333333333333333,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'"
+     ]
+    }
+   },
+   {
+    "turn": 11,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.875,
+     "item_f1": 0.9333333333333333,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'"
+     ]
+    }
+   },
+   {
+    "turn": 12,
+    "event": "clarify",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.875,
+     "item_f1": 0.9333333333333333,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 13,
+    "event": "clarify",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.875,
+     "item_f1": 0.9333333333333333,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: 'Rent' is 1620.0, expected 1560.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 14,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.7777777777777778,
+     "item_f1": 0.823529411764706,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: 'Rent' is 1620.0, expected 1560.0",
+      "recurring_expenses: missing 'Transit pass'",
+      "one_time_expenses: extra 'Transit pass'",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 15,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 0.8,
+     "item_f1": 0.8421052631578948,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: 'Rent' is 1620.0, expected 1560.0",
+      "recurring_expenses: missing 'Transit pass'",
+      "one_time_expenses: extra 'Transit pass'",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 16,
+    "event": "rent_change",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.7,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 17,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.7,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 18,
+    "event": "clarify",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.7,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 19,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.7,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 20,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.7,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 8950.0, expected 9290.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 21,
+    "event": "clarify",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.7,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 8950.0, expected 9290.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 22,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.7,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 8950.0, expected 9290.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 23,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 0.7272727272727273,
+     "item_f1": 0.7999999999999999,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 8950.0, expected 9290.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 24,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8,
+     "item_recall": 0.7272727272727273,
+     "item_f1": 0.761904761904762,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 8950.0, expected 9290.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 25,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8,
+     "item_recall": 0.7272727272727273,
+     "item_f1": 0.761904761904762,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 8950.0, expected 9290.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 26,
+    "event": "clarify",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7272727272727273,
+     "item_recall": 0.7272727272727273,
+     "item_f1": 0.7272727272727273,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: extra 'Health Insurance'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 8950.0, expected 9290.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 27,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7272727272727273,
+     "item_recall": 0.7272727272727273,
+     "item_f1": 0.7272727272727273,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: extra 'Health Insurance'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 8950.0, expected 9290.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 28,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7272727272727273,
+     "item_recall": 0.7272727272727273,
+     "item_f1": 0.7272727272727273,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: extra 'Health Insurance'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 8950.0, expected 9290.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 29,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8181818181818182,
+     "item_recall": 0.75,
+     "item_f1": 0.7826086956521738,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 8950.0, expected 9290.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 30,
+    "event": "change_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8181818181818182,
+     "item_recall": 0.75,
+     "item_f1": 0.7826086956521738,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 8950.0, expected 9290.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 31,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8181818181818182,
+     "item_recall": 0.75,
+     "item_f1": 0.7826086956521738,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 32,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8181818181818182,
+     "item_recall": 0.75,
+     "item_f1": 0.7826086956521738,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 33,
+    "event": "clarify",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8181818181818182,
+     "item_recall": 0.75,
+     "item_f1": 0.7826086956521738,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 34,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8181818181818182,
+     "item_recall": 0.75,
+     "item_f1": 0.7826086956521738,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 35,
+    "event": "remove_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8,
+     "item_recall": 0.7272727272727273,
+     "item_f1": 0.761904761904762,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 36,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8,
+     "item_recall": 0.7272727272727273,
+     "item_f1": 0.761904761904762,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 37,
+    "event": "add_one_time",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8,
+     "item_recall": 0.6666666666666666,
+     "item_f1": 0.7272727272727272,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 38,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7272727272727273,
+     "item_recall": 0.6153846153846154,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 39,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7272727272727273,
+     "item_recall": 0.6153846153846154,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 40,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.6153846153846154,
+     "item_f1": 0.64,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.011904761904761904,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: extra 'halcyon records'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 41,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7272727272727273,
+     "item_recall": 0.6153846153846154,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 42,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.6153846153846154,
+     "item_f1": 0.64,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 43,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.6153846153846154,
+     "item_f1": 0.64,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 44,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.6153846153846154,
+     "item_f1": 0.64,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 45,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.6153846153846154,
+     "item_f1": 0.64,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 46,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6923076923076923,
+     "item_recall": 0.6428571428571429,
+     "item_f1": 0.6666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 47,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6923076923076923,
+     "item_recall": 0.6428571428571429,
+     "item_f1": 0.6666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 10150.0, expected 10490.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 48,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6923076923076923,
+     "item_recall": 0.6428571428571429,
+     "item_f1": 0.6666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 10150.0, expected 12340.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 49,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6923076923076923,
+     "item_recall": 0.6428571428571429,
+     "item_f1": 0.6666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 10150.0, expected 12340.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 50,
+    "event": "set_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.6666666666666666,
+     "item_f1": 0.689655172413793,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 10150.0, expected 12340.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 51,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.6666666666666666,
+     "item_f1": 0.689655172413793,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 10150.0, expected 12940.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 52,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.6666666666666666,
+     "item_f1": 0.689655172413793,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 10150.0, expected 12940.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 53,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.6666666666666666,
+     "item_f1": 0.689655172413793,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.42857142857142855,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 10150.0, expected 12940.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 54,
+    "event": "scale_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.6666666666666666,
+     "item_f1": 0.689655172413793,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.391304347826087,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 10150.0, expected 12940.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 55,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.6666666666666666,
+     "item_f1": 0.689655172413793,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.391304347826087,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 10150.0, expected 12940.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 56,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6923076923076923,
+     "item_recall": 0.6,
+     "item_f1": 0.6428571428571429,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: missing 'Fernway Coffee retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 13250.0, expected 16040.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 57,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6923076923076923,
+     "item_recall": 0.6,
+     "item_f1": 0.6428571428571429,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: missing 'Fernway Coffee retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 13250.0, expected 16040.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 58,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6923076923076923,
+     "item_recall": 0.6,
+     "item_f1": 0.6428571428571429,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: missing 'Fernway Coffee retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 13250.0, expected 16040.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 59,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6923076923076923,
+     "item_recall": 0.6,
+     "item_f1": 0.6428571428571429,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: missing 'Fernway Coffee retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 13250.0, expected 16040.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 60,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6923076923076923,
+     "item_recall": 0.6,
+     "item_f1": 0.6428571428571429,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: missing 'Fernway Coffee retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: missing 'Business laptop'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 13250.0, expected 13940.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 61,
+    "event": "change_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.6666666666666666,
+     "item_f1": 0.689655172413793,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: missing 'Fernway Coffee retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 13250.0, expected 13940.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 62,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.6666666666666666,
+     "item_f1": 0.689655172413793,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Loop Bikes retainer'",
+      "income: missing 'Fernway Coffee retainer'",
+      "recurring_expenses: missing 'Transit pass'",
+      "recurring_expenses: missing 'Quarterly estimated taxes'",
+      "recurring_expenses: missing 'Squarespace portfolio site'",
+      "one_time_expenses: extra 'Transit pass'",
+      "one_time_expenses: extra 'Squarespace renewal'",
+      "one_time_expenses: extra 'Dentist cleaning'",
+      "one_time_expenses: extra 'Wacom pen'",
+      "current_savings_balance is 13250.0, expected 13940.0",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 1800.0,
+    "expected": 1800.0
+   },
+   {
+    "turn": 1,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1560.0
+    ],
+    "expected": 1560.0
+   },
+   {
+    "turn": 2,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 6200.0,
+    "expected": 6200.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     59.99
+    ],
+    "expected": 59.99
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     15.0
+    ],
+    "expected": 15.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     16.0
+    ],
+    "expected": 16.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     45.0
+    ],
+    "expected": 45.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     70.0
+    ],
+    "expected": 70.0
+   },
+   {
+    "turn": 8,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 8950.0,
+    "expected": 8950.0
+   },
+   {
+    "turn": 9,
+    "event": "set_income",
+    "passed": false,
+    "stale": false,
+    "actual": 2400.0,
+    "expected": 4200.0
+   },
+   {
+    "turn": 14,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 100.0
+   },
+   {
+    "turn": 15,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     700.0
+    ],
+    "expected": 700.0
+   },
+   {
+    "turn": 16,
+    "event": "rent_change",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1685.0
+    ],
+    "expected": 1685.0
+   },
+   {
+    "turn": 20,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": true,
+    "actual": 8950.0,
+    "expected": 9290.0
+   },
+   {
+    "turn": 23,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     225.0
+    ],
+    "expected": 225.0
+   },
+   {
+    "turn": 29,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     412.0
+    ],
+    "expected": 412.0
+   },
+   {
+    "turn": 30,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     69.99
+    ],
+    "expected": 69.99
+   },
+   {
+    "turn": 31,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": 10150.0,
+    "expected": 10490.0
+   },
+   {
+    "turn": 35,
+    "event": "remove_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 37,
+    "event": "add_one_time",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 2499.0
+   },
+   {
+    "turn": 38,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 23.0
+   },
+   {
+    "turn": 46,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     11.99
+    ],
+    "expected": 11.99
+   },
+   {
+    "turn": 48,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": 10150.0,
+    "expected": 12340.0
+   },
+   {
+    "turn": 50,
+    "event": "set_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     15000.0
+    ],
+    "expected": 15000.0
+   },
+   {
+    "turn": 51,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": 10150.0,
+    "expected": 12940.0
+   },
+   {
+    "turn": 54,
+    "event": "scale_income",
+    "passed": false,
+    "stale": false,
+    "actual": 2800.0,
+    "expected": 4600.0
+   },
+   {
+    "turn": 56,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": 13250.0,
+    "expected": 16040.0
+   },
+   {
+    "turn": 59,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     250.0
+    ],
+    "expected": 250.0
+   },
+   {
+    "turn": 60,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": 13250.0,
+    "expected": 13940.0
+   },
+   {
+    "turn": 61,
+    "event": "change_one_time",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 2099.0
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your plan is at risk and needs changes soon. In your current budget, your saving goal is off track and cash runs negative in 9 of the next 12 months. We suggest the 50/30/20 budget (50% of take-home pay for needs, 30% for wants and 20% for savings), which leaves 1 goal off track.",
+  "major_changes": [
+   {
+    "title": "Trim Coworking and Spotify",
+    "detail": "A good place to start this month: The 50/30/20 budget trims coworking from $250 to $0; spotify from $12 to $0. Anything cut to $0 is given up entirely; keeping a small amount may be easier to stick to.",
+    "impact": "Lowers monthly wants from $262 to $0, freeing $262 per month for savings."
+   },
+   {
+    "title": "Consider a later deadline or a smaller target for Runway fund",
+    "detail": "At $500/mo in your current budget, Runway fund reaches $4,000 of its $15,000 target by June 2027, $11,000 short.",
+    "impact": "Even the 50/30/20 budget leaves it $15,000 short, so the current deadline and target can't both be met."
+   },
+   {
+    "title": "Add your retirement details",
+    "detail": "Retirement could not be projected because your retirement details are missing.",
+    "impact": "With your age and retirement savings, the plan can check whether you are on track to retire."
+   }
+  ],
+  "strengths": [
+   "You carry no debt.",
+   "Your savings cover 5.8 months of needs, meeting the 3-month emergency-fund guideline."
+  ],
+  "risks": [
+   "Your current budget runs out of cash in 9 of the next 12 months.",
+   "Retirement could not be projected because your retirement details are missing.",
+   "The 50/30/20 budget cannot fully meet its targets (misses need by $2,297/mo).",
+   "The Goals + 5:3 budget cannot fully meet its targets (misses need by $2,297/mo, savings by $1,875/mo).",
+   "The 50/30/20 budget cannot fully fund: Runway fund.",
+   "Data note: No usable income; budget shares cannot be computed.",
+   "Data note: One-time expense 'Transit pass' is dated before the forecast; assumed in the first forecast month.",
+   "Data note: One-time expense 'Squarespace renewal' has no date; assumed in the first forecast month."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Spotify: cut from $12 to $0/mo",
+   "Coworking: cut from $250 to $0/mo",
+   "Runway fund savings: cut from $500 to $0/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-06-01",
+    "text": "hi ok so im a freelance designer (brand identity mostly, some illustration when im lucky) and my income is all over the place which is honestly why im here lol. the one steady thing is my retainer with loop bikes, they pay me 1,800 a month. thats before taxes btw bc nobody withholds anything for me, welcome to 1099 life. everything else is project money that just shows up whenever clients feel like paying"
+   },
+   {
+    "timestamp": "2026-06-01",
+    "text": "rent is 1560, thats my half of a 2br i split with my friend tess. due the 1st, venmo'd to the landlord like a responsible adult"
+   },
+   {
+    "timestamp": "2026-06-01",
+    "text": "oh and the way i do it (my friend priya who is an actual accountant made me set this up) is every project payment goes straight into a separate buffer savings account and then i pay myself out of the retainers + the buffer when a month is slow. theres 6,200 in the buffer rn"
+   },
+   {
+    "timestamp": "2026-06-01",
+    "text": "work subscriptions bc i know you're gonna ask: adobe creative cloud 59.99/mo, figma 15/mo, and a stock photo thing (unsplash+) for 16 a month that i barely use tbh. adobe and figma are non negotiable i literally cannot do my job without them"
+   },
+   {
+    "timestamp": "2026-06-01",
+    "text": "phone is 45 and internet is 70 i think? both monthly"
+   },
+   {
+    "timestamp": "2026-06-02",
+    "text": "working from the cafe today bc the wifi at home is being weird (see: paying 70 for nothing). oat cortado 5.75"
+   },
+   {
+    "timestamp": "2026-06-03",
+    "text": "grocery run, it was like 80ish? i didnt keep the receipt sorry. mostly produce and those frozen dumplings i live on"
+   },
+   {
+    "timestamp": "2026-06-04",
+    "text": "LANDED A NEW RETAINER CLIENT!!!! its fernway, the little coffee roaster on alberta, they want me on ongoing packaging + social graphics. i am screaming. two retainers. who am i"
+   },
+   {
+    "timestamp": "2026-06-04",
+    "text": "ok also harbor dental FINALLY paid for the logo project, 2,750 hit the buffer today. good day good day"
+   },
+   {
+    "timestamp": "2026-06-06",
+    "text": "fernway details came thru in the contract: 2,400 a month, starts july 1. same deal as loop, no taxes taken out"
+   },
+   {
+    "timestamp": "2026-06-07",
+    "text": "spent literally the entire day redoing a moodboard bc the client decided they dont want 'warm minimalism' anymore, they want 'cozy brutalism'. what does that MEAN. my eyes hurt"
+   },
+   {
+    "timestamp": "2026-06-08",
+    "text": "burrito from the cart by the park, 13.50, eaten standing up like a raccoon"
+   },
+   {
+    "timestamp": "2026-06-09",
+    "text": "i really really need to start saving for taxes. last april was a nightmare i owed so much and had to drain half the buffer. never again (says every freelancer every year)"
+   },
+   {
+    "timestamp": "2026-06-10",
+    "text": "found a note under the door, landlord is raising the rent next month. cool cool cool cool"
+   },
+   {
+    "timestamp": "2026-06-11",
+    "text": "bought a monthly transit pass bc ive been taking the bus to the coworking open house thing and to clients, 100 for the month"
+   },
+   {
+    "timestamp": "2026-06-16",
+    "text": "ok talked to priya about the tax thing. she says do quarterly estimated payments, 2,100 a quarter. i basically missed the june 15 one so the first one i actually pay is sept 15. putting it on the calendar in red"
+   },
+   {
+    "timestamp": "2026-06-17",
+    "text": "the rent thing: going from 1560 to 1685 starting july 1. landlord's note literally said 'market conditions'. sure jan"
+   },
+   {
+    "timestamp": "2026-06-18",
+    "text": "groceries 64.20, restrained myself from the fancy cheese"
+   },
+   {
+    "timestamp": "2026-06-19",
+    "text": "made a few hundred on a side gig this weekend!! did live portrait sketches at the night market, people LOVED it, one guy cried (good crying)"
+   },
+   {
+    "timestamp": "2026-06-20",
+    "text": "cafe again, cortado 5.75. i know i know"
+   },
+   {
+    "timestamp": "2026-06-21",
+    "text": "counted the market cash finally, 340 even. put it in the buffer like a good girl"
+   },
+   {
+    "timestamp": "2026-06-22",
+    "text": "signed up for the coworking space down the street!!! hot desk membership. working from my bedroom 3 feet from my bed was genuinely destroying me"
+   },
+   {
+    "timestamp": "2026-06-23",
+    "text": "first full day at the coworking place and someone brought a corgi. productivity: zero. serotonin: maximum"
+   },
+   {
+    "timestamp": "2026-06-24",
+    "text": "coworking is 225 a month btw, comes with a locker and bad free coffee"
+   },
+   {
+    "timestamp": "2026-06-25",
+    "text": "invoiced halcyon records for the album packaging, 1,850. net 30 so i'll see it late july if theyre normal humans"
+   },
+   {
+    "timestamp": "2026-06-26",
+    "text": "thai with tess to celebrate the album thing, my half was 27.40"
+   },
+   {
+    "timestamp": "2026-06-28",
+    "text": "also!! i finally did the health insurance marketplace thing instead of just praying. picked a silver plan, it starts aug 1"
+   },
+   {
+    "timestamp": "2026-06-29",
+    "text": "groceries 71.15. tess and i are doing a meal prep thing so hopefully less takeout"
+   },
+   {
+    "timestamp": "2026-07-01",
+    "text": "rent paid. 1685. still mad about it"
+   },
+   {
+    "timestamp": "2026-07-02",
+    "text": "insurance premium is 412 a month after the subsidy, ouch but i guess thats what not dying costs"
+   },
+   {
+    "timestamp": "2026-07-03",
+    "text": "adobe emailed that my plan is going up to 69.99 a month. why do i pay these people. (because i have no choice. thats why)"
+   },
+   {
+    "timestamp": "2026-07-05",
+    "text": "brightline yoga paid for the website illustrations!! 1,200 into the buffer"
+   },
+   {
+    "timestamp": "2026-07-06",
+    "text": "burrito cart again 13.50 the guy knows my order now which is either sweet or a warning sign"
+   },
+   {
+    "timestamp": "2026-07-08",
+    "text": "my laptop made a noise today like a jet engine taking off and then just. shut off. its 6 years old. i need a new one for work but i cant even think about that rn, im going to bed"
+   },
+   {
+    "timestamp": "2026-07-09",
+    "text": "sent fernway the first round of bag designs and they replied with 4 fire emojis. i will be framing this email"
+   },
+   {
+    "timestamp": "2026-07-10",
+    "text": "cancelled unsplash+, found a free alternative and i was barely using it anyway"
+   },
+   {
+    "timestamp": "2026-07-12",
+    "text": "cafe cortado 5.75 + a croissant 4.25 bc i was sad. so 10 bucks"
+   },
+   {
+    "timestamp": "2026-07-14",
+    "text": "ok priced out the laptop: 14 inch macbook pro, 2,499. i'm gonna wait and buy it in october after the september tax payment clears so i dont have a heart attack"
+   },
+   {
+    "timestamp": "2026-07-16",
+    "text": "squarespace renewed my portfolio site for the year, 276. its basically my storefront so whatever"
+   },
+   {
+    "timestamp": "2026-07-17",
+    "text": "groceries 58.90"
+   },
+   {
+    "timestamp": "2026-07-19",
+    "text": "dentist cleaning, 40 copay. (yes i have dental now, adult stuff)"
+   },
+   {
+    "timestamp": "2026-07-21",
+    "text": "feeling weirdly rich this month with fernway starting. dont let me do anything stupid. like i was looking at a 300 dollar chair. i did not buy the chair"
+   },
+   {
+    "timestamp": "2026-07-23",
+    "text": "my tablet pen snapped so i had to buy a replacement wacom pen, 79.99. cant draw without it"
+   },
+   {
+    "timestamp": "2026-07-29",
+    "text": "halcyon still hasnt paid. invoice was due saturday. do i email them again or is that annoying. its 1,850 dollars of MY money"
+   },
+   {
+    "timestamp": "2026-08-01",
+    "text": "insurance kicked in today, first premium came out"
+   },
+   {
+    "timestamp": "2026-08-03",
+    "text": "my friend asked me to do her wedding invitation suite and said shed pay 'whatever is fair' which is the scariest sentence in the english language. i quoted 600 and she said yes immediately so i undercharged probably"
+   },
+   {
+    "timestamp": "2026-08-05",
+    "text": "resubscribed to spotify bc the coworking playlist is a war crime. 11.99"
+   },
+   {
+    "timestamp": "2026-08-06",
+    "text": "cortado 5.75"
+   },
+   {
+    "timestamp": "2026-08-08",
+    "text": "HALCYON PAID. the whole invoice. 2 weeks late but im choosing peace"
+   },
+   {
+    "timestamp": "2026-08-10",
+    "text": "groceries 66.35 and a bunch of sunflowers which i'm counting as groceries bc they make me want to eat"
+   },
+   {
+    "timestamp": "2026-08-12",
+    "text": "priya also said i should have 6 months of expenses saved SEPARATELY from the tax money. like a runway fund. lets say 15k by end of next june, ill put 500 a month in it. high priority bc freelancing is chaos"
+   },
+   {
+    "timestamp": "2026-08-14",
+    "text": "wedding invite money came in!!"
+   },
+   {
+    "timestamp": "2026-08-16",
+    "text": "dinner out w the coworking people, 32 with tip, they're fun i think i have work friends now"
+   },
+   {
+    "timestamp": "2026-08-19",
+    "text": "slow week. no new inquiries. trying not to spiral. walked to the river and looked at ducks"
+   },
+   {
+    "timestamp": "2026-08-22",
+    "text": "fernway wants me doing their whole holiday campaign too so theyre bumping the retainer to 2,800/mo starting september!!! from 2,400. i love a coffee roaster"
+   },
+   {
+    "timestamp": "2026-08-25",
+    "text": "haircut 45, finally look like a person who has clients"
+   },
+   {
+    "timestamp": "2026-08-28",
+    "text": "the brewery can labels got paid!!!! 3,100!!!! the biggest single payment ive ever gotten. straight to the buffer before i can look at it"
+   },
+   {
+    "timestamp": "2026-09-01",
+    "text": "its september. tax payment in two weeks. money is a river and the river flows directly to the irs"
+   },
+   {
+    "timestamp": "2026-09-03",
+    "text": "groceries 73.80"
+   },
+   {
+    "timestamp": "2026-09-08",
+    "text": "coworking emailed, hot desk is going up to 250 starting october. i'm staying, the corgi is there on tuesdays"
+   },
+   {
+    "timestamp": "2026-09-15",
+    "text": "paid the first quarterly tax thing. 2,100 gone, i moved it out of the buffer to pay it. felt like ripping off a bandaid but also kind of proud??"
+   },
+   {
+    "timestamp": "2026-09-18",
+    "text": "found a refurbished one of the exact macbook i wanted for 2,099 instead of 2,499. still buying in october"
+   },
+   {
+    "timestamp": "2026-09-20",
+    "text": "ok honestly. two retainers, a tax plan, insurance, a runway fund. three months ago i had none of that. tiny freelancer is growing up"
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,600/mo",
+   "Some income may be before-tax pay, so real take-home pay is probably lower",
+   "Current budget: needs $3,120 (68%), wants $262 (6%), savings $500 (11%), unassigned $718 (16%)",
+   "Essential costs (never cut): Rent $1,685/mo; Adobe Creative Cloud $70/mo; Figma $15/mo; Phone $45/mo; Internet $70/mo; Transit pass $100/mo; Quarterly estimated taxes $700/mo; Health insurance (marketplace) $412/mo; Squarespace portfolio site $23/mo",
+   "Discretionary spending: Coworking membership $250/mo; Spotify $12/mo",
+   "Debts: none",
+   "Cash savings: $13,940 = 4.5 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Business laptop $2,099 in Oct 2026",
+   "Goal: Runway fund $15,000 by Jun 2027: OFF TRACK, needs $1,667/mo (now $500/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 502.04
+}

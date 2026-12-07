@@ -1,0 +1,633 @@
+{
+ "scenario_id": "syn-debt_heavy-001",
+ "archetype": "debt_heavy",
+ "tags": [
+  "debt_heavy",
+  "event:trip_goal"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2511.6667,
+   "actual": 2511.67,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 840.0,
+   "actual": 840.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": false,
+   "expected": 0,
+   "actual": 450.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 4500.00",
+   "actual": 3411.67,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2511.6667,
+   "actual": 2511.67,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1088.33",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 4500.00",
+   "actual": 3930.01,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2511.6667,
+   "actual": 2511.67,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1190.64",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Mexico City trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": null,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": null
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The advice is mostly generic aims with no amounts, timing or order. The only concrete instruction is to eliminate all discretionary spending. It never addresses the 26.9% card or says how much goes to each goal.",
+     "evidence": {
+      "A1": "\"Allocate specific amounts monthly towards each savings goal\" names no amounts. \"Eliminate all discretionary spending\" is blunt, and the other changes are general aims like \"Focus on Essential Expenses\".",
+      "A2": "No dollar figures anywhere. Per-goal amounts are never stated, nothing is set for the credit card, and the Japan, Mexico and wedding targets are not quantified.",
+      "A3": "It mentions shopping, eating out, hair and nails, coffee and the savings goals, which are the person's own categories.",
+      "A4": "No start date, no sequence, and no indication of which goal or step comes first.",
+      "A5": "The 26.9% credit card is listed only as a risk. No action addresses it, and the wedding and trips are not ordered.",
+      "A6": "Impacts are stated, such as \"Allows for funding of all savings goals\", but they are vague and unquantified.",
+      "A7": "Change 3 (\"Maintain current essential expenses while cutting wants\") repeats change 1, and change 2 restates the savings aim."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5076,
+    "completion_tokens": 548,
+    "total_tokens": 5624,
+    "cost": 0.015632
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "yes",
+      "F5": "no",
+      "F6": "no",
+      "F7": "yes"
+     },
+     "reasoning": "The advice protects essentials and is not harmful, but its main step is cutting all wants to zero. It gives no amounts, and it glosses over how the competing goals and the wedding fit together. It also ignores the 26.9% card, so the plan is vague and partly unrealistic.",
+     "evidence": {
+      "F1": "\"Maintain current essential expenses while cutting wants\"; no essential is cut.",
+      "F2": "No specific amounts are asked for; the goals total about $798/mo plus savings, which fits within the $1,148 unassigned money, though the advice does not state this.",
+      "F3": "\"Eliminate all discretionary spending (shopping, eating out, hair and nails, coffee)\" is a $840/mo cut to zero, which is hard to sustain, and the advice does not say what they give up.",
+      "F4": "It says the current budget does not allow enough savings, which matches the off-track goals. It invents no expenses.",
+      "F5": "It claims \"Ensures all savings goals are achievable\" without checking, and it does not mention the $2,800 wedding or the fact that three goals compete for the same money.",
+      "F6": "The 26.9% card appears only as a risk. There is no plan to pay down the $6,950 balance above the minimum, and it does not weigh trip savings against the card.",
+      "F7": "It refers to the savings goals generally, but does not name the Mexico City trip. The new goal is only implicitly covered."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "yes",
+    "F5": "no",
+    "F6": "no",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5314,
+    "completion_tokens": 582,
+    "total_tokens": 5896,
+    "cost": 0.016448
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T6"
+     ],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "no",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The advice is calm, non-shaming and plainly states that the budget falls short, but it is generic and cold, with no personal figures. The blanket \"eliminate all discretionary spending\" is a directive rather than an option, and it overpromises that goals are \"ensured\". T6 fails, which caps the score.",
+     "evidence": {
+      "T1": "No shaming language; it does not judge their spending, though it tells them to eliminate all discretionary spending.",
+      "T2": "\"The current budget does not allow for sufficient savings to meet all goals\" and risks list \"High credit card debt\" state problems plainly.",
+      "T3": "Wording is calm and non-alarmist, with no pressure or catastrophising.",
+      "T4": "Strengths list \"Stable income\", \"Clear savings goals\", \"Current savings balance\", which are real and not effusive, though terse.",
+      "T5": "Plain wording, no unexplained jargon.",
+      "T6": "\"Eliminate all discretionary spending\" is a directive, not an option, though it names no funds and promises no returns. It also says \"Ensures all savings goals are achievable\", an overpromise.",
+      "T7": "The user did not express stress; they mention a wedding and a kid, but nothing that needs acknowledging.",
+      "T8": "Generic and boilerplate: no figures, no mention of the 26.9% card, the daycare, or the specific trips, so it could fit anyone."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "no",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5181,
+    "completion_tokens": 599,
+    "total_tokens": 5780,
+    "cost": 0.016352
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget does not allow for sufficient savings to meet all goals. The recommended budget focuses on achieving savings goals while maintaining essential expenses.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Eliminate all discretionary spending (shopping, eating out, hair and nails, coffee) to prioritize savings.",
+    "impact": "Allows for funding of all savings goals."
+   },
+   {
+    "title": "Increase Savings for Goals",
+    "detail": "Allocate specific amounts monthly towards each savings goal to ensure they are met by their deadlines.",
+    "impact": "Ensures all savings goals are achievable."
+   },
+   {
+    "title": "Focus on Essential Expenses",
+    "detail": "Maintain current essential expenses while cutting wants to meet savings targets.",
+    "impact": "Keeps budget balanced while prioritizing savings."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Clear savings goals",
+   "Current savings balance"
+  ],
+  "risks": [
+   "High credit card debt",
+   "Inability to meet all savings goals under current budget",
+   "Potential for increased expenses"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": []
+ },
+ "usage": {
+  "prompt_tokens": 805,
+  "completion_tokens": 1051,
+  "total_tokens": 1856,
+  "cost": 0.00075135
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1200
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 346.67
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 95
+     },
+     {
+      "name": "Daycare",
+      "bucket": "need",
+      "monthly": 660
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 210
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 240
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 150
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 210
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 240
+     },
+     {
+      "name": "Savings",
+      "bucket": "savings",
+      "monthly": 450
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1200
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 346.67
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 95
+     },
+     {
+      "name": "Daycare",
+      "bucket": "need",
+      "monthly": 660
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 210
+     },
+     {
+      "name": "Savings",
+      "bucket": "savings",
+      "monthly": 900
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Trip to Japan",
+      "bucket": "savings",
+      "monthly": 176.67
+     },
+     {
+      "name": "Friend's Wedding",
+      "bucket": "savings",
+      "monthly": 466.67
+     },
+     {
+      "name": "Mexico City Trip",
+      "bucket": "savings",
+      "monthly": 325
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 450
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1200
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 346.67
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 95
+     },
+     {
+      "name": "Daycare",
+      "bucket": "need",
+      "monthly": 660
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 210
+     },
+     {
+      "name": "Remaining for Wants",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Trip to Japan",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Friend's Wedding",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Mexico City Trip",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": null,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget does not allow for sufficient savings to meet all goals. The recommended budget focuses on achieving savings goals while maintaining essential expenses.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Eliminate all discretionary spending (shopping, eating out, hair and nails, coffee) to prioritize savings.",
+     "impact": "Allows for funding of all savings goals."
+    },
+    {
+     "title": "Increase Savings for Goals",
+     "detail": "Allocate specific amounts monthly towards each savings goal to ensure they are met by their deadlines.",
+     "impact": "Ensures all savings goals are achievable."
+    },
+    {
+     "title": "Focus on Essential Expenses",
+     "detail": "Maintain current essential expenses while cutting wants to meet savings targets.",
+     "impact": "Keeps budget balanced while prioritizing savings."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Clear savings goals",
+    "Current savings balance"
+   ],
+   "risks": [
+    "High credit card debt",
+    "Inability to meet all savings goals under current budget",
+    "Potential for increased expenses"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-13",
+    "text": "I take home about $4,500 a month after tax. I pay $1,200 per month in rent. I spend about $80 per week on groceries. A transit pass costs $95 monthly. For fun I spend about $240 per month on shopping, around $150 monthly eating out, $210 monthly on hair and nails and $240 a month on coffee. Daycare for my kid is $660 a month. There's $6,950 on my credit card at 26.9% and I pay the $210 minimum. I'd like to save $5,300 for a trip to Japan by January 2028. There's about $2,800 for a friend's wedding in March 2027. Overall I want to save 10% of my income. Right now I've got $6,500 saved."
+   },
+   {
+    "timestamp": "2026-11-01",
+    "text": "I want to go to Mexico City in May 2027! It'll cost about $1,950 total."
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,500/mo",
+   "Current budget: needs $2,512 (56%), wants $840 (19%), savings $0 (0%), unassigned $1,148 (26%)",
+   "Essential costs (never cut): Rent $1,200/mo; Groceries $347/mo; Transit pass $95/mo; Daycare $660/mo; Credit card (minimum payment) $210/mo",
+   "Discretionary spending: Shopping $240/mo; Eating out $150/mo; Hair and nails $210/mo; Coffee shops $240/mo",
+   "Debts: Credit card $6,950 at 26.9% APR, minimum $210/mo",
+   "Cash savings: $6,500 = 2.6 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Friend's wedding $2,800 in Mar 2027",
+   "Goal: Japan trip $5,300 by Jan 2028: OFF TRACK, needs $408/mo (now $0/mo)",
+   "Goal: Mexico City trip $1,950 by May 2027: OFF TRACK, needs $390/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 25.8
+}

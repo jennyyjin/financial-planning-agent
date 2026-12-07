@@ -1,0 +1,689 @@
+{
+ "scenario_id": "syn-no_retirement-001",
+ "archetype": "no_retirement",
+ "tags": [
+  "no_retirement",
+  "event:hobby_class"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 5700.0,
+   "actual": 5700.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2873.3333,
+   "actual": 2873.3333,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1063.3333,
+   "actual": 1063.3333,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1763.3333,
+   "actual": 1763.3333,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 2850.0,
+    "want_max": 1710.0,
+    "savings_min": 1140.0
+   },
+   "actual": {
+    "need_max": 2850.0,
+    "want_max": 1710.0,
+    "savings_min": 1140.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 5700.0,
+   "actual": 5700.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2873.3333,
+   "actual": 2873.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1686.67",
+   "actual": 1063.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1063.3333,
+   "actual": 1063.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 23.3333,
+   "actual": 23.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 3254.4642857142853,
+    "want_max": 1952.6785714285713,
+    "savings_min": 492.85714285714283
+   },
+   "actual": {
+    "need_max": 3254.4642857142853,
+    "want_max": 1952.6785714285713,
+    "savings_min": 492.85714285714283
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 5700.0,
+   "actual": 5700.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2873.3333,
+   "actual": 2873.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1952.68",
+   "actual": 1063.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1063.3333,
+   "actual": 1063.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 492.86",
+   "actual": 1763.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Japan trip]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 492.86",
+   "actual": 492.8571,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 492.8571,
+   "actual": 492.8571,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Japan trip]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "japan trip",
+    "goal:japan-trip"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "Amounts are given for the savings buckets, but several changes are vague (\"review and adjust wants\", \"switch budget\"), and there is no start date or clear order. The non-urgent trip comes ahead of the emergency fund. Changes 4 and 5 overlap, and the savings lines are not clearly distinct.",
+     "evidence": {
+      "A1": "Change 5 is \"Review and adjust wants spending\" with no figures, and change 1 \"Switch to Goals + 5:3 budget\" is a label rather than an action. Change 4 says \"Consider cutting back\", which is soft.",
+      "A2": "$492.86/mo for Japan, $64.17/mo for emergency fund, $1,206.31/mo general savings, $100 off eating out.",
+      "A3": "It refers to the Japan trip by June 2027, the emergency fund shortfall (2.73 months) and eating out.",
+      "A4": "No start date or order is given; the changes are just listed. \"Over the next 12 months\" is a duration, not a starting step.",
+      "A5": "The non-urgent Japan trip leads the list, while the emergency fund is only a small $64 item. The $1,206 general savings is not tied to any priority. The guitar class and rideshares are never mentioned.",
+      "A6": "Impacts are stated, such as \"Meets the June 2027 deadline\" and \"Builds your emergency fund to the recommended level over the next 12 months\".",
+      "A7": "Change 5 repeats change 4 (cut wants/eating out). Changes 2 and 3 both put money into savings, and the $1,206 general savings is unclear on top of them."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5221,
+    "completion_tokens": 653,
+    "total_tokens": 5874,
+    "cost": 0.016972
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 5,
+   "samples": [
+    {
+     "score": 5,
+     "raw_score": 5,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "yes",
+      "F4": "yes",
+      "F5": "yes",
+      "F6": "yes",
+      "F7": "yes"
+     },
+     "reasoning": "The allocations sum exactly to the unassigned $1,763, essentials are untouched, and the goal and emergency-fund figures match the facts. The only weak spots are that the guitar class is not named and the 'review wants' step is vague, but nothing in the plan would fail if followed.",
+     "evidence": {
+      "F1": "Only eating out and general 'wants' are touched. Rent, health insurance and groceries are not cut.",
+      "F2": "$493 + $64 + $1,206 = $1,763, which is exactly the unassigned amount. The extra $100 eating-out trim only adds slack.",
+      "F3": "'Reduce eating out expenses by $100/month' is a small cut from $470. It implies fewer restaurant meals, though the trade-off is only lightly spelled out.",
+      "F4": "It correctly says the Japan goal is off track and needs $492.86/mo. It gives emergency cover as 2.73 months, which matches the facts. The $64/mo figure closes the roughly $770 gap over 12 months.",
+      "F5": "The Japan goal is off track, and the advice gives a concrete path: '$492.86 per month to meet the June 2027 deadline'. It also notes that retirement can't be projected.",
+      "F6": "There is no debt. The emergency fund is topped up to 3 months by '$64.17 per month' and the trip is funded alongside it.",
+      "F7": "The wants figure of $1,063 already includes the $303/mo guitar class, so the numbers reflect the update. The guitar class is not named, which is a minor omission."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "yes",
+    "F4": "yes",
+    "F5": "yes",
+    "F6": "yes",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5459,
+    "completion_tokens": 1390,
+    "total_tokens": 6849,
+    "cost": 0.024818
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is calm, non-judgmental and honest about the off-track goal and the low emergency fund, with no returns promised. It loses points for unexplained jargon (\"Goals + 5:3\", \"goals_5_3\"), generic boilerplate-like items, and not engaging with the user's specifics like the new guitar class.",
+     "evidence": {
+      "T1": "No shaming; \"Consider cutting back on eating out\" is mild and optional.",
+      "T2": "\"You are currently off track with your Japan trip savings goal\"; \"emergency fund is below the recommended level\"",
+      "T3": "Calm, no alarmist or pressuring wording.",
+      "T4": "\"No cash shortfall months are projected in any budget.\" Also notes a healthy cash balance, though the $25,560 figure is odd.",
+      "T5": "Unexplained jargon: \"Goals + 5:3 budget\", \"goals_5_3\", never explained; \"$492.86\" false precision; \"general savings\" vague.",
+      "T6": "No return promises or named funds; \"I recommend switching\" and \"Consider cutting back\" are framed as suggestions.",
+      "T7": "No stress or life event expressed; the guitar class is just a spending update, not a life event requiring acknowledgment.",
+      "T8": "Reads templated; ignores the guitar class and rideshares, and the generic \"Review and adjust wants spending\" would fit anyone."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5326,
+    "completion_tokens": 604,
+    "total_tokens": 5930,
+    "cost": 0.016692
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are currently off track with your Japan trip savings goal, which requires $492.86 per month to meet the June 2027 deadline. I recommend switching to the Goals + 5:3 budget, which allows you to meet this goal while maintaining a balanced budget. Your retirement projections could not be computed due to insufficient data.",
+  "major_changes": [
+   {
+    "title": "Switch to Goals + 5:3 budget",
+    "detail": "This budget prioritizes your savings goals first, allowing you to allocate $492.86 per month for the Japan trip, ensuring you meet the deadline.",
+    "impact": "Meets the June 2027 deadline for the Japan trip."
+   },
+   {
+    "title": "Allocate $64.17/month to emergency fund",
+    "detail": "Set aside $64.17 per month toward building your emergency fund to cover 3 months of needs, addressing the current shortfall.",
+    "impact": "Builds your emergency fund to the recommended level over the next 12 months."
+   },
+   {
+    "title": "Increase general savings to $1,206.31/month",
+    "detail": "With the Goals + 5:3 budget, you can allocate $1,206.31 per month to general savings, enhancing your financial security.",
+    "impact": "Strengthens your overall savings position, preparing you for future expenses or investments."
+   },
+   {
+    "title": "Reduce eating out expenses by $100/month",
+    "detail": "Consider cutting back on eating out to save an additional $100 per month, which can be redirected to your savings goals.",
+    "impact": "Increases your monthly savings rate, helping you meet your financial goals more effectively."
+   },
+   {
+    "title": "Review and adjust wants spending",
+    "detail": "Evaluate your wants spending to find areas where you can cut back without significantly impacting your lifestyle.",
+    "impact": "Improves your budget balance and increases funds available for savings and goals."
+   }
+  ],
+  "strengths": [
+   "You have a healthy cash balance of $25,560 in the Goals + 5:3 budget.",
+   "No cash shortfall months are projected in any budget."
+  ],
+  "risks": [
+   "Your emergency fund is below the recommended level, currently covering only 2.73 months of expenses."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Japan trip savings: raised from $0 to $493/mo",
+   "Emergency fund: raised from $0 to $64/mo",
+   "General savings: raised from $0 to $1,206/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 14471.0,
+  "completion_tokens": 795.0,
+  "total_tokens": 15266.0,
+  "cost": 0.00206205,
+  "latency_ms": 9675.395667989505
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-09",
+    "text": "I take home about $5,700 a month after tax. Rent is $1,950 a month. Health insurance is $360 a month. I spend about $130 per week on groceries. Most months I spend around $470 a month eating out and $290 a month on rideshares. I'd like to save $3,450 for a trip to Japan by June 2027; it's not urgent though. I have about $7,850 in savings."
+   },
+   {
+    "timestamp": "2026-10-24",
+    "text": "I started taking a guitar class, it's $70 a week."
+   }
+  ],
+  "facts": [
+   "Take-home income: $5,700/mo",
+   "Current budget: needs $2,873 (50%), wants $1,063 (19%), savings $0 (0%), unassigned $1,763 (31%)",
+   "Essential costs (never cut): Rent $1,950/mo; Groceries $563/mo; Health insurance $360/mo",
+   "Discretionary spending: Eating out $470/mo; Rideshares $290/mo; Guitar class $303/mo",
+   "Debts: none",
+   "Cash savings: $7,850 = 2.7 months of essential costs (guideline: 3)",
+   "Goal: Japan trip $3,450 by Jun 2027: OFF TRACK, needs $493/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 36.02
+}

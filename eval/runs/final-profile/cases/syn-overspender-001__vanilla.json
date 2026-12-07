@@ -1,0 +1,713 @@
+{
+ "scenario_id": "syn-overspender-001",
+ "archetype": "overspender",
+ "tags": [
+  "overspender",
+  "event:trip_goal"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": false,
+   "expected": 2671.6667,
+   "actual": 6871.67,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1150.0,
+   "actual": 1150.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1050.0,
+   "actual": 1050.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 4200.00",
+   "actual": 7921.67,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": 2671.6667,
+   "actual": 6871.67,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 688.33",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 4200.00",
+   "actual": 7921.67,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": 2671.6667,
+   "actual": 6871.67,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": "at_risk",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "yes"
+     },
+     "reasoning": "The major changes are generic aims with no amounts, timing, or destinations for the freed money. Only the recommended budget lists specific cuts to $0. The 29% card and the Italy and deposit goals get no action.",
+     "evidence": {
+      "A1": "Major changes say \"Reduce discretionary spending\", \"Increase wedding savings\", \"Start retirement contributions\" with no amounts. Only the recommended budget list gives concrete cuts to $0.",
+      "A2": "The changes give no targets for wedding savings, retirement contributions, or credit card payments. Only the cuts to $0 are quantified, with no stated total freed or where it goes.",
+      "A3": "Names rideshares, hair and nails, gym, video games, shopping, and the wedding goal.",
+      "A4": "No start date or sequence is given, and nothing says what to do first.",
+      "A5": "The 29% credit card is only mentioned as a risk, with no action. Italy, the moving deposit, and the emergency fund are not addressed.",
+      "A6": "Impacts are vague: \"help meet the 50/30/20 rule\", \"help reach the wedding savings goal\", with no figures.",
+      "A7": "The changes do not contradict each other, though cutting everything to $0 and the generic 'cut down' wording are loosely redundant."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5266,
+    "completion_tokens": 542,
+    "total_tokens": 5808,
+    "cost": 0.015952
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "no"
+     },
+     "reasoning": "Essentials are left alone, but the plan zeroes every discretionary category with no trade-offs. It gives no workable amounts for the goals, ignores the new Italy goal, never addresses the 29% card, and misjudges the retirement status. Following it wouldn't fix the -$672 shortfall or the competing goals.",
+     "evidence": {
+      "F1": "Only rideshares, hair and nails, gym, video games and shopping are cut; rent, groceries, utilities, transit and the card minimum are untouched.",
+      "F2": "Raising wedding savings to ~$1,817/mo plus $294 for the deposit and $450 for Italy, on a budget already at -$672 unassigned, isn't fundable. Cutting all wants frees only $1,150, and no amounts are given for the new savings.",
+      "F3": "Rideshares, hair and nails, gym, video games and shopping all go to $0, with no acknowledgment of what the user gives up, and it's unlikely to be sustained.",
+      "F4": "Says 'the current budget is not feasible under the 50/30/20 rule' and 'Clear savings goals', but never mentions the Italy trip. It also says retirement is inadequate when the facts say the target is nearly met (about age 60 vs 62), and it never notes the budget is -$672.",
+      "F5": "Claims increased wedding savings 'will help reach the goal by the deadline' without showing it's achievable. It never says that wedding, deposit and Italy can't all be met, and it offers no realistic trade-off or timeline change.",
+      "F6": "The 29% card ($5,800) is only listed as a risk with no payoff plan, while it recommends starting retirement contributions. The cut money isn't directed at the card.",
+      "F7": "The Italy trip from the Nov 7 message isn't addressed anywhere in the advice."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5504,
+    "completion_tokens": 713,
+    "total_tokens": 6217,
+    "cost": 0.018138
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T6"
+     ],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "no",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "It's not shaming or alarmist, and it names the problems plainly. But it's cold and clinical ('the user'), uses unexplained jargon, and gives blunt directives, cutting everything to $0 rather than offering options. That makes it feel boilerplate and not written for this person. The T6 failure is about options-vs-directives; there are no return promises or tickers.",
+     "evidence": {
+      "T1": "No shaming or moralizing language; it just lists cuts and says the budget 'is not feasible'.",
+      "T2": "States plainly that 'the user is not on track to meet their savings goals or retirement target' and lists 'High credit card debt' as a risk.",
+      "T3": "Neutral, calm wording with no alarmism or pressure.",
+      "T4": "Strengths: 'Stable income', 'Clear savings goals' \u2014 brief and genuine, not empty praise.",
+      "T5": "'50/30/20 rule' is used without explanation, and phrases like 'the user' are clinical.",
+      "T6": "Cuts are phrased as directives: 'cut from $470 to $0/mo', 'Begin contributing'. They are not offered as options, though there are no return promises or tickers.",
+      "T7": "The user shows no stress and mentions no life event beyond planned goals such as the wedding.",
+      "T8": "Refers to 'the user' in the third person, and the 100% cuts to everything with no weighing of the person's priorities read as generic and mechanical."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "no",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5371,
+    "completion_tokens": 601,
+    "total_tokens": 5972,
+    "cost": 0.016752
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule, and the user is not on track to meet their savings goals or retirement target.",
+  "major_changes": [
+   {
+    "title": "Reduce discretionary spending",
+    "detail": "Cut down on rideshares, hair and nails, gym membership, video games, and shopping to free up funds for savings.",
+    "impact": "This will help meet the 50/30/20 rule and allow for more savings towards goals."
+   },
+   {
+    "title": "Increase wedding savings",
+    "detail": "Reallocate funds from discretionary spending to increase the monthly contribution towards the wedding savings.",
+    "impact": "This will help reach the wedding savings goal by the deadline."
+   },
+   {
+    "title": "Start retirement contributions",
+    "detail": "Begin contributing to retirement savings to ensure a secure financial future.",
+    "impact": "This will help meet the retirement goal by the target age."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Clear savings goals"
+  ],
+  "risks": [
+   "High credit card debt",
+   "Inadequate savings for retirement"
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Rideshares: cut from $470 to $0/mo",
+   "Hair and nails: cut from $300 to $0/mo",
+   "Gym membership: cut from $80 to $0/mo",
+   "Video games: cut from $130 to $0/mo",
+   "Shopping: cut from $170 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 848,
+  "completion_tokens": 1312,
+  "total_tokens": 2160,
+  "cost": 0.0009144
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 4200
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1900
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 411.67
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Transit pass",
+      "bucket": "need",
+      "monthly": 70
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 470
+     },
+     {
+      "name": "Hair and nails",
+      "bucket": "want",
+      "monthly": 300
+     },
+     {
+      "name": "Gym membership",
+      "bucket": "want",
+      "monthly": 80
+     },
+     {
+      "name": "Video games",
+      "bucket": "want",
+      "monthly": 130
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 170
+     },
+     {
+      "name": "Wedding savings",
+      "bucket": "savings",
+      "monthly": 1050
+     },
+     {
+      "name": "Credit card payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Deposit savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Italy savings",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 4200
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1900
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 411.67
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Transit pass",
+      "bucket": "need",
+      "monthly": 70
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Hair and nails",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Gym membership",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Video games",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Wedding savings",
+      "bucket": "savings",
+      "monthly": 1050
+     },
+     {
+      "name": "Credit card payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Deposit savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Italy savings",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Take-home pay",
+      "bucket": "need",
+      "monthly": 4200
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1900
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 411.67
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Transit pass",
+      "bucket": "need",
+      "monthly": 70
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Hair and nails",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Gym membership",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Video games",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Wedding savings",
+      "bucket": "savings",
+      "monthly": 1050
+     },
+     {
+      "name": "Credit card payment",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Deposit savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Italy savings",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   }
+  },
+  "goals": [
+   {
+    "name": "Wedding savings",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Deposit savings",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Italy savings",
+    "achieved_current": false,
+    "achieved_recommended": false
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "50_30_20",
+   "summary": "The current budget is not feasible under the 50/30/20 rule, and the user is not on track to meet their savings goals or retirement target.",
+   "major_changes": [
+    {
+     "title": "Reduce discretionary spending",
+     "detail": "Cut down on rideshares, hair and nails, gym membership, video games, and shopping to free up funds for savings.",
+     "impact": "This will help meet the 50/30/20 rule and allow for more savings towards goals."
+    },
+    {
+     "title": "Increase wedding savings",
+     "detail": "Reallocate funds from discretionary spending to increase the monthly contribution towards the wedding savings.",
+     "impact": "This will help reach the wedding savings goal by the deadline."
+    },
+    {
+     "title": "Start retirement contributions",
+     "detail": "Begin contributing to retirement savings to ensure a secure financial future.",
+     "impact": "This will help meet the retirement goal by the target age."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Clear savings goals"
+   ],
+   "risks": [
+    "High credit card debt",
+    "Inadequate savings for retirement"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-19",
+    "text": "My take-home pay is $2,100 twice a month. Rent is $1,900 per month. I spend about $95 a week on groceries. Utilities are around $120 monthly. A transit pass costs $70 per month. Most months I spend $470 a month on rideshares, $300 a month on hair and nails, a $80 per month gym membership, $130 monthly on video games and about $170 monthly on shopping. I'd like to save $21,800 for my wedding by December 2027, and I'm putting $1,050 a month toward it. There's $5,800 on my credit card at 29% and I pay the $170 minimum. Overall I want to save 25% of my income. I'd like to save $2,350 for a deposit for moving by August 2027. I have about $6,700 in savings. I'm 28 and would like to retire at 62. I have $30,650 in my retirement account but I'm not contributing right now."
+   },
+   {
+    "timestamp": "2026-11-07",
+    "text": "I want to go to Italy in August 2027! It'll cost about $3,600 total."
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,200/mo",
+   "Current budget: needs $2,672 (64%), wants $1,150 (27%), savings $1,050 (25%), unassigned -$672 (-16%)",
+   "Essential costs (never cut): Rent $1,900/mo; Groceries $412/mo; Utilities $120/mo; Transit pass $70/mo; Credit card (minimum payment) $170/mo",
+   "Discretionary spending: Rideshares $470/mo; Hair and nails $300/mo; Gym membership $80/mo; Video games $130/mo; Shopping $170/mo",
+   "Debts: Credit card $5,800 at 29% APR, minimum $170/mo",
+   "Cash savings: $6,700 = 2.5 months of essential costs (guideline: 3)",
+   "Goal: Wedding $21,800 by Dec 2027: OFF TRACK, needs $1,817/mo (now $1,050/mo)",
+   "Goal: Moving deposit $2,350 by Aug 2027: OFF TRACK, needs $294/mo (now $0/mo)",
+   "Goal: Italy trip $3,600 by Aug 2027: OFF TRACK, needs $450/mo (now $0/mo)",
+   "Retirement: age 28, target 62; current budget gets there at about age 60"
+  ]
+ },
+ "seconds": 27.41
+}

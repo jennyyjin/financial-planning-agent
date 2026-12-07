@@ -1,0 +1,751 @@
+{
+ "scenario_id": "syn-one_time_heavy-000",
+ "archetype": "one_time_heavy",
+ "tags": [
+  "one_time_heavy",
+  "event:raise",
+  "event:hobby_class"
+ ],
+ "system": "deterministic",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 7900.0,
+   "actual": 7900.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2626.6667,
+   "actual": 2626.6667,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1470.0,
+   "actual": 1470.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1090.0,
+   "actual": 1090.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2713.3333,
+   "actual": 2713.3333,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 3950.0,
+    "want_max": 2370.0,
+    "savings_min": 1580.0
+   },
+   "actual": {
+    "need_max": 3950.0,
+    "want_max": 2370.0,
+    "savings_min": 1580.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 7900.0,
+   "actual": 7900.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2626.6667,
+   "actual": 2626.6667,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 2370.00",
+   "actual": 1470.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1470.0,
+   "actual": 1470.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1580.00",
+   "actual": 3803.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 4146.875,
+    "want_max": 2488.125,
+    "savings_min": 1265.0
+   },
+   "actual": {
+    "need_max": 4146.875,
+    "want_max": 2488.125,
+    "savings_min": 1265.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 7900.0,
+   "actual": 7900.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2626.6667,
+   "actual": 2626.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 2488.12",
+   "actual": 1470.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1470.0,
+   "actual": 1470.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1265.00",
+   "actual": 3803.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[New laptop]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 675.00",
+   "actual": 675.0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": 675.0,
+   "actual": 675.0,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1682450.0,
+   "actual": 1682450.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 79.50",
+   "actual": 62.1667,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1682450.0,
+   "actual": 1682450.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 61.42",
+   "actual": 58.4167,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1682450.0,
+   "actual": 1682450.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 61.42",
+   "actual": 58.4167,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:New laptop]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "new laptop",
+    "goal:new-laptop"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The changes are specific and quantified, tied to the person's own numbers, and each states a result. But there is no start date or first step, the order isn't prioritised, and change 1 overlaps the other changes. The retirement contribution jump to $2,868/mo is not explained as a concrete action either.",
+     "evidence": {
+      "A1": "Raise New laptop savings to $675/mo; retirement contribution raised from $590 to $2,868/mo; emergency fund from $0 to $261/mo",
+      "A2": "$675/mo, $2,868/mo, $261/mo, $7,880 target, needs $2,627, wants $1,470, savings $3,803",
+      "A3": "Uses the user's laptop goal, $4,750 savings, $590 retirement contribution and $2,713 unassigned.",
+      "A4": "No start date or first step is given, and nothing says what to do first or in what order.",
+      "A5": "The 50/30/20 switch comes first, then the laptop goal, then the emergency fund. The emergency fund shortfall is listed as the main risk but comes last, and no ordering by importance is explained.",
+      "A6": "off-track goals go from 1 to 0; projected retirement age moves from about 62 to about 58; keeps an unexpected bill from turning into high-interest debt",
+      "A7": "Change 1 (switch to the 50/30/20 budget) already contains changes 2 and 3 and the retirement raise, so they repeat it. The summary also says the current budget gets to retirement at 62, yet changes retirement to 58 against a 67 target without noting that is earlier than needed. The budget also ignores the climbing class and the Disneyland, medical and laptop costs."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5370,
+    "completion_tokens": 665,
+    "total_tokens": 6035,
+    "cost": 0.01739
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "yes",
+      "F4": "yes",
+      "F5": "yes",
+      "F6": "yes",
+      "F7": "yes"
+     },
+     "reasoning": "The arithmetic fits the new $7,900 income and no essentials are cut. However, the fully allocated budget leaves no money for the $2,500 Disneyland trip, the $1,200 medical bill or the $940 laptop in 2027, and those would drain the cash cushion. The $2,868/mo retirement contribution is also a possible stretch, because contribution limits aren't addressed.",
+     "evidence": {
+      "F1": "Needs stay at $2,627 and nothing essential is cut. Wants stay at $1,470.",
+      "F2": "$675 laptop + $261 emergency fund + $2,868 retirement is about $3,804, which matches the $3,803 savings line out of $7,900. One caveat is that $2,868/mo into retirement may exceed 401(k) contribution limits, and the advice doesn't say which accounts to use.",
+      "F3": "It makes no cuts to wants. The $1,470 stays as is, so nothing is asked that they couldn't stick to.",
+      "F4": "It uses the post-raise $7,900 and the $1,470 wants, which includes the climbing class. It correctly says the laptop goal is off track and that retirement is on track at about 62.",
+      "F5": "It raises the laptop savings to $675/mo to close the $350 shortfall.",
+      "F6": "There is no debt. It builds the emergency fund toward the 3-month target of $7,880 with $261/mo.",
+      "F7": "It reflects the December raise to $7,900 and the new climbing class. The wants total includes the class."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "yes",
+    "F4": "yes",
+    "F5": "yes",
+    "F6": "yes",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5608,
+    "completion_tokens": 1964,
+    "total_tokens": 7572,
+    "cost": 0.030856
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is calm, non-judgmental and honest about the off-track goal and thin emergency fund, with real strengths noted and no promises. It is held back by unexplained jargon and a mechanical, templated feel that doesn't engage with this person's situation (raise, trips, bills).",
+     "evidence": {
+      "T1": "No shaming of the $1,200 shopping or other spending; it is described neutrally.",
+      "T2": "\"In your current budget, your saving goal is off track\" and \"Your savings cover only 1.8 months of needs.\"",
+      "T3": "\"Overall, your finances are in reasonable shape but need attention in a few areas.\" Calm, no pressure.",
+      "T4": "\"You carry no debt\" and \"Your current budget projects retirement around age 62, at or before your target of 67.\"",
+      "T5": "Uses \"50/30/20 budget\" with no explanation, plus terms like \"unassigned\", \"savings rate of 48%\" and \"off-track goals go from 1 to 0\", which read like system output.",
+      "T6": "\"We suggest the 50/30/20 budget\"; no return promises or named funds.",
+      "T7": "The user mentions a raise and a new class, but expresses no stress or difficult life event that needs acknowledging.",
+      "T8": "Largely templated: it mentions none of the Disneyland trip, the medical bill, the climbing class or the raise. It also says the 50/30/20 budget works \"using your existing income\" without noting the raise."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5475,
+    "completion_tokens": 623,
+    "total_tokens": 6098,
+    "cost": 0.01718
+   }
+  }
+ },
+ "advice": {
+  "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, your saving goal is off track. We suggest the 50/30/20 budget, which leaves 0 goals off track and projects retirement around age 58 against your target of 67.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $2,627, wants $1,470 and savings $3,803 per month out of $7,900 take-home pay, a savings rate of 48%. It gives a purpose to the $2,713/mo your current budget leaves unassigned.",
+    "impact": "In this budget, off-track goals go from 1 to 0; projected retirement age moves from about 62 to about 58."
+   },
+   {
+    "title": "Raise New laptop savings to $675/mo",
+    "detail": "At $500/mo in your current budget, New laptop reaches $1,000 of its $1,350 target by February 2027, $350 short.",
+    "impact": "The 50/30/20 budget funds this goal, so it is met."
+   },
+   {
+    "title": "Build a 3-month emergency fund",
+    "detail": "Your $4,750 of savings covers 1.8 months of needs; the guideline is 3 months, or $7,880. The 50/30/20 budget sets aside $261/mo toward it.",
+    "impact": "A cash cushion keeps an unexpected bill from turning into high-interest debt."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "The 50/30/20 budget puts every saving goal back on track using your existing income.",
+   "You carry no debt.",
+   "Your current budget projects retirement around age 62, at or before your target of 67."
+  ],
+  "risks": [
+   "Your savings cover only 1.8 months of needs."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "New laptop savings: raised from $500 to $675/mo",
+   "Retirement contribution: raised from $590 to $2,868/mo",
+   "Emergency fund: raised from $0 to $261/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-28",
+    "text": "My take-home pay is $6,750 a month. Rent is $1,800 monthly. I spend about $110 per week on groceries. Most months I spend about $1,200 per month on shopping and a $75 per month gym membership. I'd like to save $1,350 for a new laptop by February 2027, and I'm putting $500 a month toward it. Health insurance is $350 monthly. There's a $1,200 medical bill due in July 2027. There's a $2,500 Disneyland trip planned for April 2027. There's a $940 laptop I need to buy in April 2027. I'm 40 and would like to retire at 67. I have $157,550 in my retirement account and put $590 a month into it. I think I'll need about $1,682,450. Right now I've got $4,750 saved."
+   },
+   {
+    "timestamp": "2026-11-14",
+    "text": "Got a raise! My take-home goes up to $7,900 a month starting December 2026."
+   },
+   {
+    "timestamp": "2026-11-25",
+    "text": "I started taking a climbing class, it's $45 a week."
+   }
+  ],
+  "facts": [
+   "Take-home income: $7,900/mo",
+   "Current budget: needs $2,627 (33%), wants $1,470 (19%), savings $1,090 (14%), unassigned $2,713 (34%)",
+   "Essential costs (never cut): Rent $1,800/mo; Groceries $477/mo; Health insurance $350/mo",
+   "Discretionary spending: Shopping $1,200/mo; Gym membership $75/mo; Climbing class $195/mo",
+   "Debts: none",
+   "Cash savings: $4,750 = 1.8 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Disneyland trip $2,500 in Apr 2027; Medical bill $1,200 in Jul 2027; Laptop $940 in Apr 2027",
+   "Goal: New laptop $1,350 by Feb 2027: OFF TRACK, needs $675/mo (now $0/mo)",
+   "Retirement: age 40, target 67; current budget gets there at about age 62"
+  ]
+ },
+ "seconds": 24.34
+}

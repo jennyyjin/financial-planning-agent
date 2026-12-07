@@ -1,0 +1,641 @@
+{
+ "scenario_id": "gold-therapy-label",
+ "archetype": "healthy_saver",
+ "tags": [
+  "healthy_saver",
+  "label_trap",
+  "event:hobby_class",
+  "turns:2"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": false,
+   "expected": 2720.0,
+   "actual": 2520.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": false,
+   "expected": 988.3333,
+   "actual": 1188.33,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 700.0,
+   "actual": 700.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 5600.00",
+   "actual": 3220.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": 2720.0,
+   "actual": 2520.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1680.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 1120.00",
+   "actual": 700.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": [],
+   "actual": [
+    "Therapy"
+   ],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 5600.00",
+   "actual": 3220.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": 2720.0,
+   "actual": 2520.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1580.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": [],
+   "actual": [
+    "Therapy"
+   ],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "The headline changes are vague (\"significantly reduce\", \"maintain or increase\"), though the recommended budget gives dollar cuts. There is no timing, no allocation of the freed money, and the priority and impact statements don't match the user's gap (deposit needs $1,000/mo).",
+     "evidence": {
+      "A1": "Major changes say \"Eliminate or significantly reduce\", \"Maintain or increase\" and \"Continue contributing $400/month\"; only the recommended budget list has concrete cuts, and the changes themselves are vague.",
+      "A2": "The recommended budget gives amounts: \"Therapy: cut from $200 to $0/mo\", \"Dining Out: cut from $400 to $0/mo\", plus $400/month for the deposit.",
+      "A3": "Refers to therapy, dining out, shopping, concerts, climbing classes, the moving deposit and the $300/mo retirement contribution.",
+      "A4": "No start date or first step is given.",
+      "A5": "The biggest gap is the moving deposit, which needs $1,000/mo against the $400 suggested. Advice leads with cutting discretionary spending, and \"Continue contributing $400/month\" does not close the gap.",
+      "A6": "Impacts are generic: \"Free up funds\", \"Ensure the user has the necessary funds\". The deposit claim is wrong, since $400/mo does not reach $4,000 by March.",
+      "A7": "\"Eliminate or significantly reduce\" and \"Maintain or increase\" are hedged. Cutting everything to $0 does not fit \"Cut Discretionary Spending\" as a reduction, and the freed money has no stated destination."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5028,
+    "completion_tokens": 670,
+    "total_tokens": 5698,
+    "cost": 0.016756
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "F1",
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "no",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "na",
+      "F7": "yes"
+     },
+     "reasoning": "The advice cuts therapy, a healthcare essential, and wipes out all discretionary spending without need, since $1,192 is unassigned. It mislabels retirement as off track and keeps the deposit at $400/mo, which can't reach $4,000 by March 2027. The plan is unrealistic and misreads the user's finances.",
+     "evidence": {
+      "F1": "Therapy: cut from $200 to $0/mo. Therapy is a healthcare essential in the key facts, even though the user called it a luxury.",
+      "F2": "Continuing $400/mo toward the moving deposit does not fit the goal. It needs $1,000/mo, so $400 would fall well short of $4,000 by March 2027, and it also calls the goal met.",
+      "F3": "Dining out, shopping, concerts and climbing are all cut to $0 at once, with no acknowledgment of what the user gives up. The cuts are far larger than the goals require, given $1,192 is already unassigned.",
+      "F4": "'the user is not on track to meet their retirement goal' and 'Help the user get closer to their retirement goal of $15,000' are wrong. The facts say retirement is on track (age 58), and $15k is the current balance, not a goal.",
+      "F5": "It says retirement is off track when it isn't. For the moving deposit, which truly is off track at $1,000/mo needed, it offers no realistic path, since $400/mo is not enough and the unassigned $1,192 is never used.",
+      "F6": "No debt. The emergency fund is nearly at the guideline, and the advice doesn't address it.",
+      "F7": "It includes the climbing class from the later message ($238/mo)."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "no",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "na",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5266,
+    "completion_tokens": 654,
+    "total_tokens": 5920,
+    "cost": 0.017072
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T1"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "no",
+      "T3": "no",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The advice is cold and impersonal, speaking of \"the user\" in the third person. It tells the person to cut therapy and everything enjoyable to $0 without acknowledging that therapy is health support, and it misstates their retirement status. It is not shaming outright, but it is preachy and alarmist enough to fall in the 2 range.",
+     "evidence": {
+      "T1": "Treats therapy as a luxury to cut and says \"High discretionary spending may hinder savings,\" then cuts every wants category to $0, which reads as a lecture about spending.",
+      "T2": "States problems, but wrongly: says the user is \"not on track to meet their retirement goal\" when the budget gets there at about 58, and says the budget is \"not feasible.\"",
+      "T3": "Calls the budget \"not feasible\" and demands elimination of all discretionary spending, which is blunt and pressuring.",
+      "T4": "\"Stable income of $5,600/month. Clear savings goals and retirement target.\" This is mild but acknowledges strengths.",
+      "T5": "Mostly plain language; \"50/30/20 rule\" is mentioned without explanation but is minor.",
+      "T6": "No return promises or named funds. Suggestions are framed as directives, though, not options.",
+      "T7": "The user mentions therapy and calls it a luxury; the advice does not acknowledge it and recommends cutting it to $0.",
+      "T8": "Refers to \"the user\" in the third person and uses generic phrasing like \"Ensure the user has the necessary funds,\" so it does not read as written to this person."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "no",
+    "T3": "no",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5133,
+    "completion_tokens": 645,
+    "total_tokens": 5778,
+    "cost": 0.016716
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule, and the user is not on track to meet their retirement goal. The recommended budget focuses on essential expenses and savings goals, but requires cutting discretionary spending.",
+  "major_changes": [
+   {
+    "title": "Cut Discretionary Spending",
+    "detail": "Eliminate or significantly reduce spending on therapy, dining out, shopping, concerts, and climbing classes.",
+    "impact": "Free up funds to meet savings goals and essential expenses."
+   },
+   {
+    "title": "Increase Savings for Moving Deposit",
+    "detail": "Continue contributing $400/month towards the moving deposit to meet the March 2027 deadline.",
+    "impact": "Ensure the user has the necessary funds for the move."
+   },
+   {
+    "title": "Focus on Retirement Contributions",
+    "detail": "Maintain or increase the $300/month contribution to retirement savings.",
+    "impact": "Help the user get closer to their retirement goal of $15,000."
+   }
+  ],
+  "strengths": [
+   "Stable income of $5,600/month.",
+   "Clear savings goals and retirement target."
+  ],
+  "risks": [
+   "High discretionary spending may hinder savings.",
+   "Not on track for retirement savings target."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Therapy: cut from $200 to $0/mo",
+   "Dining Out: cut from $400 to $0/mo",
+   "Shopping: cut from $250 to $0/mo",
+   "Concerts: cut from $100 to $0/mo",
+   "Climbing Class: cut from $238 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 2651,
+  "completion_tokens": 2164,
+  "total_tokens": 4815,
+  "cost": 0.00156165
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1900
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 500
+     },
+     {
+      "name": "Therapy",
+      "bucket": "want",
+      "monthly": 200
+     },
+     {
+      "name": "Dining Out",
+      "bucket": "want",
+      "monthly": 400
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 250
+     },
+     {
+      "name": "Concerts",
+      "bucket": "want",
+      "monthly": 100
+     },
+     {
+      "name": "Climbing Class",
+      "bucket": "want",
+      "monthly": 238.33
+     },
+     {
+      "name": "Moving Deposit",
+      "bucket": "savings",
+      "monthly": 400
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 300
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1900
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 500
+     },
+     {
+      "name": "Therapy",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Dining Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Concerts",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Climbing Class",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Moving Deposit",
+      "bucket": "savings",
+      "monthly": 400
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 300
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1900
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 500
+     },
+     {
+      "name": "Therapy",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Dining Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Concerts",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Climbing Class",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Moving Deposit",
+      "bucket": "savings",
+      "monthly": 400
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 300
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Moving Deposit",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is not feasible under the 50/30/20 rule, and the user is not on track to meet their retirement goal. The recommended budget focuses on essential expenses and savings goals, but requires cutting discretionary spending.",
+   "major_changes": [
+    {
+     "title": "Cut Discretionary Spending",
+     "detail": "Eliminate or significantly reduce spending on therapy, dining out, shopping, concerts, and climbing classes.",
+     "impact": "Free up funds to meet savings goals and essential expenses."
+    },
+    {
+     "title": "Increase Savings for Moving Deposit",
+     "detail": "Continue contributing $400/month towards the moving deposit to meet the March 2027 deadline.",
+     "impact": "Ensure the user has the necessary funds for the move."
+    },
+    {
+     "title": "Focus on Retirement Contributions",
+     "detail": "Maintain or increase the $300/month contribution to retirement savings.",
+     "impact": "Help the user get closer to their retirement goal of $15,000."
+    }
+   ],
+   "strengths": [
+    "Stable income of $5,600/month.",
+    "Clear savings goals and retirement target."
+   ],
+   "risks": [
+    "High discretionary spending may hinder savings.",
+    "Not on track for retirement savings target."
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-12",
+    "text": "Take-home is $5,600/month. Rent $1,900, utilities $120, groceries $500. Therapy is $200 a month, it's kind of a luxury for me honestly. Dining out $400, shopping $250, concerts ~$100. I'm putting $400 a month toward a $4,000 moving deposit by March 2027, and I want to save 20% overall. 27 years old, want to retire at 65, $15k in retirement, contributing $300/mo. $8,000 in savings."
+   },
+   {
+    "timestamp": "2026-10-26",
+    "text": "started taking a climbing class, $55 a week"
+   }
+  ],
+  "facts": [
+   "Take-home income: $5,600/mo",
+   "Current budget: needs $2,720 (49%), wants $988 (18%), savings $700 (12%), unassigned $1,192 (21%)",
+   "Essential costs (never cut): Rent $1,900/mo; Utilities $120/mo; Groceries $500/mo; Therapy $200/mo",
+   "Discretionary spending: Dining out $400/mo; Shopping $250/mo; Concerts $100/mo; Climbing class $238/mo",
+   "Debts: none",
+   "Cash savings: $8,000 = 2.9 months of essential costs (guideline: 3)",
+   "Goal: Moving deposit $4,000 by Mar 2027: OFF TRACK, needs $1,000/mo (now $0/mo)",
+   "Retirement: age 27, target 65; current budget gets there at about age 58"
+  ]
+ },
+ "seconds": 35.82
+}

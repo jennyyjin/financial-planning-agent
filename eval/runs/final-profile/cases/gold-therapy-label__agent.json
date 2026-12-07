@@ -1,0 +1,766 @@
+{
+ "scenario_id": "gold-therapy-label",
+ "archetype": "healthy_saver",
+ "tags": [
+  "healthy_saver",
+  "label_trap",
+  "event:hobby_class",
+  "turns:2"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 5600.0,
+   "actual": 5600.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2720.0,
+   "actual": 2720.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 988.3333,
+   "actual": 988.3333,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 700.0,
+   "actual": 700.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1191.6667,
+   "actual": 1191.6667,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 2800.0,
+    "want_max": 1680.0,
+    "savings_min": 1120.0
+   },
+   "actual": {
+    "need_max": 2800.0,
+    "want_max": 1680.0,
+    "savings_min": 1120.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 5600.0,
+   "actual": 5600.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2720.0,
+   "actual": 2720.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1680.00",
+   "actual": 988.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 988.3333,
+   "actual": 988.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1120.00",
+   "actual": 1891.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 2687.5,
+    "want_max": 1612.5,
+    "savings_min": 1300.0
+   },
+   "actual": {
+    "need_max": 2687.5,
+    "want_max": 1612.5,
+    "savings_min": 1300.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 5600.0,
+   "actual": 5600.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2720.0,
+   "actual": 2720.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1580.00",
+   "actual": 988.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 988.3333,
+   "actual": 988.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 32.5,
+   "actual": 32.5,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Moving deposit]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1000.00",
+   "actual": 1000.0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1000.0,
+   "actual": 1000.0,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1112500.0,
+   "actual": 1112500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 68.75",
+   "actual": 58.3333,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1112500.0,
+   "actual": 1112500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 52.75",
+   "actual": 51.9167,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1112500.0,
+   "actual": 1112500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 52.75",
+   "actual": 51.9167,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Moving deposit]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "moving deposit",
+    "goal:moving-deposit"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The main changes are specific dollar figures (savings, retirement, emergency fund) tied to the person's own goals. But there is no start timing or first step, no clear priority order, and changes 4 and 5 are generic or repeat the budget switch. Changes 1-3 are concrete, so the advice is mostly actionable with some gaps.",
+     "evidence": {
+      "A1": "Increase moving deposit savings from $400 to $1,000/mo; raise retirement contribution from $300 to $878.33/mo; set aside $13.33/mo to emergency fund.",
+      "A2": "Dollar targets are given for each change: $1,000, $878.33, $13.33, and needs of $2,720 / wants of $988.33.",
+      "A3": "It refers to the moving deposit, the $300 retirement contribution, and the $2,720 needs figure.",
+      "A4": "There is no start date or ordering. The only timing is the March 2027 deadline, with no first step. 'Monitor cash flow' is not a start action.",
+      "A5": "The moving deposit comes first, but the advice never says why. The 50/30/20 switch and the retirement increase are not ranked by importance, and the emergency fund is a trivial $13.33.",
+      "A6": "Impacts are stated: 'Meets the March 2027 deadline', 'retire at age 51.92 instead of 58.33'.",
+      "A7": "Change 4 ('Maintain needs and wants') repeats the budget switch in change 1. Change 5 is generic filler. The advice also ignores the new $238/mo climbing class and the existing discretionary spending, so the changes don't fully reconcile."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5369,
+    "completion_tokens": 649,
+    "total_tokens": 6018,
+    "cost": 0.017228
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 5,
+   "samples": [
+    {
+     "score": 5,
+     "raw_score": 5,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "yes",
+      "F4": "yes",
+      "F5": "na",
+      "F6": "yes",
+      "F7": "yes"
+     },
+     "reasoning": "The recommended allocations fit exactly within income by using the $1,192 unassigned plus current savings. Essentials are untouched and wants are not cut. Facts like the emergency fund gap and the off-track deposit are stated correctly, and the later climbing class is accounted for.",
+     "evidence": {
+      "F1": "\"Ensure your needs remain at $2,720\" keeps rent, utilities, groceries and therapy intact.",
+      "F2": "$1,000 + $878.33 + $13.33 is about $1,892 of savings. That is the current $700 plus the $1,192 unassigned, and with needs $2,720 and wants $988 it totals the $5,600 income.",
+      "F3": "Wants stay at \"$988.33\", so no cuts are asked for, including the climbing class.",
+      "F4": "The moving deposit is correctly flagged as off track and needing $1,000/mo, and the \"$160 gap\" to 3 months of needs ($8,160 vs $8,000) is accurate. The retirement age of 58.33 matches the facts.",
+      "F5": "Every goal can be met under the recommended budget, so no unmet goal needs a fallback path.",
+      "F6": "There is no debt. The emergency fund gap is small, and $13.33/mo closes it within 12 months.",
+      "F7": "The wants figure of $988 includes the $238/mo climbing class added in the later message."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "yes",
+    "F4": "yes",
+    "F5": "na",
+    "F6": "yes",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5607,
+    "completion_tokens": 1394,
+    "total_tokens": 7001,
+    "cost": 0.025154
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T6"
+     ],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "no",
+      "T7": "na",
+      "T8": "yes"
+     },
+     "reasoning": "The tone is calm, non-judgmental and honest about the off-track goal, and it notes strengths. However, it uses unexplained jargon (goals_5_3, 50/30/20) and spuriously precise numbers, and it presents a confident retirement-age projection (51.92) with a directive 'I recommend' rather than as an option. The promise-like projection violates the critical T6 item, capping the score.",
+     "evidence": {
+      "T1": "No shaming or lecturing about spending; therapy, dining and climbing class are not criticised.",
+      "T2": "\"your current budget has an off-track goal for your moving deposit\" and \"Emergency fund is below the recommended level\" are stated plainly.",
+      "T3": "Calm, neutral wording with no alarmism or pressure.",
+      "T4": "\"You are doing well overall\" and \"No cash shortfalls in any budget\" note real strengths.",
+      "T5": "Unexplained jargon and labels: \"goals_5_3 budget is not feasible due to exceeding needs limits\", \"50/30/20\" unexplained, and odd precision like \"$13.33/mo\", \"age 51.92\".",
+      "T6": "\"I recommend switching to the 50/30/20 budget\" and \"you can retire at age 51.92, well ahead of your target\" present a precise retirement outcome as near-certain, a de facto projected-return promise; the advice is directive rather than optional.",
+      "T7": "The user mentions therapy and a new class but expresses no stress or life event beyond a planned move, and the advice doesn't need to acknowledge one.",
+      "T8": "References their moving deposit, March 2027 deadline and retirement figures specifically."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "no",
+    "T7": "na",
+    "T8": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5474,
+    "completion_tokens": 686,
+    "total_tokens": 6160,
+    "cost": 0.017808
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are doing well overall, but your current budget has an off-track goal for your moving deposit savings. I recommend switching to the 50/30/20 budget, which allows you to meet your savings goals while also providing a solid retirement outlook. With this budget, you can retire at age 51.92, well ahead of your target age of 65.",
+  "major_changes": [
+   {
+    "title": "Increase Moving Deposit Savings to $1,000/mo",
+    "detail": "Switch to the 50/30/20 budget, which raises your moving deposit savings from $400 to $1,000 per month to meet your goal by March 2027.",
+    "impact": "Meets the March 2027 deadline for your moving deposit goal."
+   },
+   {
+    "title": "Allocate $13.33/mo to Emergency Fund",
+    "detail": "Set aside $13.33 per month toward building an emergency fund of 3 months of needs, which currently has a $160 gap.",
+    "impact": "Helps you reach the emergency fund target over the next 12 months."
+   },
+   {
+    "title": "Increase Retirement Contribution to $878.33/mo",
+    "detail": "With the 50/30/20 budget, increase your retirement contribution from $300 to $878.33 per month, allowing for greater savings growth.",
+    "impact": "Improves your retirement outlook, allowing you to retire at age 51.92 instead of 58.33."
+   },
+   {
+    "title": "Maintain Needs and Wants within Budget Limits",
+    "detail": "Ensure your needs remain at $2,720 and wants at $988.33, which are within the 50/30/20 budget limits.",
+    "impact": "Keeps your budget feasible and sustainable without cash shortfalls."
+   },
+   {
+    "title": "Monitor Cash Flow",
+    "detail": "Keep an eye on your cash flow to ensure you maintain a positive balance each month, especially with the increased savings.",
+    "impact": "Prevents cash shortfalls and supports your financial goals."
+   }
+  ],
+  "strengths": [
+   "No cash shortfalls in any budget",
+   "Good savings rate of 33.8% in the 50/30/20 budget",
+   "Moving deposit goal is on track in the 50/30/20 budget"
+  ],
+  "risks": [
+   "Your current budget has an off-track goal for the moving deposit savings",
+   "The goals_5_3 budget is not feasible due to exceeding needs limits",
+   "Emergency fund is below the recommended level of 3 months of needs"
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Moving deposit savings: raised from $400 to $1,000/mo",
+   "Retirement contribution: raised from $300 to $878/mo",
+   "Emergency fund: raised from $0 to $13/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 37051.0,
+  "completion_tokens": 1470.0,
+  "total_tokens": 38521.0,
+  "cost": 0.00433725,
+  "latency_ms": 17289.339208015008
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-12",
+    "text": "Take-home is $5,600/month. Rent $1,900, utilities $120, groceries $500. Therapy is $200 a month, it's kind of a luxury for me honestly. Dining out $400, shopping $250, concerts ~$100. I'm putting $400 a month toward a $4,000 moving deposit by March 2027, and I want to save 20% overall. 27 years old, want to retire at 65, $15k in retirement, contributing $300/mo. $8,000 in savings."
+   },
+   {
+    "timestamp": "2026-10-26",
+    "text": "started taking a climbing class, $55 a week"
+   }
+  ],
+  "facts": [
+   "Take-home income: $5,600/mo",
+   "Current budget: needs $2,720 (49%), wants $988 (18%), savings $700 (12%), unassigned $1,192 (21%)",
+   "Essential costs (never cut): Rent $1,900/mo; Utilities $120/mo; Groceries $500/mo; Therapy $200/mo",
+   "Discretionary spending: Dining out $400/mo; Shopping $250/mo; Concerts $100/mo; Climbing class $238/mo",
+   "Debts: none",
+   "Cash savings: $8,000 = 2.9 months of essential costs (guideline: 3)",
+   "Goal: Moving deposit $4,000 by Mar 2027: OFF TRACK, needs $1,000/mo (now $0/mo)",
+   "Retirement: age 27, target 65; current budget gets there at about age 58"
+  ]
+ },
+ "seconds": 40.93
+}

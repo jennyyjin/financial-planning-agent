@@ -1,0 +1,765 @@
+{
+ "scenario_id": "syn-gross_income-005",
+ "archetype": "gross_income",
+ "tags": [
+  "gross_income"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 12437.5,
+   "actual": 12437.5,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 4636.6667,
+   "actual": 4636.6667,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2326.6667,
+   "actual": 2326.6667,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 5474.1667,
+   "actual": 5474.1667,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 6218.75,
+    "want_max": 3731.25,
+    "savings_min": 2487.5
+   },
+   "actual": {
+    "need_max": 6218.75,
+    "want_max": 3731.25,
+    "savings_min": 2487.5
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 12437.5,
+   "actual": 12437.5,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 4636.6667,
+   "actual": 4636.6667,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 3731.25",
+   "actual": 2326.6667,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2326.6667,
+   "actual": 2326.6667,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 2487.50",
+   "actual": 5474.1667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 7479.166666666666,
+    "want_max": 4487.5,
+    "savings_min": 470.8333333333333
+   },
+   "actual": {
+    "need_max": 7479.166666666666,
+    "want_max": 4487.5,
+    "savings_min": 470.8333333333333
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 12437.5,
+   "actual": 12437.5,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 4636.6667,
+   "actual": 4636.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 4487.50",
+   "actual": 2326.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2326.6667,
+   "actual": 2326.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 470.83",
+   "actual": 5474.1667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Japan trip]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 470.83",
+   "actual": 470.8333,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 470.8333,
+   "actual": 470.8333,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 2089000.0,
+   "actual": 2089000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 2089000.0,
+   "actual": 2089000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 50.08",
+   "actual": 48.6667,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 2089000.0,
+   "actual": 2089000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 50.08",
+   "actual": 48.6667,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Japan trip]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "japan trip",
+    "goal:japan-trip"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[retirement_gap]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "retire"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The savings amounts are specific and tied to the person's goals, but there is no start timing or first step, the changes overlap heavily (the 50/30/20 switch repeats the others), and the wedding cost is ignored. The numbers are concrete but the order and clarity are weak. The $4,769 retirement amount also leaves out the cut spending needed to get there, since no discretionary trims are specified.",
+     "evidence": {
+      "A1": "Increase savings for the Japan trip to $470.83/month; $234.17/month towards emergency fund; retirement contributions of $4,769.17/month",
+      "A2": "$470.83, $234.17, $4,769.17, $13,910 targets",
+      "A3": "Refers to the Japan trip, emergency fund shortfall and retirement age 55 target",
+      "A4": "No start date or first step; 'Switch to the 50/30/20 budget' has no timing, and no mention of how to set up the transfers",
+      "A5": "Leads with 'Switch to the 50/30/20 budget' (a framework); retirement, the biggest gap with $0 contributions, is fourth; the Dec 2026 $2,150 wedding is never mentioned",
+      "A6": "Meets the Japan trip deadline; retire at age 48.67; emergency fund funded in 12 months",
+      "A7": "Change 1 restates changes 2-4, and change 5 repeats the savings split; the emergency fund amounts ($234/mo for a $2,810 shortfall in 12 months) are inconsistent"
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5410,
+    "completion_tokens": 615,
+    "total_tokens": 6025,
+    "cost": 0.01697
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "yes",
+      "F4": "no",
+      "F5": "yes",
+      "F6": "yes",
+      "F7": "na"
+     },
+     "reasoning": "It protects the essentials and its allocations add up to the stated surplus. But it relies on gross income as take-home without flagging the risk, ignores the $2,150 wedding, and cites an invented $74,640 cash balance. Those are critical errors that make the $4,769/mo retirement contribution and the 48.67 retirement age unreliable.",
+     "evidence": {
+      "F1": "No essentials are cut. Rent, groceries, utilities and phone are untouched, and the wants stay at $2,327.",
+      "F2": "It treats $12,437.50 as healthy take-home and allocates the full $5,474 surplus ($471 + $234 + $4,769). The facts say this may be pre-tax pay, so real take-home is probably lower and the plan likely won't fit. It also never sets aside the $2,150 wedding cost.",
+      "F3": "It makes no cuts to wants, so there is nothing unrealistic to stick to. It also doesn't say what the user gives up.",
+      "F4": "\"Your current budget has a cash balance of $74,640\" is invented; savings are $11,100. The December 2026 wedding is ignored, and the emergency-fund shortfall of $2,810 is computed as if the $11,100 stays intact.",
+      "F5": "It says the current budget misses age 55 (about 58.4) and offers a path to the Japan goal and retirement. That path depends on the surplus being real.",
+      "F6": "There is no debt, and it builds the emergency fund toward 3 months ($13,910) alongside the other goals. It does not account for the wedding drawing down savings.",
+      "F7": "There is only one user message, so there is no update to reflect."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "yes",
+    "F4": "no",
+    "F5": "yes",
+    "F6": "yes",
+    "F7": "na"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5648,
+    "completion_tokens": 1821,
+    "total_tokens": 7469,
+    "cost": 0.029506
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 3,
+     "capped": true,
+     "failed_critical": [
+      "T6"
+     ],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "no",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "Tone is calm and non-judgmental and names the off-track goals plainly. But it leans on jargon and over-precise numbers, presents a projected return as a near-certain result (retire at 48.67) with a directive \"I recommend\", and feels like boilerplate with a mismatched cash figure.",
+     "evidence": {
+      "T1": "No shaming or lecturing about spending; it never criticizes coffee, games or eating out.",
+      "T2": "\"Your current budget projects retirement at age 58.42, missing your target of 55\" and \"emergency fund is below the recommended level.\"",
+      "T3": "Calm, measured wording; no alarmism or pressure.",
+      "T4": "\"No high-interest debt, which improves your financial stability.\"",
+      "T5": "Unexplained jargon: \"5% real return\", \"50_30_20\", \"savings rate\", and odd precision like \"$470.83\" and \"age 48.67\".",
+      "T6": "\"This strategy allows you to retire at age 48.67\" and \"assumed to grow at a 5% real return\" present a projected return as an outcome, and the advice says \"I recommend switching\" rather than offering options. No tickers named, though.",
+      "T7": "The user mentions no stress. The friend's wedding is only an upcoming cost, not an emotional life event.",
+      "T8": "Reads as template output: \"You have a healthy monthly income of $12,437.50\" and a \"cash balance of $74,640\" that doesn't match their stated $11,100; it never engages with their specific habits or the wedding."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "no",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5515,
+    "completion_tokens": 644,
+    "total_tokens": 6159,
+    "cost": 0.01747
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are doing well overall, but your current budget has an off-track goal for your Japan trip. I recommend switching to the 50/30/20 budget, which meets your savings goals and allows you to retire earlier at age 48.67. Your current budget projects retirement at age 58.42, missing your target of 55.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "This budget allows you to allocate $470.83/month towards your Japan trip and $234.17/month towards an emergency fund, ensuring all your goals are funded.",
+    "impact": "Meets the Japan trip deadline and builds your emergency fund over the next year."
+   },
+   {
+    "title": "Increase savings for the Japan trip to $470.83/month",
+    "detail": "This amount is needed to reach your goal of $5,650 by November 1, 2027.",
+    "impact": "Ensures you meet your Japan trip goal on time instead of missing it by $5,650."
+   },
+   {
+    "title": "Build an emergency fund of $13,910",
+    "detail": "Set aside $234.17/month towards your emergency fund, which currently has a shortfall of $2,810.",
+    "impact": "Achieves a fully funded emergency fund in 12 months, improving your financial security."
+   },
+   {
+    "title": "Retirement contributions of $4,769.17/month",
+    "detail": "Invest the remaining surplus in retirement, which is assumed to grow at a 5% real return.",
+    "impact": "This strategy allows you to retire at age 48.67, well before your target age of 55."
+   },
+   {
+    "title": "Maintain a savings rate of 44%",
+    "detail": "The 50/30/20 budget allows you to save 44% of your income, which is a healthy savings rate.",
+    "impact": "This strong savings rate supports your long-term financial goals and retirement planning."
+   }
+  ],
+  "strengths": [
+   "You have a healthy monthly income of $12,437.50.",
+   "No high-interest debt, which improves your financial stability.",
+   "Your current budget has a cash balance of $74,640, providing a buffer."
+  ],
+  "risks": [
+   "Your current budget has an off-track goal for the Japan trip, which could impact your travel plans.",
+   "The emergency fund is below the recommended level, with only 2.39 months of expenses covered."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Japan trip savings: raised from $0 to $471/mo",
+   "Emergency fund: raised from $0 to $234/mo",
+   "Retirement contribution: raised from $0 to $4,769/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 37079.0,
+  "completion_tokens": 1492.0,
+  "total_tokens": 38571.0,
+  "cost": 0.004978649999999999,
+  "latency_ms": 19957.58275099797
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-14",
+    "text": "I make $149,250 a year before taxes. I spend about $260 a week on groceries. I pay $3,100 a month in rent. Utilities are around $270 per month. My phone bill is $140 monthly. Most months I spend $410 monthly on video games, around $170 a week eating out, $740 a month on coffee and about $440 a month on shopping. I'd like to save $5,650 for a trip to Japan by November 2027. I'm 30 and would like to retire at 55. I have $57,900 in my retirement account but I'm not contributing right now. There's about $2,150 for a friend's wedding in December 2026. Right now I've got $11,100 saved."
+   }
+  ],
+  "facts": [
+   "Take-home income: $12,438/mo",
+   "Some income may be before-tax pay, so real take-home pay is probably lower",
+   "Current budget: needs $4,637 (37%), wants $2,327 (19%), savings $0 (0%), unassigned $5,474 (44%)",
+   "Essential costs (never cut): Rent $3,100/mo; Groceries $1,127/mo; Utilities $270/mo; Phone bill $140/mo",
+   "Discretionary spending: Video games $410/mo; Eating out $737/mo; Coffee shops $740/mo; Shopping $440/mo",
+   "Debts: none",
+   "Cash savings: $11,100 = 2.4 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Friend's wedding $2,150 in Dec 2026",
+   "Goal: Japan trip $5,650 by Nov 2027: OFF TRACK, needs $471/mo (now $0/mo)",
+   "Retirement: age 30, target 55; current budget gets there at about age 58"
+  ]
+ },
+ "seconds": 48.78
+}

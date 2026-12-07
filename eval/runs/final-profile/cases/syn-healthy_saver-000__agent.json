@@ -1,0 +1,754 @@
+{
+ "scenario_id": "syn-healthy_saver-000",
+ "archetype": "healthy_saver",
+ "tags": [
+  "healthy_saver"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 6500.0,
+   "actual": 6500.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2885.0,
+   "actual": 2885.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 483.3333,
+   "actual": 483.3333,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 10.0,
+   "actual": 10.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3121.6667,
+   "actual": 3121.6667,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 3250.0,
+    "want_max": 1950.0,
+    "savings_min": 1300.0
+   },
+   "actual": {
+    "need_max": 3250.0,
+    "want_max": 1950.0,
+    "savings_min": 1300.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 6500.0,
+   "actual": 6500.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2885.0,
+   "actual": 2885.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1950.00",
+   "actual": 483.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 483.3333,
+   "actual": 483.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1300.00",
+   "actual": 3131.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 2056.25,
+    "want_max": 1233.75,
+    "savings_min": 3210.0
+   },
+   "actual": {
+    "need_max": 2056.25,
+    "want_max": 1233.75,
+    "savings_min": 3210.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 6500.0,
+   "actual": 6500.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2885.0,
+   "actual": 2885.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 405.00",
+   "actual": 405.0033,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 404.99",
+   "actual": 405.0033,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 828.75,
+   "actual": 828.75,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Emergency fund]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 3200.00",
+   "actual": 3199.9967,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 3200.0,
+   "actual": 3200.0,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 3200.0,
+   "actual": 3200.0,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 3200.0,
+   "actual": 3200.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1010500.0,
+   "actual": 1010500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1010500.0,
+   "actual": 1010500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 43.75",
+   "actual": 43.3333,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 987001.0,
+   "actual": 987001.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 43.17",
+   "actual": 42.75,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "goals_5_3",
+    "50_30_20"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Emergency fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency fund",
+    "goal:emergency-fund"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 1,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "Two changes have specific numbers, but the other three are generic (maintain, monitor, adopt a structure). There is no start timing or ordering. The advice also leaves out retirement contributions and the May medical bill, and it contradicts itself on cutting wants.",
+     "evidence": {
+      "A1": "Items 3, 4 and 5 are general aims: \"Maintain current needs and wants spending\", \"Focus on the 50/30/20 budget structure\", \"Continue to monitor your debt\". Only items 1 and 2 are concrete.",
+      "A2": "\"$3,121.67/mo\" for the emergency fund and \"$231.67/mo\" for video games are given. Nothing is said about retirement contributions or the student loan.",
+      "A3": "It refers to the emergency fund goal, video game spending and the student loan.",
+      "A4": "No start date or order of steps. Only the \"by April 2027\" deadline is mentioned.",
+      "A5": "The emergency fund comes first, which is reasonable. But the $10/mo retirement contribution and the May 2027 $1,200 medical bill are not addressed, and the advice never ranks the issues.",
+      "A6": "\"Meets the emergency fund goal by the deadline.\" Items 3 to 5 have only vague impacts such as \"Ensures you can cover essential expenses\".",
+      "A7": "Item 1 says \"instead of missing it by $391.67\", while the key facts say the goal needs $3,200/mo. Item 3 also says to leave wants unchanged while item 2 cuts video games. Item 4 repeats the 50/30/20 budget already in the summary."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5310,
+    "completion_tokens": 653,
+    "total_tokens": 5963,
+    "cost": 0.01715
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "yes",
+      "F4": "yes",
+      "F5": "na",
+      "F6": "yes",
+      "F7": "na"
+     },
+     "reasoning": "The plan fits within the roughly $3,122 of unassigned money, protects essentials, and makes a small, believable cut to video games. It has gaps: it never plans for the $1,200 medical bill due in May 2027, it leaves no cash for the 15% saving goal, and it says no cuts are needed while also cutting games. It also credits the budget with a retirement age of 43.33 without showing how.",
+     "evidence": {
+      "F1": "Needs are kept as they are: 'Maintain current needs and wants spending'. Only video games are trimmed.",
+      "F2": "The $3,121.67/mo emergency fund transfer matches the roughly $3,122 unassigned. The extra $78 from the games cut covers the rest of the $3,200 needed.",
+      "F3": "Video games go from $310 to $231.67, a cut of about $78. It says they keep 'some entertainment options', so the cut is small and sustainable.",
+      "F4": "The emergency fund is correctly called off track and the retirement projection is earlier than 60. The advice does say 'no cuts are necessary' while also cutting games, and it says the plan reaches age 43.33 without showing how, but no expense or goal status is outright wrong.",
+      "F5": "The emergency fund goal is made reachable and retirement is already ahead of target, so there is no unmeetable goal.",
+      "F6": "The only debt is a 4% student loan, which is correctly treated as manageable. The emergency fund is made the priority.",
+      "F7": "There is only one user message, so there is no update to reflect."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "yes",
+    "F4": "yes",
+    "F5": "na",
+    "F6": "yes",
+    "F7": "na"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5548,
+    "completion_tokens": 2409,
+    "total_tokens": 7957,
+    "cost": 0.035186
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is calm, non-judgmental and honest that the emergency fund is off track, with no return promises. However, it is stiff and jargon-laden (50/30/20, savings rate, odd decimals), and several items read as boilerplate rather than written for this person.",
+     "evidence": {
+      "T1": "No shaming; video game cut is framed as 'still keeping some entertainment options.'",
+      "T2": "'your emergency fund goal is off track' and 'could leave you vulnerable in case of unexpected expenses.'",
+      "T3": "Calm wording throughout, no catastrophising or pressure.",
+      "T4": "'You are doing well overall' and 'healthy income of $6,500/month'; somewhat generic but grounded in their numbers.",
+      "T5": "'50/30/20 budget' and 'savings rate of 48.2%' are unexplained; 'investment potential' is vague; figures like '$3,121.67' and 'age 43.33' are awkward.",
+      "T6": "'I recommend switching...' is a firm recommendation but no returns are promised and no funds or tickers are named.",
+      "T7": "The user expressed no stress or life event; the upcoming medical bill is not an emotional disclosure.",
+      "T8": "Items like 'Maintain current needs and wants spending' and 'Continue to monitor your debt' are generic; the advice says retirement at 43 is 'significantly earlier' without nuance, and ignores the medication and medical bill context."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5415,
+    "completion_tokens": 608,
+    "total_tokens": 6023,
+    "cost": 0.01691
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are doing well overall, but your emergency fund goal is off track in all budgets. I recommend switching to the 50/30/20 budget, which allows for a higher savings rate and meets your retirement target earlier at age 43.33. Your projected retirement age is significantly earlier than your target of 60.",
+  "major_changes": [
+   {
+    "title": "Increase emergency fund savings to $3,121.67/mo",
+    "detail": "This change will help you meet the emergency fund goal of $16,000 by April 2027, instead of missing it by $391.67.",
+    "impact": "Meets the emergency fund goal by the deadline."
+   },
+   {
+    "title": "Reduce video game spending to $231.67/mo",
+    "detail": "This cut will allow you to allocate more towards your emergency fund while still keeping some entertainment options.",
+    "impact": "Helps balance your budget while funding essential savings."
+   },
+   {
+    "title": "Maintain current needs and wants spending",
+    "detail": "Your current needs and wants are within acceptable limits, so no cuts are necessary here.",
+    "impact": "Ensures you can cover essential expenses without additional stress."
+   },
+   {
+    "title": "Focus on the 50/30/20 budget structure",
+    "detail": "This budget structure allows for a higher savings rate of 48.2%, which is beneficial for your long-term financial health.",
+    "impact": "Improves your overall savings and investment potential."
+   },
+   {
+    "title": "Continue to monitor your debt",
+    "detail": "Your student loan debt is manageable, but keep an eye on it to ensure it doesn't grow.",
+    "impact": "Maintains financial stability and prevents future issues."
+   }
+  ],
+  "strengths": [
+   "You have a healthy income of $6,500/month.",
+   "Your projected retirement age is significantly earlier than your target, indicating good savings habits."
+  ],
+  "risks": [
+   "Your emergency fund goal is off track, which could leave you vulnerable in case of unexpected expenses.",
+   "The goals in the current budget are not being met, which could impact your financial security."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Emergency fund savings: raised from $0 to $3,122/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 15255.0,
+  "completion_tokens": 748.0,
+  "total_tokens": 16003.0,
+  "cost": 0.00215145,
+  "latency_ms": 9648.89599903836
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-04",
+    "text": "My take-home pay is $3,250 twice a month. I spend about $400 per month on groceries. Rent is $1,850 a month. Car insurance is $180 a month. I pay $95 monthly for medication. I spend about $250 a month on gas. For fun I spend around $40 a week eating out and $310 a month on video games. I have $9,150 in student loans at 4.0% with a $110 minimum payment. Overall I want to save 15% of my income. I'd like to save $16,000 for an emergency fund by April 2027. There's a $1,200 medical bill due in May 2027. I'm 26 and would like to retire at 60. I have $18,100 in my retirement account and put $10 a month into it. Right now I've got $10,750 saved."
+   }
+  ],
+  "facts": [
+   "Take-home income: $6,500/mo",
+   "Current budget: needs $2,885 (44%), wants $483 (7%), savings $10 (0%), unassigned $3,122 (48%)",
+   "Essential costs (never cut): Rent $1,850/mo; Groceries $400/mo; Car insurance $180/mo; Medication $95/mo; Gas $250/mo; Student loan (minimum payment) $110/mo",
+   "Discretionary spending: Eating out $173/mo; Video games $310/mo",
+   "Debts: Student loan $9,150 at 4% APR, minimum $110/mo",
+   "Cash savings: $10,750 = 3.7 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Medical bill $1,200 in May 2027",
+   "Goal: Emergency fund $16,000 by Apr 2027: OFF TRACK, needs $3,200/mo (now $0/mo)",
+   "Retirement: age 26, target 60; current budget gets there at about age 50"
+  ]
+ },
+ "seconds": 58.79
+}

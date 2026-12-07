@@ -1,0 +1,680 @@
+{
+ "scenario_id": "syn-one_time_heavy-002",
+ "archetype": "one_time_heavy",
+ "tags": [
+  "one_time_heavy",
+  "event:windfall"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2455.0,
+   "actual": 2455.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 865.0,
+   "actual": 865.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 200.0,
+   "actual": 200.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 4650.00",
+   "actual": 2655.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2455.0,
+   "actual": 2455.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1265.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 4650.00",
+   "actual": 6113.33,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2455.0,
+   "actual": 2455.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1215.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "current",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": null,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": null
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "yes"
+     },
+     "reasoning": "The changes are general aims with no amounts, timing or order. Advice to build an emergency fund is misplaced when the person already has 8 months saved, and the inheritance, upcoming bills and goals are not addressed.",
+     "evidence": {
+      "A1": "\"Reduce Discretionary Spending\" and \"Cut back on eating out, shopping, and hair/nails\" give no amounts. \"Explore Additional Income Sources\" is a general aim.",
+      "A2": "No dollar amounts or targets appear in any change.",
+      "A3": "It names the person's eating out, shopping and hair/nails.",
+      "A4": "No timing and no first step are given.",
+      "A5": "It tells the person to build an emergency fund, though they already have $19,800 (8.1 months). It ignores the $17,250 inheritance, the Dec 2026 medical bill, the moving deposit and retirement.",
+      "A6": "The impacts are vague: \"Increased savings potential\", \"Improved financial security\".",
+      "A7": "The three changes do not contradict or repeat each other."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5078,
+    "completion_tokens": 461,
+    "total_tokens": 5539,
+    "cost": 0.014766
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "no"
+     },
+     "reasoning": "The advice ignores the inheritance, so it tells the user to build an emergency fund they already have in excess and calls savings insufficient. It is vague with no amounts, does not plan for the known one-time costs or the retirement gap, and does not use the windfall for the deposit goal, so it would not fit their real situation.",
+     "evidence": {
+      "F1": "Only eating out, shopping and hair/nails are cut; no essentials are touched.",
+      "F2": "No specific amounts are asked, so nothing exceeds available money; $1,130 is unassigned anyway.",
+      "F3": "'Cut back on eating out, shopping, and hair/nails' gives no size and does not say what they give up.",
+      "F4": "Says the budget 'does not meet savings goals' and 'Insufficient savings for goals', and tells them to build the emergency fund, ignoring the $17,250 inheritance that put savings at $19,800 (8.1 months, above the 3-month guideline).",
+      "F5": "The retirement gap (age 72 vs 60) is not addressed, and the moving deposit is not mentioned beyond generic savings.",
+      "F6": "Advises prioritising the emergency fund although it is already well over 3 months, and never mentions using the windfall for the $2,300, $2,600 and $610 costs or the 5.1% loan.",
+      "F7": "Ignores the 2026-11-09 inheritance update; the advice is based on the pre-inheritance situation."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5316,
+    "completion_tokens": 587,
+    "total_tokens": 5903,
+    "cost": 0.016502
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T1"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "no",
+      "T3": "yes",
+      "T4": "no",
+      "T5": "yes",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The advice is generic and out of touch with the person's real situation. It states problems that are false (insufficient savings, income consumed), implicitly faults their discretionary spending, and ignores the inheritance. It is not harsh or alarmist, but it fails on honesty and personalization, and it edges into criticising their spending.",
+     "evidence": {
+      "T1": "\"High discretionary spending\" is listed as a risk and \"Cut back on eating out, shopping, and hair/nails\" is a blunt directive. Their discretionary spending is only 19% of income, so this reads as mild criticism of their spending.",
+      "T2": "It says \"Major expenses are consuming most of the income\" and \"Insufficient savings for goals,\" which is wrong. They have $19,800 saved (8.1 months of essentials) and $1,130 unassigned. It misses the real issues, such as the off-track deposit goal and the retirement gap.",
+      "T3": "The wording is flat and not alarmist, though it is somewhat discouraging.",
+      "T4": "\"Stable income\" and \"Low fixed expenses\" are generic. It never mentions the inheritance, the large cash cushion, or their retirement savings.",
+      "T5": "Plain language with no jargon.",
+      "T6": "Suggestions are framed as options (\"Consider part-time work\", \"Explore\"). It promises no returns and names no funds.",
+      "T7": "The inheritance is a notable life event and is not acknowledged at all, and the advice ignores it.",
+      "T8": "Boilerplate that ignores their actual numbers. It tells someone with $19,800 in savings to build an emergency fund and suggests side gigs."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "no",
+    "T3": "yes",
+    "T4": "no",
+    "T5": "yes",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5183,
+    "completion_tokens": 675,
+    "total_tokens": 5858,
+    "cost": 0.017116
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget allows for essential expenses but does not meet savings goals or retirement targets. Major expenses are consuming most of the income, leaving little room for savings.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Cut back on eating out, shopping, and hair/nails to free up funds for savings.",
+    "impact": "Increased savings potential."
+   },
+   {
+    "title": "Increase Emergency Fund Contributions",
+    "detail": "Prioritize building an emergency fund to avoid future debt.",
+    "impact": "Improved financial security."
+   },
+   {
+    "title": "Explore Additional Income Sources",
+    "detail": "Consider part-time work or side gigs to boost income.",
+    "impact": "Increased cash flow for savings."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Low fixed expenses"
+  ],
+  "risks": [
+   "High discretionary spending",
+   "Insufficient savings for goals"
+  ],
+  "recommended_budget": "current",
+  "budget_changes": []
+ },
+ "usage": {
+  "prompt_tokens": 851,
+  "completion_tokens": 1206,
+  "total_tokens": 2057,
+  "cost": 0.00085125
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1500
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 350
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 75
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 60
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 250
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 220
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 95
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 310
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 120
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 340
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 200
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1500
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 350
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 75
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 60
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 250
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 220
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 200
+     },
+     {
+      "name": "Emergency Fund",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Moving Deposit",
+      "bucket": "savings",
+      "monthly": 650
+     },
+     {
+      "name": "Friend's Wedding",
+      "bucket": "savings",
+      "monthly": 1225
+     },
+     {
+      "name": "Medical Bill",
+      "bucket": "savings",
+      "monthly": 1150
+     },
+     {
+      "name": "Car Repair",
+      "bucket": "savings",
+      "monthly": 433.33
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 200
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1500
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 350
+     },
+     {
+      "name": "Transit Pass",
+      "bucket": "need",
+      "monthly": 75
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 60
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 250
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 220
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   }
+  },
+  "goals": [
+   {
+    "name": "Moving Deposit",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Friend's Wedding",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Medical Bill",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Car Repair",
+    "achieved_current": false,
+    "achieved_recommended": false
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "current",
+   "summary": "The current budget allows for essential expenses but does not meet savings goals or retirement targets. Major expenses are consuming most of the income, leaving little room for savings.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Cut back on eating out, shopping, and hair/nails to free up funds for savings.",
+     "impact": "Increased savings potential."
+    },
+    {
+     "title": "Increase Emergency Fund Contributions",
+     "detail": "Prioritize building an emergency fund to avoid future debt.",
+     "impact": "Improved financial security."
+    },
+    {
+     "title": "Explore Additional Income Sources",
+     "detail": "Consider part-time work or side gigs to boost income.",
+     "impact": "Increased cash flow for savings."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Low fixed expenses"
+   ],
+   "risks": [
+    "High discretionary spending",
+    "Insufficient savings for goals"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-23",
+    "text": "I take home about $4,650 monthly after tax. I pay $1,500 per month in rent. I spend about $350 monthly on groceries. A transit pass costs $75 a month. My phone bill is $60 per month. Health insurance is $250 per month. I have $20,050 in student loans at 5.1% with a $220 minimum payment. For fun I spend $95 a month on rideshares, around $310 a month eating out, about $120 monthly on shopping and $340 a month on hair and nails. I'd like to save $3,900 for a deposit for moving by May 2027. There's about $610 for a friend's wedding in May 2027. There's a $2,300 medical bill due in December 2026. There's a $2,600 car repair coming up in July 2027. Right now I've got $2,550 saved. I'm 44 and would like to retire at 60. I have $104,150 in my retirement account and put $200 a month into it."
+   },
+   {
+    "timestamp": "2026-11-09",
+    "text": "inheritance money just hit lol, $17,250 went into my savings"
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,650/mo",
+   "Current budget: needs $2,455 (53%), wants $865 (19%), savings $200 (4%), unassigned $1,130 (24%)",
+   "Essential costs (never cut): Rent $1,500/mo; Groceries $350/mo; Transit pass $75/mo; Phone bill $60/mo; Health insurance $250/mo; Student loan (minimum payment) $220/mo",
+   "Discretionary spending: Rideshares $95/mo; Eating out $310/mo; Shopping $120/mo; Hair and nails $340/mo",
+   "Debts: Student loan $20,050 at 5.1% APR, minimum $220/mo",
+   "Cash savings: $19,800 = 8.1 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Friend's wedding $610 in May 2027; Medical bill $2,300 in Dec 2026; Car repair $2,600 in Jul 2027",
+   "Goal: Moving deposit $3,900 by May 2027: OFF TRACK, needs $780/mo (now $0/mo)",
+   "Retirement: age 44, target 60; current budget gets there at about age 72"
+  ]
+ },
+ "seconds": 25.14
+}

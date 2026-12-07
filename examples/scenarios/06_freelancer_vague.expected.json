@@ -1,0 +1,201 @@
+{
+  "scenario": "06_freelancer_vague",
+  "turns": 63,
+  "as_of": "2026-09-20T20:40:00",
+  "expected_profile": {
+    "income": [
+      {
+        "source": "Loop Bikes retainer",
+        "amount": 1800.0,
+        "frequency": "monthly",
+        "is_net": false
+      },
+      {
+        "source": "Fernway Coffee retainer",
+        "amount": 2800.0,
+        "frequency": "monthly",
+        "is_net": false,
+        "effective_date": "2026-09-01"
+      }
+    ],
+    "recurring_expenses": [
+      {
+        "name": "Rent",
+        "amount": 1685.0,
+        "frequency": "monthly",
+        "category": "housing",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2026-07-01"
+      },
+      {
+        "name": "Adobe Creative Cloud",
+        "amount": 69.99,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Figma",
+        "amount": 15.0,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Phone",
+        "amount": 45.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Internet",
+        "amount": 70.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Transit pass",
+        "amount": 100.0,
+        "frequency": "monthly",
+        "category": "transport",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Quarterly estimated taxes",
+        "amount": 2100.0,
+        "frequency": "quarterly",
+        "category": "other",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2026-09-15"
+      },
+      {
+        "name": "Coworking membership",
+        "amount": 250.0,
+        "frequency": "monthly",
+        "category": "other",
+        "need_or_want": "want",
+        "is_fixed": true,
+        "effective_date": "2026-10-01"
+      },
+      {
+        "name": "Health insurance (marketplace)",
+        "amount": 412.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2026-08-01"
+      },
+      {
+        "name": "Squarespace portfolio site",
+        "amount": 276.0,
+        "frequency": "annual",
+        "category": "subscriptions",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Spotify",
+        "amount": 11.99,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      }
+    ],
+    "one_time_expenses": [
+      {
+        "name": "Business laptop",
+        "amount": 2099.0,
+        "expected_date": "2026-10-05"
+      }
+    ],
+    "savings_goals": [
+      {
+        "name": "Runway fund",
+        "target_amount": 15000.0,
+        "deadline": "2027-06-30",
+        "contribution": {
+          "type": "amount",
+          "value": 500,
+          "frequency": "monthly"
+        },
+        "priority": "high"
+      }
+    ],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": null,
+    "current_savings_balance": 13940.0
+  },
+  "derived": {
+    "monthly_income": 4600.0,
+    "monthly_income_note": "Every recorded source, as stated (net or gross), as the planner's budgets see it.",
+    "income_not_stated_as_net": [
+      "Loop Bikes retainer",
+      "Fernway Coffee retainer"
+    ],
+    "income_starting_later": [],
+    "monthly_recurring_expenses": 3381.98,
+    "recurring_starting_later": [
+      "Coworking membership"
+    ]
+  },
+  "one_off_spending": {
+    "total": 693.04,
+    "count": 17,
+    "by_category": {
+      "groceries:need": 414.4,
+      "dining_out:want": 113.65,
+      "other:need": 79.99,
+      "personal_care:need": 45.0,
+      "healthcare:need": 40.0
+    }
+  },
+  "clarifications": [
+    {
+      "turn": 8,
+      "ask_about": "New recurring income source but no amount or schedule. Ask how much the retainer pays, how often, and when it starts. Answered at the 'fernway details' turn.",
+      "missing": "amount, frequency, start date"
+    },
+    {
+      "turn": 13,
+      "ask_about": "Intent to set money aside for taxes with no amount or schedule. Ask how much and how often (e.g. quarterly estimated payments). Answered at the 'priya says' turn.",
+      "missing": "amount, frequency"
+    },
+    {
+      "turn": 14,
+      "ask_about": "A rent change with no new figure. Ask for the new rent (or the increase). Answered at the '1560 to 1685' turn.",
+      "missing": "new amount"
+    },
+    {
+      "turn": 19,
+      "ask_about": "'A few hundred' is not a number. Recording a guess (say $300) would put a made-up figure into the savings balance, and the user can easily check the exact cash. Ask how much it was and where it went. Answered at the '340 even' turn.",
+      "missing": "amount"
+    },
+    {
+      "turn": 22,
+      "ask_about": "New membership with no price. Ask what it costs and how often it is billed. Answered at the 'coworking is 225' turn.",
+      "missing": "amount, frequency"
+    },
+    {
+      "turn": 27,
+      "ask_about": "New recurring insurance with no premium. Ask the monthly premium (after any subsidy). Answered at the '412 a month' turn.",
+      "missing": "premium amount"
+    },
+    {
+      "turn": 34,
+      "ask_about": "Implies a planned business purchase but gives no price or timing. Ask roughly what it will cost and when she plans to buy. Answered at the 'priced out the laptop' turn.",
+      "missing": "amount, expected date"
+    }
+  ]
+}

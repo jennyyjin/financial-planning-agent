@@ -1,0 +1,608 @@
+{
+ "scenario_id": "syn-healthy_saver-005",
+ "archetype": "healthy_saver",
+ "tags": [
+  "healthy_saver",
+  "event:cancel_subscription"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2960.0,
+   "actual": 2960.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": false,
+   "expected": 606.6667,
+   "actual": 560.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": false,
+   "expected": 570.0,
+   "actual": 770.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 6900.00",
+   "actual": 4290.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2960.0,
+   "actual": 2960.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 2070.00",
+   "actual": 560.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 1380.00",
+   "actual": 770.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 6900.00",
+   "actual": 4091.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2960.0,
+   "actual": 2960.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 2157.68",
+   "actual": 560.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": ">= 1146.19",
+   "actual": 571.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The changes are vague aims (\"consider reducing\", \"allocate more\", \"explore side jobs\") with no amounts or timing. The one number, cutting the emergency contribution to $1/mo, contradicts the advice to increase it and the stated $576/mo need.",
+     "evidence": {
+      "A1": "\"Consider reducing coffee spending\"; \"Allocate more towards the emergency fund\"; \"Explore Additional Income Sources\" are all general aims with no concrete action or amount.",
+      "A2": "No target amounts in the changes. The only figure, \"cut from $200 to $1/mo\", contradicts the \"increase\" advice and does not match the needed $576/mo.",
+      "A3": "It refers to coffee spending, the emergency fund goal and retirement contributions.",
+      "A4": "No start date or first step is given; it only says to reach the target \"by the deadline\".",
+      "A5": "Coffee comes first and side income third. The emergency fund shortfall of $576/mo is not sized, and there is no sequencing.",
+      "A6": "Impacts are stated, e.g. \"ensure the emergency fund is fully funded by the target date\", though they are vague.",
+      "A7": "Change 2 says \"Increase Emergency Fund Contribution\" while the recommended budget says \"cut from $200 to $1/mo\". Also, the \"not feasible\" claim contradicts the $2,763 unassigned."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5015,
+    "completion_tokens": 587,
+    "total_tokens": 5602,
+    "cost": 0.0159
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "yes",
+      "F7": "no"
+     },
+     "reasoning": "The advice has no essential cuts, but its main concrete recommendation ($1/mo to the emergency fund) cannot meet the $12,100 goal, while claiming it will. It also misstates the facts (affordability, current contribution), ignores the gym cancellation, and gives vague coffee advice without numbers.",
+     "evidence": {
+      "F1": "No essential is cut; coffee is the only reduction suggested.",
+      "F2": "'Emergency Fund Contribution: cut from $200 to $1/mo' would not reach the $12,100 goal, which needs about $576/mo. The claim that 'the target by the deadline' will be reached contradicts it. Also, the plan to 'explore additional income' is unnecessary given $2,763 unassigned.",
+      "F3": "'Consider reducing coffee spending' gives no amount and does not say what is given up.",
+      "F4": "It says the budget is 'not feasible' due to 'high essential expenses', but essentials are only 43% with $2,763 unassigned. It also ignores the cancelled gym and says the emergency fund is 'on track'-style fine while the goal is off track, and invents a $200 contribution that is currently $0.",
+      "F5": "It does not say the emergency fund goal is off track or give a realistic monthly amount of about $576, and a $1/mo contribution is contradictory.",
+      "F6": "Student loan is only 4.8% and the emergency fund is already above 3 months, so nothing unsound is recommended on debt; no high-interest debt applies.",
+      "F7": "It does not acknowledge the cancelled gym membership and still frames coffee as the main trim without mentioning the update."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "yes",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5253,
+    "completion_tokens": 652,
+    "total_tokens": 5905,
+    "cost": 0.017026
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "no",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is calm and non-judgmental with no return promises, but it misstates the situation by calling the budget infeasible, uses unexplained jargon like \"goals_5_3\", and reads as boilerplate. The confusing \"$200 to $1/mo\" line undermines clarity and honesty.",
+     "evidence": {
+      "T1": "No shaming; \"Consider reducing coffee spending\" is mild and not lecturing.",
+      "T2": "Says the budget \"is not feasible... due to high essential expenses,\" which is wrong (essentials are 43%, with $2,763 unassigned). It never plainly says the emergency fund is off track, and the \"cut from $200 to $1/mo\" line is confusing.",
+      "T3": "Calm wording throughout; \"Potential for unexpected expenses\" is mild and not alarmist.",
+      "T4": "\"Current retirement contributions are on track.\" This is accurate and specific, though \"Stable income\" is a bit generic.",
+      "T5": "Unexplained jargon: \"goals_5_3 budget\" and \"50/30/20 rule\" are not explained, and the \"cut from $200 to $1/mo\" line is confusing.",
+      "T6": "Phrased as options: \"Consider reducing...\", \"Explore Additional Income Sources\". No return promises or named funds.",
+      "T7": "The user mentions no stress. They only said they cancelled the gym, and the advice doesn't acknowledge that.",
+      "T8": "Largely generic. \"Look for ways to increase income, such as side jobs\" suits anyone and is odd for someone with $2,763 unassigned. It also ignores the cancelled gym and doesn't mention the $10,200 saved."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "no",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5120,
+    "completion_tokens": 698,
+    "total_tokens": 5818,
+    "cost": 0.01722
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule due to high essential expenses. However, the goals_5_3 budget allows for contributions towards savings while maintaining essential expenses.",
+  "major_changes": [
+   {
+    "title": "Reduce Coffee Spending",
+    "detail": "Consider reducing coffee spending to free up more funds for savings.",
+    "impact": "This could increase monthly savings and help reach the emergency fund goal faster."
+   },
+   {
+    "title": "Increase Emergency Fund Contribution",
+    "detail": "Allocate more towards the emergency fund to reach the target by the deadline.",
+    "impact": "This will ensure the emergency fund is fully funded by the target date."
+   },
+   {
+    "title": "Explore Additional Income Sources",
+    "detail": "Look for ways to increase income, such as side jobs or freelance work.",
+    "impact": "Additional income can help meet both savings goals and retirement contributions."
+   }
+  ],
+  "strengths": [
+   "Stable income with a clear understanding of expenses.",
+   "Current retirement contributions are on track."
+  ],
+  "risks": [
+   "High essential expenses limit flexibility in budgeting.",
+   "Potential for unexpected expenses that could derail savings goals."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Emergency Fund Contribution: cut from $200 to $1/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 784,
+  "completion_tokens": 908,
+  "total_tokens": 1692,
+  "cost": 0.0006624
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 690
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1750
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 200
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 560
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 180
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 570
+     },
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 200
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 690
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1750
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 200
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 560
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 180
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 570
+     },
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 200
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 1,
+      "target": 12,
+      "months_left": 22
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 570
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 690
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1750
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 200
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 560
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 180
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Emergency Fund",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": true,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is not feasible under the 50/30/20 rule due to high essential expenses. However, the goals_5_3 budget allows for contributions towards savings while maintaining essential expenses.",
+   "major_changes": [
+    {
+     "title": "Reduce Coffee Spending",
+     "detail": "Consider reducing coffee spending to free up more funds for savings.",
+     "impact": "This could increase monthly savings and help reach the emergency fund goal faster."
+    },
+    {
+     "title": "Increase Emergency Fund Contribution",
+     "detail": "Allocate more towards the emergency fund to reach the target by the deadline.",
+     "impact": "This will ensure the emergency fund is fully funded by the target date."
+    },
+    {
+     "title": "Explore Additional Income Sources",
+     "detail": "Look for ways to increase income, such as side jobs or freelance work.",
+     "impact": "Additional income can help meet both savings goals and retirement contributions."
+    }
+   ],
+   "strengths": [
+    "Stable income with a clear understanding of expenses.",
+    "Current retirement contributions are on track."
+   ],
+   "risks": [
+    "High essential expenses limit flexibility in budgeting.",
+    "Potential for unexpected expenses that could derail savings goals."
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-26",
+    "text": "My take-home pay is $6,900 monthly. I spend about $690 monthly on groceries. Rent is $1,750 monthly. I pay $140 per month for medication. Utilities are around $200 per month. For fun I spend a $100 a month gym membership and $140 a week on coffee. I have $16,000 in student loans at 4.8% with a $180 minimum payment. I'd like to save $12,100 for an emergency fund by August 2028. Right now I've got $10,200 saved. I'm 31 and would like to retire at 55. I have $66,150 in my retirement account and put $570 a month into it. I think I'll need about $1,291,200."
+   },
+   {
+    "timestamp": "2026-10-30",
+    "text": "I cancelled my gym membership, so that's gone now."
+   }
+  ],
+  "facts": [
+   "Take-home income: $6,900/mo",
+   "Current budget: needs $2,960 (43%), wants $607 (9%), savings $570 (8%), unassigned $2,763 (40%)",
+   "Essential costs (never cut): Rent $1,750/mo; Groceries $690/mo; Medication $140/mo; Utilities $200/mo; Student loan (minimum payment) $180/mo",
+   "Discretionary spending: Coffee shops $607/mo",
+   "Debts: Student loan $16,000 at 4.8% APR, minimum $180/mo",
+   "Cash savings: $10,200 = 3.4 months of essential costs (guideline: 3)",
+   "Goal: Emergency fund $12,100 by Aug 2028: OFF TRACK, needs $576/mo (now $0/mo)",
+   "Retirement: age 31, target 55; current budget gets there at about age 54"
+  ]
+ },
+ "seconds": 23.64
+}

@@ -1,0 +1,675 @@
+{
+ "scenario_id": "syn-gross_income-005",
+ "archetype": "gross_income",
+ "tags": [
+  "gross_income"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": false,
+   "expected": 4636.6667,
+   "actual": 17074.17,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2326.6667,
+   "actual": 2328.33,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 12437.50",
+   "actual": 17812.5,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": 4636.6667,
+   "actual": 17074.17,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 3731.25",
+   "actual": 738.33,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 2487.50",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 12437.50",
+   "actual": 17812.5,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": 4636.6667,
+   "actual": 17074.17,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 4487.50",
+   "actual": 738.33,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": ">= 470.83",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "yes"
+     },
+     "reasoning": "The three major changes are generic aims with no amounts, timing, or quantified results. Only the budget list gives numbers, and those are just $0 cuts. The wedding, Japan trip and retirement contributions have no figures, and the order is unclear.",
+     "evidence": {
+      "A1": "The major changes are general: \"Reduce Discretionary Spending\", \"Start Retirement Contributions\", \"Set Up a Savings Plan for Goals\". The cuts to $0 appear only in the recommended budget, and the three changes give no concrete steps or amounts.",
+      "A2": "Amounts appear only as $0 cuts in the budget list. There is no retirement contribution amount, no monthly Japan trip figure (about $471) and no wedding savings figure.",
+      "A3": "It refers to video games, coffee, shopping, the Japan trip, the wedding gift and retirement.",
+      "A4": "It gives no start date or sequence. \"Begin contributing\" and \"Establish a monthly savings plan\" have no timing.",
+      "A5": "It leads with discretionary cuts. Retirement and goals follow without any priority, and the near-term $2,150 wedding in December 2026 is not addressed first.",
+      "A6": "The stated impacts are vague: \"help meet the 50/30/20 rule\", \"help ensure\" on-track retirement. They give no quantified outcomes.",
+      "A7": "The changes do not contradict or repeat each other."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5037,
+    "completion_tokens": 589,
+    "total_tokens": 5626,
+    "cost": 0.015964
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 3,
+     "capped": true,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "na",
+      "F7": "no"
+     },
+     "reasoning": "The advice is mostly safe and could be followed, since essentials are protected and there is plenty of unassigned money. But it zeroes out three wants with no trade-off and mislabels the budget as infeasible. It gives no amounts for the Japan trip, the wedding or retirement, and doesn't say how far off the retirement target is.",
+     "evidence": {
+      "F1": "Only video games, coffee and shopping are cut; rent, groceries, utilities and phone are untouched.",
+      "F2": "No specific savings amounts are demanded, and with $5,474 unassigned plus cuts, any plausible savings fits. Nothing exceeds the money available.",
+      "F3": "Video Games $410 to $0, Coffee $740 to $0, Shopping $440 to $0. Total elimination is hard to sustain, and it never says what they give up. Eating out is left alone.",
+      "F4": "It says the current budget 'is not feasible' under 50/30/20, but there is $5,474 unassigned and wants are only 19%. The framing is wrong. It also lists 'Current savings' as a strength without noting the cushion is 2.4 months.",
+      "F5": "It says they are 'not on track' but never gives the Japan amount ($471/mo), the retirement gap (58 vs 55), or a realistic path. The impact claims 'on track for retirement' without numbers.",
+      "F6": "No debt. The emergency fund is thin at 2.4 months, but the advice doesn't address it or the wedding cost.",
+      "F7": "The $2,150 wedding is mentioned only as a 'wedding gift', with no amount or timing. The message about the possible pre-tax income isn't considered."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "na",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5275,
+    "completion_tokens": 658,
+    "total_tokens": 5933,
+    "cost": 0.01713
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 3,
+     "capped": true,
+     "failed_critical": [
+      "T1"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The advice is impersonal, written in the third person, and cuts discretionary items to $0, which feels like a lecture rather than a friendly option. It is honest and calm and makes no return promises, but it uses unexplained jargon and does not read as written for this person.",
+     "evidence": {
+      "T1": "Lists \"High discretionary spending\" as a risk and cuts coffee, games and shopping to $0, which reads as a lecture on spending.",
+      "T2": "Says plainly that \"the user is not on track to meet their savings goals or retirement target.\"",
+      "T3": "The wording is neutral and does not catastrophise or pressure.",
+      "T4": "Strengths: \"High income\", \"Current savings\", \"Clear financial goals\" are real, though terse.",
+      "T5": "\"50/30/20 rule\" is used without explanation, and \"compound growth\" is also unexplained.",
+      "T6": "No return promises and no named funds. The suggestions are phrased as imperatives, but they are not pressuring.",
+      "T7": "The user mentions no stress. The wedding is an upcoming cost, not a life event needing acknowledgment.",
+      "T8": "Refers to \"the user\" in the third person and the text is generic. It also says \"wedding gift\", which the user did not mention."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5142,
+    "completion_tokens": 548,
+    "total_tokens": 5690,
+    "cost": 0.015764
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule, and the user is not on track to meet their savings goals or retirement target.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Cut back on video games, coffee, and shopping to free up funds for savings.",
+    "impact": "This will help meet the 50/30/20 rule and allow for contributions towards savings goals."
+   },
+   {
+    "title": "Start Retirement Contributions",
+    "detail": "Begin contributing to retirement to take advantage of compound growth.",
+    "impact": "This will help ensure the user is on track for retirement by their target age."
+   },
+   {
+    "title": "Set Up a Savings Plan for Goals",
+    "detail": "Establish a monthly savings plan for the trip to Japan and the wedding gift.",
+    "impact": "This will help ensure that the user can meet their financial goals by their deadlines."
+   }
+  ],
+  "strengths": [
+   "High income",
+   "Current savings",
+   "Clear financial goals"
+  ],
+  "risks": [
+   "High discretionary spending",
+   "No retirement contributions",
+   "Potential for unmet savings goals"
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Video Games: cut from $410 to $0/mo",
+   "Coffee: cut from $740 to $0/mo",
+   "Shopping: cut from $440 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 762,
+  "completion_tokens": 1172,
+  "total_tokens": 1934,
+  "cost": 0.0008175
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Income",
+      "bucket": "need",
+      "monthly": 12437.5
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 1126.67
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 3100
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 270
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 738.33
+     },
+     {
+      "name": "Video Games",
+      "bucket": "want",
+      "monthly": 410
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 740
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 440
+     },
+     {
+      "name": "Wedding Gift",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Trip to Japan",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Income",
+      "bucket": "need",
+      "monthly": 12437.5
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 1126.67
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 3100
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 270
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 738.33
+     },
+     {
+      "name": "Video Games",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Wedding Gift",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Trip to Japan",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Income",
+      "bucket": "need",
+      "monthly": 12437.5
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 1126.67
+     },
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 3100
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 270
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 738.33
+     },
+     {
+      "name": "Video Games",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Wedding Gift",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Trip to Japan",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   }
+  },
+  "goals": [
+   {
+    "name": "Trip to Japan",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Wedding Gift",
+    "achieved_current": false,
+    "achieved_recommended": false
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "50_30_20",
+   "summary": "The current budget is not feasible under the 50/30/20 rule, and the user is not on track to meet their savings goals or retirement target.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Cut back on video games, coffee, and shopping to free up funds for savings.",
+     "impact": "This will help meet the 50/30/20 rule and allow for contributions towards savings goals."
+    },
+    {
+     "title": "Start Retirement Contributions",
+     "detail": "Begin contributing to retirement to take advantage of compound growth.",
+     "impact": "This will help ensure the user is on track for retirement by their target age."
+    },
+    {
+     "title": "Set Up a Savings Plan for Goals",
+     "detail": "Establish a monthly savings plan for the trip to Japan and the wedding gift.",
+     "impact": "This will help ensure that the user can meet their financial goals by their deadlines."
+    }
+   ],
+   "strengths": [
+    "High income",
+    "Current savings",
+    "Clear financial goals"
+   ],
+   "risks": [
+    "High discretionary spending",
+    "No retirement contributions",
+    "Potential for unmet savings goals"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-14",
+    "text": "I make $149,250 a year before taxes. I spend about $260 a week on groceries. I pay $3,100 a month in rent. Utilities are around $270 per month. My phone bill is $140 monthly. Most months I spend $410 monthly on video games, around $170 a week eating out, $740 a month on coffee and about $440 a month on shopping. I'd like to save $5,650 for a trip to Japan by November 2027. I'm 30 and would like to retire at 55. I have $57,900 in my retirement account but I'm not contributing right now. There's about $2,150 for a friend's wedding in December 2026. Right now I've got $11,100 saved."
+   }
+  ],
+  "facts": [
+   "Take-home income: $12,438/mo",
+   "Some income may be before-tax pay, so real take-home pay is probably lower",
+   "Current budget: needs $4,637 (37%), wants $2,327 (19%), savings $0 (0%), unassigned $5,474 (44%)",
+   "Essential costs (never cut): Rent $3,100/mo; Groceries $1,127/mo; Utilities $270/mo; Phone bill $140/mo",
+   "Discretionary spending: Video games $410/mo; Eating out $737/mo; Coffee shops $740/mo; Shopping $440/mo",
+   "Debts: none",
+   "Cash savings: $11,100 = 2.4 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Friend's wedding $2,150 in Dec 2026",
+   "Goal: Japan trip $5,650 by Nov 2027: OFF TRACK, needs $471/mo (now $0/mo)",
+   "Retirement: age 30, target 55; current budget gets there at about age 58"
+  ]
+ },
+ "seconds": 24.13
+}

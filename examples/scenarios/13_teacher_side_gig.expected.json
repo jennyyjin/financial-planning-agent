@@ -1,0 +1,201 @@
+{
+  "scenario": "13_teacher_side_gig",
+  "turns": 118,
+  "as_of": "2027-02-28T19:30:00",
+  "expected_profile": {
+    "income": [
+      {
+        "source": "Teaching salary (net)",
+        "amount": 2245.4,
+        "frequency": "semimonthly",
+        "is_net": true,
+        "effective_date": "2027-01-15"
+      },
+      {
+        "source": "Online tutoring platform",
+        "amount": 240.0,
+        "frequency": "weekly",
+        "is_net": false,
+        "effective_date": "2027-02-01"
+      }
+    ],
+    "recurring_expenses": [
+      {
+        "name": "Rent",
+        "amount": 1725.0,
+        "frequency": "monthly",
+        "category": "housing",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2026-11-01"
+      },
+      {
+        "name": "Renter's insurance",
+        "amount": 17.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Electric (Austin Energy)",
+        "amount": 130.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Water and trash",
+        "amount": 75.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Internet",
+        "amount": 60.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Phone (family plan)",
+        "amount": 105.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Groceries",
+        "amount": 600.0,
+        "frequency": "monthly",
+        "category": "groceries",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Eli's club soccer (my half)",
+        "amount": 90.0,
+        "frequency": "monthly",
+        "category": "childcare",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "Maya's viola rental",
+        "amount": 28.0,
+        "frequency": "monthly",
+        "category": "education",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Netflix",
+        "amount": 15.49,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "Spotify family plan",
+        "amount": 19.99,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "Audible",
+        "amount": 14.95,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "Car insurance",
+        "amount": 134.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Barre studio membership",
+        "amount": 65.0,
+        "frequency": "monthly",
+        "category": "fitness",
+        "need_or_want": "want",
+        "is_fixed": true
+      }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+      {
+        "name": "Summer trip with the kids",
+        "target_amount": 3900.0,
+        "deadline": "2027-06-19",
+        "contribution": {
+          "type": "amount",
+          "value": 325,
+          "frequency": "monthly"
+        },
+        "priority": "medium"
+      }
+    ],
+    "overall_savings_target": {
+      "type": "amount",
+      "value": 350.0,
+      "frequency": "monthly"
+    },
+    "debts": [
+      {
+        "name": "Credit union Visa",
+        "type": "credit_card",
+        "balance": 1150.0,
+        "apr": 19.9,
+        "minimum_payment": 60
+      }
+    ],
+    "retirement": {
+      "current_age": 41,
+      "target_retirement_age": 60,
+      "current_balance": 88000,
+      "monthly_contribution": 430
+    },
+    "current_savings_balance": 10410.0
+  },
+  "derived": {
+    "monthly_income": 5530.8,
+    "monthly_income_note": "Every recorded source, as stated (net or gross), as the planner's budgets see it.",
+    "income_not_stated_as_net": [
+      "Online tutoring platform"
+    ],
+    "income_starting_later": [],
+    "monthly_recurring_expenses": 3079.43,
+    "recurring_starting_later": []
+  },
+  "one_off_spending": {
+    "total": 4357.92,
+    "count": 42,
+    "by_category": {
+      "healthcare:need": 2200.0,
+      "transport:need": 564.45,
+      "gifts_donations:want": 404.0,
+      "shopping:want": 377.0,
+      "dining_out:want": 252.9,
+      "childcare:want": 150.0,
+      "shopping:need": 128.99,
+      "education:need": 97.58,
+      "other:need": 79.0,
+      "personal_care:need": 52.0,
+      "entertainment:want": 52.0
+    }
+  },
+  "clarifications": []
+}

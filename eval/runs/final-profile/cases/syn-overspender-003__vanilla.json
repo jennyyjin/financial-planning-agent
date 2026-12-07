@@ -1,0 +1,715 @@
+{
+ "scenario_id": "syn-overspender-003",
+ "archetype": "overspender",
+ "tags": [
+  "overspender",
+  "event:correction",
+  "event:windfall"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2965.0,
+   "actual": 2965.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 920.0,
+   "actual": 920.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 540.0,
+   "actual": 540.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 4100.00",
+   "actual": 3505.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2965.0,
+   "actual": 2965.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 315.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 4100.00",
+   "actual": 3505.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2965.0,
+   "actual": 2965.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "goals_5_3"
+   ],
+   "actual": "current",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": null,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": null
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 1,
+   "samples": [
+    {
+     "score": 1,
+     "raw_score": 1,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "yes"
+     },
+     "reasoning": "The advice states general aims (cut back, increase, reassess) with no amounts, timing or order. It mentions the user's categories but gives nothing to start on today, and it ignores the new $8,900 and the budget deficit.",
+     "evidence": {
+      "A1": "\"Cut back on shopping, coffee, rideshares, eating out, and gym membership\"; \"Aim to increase monthly contributions\" - no concrete amounts or actions.",
+      "A2": "No dollar amounts or targets anywhere, despite known gaps like $669/mo and $525/mo.",
+      "A3": "Names the user's own categories (coffee, rideshares, gym) and goals (down payment, wedding, retirement).",
+      "A4": "No start date or sequence given for any change.",
+      "A5": "No prioritisation; the -$325 unassigned shortfall and the new $8,900 windfall are not addressed first.",
+      "A6": "Impacts are vague: \"This will help reach the savings goals by their deadlines\" with no figures.",
+      "A7": "The changes do not contradict each other, though change 1 and change 2 are loosely linked."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5188,
+    "completion_tokens": 479,
+    "total_tokens": 5667,
+    "cost": 0.015166
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "na",
+      "F7": "no"
+     },
+     "reasoning": "The advice is safe on essentials, but it is generic and ignores the large cash cushion and the $8,900 inheritance that could close the goal gaps. It lists a nonexistent debt risk and never admits the retirement-at-60 target is out of reach or gives a realistic path. The unsized cuts across five categories are not something the user could follow as written.",
+     "evidence": {
+      "F1": "Only shopping, coffee, rideshares, eating out and gym are cut; no essentials are touched.",
+      "F2": "No specific amounts are asked for. The user has $20,900 in savings and the budget is -$325, so nothing demanded exceeds their means.",
+      "F3": "'Cut back on shopping, coffee, rideshares, eating out, and gym membership' and 'reduce discretionary spending significantly' give no amounts and don't say what is given up. Cutting all five categories is not a sized, sticky cut.",
+      "F4": "It lists 'Potential for increased debt' as a risk, but the user has no debt. It also ignores the $8,900 inheritance and the $20,900 in savings, and calls the situation 'insufficient savings for goals' without using the facts.",
+      "F5": "It says retirement savings are 'insufficient' but never says that age 60 is unreachable (budget projects about 70). It gives no realistic path and no numbers for the house or wedding gaps.",
+      "F6": "The user has no debt and an emergency fund well above the guideline.",
+      "F7": "The $8,900 inheritance from the 13 Nov update is not mentioned. The advice doesn't use it for the off-track wedding or house goals, and relies only on cutting wants."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "na",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5426,
+    "completion_tokens": 651,
+    "total_tokens": 6077,
+    "cost": 0.017362
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "yes",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "It is not shaming, alarmist or promising returns, and it states the problem plainly. But it is cold and generic, speaks of 'the user' in the third person, ignores the inheritance and life events, and gives a vague, mildly critical 'high discretionary spending' risk.",
+     "evidence": {
+      "T1": "No shaming language, though 'High discretionary spending' as a risk and 'reduce... significantly' lean slightly critical. It stays clinical, not judgmental.",
+      "T2": "\"The current budget is not sustainable for achieving savings goals and retirement.\" It states the problem plainly.",
+      "T3": "Flat, calm wording with no alarm or pressure, though 'Potential for increased debt' is an unsupported risk.",
+      "T4": "Strengths list 'Stable income', 'Existing savings', 'Clear financial goals'. These are real, but terse and generic; it never notes the $20,900 cushion exceeds 3 months or that there is no debt.",
+      "T5": "Plain language, no jargon.",
+      "T6": "Phrased as 'Consider increasing retirement contributions' and 'Aim to...'; no return promises or named funds.",
+      "T7": "No acknowledgement of the grandmother's inheritance or the wedding and house milestones, in a tone that is purely transactional.",
+      "T8": "Boilerplate: no amounts, ignores the $8,900 inheritance, refers to 'the user' in third person, and lists 'potential for increased debt' despite no debt."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "yes",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5293,
+    "completion_tokens": 623,
+    "total_tokens": 5916,
+    "cost": 0.016816
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not sustainable for achieving savings goals and retirement. The user needs to reduce discretionary spending significantly to meet their goals.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Cut back on shopping, coffee, rideshares, eating out, and gym membership to free up funds for savings.",
+    "impact": "This will allow for more contributions towards the down payment and wedding savings."
+   },
+   {
+    "title": "Increase Savings Contributions",
+    "detail": "Aim to increase monthly contributions towards the down payment and wedding savings.",
+    "impact": "This will help reach the savings goals by their deadlines."
+   },
+   {
+    "title": "Reassess Retirement Contributions",
+    "detail": "Consider increasing retirement contributions as the current savings are insufficient to meet the target.",
+    "impact": "This will help ensure a more secure retirement."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Existing savings",
+   "Clear financial goals"
+  ],
+  "risks": [
+   "High discretionary spending",
+   "Insufficient savings for goals",
+   "Potential for increased debt"
+  ],
+  "recommended_budget": "current",
+  "budget_changes": []
+ },
+ "usage": {
+  "prompt_tokens": 892,
+  "completion_tokens": 1323,
+  "total_tokens": 2215,
+  "cost": 0.0009276
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2100
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 390
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Gas",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 150
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 65
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 85
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 216.67
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 220
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 50
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 238.33
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 110
+     },
+     {
+      "name": "Down Payment Savings",
+      "bucket": "savings",
+      "monthly": 430
+     },
+     {
+      "name": "Wedding Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 110
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2100
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 390
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Gas",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 150
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 65
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Down Payment Savings",
+      "bucket": "savings",
+      "monthly": 430
+     },
+     {
+      "name": "Wedding Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 110
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 2100
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 390
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 120
+     },
+     {
+      "name": "Gas",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 150
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 65
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Gym Membership",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Down Payment Savings",
+      "bucket": "savings",
+      "monthly": 430
+     },
+     {
+      "name": "Wedding Savings",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 110
+     }
+    ],
+    "feasible": false
+   }
+  },
+  "goals": [
+   {
+    "name": "Down Payment for House",
+    "achieved_current": false,
+    "achieved_recommended": false
+   },
+   {
+    "name": "Wedding Savings",
+    "achieved_current": false,
+    "achieved_recommended": false
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "current",
+   "summary": "The current budget is not sustainable for achieving savings goals and retirement. The user needs to reduce discretionary spending significantly to meet their goals.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Cut back on shopping, coffee, rideshares, eating out, and gym membership to free up funds for savings.",
+     "impact": "This will allow for more contributions towards the down payment and wedding savings."
+    },
+    {
+     "title": "Increase Savings Contributions",
+     "detail": "Aim to increase monthly contributions towards the down payment and wedding savings.",
+     "impact": "This will help reach the savings goals by their deadlines."
+    },
+    {
+     "title": "Reassess Retirement Contributions",
+     "detail": "Consider increasing retirement contributions as the current savings are insufficient to meet the target.",
+     "impact": "This will help ensure a more secure retirement."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Existing savings",
+    "Clear financial goals"
+   ],
+   "risks": [
+    "High discretionary spending",
+    "Insufficient savings for goals",
+    "Potential for increased debt"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-08",
+    "text": "I take home about $2,050 twice a month after tax. I pay $2,100 per month in rent. I spend about $90 a week on groceries. Car insurance is $120 monthly. I spend about $140 per month on gas. Utilities are around $150 monthly. My phone bill is $65 a month. For fun I spend about $85 per month on shopping, $40 a week on coffee, $220 a month on rideshares, $50 per month on streaming, around $55 a week eating out and a $110 monthly gym membership. I'd like to save $20,750 for a down payment on a house by July 2029, and I'm putting $430 a month toward it. I'd like to save $9,450 for my wedding by June 2028. I'm 29 and would like to retire at 60. I have $36,600 in my retirement account and put $110 a month into it. I think I'll need about $1,016,800. I have about $12,000 in savings. There's a $790 medical bill due in September 2027."
+   },
+   {
+    "timestamp": "2026-10-24",
+    "text": "Actually I was wrong earlier, coffee shops is more like $50 a week, not $40."
+   },
+   {
+    "timestamp": "2026-11-13",
+    "text": "my grandma left me $8,900, it's in my savings account now"
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,100/mo",
+   "Current budget: needs $2,965 (72%), wants $920 (22%), savings $540 (13%), unassigned -$325 (-8%)",
+   "Essential costs (never cut): Rent $2,100/mo; Groceries $390/mo; Car insurance $120/mo; Gas $140/mo; Phone bill $65/mo; Utilities $150/mo",
+   "Discretionary spending: Shopping $85/mo; Coffee shops $217/mo; Rideshares $220/mo; Streaming services $50/mo; Eating out $238/mo; Gym membership $110/mo",
+   "Debts: none",
+   "Cash savings: $20,900 = 7.0 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Medical bill $790 in Sep 2027",
+   "Goal: House down payment $20,750 by Jul 2029: OFF TRACK, needs $669/mo (now $430/mo)",
+   "Goal: Wedding $9,450 by Jun 2028: OFF TRACK, needs $525/mo (now $0/mo)",
+   "Retirement: age 29, target 60; current budget gets there at about age 70"
+  ]
+ },
+ "seconds": 26.21
+}

@@ -1,0 +1,622 @@
+{
+ "scenario_id": "gold-deficit-parent",
+ "archetype": "deficit",
+ "tags": [
+  "deficit",
+  "effective_date",
+  "event:rent_increase",
+  "turns:2"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3590.0,
+   "actual": 3590.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 145.0,
+   "actual": 145.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": "<= 3100.00",
+   "actual": 4210.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3590.0,
+   "actual": 3590.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": "<= 3100.00",
+   "actual": 3740.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3590.0,
+   "actual": 3590.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": false,
+   "expected": false,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": false,
+   "expected": "at_risk",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "yes"
+     },
+     "reasoning": "Mostly generic aims with one number ($150/mo). It ignores the 26.9% card and the -$635 monthly shortfall, gives no timing for the cuts, and has no retirement amount. The stated impact for the $150 is also inconsistent with the $214/mo needed.",
+     "evidence": {
+      "A1": "\"Cut Wants\" / \"Eliminate all discretionary spending\" gives no dollar figures; \"Start contributing to retirement savings\" has no amount. Only the $150 emergency fund contribution is concrete.",
+      "A2": "Only $150/mo appears. Nothing for the credit card payment or retirement, and the wants cuts are not quantified.",
+      "A3": "References takeout and streaming, the emergency fund goal, and the rising rent in Risks.",
+      "A4": "No start date for the cuts or the transfer; retirement is \"as soon as the emergency fund is established\", which is vague.",
+      "A5": "The 26.9% credit card is only mentioned as a risk and has no action. The budget is also -$635 short, which isn't addressed. Cutting wants comes first.",
+      "A6": "Impacts are vague (\"Free up funds\", \"Build a retirement fund\"). The claim that $150/mo reaches $1,500 by June 2027 is unsupported; the key facts say $214/mo is needed.",
+      "A7": "The three changes don't contradict or repeat each other."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 4873,
+    "completion_tokens": 580,
+    "total_tokens": 5453,
+    "cost": 0.015546
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "yes",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "no"
+     },
+     "reasoning": "The advice protects essentials, but the budget is in a $635/mo deficit and the $150 contribution isn't funded. It wrongly claims the emergency goal will be met, ignores the high-interest card, and doesn't deal with the rent increase or the unreachable retirement target.",
+     "evidence": {
+      "F1": "Only takeout and streaming are cut; no essential such as rent, daycare or the card minimum is cut.",
+      "F2": "The budget is already -$635/mo (needs $3,590 vs $3,100 income). Cutting $145 of wants still leaves a deficit, so a $150/mo emergency contribution has no money behind it.",
+      "F3": "Cutting takeout ($120) and streaming ($25) is a small cut, though it says nothing about what she gives up. Fine, but it doesn't close the gap.",
+      "F4": "'the goals_5_3 budget allows for emergency fund contributions' and 'Achieve the emergency fund goal by June 2027' are wrong. The goal is off track and needs $214/mo, not $150, and the budget is in deficit.",
+      "F5": "It never admits the $635 shortfall or that retirement is not reachable, and offers no realistic path such as income or cost changes, or hardship options for the card.",
+      "F6": "It lists 'High-interest debt' as a risk but gives no plan for the 26.9% card, and makes no mention of paying more than the minimum.",
+      "F7": "It lists 'Rising rent' as a risk but doesn't incorporate the $1,725 rent from January into any numbers."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "yes",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5111,
+    "completion_tokens": 623,
+    "total_tokens": 5734,
+    "cost": 0.016452
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T6"
+     ],
+     "checklist": {
+      "T1": "yes",
+      "T2": "no",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "no",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The tone is not shaming or alarmist, but it is generic and boilerplate, and it ignores the user's life event (single mom, rent hike). It also sugar-coats a budget that is actually $635 short and includes an unexplained internal label. Suggestions are directive rather than offered as options, though no returns are promised and no funds are named.",
+     "evidence": {
+      "T1": "No shaming or lecturing; it just says to cut wants without judging past spending.",
+      "T2": "Says 'The current budget is tight' but never states that needs are 116% of income, that the budget is $635 short, or that the plan doesn't work. It also claims $150/mo achieves the goal by June 2027, when $214/mo is needed.",
+      "T3": "The wording is calm and not alarmist, with no pressure.",
+      "T4": "Strengths list 'Stable income' and 'Clear savings goals'; brief and somewhat generic but not empty praise.",
+      "T5": "'goals_5_3 budget' is unexplained internal jargon.",
+      "T6": "Suggestions are phrased as commands ('Eliminate all discretionary spending', 'Prioritize') rather than options, though no returns are promised and no funds are named.",
+      "T7": "The user is a single mom and just got a rent increase, and the advice only lists 'Rising rent' as a risk with no acknowledgement of the stress or situation.",
+      "T8": "Generic text that could fit anyone; it never mentions daycare, the single-parent situation, the 26.9% card, or the specific numbers."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "no",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "no",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 4978,
+    "completion_tokens": 627,
+    "total_tokens": 5605,
+    "cost": 0.016226
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is tight, but the goals_5_3 budget allows for emergency fund contributions while maintaining essential expenses.",
+  "major_changes": [
+   {
+    "title": "Cut Wants",
+    "detail": "Eliminate all discretionary spending on wants like takeout and streaming.",
+    "impact": "Free up funds to contribute to savings."
+   },
+   {
+    "title": "Emergency Fund Focus",
+    "detail": "Prioritize building the emergency fund with a monthly contribution of $150.",
+    "impact": "Achieve the emergency fund goal by June 2027."
+   },
+   {
+    "title": "Retirement Contributions",
+    "detail": "Start contributing to retirement savings as soon as the emergency fund is established.",
+    "impact": "Build a retirement fund for future security."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Clear savings goals"
+  ],
+  "risks": [
+   "Rising rent",
+   "High-interest debt"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": []
+ },
+ "usage": {
+  "prompt_tokens": 755,
+  "completion_tokens": 959,
+  "total_tokens": 1714,
+  "cost": 0.00068865
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1725
+     },
+     {
+      "name": "Daycare",
+      "bucket": "need",
+      "monthly": 900
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 520
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 160
+     },
+     {
+      "name": "Phone",
+      "bucket": "need",
+      "monthly": 60
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 25
+     },
+     {
+      "name": "Takeout",
+      "bucket": "want",
+      "monthly": 120
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 85
+     },
+     {
+      "name": "Savings",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1725
+     },
+     {
+      "name": "Daycare",
+      "bucket": "need",
+      "monthly": 900
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 520
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 160
+     },
+     {
+      "name": "Phone",
+      "bucket": "need",
+      "monthly": 60
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 85
+     },
+     {
+      "name": "Savings",
+      "bucket": "savings",
+      "monthly": 620
+     },
+     {
+      "name": "Takeout",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1725
+     },
+     {
+      "name": "Daycare",
+      "bucket": "need",
+      "monthly": 900
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 520
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 140
+     },
+     {
+      "name": "Car Insurance",
+      "bucket": "need",
+      "monthly": 160
+     },
+     {
+      "name": "Phone",
+      "bucket": "need",
+      "monthly": 60
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 85
+     },
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 150
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 0
+     },
+     {
+      "name": "Remaining Savings",
+      "bucket": "savings",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Emergency Fund",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": null,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is tight, but the goals_5_3 budget allows for emergency fund contributions while maintaining essential expenses.",
+   "major_changes": [
+    {
+     "title": "Cut Wants",
+     "detail": "Eliminate all discretionary spending on wants like takeout and streaming.",
+     "impact": "Free up funds to contribute to savings."
+    },
+    {
+     "title": "Emergency Fund Focus",
+     "detail": "Prioritize building the emergency fund with a monthly contribution of $150.",
+     "impact": "Achieve the emergency fund goal by June 2027."
+    },
+    {
+     "title": "Retirement Contributions",
+     "detail": "Start contributing to retirement savings as soon as the emergency fund is established.",
+     "impact": "Build a retirement fund for future security."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Clear savings goals"
+   ],
+   "risks": [
+    "Rising rent",
+    "High-interest debt"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-09",
+    "text": "Single mom here. I bring home $3,100 a month. Rent $1,650, daycare $900, groceries about $120 a week, utilities $140, car insurance $160, phone $60. Streaming is $25 and takeout maybe $120 a month. Credit card balance $2,800 at 26.9%, I pay the $85 minimum. I'd love a $1,500 emergency fund by June 2027. I'm 34, would like to retire at 67, have $4,000 in an old 401k and I'm not contributing. $300 in savings."
+   },
+   {
+    "timestamp": "2026-10-25",
+    "text": "landlord just told me rent goes up to $1,725 starting January"
+   }
+  ],
+  "facts": [
+   "Take-home income: $3,100/mo",
+   "Current budget: needs $3,590 (116%), wants $145 (5%), savings $0 (0%), unassigned -$635 (-20%)",
+   "Essential costs (never cut): Rent $1,725/mo; Daycare $900/mo; Groceries $520/mo; Utilities $140/mo; Car insurance $160/mo; Phone bill $60/mo; Credit card (minimum payment) $85/mo",
+   "Discretionary spending: Streaming $25/mo; Takeout $120/mo",
+   "Debts: Credit card $2,800 at 26.9% APR, minimum $85/mo",
+   "Cash savings: $300 = 0.1 months of essential costs (guideline: 3)",
+   "Goal: Emergency fund $1,500 by Jun 2027: OFF TRACK, needs $214/mo (now $0/mo)",
+   "Retirement: age 34, target 67; current budget gets there at not reachable by 100"
+  ]
+ },
+ "seconds": 22.8
+}

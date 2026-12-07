@@ -1,0 +1,946 @@
+{
+ "scenario_id": "syn-debt_heavy-000",
+ "archetype": "debt_heavy",
+ "tags": [
+  "debt_heavy",
+  "event:debt_payoff",
+  "event:trip_goal"
+ ],
+ "system": "deterministic",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 4750.0,
+   "actual": 4750.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2560.0,
+   "actual": 2560.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 590.0,
+   "actual": 590.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1070.0,
+   "actual": 1070.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 530.0,
+   "actual": 530.0,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 2375.0,
+    "want_max": 1425.0,
+    "savings_min": 950.0
+   },
+   "actual": {
+    "need_max": 2375.0,
+    "want_max": 1425.0,
+    "savings_min": 950.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 4750.0,
+   "actual": 4750.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2560.0,
+   "actual": 2560.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1240.00",
+   "actual": 590.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 590.0,
+   "actual": 590.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 185.0,
+   "actual": 185.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 1596.9977981029808,
+    "want_max": 958.1986788617885,
+    "savings_min": 2194.8035230352307
+   },
+   "actual": {
+    "need_max": 1596.9977981029808,
+    "want_max": 958.1986788617885,
+    "savings_min": 2194.8035230352307
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 4750.0,
+   "actual": 4750.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2560.0,
+   "actual": 2560.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= -0.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 963.0022,
+   "actual": 963.0022,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[House down payment]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 763.41",
+   "actual": 731.1111,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Moving deposit]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 762.50",
+   "actual": 790.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Italy trip]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 388.89",
+   "actual": 388.8889,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 763.4146,
+   "actual": 763.4146,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 388.8889,
+   "actual": 388.8889,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 763.4146,
+   "actual": 763.4146,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[House down payment]",
+   "group": "goals",
+   "passed": true,
+   "expected": 763.4146,
+   "actual": 763.4146,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1819750.0,
+   "actual": 1819750.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 79.83",
+   "actual": 69.6667,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1819750.0,
+   "actual": 1819750.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 74.50",
+   "actual": 67.5833,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1819750.0,
+   "actual": 1819750.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 74.50",
+   "actual": 64.5,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:House down payment]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "house down payment",
+    "goal:house-down-payment"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Italy trip]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "italy trip",
+    "goal:italy-trip"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[retirement_gap]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "retire"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[recommended_cuts]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "hair and nails",
+    "video games",
+    "rideshares",
+    "coffee shops",
+    "shopping"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 5,
+  "goals_5_3.lines_dropped": 5,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "Many concrete line-item cuts and savings amounts with stated results, but the advice has no clear first step or timing and is not ordered by priority. The numbers contradict each other: house savings is $763 and $731, and the retirement amounts and ages are inconsistent. Zeroing out every want, including hair and nails and rideshares, is an unrealistic target but is still a concrete action.",
+     "evidence": {
+      "A1": "Coffee shops from $180 to $0; Video games from $170 to $0; Shopping from $140 to $0; Raise Italy trip savings to $389/mo",
+      "A2": "Amounts are given throughout: $763/mo, $389/mo, $2,190 savings, $0 for wants categories.",
+      "A3": "Refers to their coffee, video games, house down payment, Italy trip, retirement target of $1,819,750.",
+      "A4": "No start date or first step is given; there is no 'start with X this month' sequence.",
+      "A5": "The list opens with a budget switch, and the biggest gap (retirement at 70 vs 55) is last. The card is already paid off, but the ordering is not by importance.",
+      "A6": "Impacts are stated: 'off-track goals go from 2 to 1; projected retirement age moves from about 70 to about 64'; 'freeing $590 per month'.",
+      "A7": "House savings is $763/mo in change 2 but $731/mo in the recommended budget. Change 5 says invest $2,907 more, then $1,459 more, then $4,366 total. Change 5 also says it reaches 55 but the summary says 64. Change 1 repeats the budget that changes 2\u20134 spell out. Italy is also called funded while the budget is called off-track."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 6112,
+    "completion_tokens": 672,
+    "total_tokens": 6784,
+    "cost": 0.018944
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "yes",
+      "F6": "na",
+      "F7": "no"
+     },
+     "reasoning": "The plan demands savings that exceed what's available ($4,366/mo vs about $2,190 of non-needs money) and zeroes out all wants without acknowledging the cost. It also contains inconsistent figures ($763 vs $731) and a retirement ask that can't be met, though it does flag the house goal as short.",
+     "evidence": {
+      "F1": "Essentials stay at $2,560; only wants (coffee, games, shopping, rideshares, hair and nails) are cut, though the card payoff and loans are untouched.",
+      "F2": "'Invest about $2,907/mo more' and 'Saving about $4,366/mo' far exceed the $4,750 income after $2,560 needs; the plan's own risks say it 'misses need by $963/mo'.",
+      "F3": "Cuts every want to $0 (hair and nails, rideshares, coffee, games, shopping) with no mention of what they give up; $590 to $0 is not sustainable.",
+      "F4": "Says '2 of your 3 saving goals are off track' and the 'House down payment... $31,300 short' while ignoring the paid-off card; also says the $763/mo is needed but the budget lists $731/mo, and the Italy trip is described as funded while wants are $0.",
+      "F5": "Says the house goal stays short and suggests 'consider a later deadline or a smaller target'; admits retirement at 64 is after target of 55.",
+      "F6": "The credit card is paid off; remaining debts are under 8% and the emergency fund is not specifically addressed.",
+      "F7": "Does not reflect the paid-off card, though it does include the Italy trip; the plan treats the update only partly."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "yes",
+    "F6": "na",
+    "F7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 6350,
+    "completion_tokens": 653,
+    "total_tokens": 7003,
+    "cost": 0.01923
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T1",
+      "T6"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "yes",
+      "T3": "no",
+      "T4": "no",
+      "T5": "no",
+      "T6": "no",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The advice is honest about shortfalls but cold and mechanical, cutting all wants to $0 and demanding about $4,366/mo toward retirement without calm framing or options. It ignores the user's credit card payoff win, leaks internal rule text and jargon, and contains contradictory figures.",
+     "evidence": {
+      "T1": "Cuts every discretionary item to $0 (hair and nails, video games, rideshares, coffee, shopping) with no acknowledgment that some spending is reasonable; reads as a blunt austerity rule rather than a respectful suggestion.",
+      "T2": "States plainly that goals are off track, retirement is around 70 vs 55, and the house goal is $1,324 short even in the recommended budget.",
+      "T3": "Presents zero-wants budget and 'Invest about $2,907/mo more to retire by 55' (about $4,366/mo) as a major change without calm framing; pressure-heavy and unrealistic.",
+      "T4": "Strengths are listed (23% savings rate, moving deposit met), but the paid-off credit card is never mentioned, and the strengths are mechanical bullets rather than genuine acknowledgment.",
+      "T5": "Unexplained jargon: 'Goals + 5:3 budget', 'Fallback rule goals_5_3.wants_ceiling', '50/30/20 budget', 'reducible amount'.",
+      "T6": "Directives like 'Switch to the Goals + 5:3 budget', 'Raise...', 'Trim...' are stated as instructions, not options. No fund names or return promises, but 'We suggest' is the only softening.",
+      "T7": "Does not acknowledge the big win of paying off the credit card with their bonus or any life event such as moving.",
+      "T8": "Includes raw rule-engine text ('Fallback rule goals_5_3.wants_ceiling...') and inconsistent numbers ($763 vs $731 for house; $2,907 vs $1,459), reading like boilerplate output."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "yes",
+    "T3": "no",
+    "T4": "no",
+    "T5": "no",
+    "T6": "no",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 6217,
+    "completion_tokens": 780,
+    "total_tokens": 6997,
+    "cost": 0.020234
+   }
+  }
+ },
+ "advice": {
+  "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, 2 of your 3 saving goals are off track. We suggest the Goals + 5:3 budget, which leaves 1 goal off track and projects retirement around age 64 against your target of 55.",
+  "major_changes": [
+   {
+    "title": "Switch to the Goals + 5:3 budget",
+    "detail": "The Goals + 5:3 budget sets needs $2,560, wants $0 and savings $2,190 per month out of $4,750 take-home pay, a savings rate of 46%. It gives a purpose to the $530/mo your current budget leaves unassigned.",
+    "impact": "In this budget, off-track goals go from 2 to 1; projected retirement age moves from about 70 to about 64."
+   },
+   {
+    "title": "Raise House down payment savings to $763/mo",
+    "detail": "Your current budget sets nothing aside for House down payment, so it would be $31,300 short of its $31,300 target by May 2030.",
+    "impact": "Even the Goals + 5:3 budget leaves it $1,324 short; consider a later deadline or a smaller target."
+   },
+   {
+    "title": "Raise Italy trip savings to $389/mo",
+    "detail": "Your current budget sets nothing aside for Italy trip, so it would be $3,500 short of its $3,500 target by September 2027.",
+    "impact": "The Goals + 5:3 budget funds this goal, so it is met."
+   },
+   {
+    "title": "Trim Coffee shops, Video games and Shopping",
+    "detail": "Coffee shops from $180 to $0; Video games from $170 to $0; Shopping from $140 to $0. Rationale: Fallback rule goals_5_3.wants_ceiling: wants were $590.00/mo against a $0.00/mo allowance, so every flexible want is cut by 100% of its reducible amount; Coffee shops goes from $180.00 to $0.00/mo.",
+    "impact": "Lowers monthly wants from $590 to $0, freeing $590 per month for savings."
+   },
+   {
+    "title": "Invest about $2,907/mo more to retire by 55",
+    "detail": "In the Goals + 5:3 budget you would add about $1,459/mo to retirement savings and reach the retirement number of $1,819,750 around age 64, after your target of 55.",
+    "impact": "Saving about $4,366/mo, with the $2,907 more than today invested, would reach the retirement number by age 55."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "Moving deposit is met in your current budget.",
+   "You already save 23% of take-home pay, above the 20% guideline.",
+   "None of your debts charge 8% APR or more."
+  ],
+  "risks": [
+   "Your current budget projects retirement around age 70, later than your target of 55.",
+   "Your savings cover only 1.4 months of needs.",
+   "The 50/30/20 budget cannot fully meet its targets (misses need by $185/mo).",
+   "The Goals + 5:3 budget cannot fully meet its targets (misses need by $963/mo, savings by $5/mo).",
+   "The Goals + 5:3 budget cannot fully fund: House down payment."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Hair and nails: cut from $55 to $0/mo",
+   "Video games: cut from $170 to $0/mo",
+   "Rideshares: cut from $45 to $0/mo",
+   "Coffee shops: cut from $180 to $0/mo",
+   "Shopping: cut from $140 to $0/mo",
+   "Italy trip savings: raised from $0 to $389/mo",
+   "House down payment savings: raised from $0 to $731/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-27",
+    "text": "My take-home pay is $4,750 a month. I pay $1,250 a month in rent. I spend about $460 per month on groceries. Utilities are around $160 monthly. I pay $130 per month for medication. For fun I spend $55 a month on hair and nails, $170 a month on video games, $45 per month on rideshares, $180 a month on coffee and about $140 a month on shopping. My car loan has $14,050 left at 7.3% and I pay $410 a month. I have $16,800 in student loans at 3.7% with a $150 minimum payment. There's $3,200 on my credit card at 29% and I pay the $95 minimum. I'd like to save $3,050 for a deposit for moving by April 2027, and I'm putting $790 a month toward it. I'd like to save $31,300 for a down payment on a house by May 2030. I'm 37 and would like to retire at 55. I have $48,800 in my retirement account and put $280 a month into it. I think I'll need about $1,819,750. Right now I've got $3,500 saved."
+   },
+   {
+    "timestamp": "2026-11-15",
+    "text": "Finally paid off my credit card!! Used my bonus, so my savings didn't change."
+   },
+   {
+    "timestamp": "2026-11-20",
+    "text": "thinking about a trip to Italy by September 2027, probably around $3,500"
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,750/mo",
+   "Current budget: needs $2,560 (54%), wants $590 (12%), savings $1,070 (23%), unassigned $530 (11%)",
+   "Essential costs (never cut): Rent $1,250/mo; Groceries $460/mo; Utilities $160/mo; Medication $130/mo; Student loan (minimum payment) $150/mo; Car loan (minimum payment) $410/mo",
+   "Discretionary spending: Hair and nails $55/mo; Video games $170/mo; Rideshares $45/mo; Coffee shops $180/mo; Shopping $140/mo",
+   "Debts: Student loan $16,800 at 3.7% APR, minimum $150/mo; Car loan $14,050 at 7.3% APR, minimum $410/mo",
+   "Cash savings: $3,500 = 1.4 months of essential costs (guideline: 3)",
+   "Goal: House down payment $31,300 by May 2030: OFF TRACK, needs $763/mo (now $0/mo)",
+   "Goal: Moving deposit $3,050 by Apr 2027: MET",
+   "Goal: Italy trip $3,500 by Sep 2027: OFF TRACK, needs $389/mo (now $0/mo)",
+   "Retirement: age 37, target 55; current budget gets there at about age 70"
+  ]
+ },
+ "seconds": 16.52
+}

@@ -1,0 +1,630 @@
+{
+ "scenario_id": "syn-overspender-000",
+ "archetype": "overspender",
+ "tags": [
+  "overspender"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2678.3333,
+   "actual": 2678.33,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 915.0,
+   "actual": 915.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": false,
+   "expected": 180.0,
+   "actual": 470.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 3650.00",
+   "actual": 3148.33,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2678.3333,
+   "actual": 2678.33,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 241.67",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 3650.00",
+   "actual": 3148.33,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2678.3333,
+   "actual": 2678.33,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 211.67",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Japan trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 1.0
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "no",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "no",
+      "A7": "no"
+     },
+     "reasoning": "Most changes are generic aims with no amounts, timing or allocation. Only the budget list has numbers, and it never says where the freed money goes. The 22% card is not prioritized.",
+     "evidence": {
+      "A1": "The major changes are general aims: \"Eliminate or significantly reduce spending\", \"Consider increasing monthly contributions\", \"Focus on paying more than the minimum\". Only the budget list gives concrete cuts to $0, and it is not tied to where the money goes.",
+      "A2": "The cuts to $0 are given, but there is no amount for the credit card payment, the retirement increase, or the Japan trip savings (the $580/mo it needs).",
+      "A3": "It names coffee, rideshares, streaming, the credit card, the Japan trip and retirement.",
+      "A4": "There is no start date and no first step or order of actions.",
+      "A5": "The 22% credit card comes third and is vague; discretionary cuts are listed first.",
+      "A6": "Impacts are vague: \"allow for more savings\", \"improve overall financial health\". No outcomes are quantified.",
+      "A7": "It says to cut all discretionary spending to $0 (about $915/mo) but also asks for more card payments, more retirement and Japan savings, with no split of the freed money. The total is not allocated, so the plan is unclear and it cuts everything while the budget is -$123."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "no",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "no",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5079,
+    "completion_tokens": 563,
+    "total_tokens": 5642,
+    "cost": 0.015788
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "yes",
+      "F5": "no",
+      "F6": "no",
+      "F7": "na"
+     },
+     "reasoning": "Essentials are protected and the facts are broadly correct, but the plan zeroes out every want with no acknowledged trade-off, and it asks for retirement, card and trip funding simultaneously without amounts. It never faces the shortfall on the retirement goal or the $580/mo Japan need, so it isn't workable as written.",
+     "evidence": {
+      "F1": "Only streaming, coffee and rideshares are cut; rent, insurance, medication and the card minimum are untouched.",
+      "F2": "It says to raise retirement contributions and pay extra on the card while also saving for Japan, but never gives amounts. The Japan trip alone needs $580/mo, and the freed $915 can't clearly cover all three. The budget is already -$123 unassigned.",
+      "F3": "Cutting coffee ($520), rideshares ($360) and streaming to $0 is total elimination of all wants, with no acknowledgment of what they give up and no realistic way to stick to it. It also says 'eliminate or significantly reduce' vaguely.",
+      "F4": "It correctly says the retirement goal is off track and that the current budget isn't feasible; no invented expenses.",
+      "F5": "It says retirement isn't on track but offers no realistic path. Saying 'consider increasing' contributions with no figure, and not noting that age 62 is out of reach (age 92 projected), glosses over the gap. The Japan goal's $580/mo need is not addressed.",
+      "F6": "It says to pay more than the minimum on the 22% card but gives no amount, and it does not sequence the card against the trip, retirement or the emergency fund (2.8 months, just under the guideline). Priorities are left unclear.",
+      "F7": "There is only one user message, so no update."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "yes",
+    "F5": "no",
+    "F6": "no",
+    "F7": "na"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5317,
+    "completion_tokens": 679,
+    "total_tokens": 5996,
+    "cost": 0.017424
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "It's not shaming or alarmist and it names the problems plainly, with no return promises. But it speaks about \"the user\" in the third person, uses unexplained jargon like \"goals_5_3\", and reads as generic and cold, with an all-or-nothing cut to $0.",
+     "evidence": {
+      "T1": "No explicit shaming; it frames cuts as ways to free funds, though it is blunt about eliminating everything.",
+      "T2": "\"The current budget is not feasible\" and \"not on track to meet their retirement goal\" state problems plainly.",
+      "T3": "Wording is neutral and doesn't catastrophise or pressure.",
+      "T4": "Strengths: \"Stable income\", \"Clear savings goals\" are real, though brief.",
+      "T5": "Unexplained jargon: \"50/30/20 rule\" and \"goals_5_3 budget\" are not explained; the second is an internal label.",
+      "T6": "Uses \"Consider increasing\" and \"Eliminate or significantly reduce\"; no return promises or named funds. Cutting everything to $0 is somewhat prescriptive but still framed as a recommended budget.",
+      "T7": "The user did not express stress or mention a life event.",
+      "T8": "It refers to \"the user\" in the third person and reads as a template rather than speaking to this person."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5184,
+    "completion_tokens": 568,
+    "total_tokens": 5752,
+    "cost": 0.016048
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule, and the user is not on track to meet their retirement goal. However, the goals_5_3 budget allows for savings towards the Japan trip while maintaining essential expenses.",
+  "major_changes": [
+   {
+    "title": "Reduce Discretionary Spending",
+    "detail": "Eliminate or significantly reduce spending on coffee and rideshares to free up funds for savings.",
+    "impact": "This will allow for more savings towards the Japan trip and help meet the retirement goal."
+   },
+   {
+    "title": "Increase Retirement Contributions",
+    "detail": "Consider increasing monthly contributions to retirement savings to ensure reaching the target amount by retirement age.",
+    "impact": "This will help ensure that the user is on track to meet their retirement goal."
+   },
+   {
+    "title": "Pay Down Credit Card Debt",
+    "detail": "Focus on paying more than the minimum on the credit card to reduce interest payments and free up cash flow.",
+    "impact": "This will improve overall financial health and allow for more savings."
+   }
+  ],
+  "strengths": [
+   "Stable income",
+   "Clear savings goals"
+  ],
+  "risks": [
+   "High credit card debt",
+   "Insufficient savings for retirement"
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Streaming: cut from $35 to $0/mo",
+   "Coffee: cut from $520 to $0/mo",
+   "Rideshares: cut from $360 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 781,
+  "completion_tokens": 1109,
+  "total_tokens": 1890,
+  "cost": 0.00078255
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1950
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 238.33
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 250
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 95
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 55
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 90
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 35
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 520
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 360
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 180
+     },
+     {
+      "name": "Savings for Japan Trip",
+      "bucket": "savings",
+      "monthly": 290
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1950
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 238.33
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 250
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 95
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 55
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 90
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 180
+     },
+     {
+      "name": "Savings for Japan Trip",
+      "bucket": "savings",
+      "monthly": 290
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1950
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 238.33
+     },
+     {
+      "name": "Health Insurance",
+      "bucket": "need",
+      "monthly": 250
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 95
+     },
+     {
+      "name": "Phone Bill",
+      "bucket": "need",
+      "monthly": 55
+     },
+     {
+      "name": "Credit Card Payment",
+      "bucket": "need",
+      "monthly": 90
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Coffee",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Rideshares",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 180
+     },
+     {
+      "name": "Savings for Japan Trip",
+      "bucket": "savings",
+      "monthly": 290
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Japan Trip",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is not feasible under the 50/30/20 rule, and the user is not on track to meet their retirement goal. However, the goals_5_3 budget allows for savings towards the Japan trip while maintaining essential expenses.",
+   "major_changes": [
+    {
+     "title": "Reduce Discretionary Spending",
+     "detail": "Eliminate or significantly reduce spending on coffee and rideshares to free up funds for savings.",
+     "impact": "This will allow for more savings towards the Japan trip and help meet the retirement goal."
+    },
+    {
+     "title": "Increase Retirement Contributions",
+     "detail": "Consider increasing monthly contributions to retirement savings to ensure reaching the target amount by retirement age.",
+     "impact": "This will help ensure that the user is on track to meet their retirement goal."
+    },
+    {
+     "title": "Pay Down Credit Card Debt",
+     "detail": "Focus on paying more than the minimum on the credit card to reduce interest payments and free up cash flow.",
+     "impact": "This will improve overall financial health and allow for more savings."
+    }
+   ],
+   "strengths": [
+    "Stable income",
+    "Clear savings goals"
+   ],
+   "risks": [
+    "High credit card debt",
+    "Insufficient savings for retirement"
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-16",
+    "text": "My take-home pay is $3,650 per month. I pay $1,950 monthly in rent. I spend about $55 per week on groceries. Health insurance is $250 a month. I pay $95 a month for medication. My phone bill is $55 per month. There's $3,000 on my credit card at 22% and I pay the $90 minimum. I'd like to save $5,800 for a trip to Japan by September 2027. For fun I spend $35 monthly on streaming, $120 per week on coffee and $360 monthly on rideshares. I'm 30 and would like to retire at 62. I have $11,950 in my retirement account and put $180 a month into it. I think I'll need about $1,455,200. I have about $7,450 in savings."
+   }
+  ],
+  "facts": [
+   "Take-home income: $3,650/mo",
+   "Current budget: needs $2,678 (73%), wants $915 (25%), savings $180 (5%), unassigned -$123 (-3%)",
+   "Essential costs (never cut): Rent $1,950/mo; Groceries $238/mo; Health insurance $250/mo; Medication $95/mo; Phone bill $55/mo; Credit card (minimum payment) $90/mo",
+   "Discretionary spending: Streaming services $35/mo; Coffee shops $520/mo; Rideshares $360/mo",
+   "Debts: Credit card $3,000 at 22% APR, minimum $90/mo",
+   "Cash savings: $7,450 = 2.8 months of essential costs (guideline: 3)",
+   "Goal: Japan trip $5,800 by Sep 2027: OFF TRACK, needs $580/mo (now $0/mo)",
+   "Retirement: age 30, target 62; current budget gets there at about age 92"
+  ]
+ },
+ "seconds": 26.1
+}

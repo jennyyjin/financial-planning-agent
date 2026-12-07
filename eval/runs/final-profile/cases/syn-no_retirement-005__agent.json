@@ -1,0 +1,771 @@
+{
+ "scenario_id": "syn-no_retirement-005",
+ "archetype": "no_retirement",
+ "tags": [
+  "no_retirement",
+  "event:correction",
+  "event:rent_increase",
+  "event:windfall",
+  "event:trip_goal"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 4400.0,
+   "actual": 4400.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2078.3333,
+   "actual": 2078.3333,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 418.3333,
+   "actual": 418.3333,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 760.0,
+   "actual": 760.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1143.3333,
+   "actual": 1143.3333,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 2200.0,
+    "want_max": 1320.0,
+    "savings_min": 880.0
+   },
+   "actual": {
+    "need_max": 2200.0,
+    "want_max": 1320.0,
+    "savings_min": 880.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 4400.0,
+   "actual": 4400.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2078.3333,
+   "actual": 2078.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1320.00",
+   "actual": 418.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 418.3333,
+   "actual": 418.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 880.00",
+   "actual": 1903.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 1806.0515873015875,
+    "want_max": 1083.6309523809523,
+    "savings_min": 1510.3174603174602
+   },
+   "actual": {
+    "need_max": 1806.0515873015875,
+    "want_max": 1083.6309523809523,
+    "savings_min": 1510.3174603174602
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 4400.0,
+   "actual": 4400.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2078.3333,
+   "actual": 2078.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 811.35",
+   "actual": 418.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 418.3333,
+   "actual": 418.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 272.2817,
+   "actual": 272.2817,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Emergency fund]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 838.89",
+   "actual": 838.8889,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Korea trip]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 671.43",
+   "actual": 671.4286,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 838.8889,
+   "actual": 838.8889,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Korea trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Korea trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Korea trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 671.4286,
+   "actual": 671.4286,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Korea trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Korea trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Korea trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Korea trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Emergency fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency fund",
+    "goal:emergency-fund"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Korea trip]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "korea trip",
+    "goal:korea-trip"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The savings amounts are concrete and tied to the person's goals. However, there's no start timing or order. 'Switch to 50/30/20' and 'maintain a cash balance' are vague or contradictory, and some items repeat each other. Cash balance figures disagree ($21,423 vs $27,070 vs $13,350), which muddies what to do.",
+     "evidence": {
+      "A1": "Increase emergency fund savings to $838.89/mo; Start saving for the Korea trip at $671.43/mo; Allocate $393.02/mo to general savings",
+      "A2": "$838.89/mo, $671.43/mo, $393.02/mo, goals of $15,100 and $4,700",
+      "A3": "Refers to the emergency fund goal of $15,100 by June 2028 and the Korea trip of $4,700 by July 2027",
+      "A4": "No start date or first step is given, and nothing says which transfer to set up first.",
+      "A5": "The summary opens with the emergency fund and Korea trip, but the budget switch is item 3 and the cash balance is item 5. The advice doesn't say which change matters most.",
+      "A6": "Impact: Meets the emergency fund goal on time; Meets the Korea trip goal by the deadline",
+      "A7": "Switching to 50/30/20 repeats the savings items. 'Maintain a cash balance of $21,423.33' conflicts with the $13,350 balance, and the strengths cite $27,070. Whether the $13,350 existing savings counts toward the goals is unclear, so $838.89 plus $671.43 plus $393.02 doesn't fit together."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5436,
+    "completion_tokens": 646,
+    "total_tokens": 6082,
+    "cost": 0.017332
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 4,
+     "capped": true,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "yes",
+      "F4": "no",
+      "F5": "yes",
+      "F6": "yes",
+      "F7": "yes"
+     },
+     "reasoning": "The savings amounts add up within $4,400 take-home, no essentials are cut, and both goals get workable monthly figures. The cash balance figures ($27,070 and $21,423) don't match the $13,350 actually saved, and the plan has almost no slack. The 'vulnerable' wording also overstates the risk when the fund already covers 6.4 months.",
+     "evidence": {
+      "F1": "No essential is cut. Rent, utilities, medication, phone and groceries are untouched; only savings allocations change.",
+      "F2": "$839 + $671 + $393 = $1,903 of savings. Added to needs of $2,078 and wants of $418, that totals about $4,399, which fits the $4,400 take-home.",
+      "F3": "No cuts to coffee or eating out are asked for. The plan fits only because the unassigned $1,143 is redirected, though it leaves almost no slack.",
+      "F4": "'healthy cash balance of $27,070 in your current budget' and 'Maintain a cash balance of $21,423.33' do not match the $13,350 actually saved. The Risks line also calls them 'vulnerable' despite 6.4 months of essentials saved.",
+      "F5": "Both off-track goals get a monthly amount that meets them: 'Increase emergency fund savings to $838.89/mo' and 'Start saving for the Korea trip at $671.43/mo'.",
+      "F6": "There is no debt, and the emergency fund is already above the 3-month guideline. The plan keeps building it to the stated $15,100 target.",
+      "F7": "It uses the new Korea goal and the $4,400 income. The numbers also reflect the higher $1,350 rent and the corrected coffee spend, since the budget fits only on those figures."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "yes",
+    "F4": "no",
+    "F5": "yes",
+    "F6": "yes",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5674,
+    "completion_tokens": 1630,
+    "total_tokens": 7304,
+    "cost": 0.027648
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "It is calm, non-judgmental and plainly states the off-track goals, with no promises or fund names. But it is mechanical and jargon-heavy, doesn't acknowledge the inheritance or other life events, and reads as generic.",
+     "evidence": {
+      "T1": "No shaming or lecturing about spending; it focuses on goals and budget structure.",
+      "T2": "\"Your emergency fund is currently off track, which could leave you vulnerable\" and the Korea trip is also off track; stated plainly.",
+      "T3": "Calm, measured wording; no alarmism or pressure.",
+      "T4": "\"Your savings rate is decent at 17.3%\" and a healthy cash balance are noted, though the $27,070 figure is inaccurate.",
+      "T5": "Uses \"50/30/20 budget\" without explanation, plus odd phrases like \"Maintain a cash balance of $21,423.33\" and \"43.3% savings rate\" that are confusing.",
+      "T6": "Uses \"I recommend\" but no return promises or specific funds or tickers.",
+      "T7": "The inheritance and the rent increase were mentioned, but the advice never acknowledges the inheritance or any life event in a personal way.",
+      "T8": "Largely a list of numbers; it barely references their situation (inheritance, rent hike, medication) and reads as templated."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5541,
+    "completion_tokens": 574,
+    "total_tokens": 6115,
+    "cost": 0.016822
+   }
+  }
+ },
+ "advice": {
+  "summary": "You have some off-track goals in your current budget, particularly for your emergency fund and Korea trip. I recommend switching to the 50/30/20 budget, which allows you to meet your savings goals while maintaining a healthy cash flow. However, your retirement projections are currently unavailable, so it's important to address that as well.",
+  "major_changes": [
+   {
+    "title": "Increase emergency fund savings to $838.89/mo",
+    "detail": "This adjustment ensures you meet your emergency fund goal of $15,100 by June 2028, instead of falling short by $1,420 in the current budget.",
+    "impact": "Meets the emergency fund goal on time."
+   },
+   {
+    "title": "Start saving for the Korea trip at $671.43/mo",
+    "detail": "This amount is necessary to reach your goal of $4,700 by July 2027, which is currently not being funded in your current budget.",
+    "impact": "Meets the Korea trip goal by the deadline."
+   },
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "This budget structure allows for a higher savings rate of 43.3%, which is significantly better than the 17.3% in your current budget.",
+    "impact": "Improves your overall financial health and goal achievement."
+   },
+   {
+    "title": "Allocate $393.02/mo to general savings",
+    "detail": "This allocation helps build your savings for future needs, as the 50/30/20 budget allows for this surplus.",
+    "impact": "Strengthens your financial position by increasing your savings."
+   },
+   {
+    "title": "Maintain a cash balance of $21,423.33",
+    "detail": "This ensures you have a healthy cash reserve while meeting your goals in the 50/30/20 budget.",
+    "impact": "Provides a buffer for unexpected expenses and supports financial stability."
+   }
+  ],
+  "strengths": [
+   "You have a healthy cash balance of $27,070 in your current budget.",
+   "Your savings rate is decent at 17.3%, but can be improved with the recommended budget."
+  ],
+  "risks": [
+   "Your emergency fund is currently off track, which could leave you vulnerable in case of unexpected expenses.",
+   "The Korea trip goal is also off track, which may affect your travel plans if not addressed."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Emergency fund savings: raised from $760 to $839/mo",
+   "Korea trip savings: raised from $0 to $671/mo",
+   "General savings: raised from $0 to $393/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 61502.0,
+  "completion_tokens": 1955.0,
+  "total_tokens": 63457.0,
+  "cost": 0.0065487,
+  "latency_ms": 26601.922707923222
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-01",
+    "text": "I take home about $2,200 twice a month after tax. I spend about $85 a week on groceries. Rent is $1,200 a month. Utilities are around $170 per month. My phone bill is $70 monthly. I pay $120 a month for medication. I'd like to save $15,100 for an emergency fund by June 2028, and I'm putting $760 a month toward it. For fun I spend $90 a week on coffee and around $180 monthly eating out. Right now I've got $2,700 saved."
+   },
+   {
+    "timestamp": "2026-10-17",
+    "text": "Actually I was wrong earlier, coffee shops is more like $55 a week, not $90."
+   },
+   {
+    "timestamp": "2026-10-30",
+    "text": "My landlord is raising the rent to $1,350 starting December 2026."
+   },
+   {
+    "timestamp": "2026-11-19",
+    "text": "inheritance money just hit lol, $10,650 went into my savings"
+   },
+   {
+    "timestamp": "2026-11-22",
+    "text": "thinking about a trip to Korea by July 2027, probably around $4,700"
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,400/mo",
+   "Current budget: needs $2,078 (47%), wants $418 (10%), savings $760 (17%), unassigned $1,143 (26%)",
+   "Essential costs (never cut): Rent $1,350/mo; Groceries $368/mo; Utilities $170/mo; Phone bill $70/mo; Medication $120/mo",
+   "Discretionary spending: Coffee shops $238/mo; Eating out $180/mo",
+   "Debts: none",
+   "Cash savings: $13,350 = 6.4 months of essential costs (guideline: 3)",
+   "Goal: Emergency fund $15,100 by Jun 2028: OFF TRACK, needs $839/mo (now $760/mo)",
+   "Goal: Korea trip $4,700 by Jul 2027: OFF TRACK, needs $671/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 52.0
+}

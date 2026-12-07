@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from finagent.extraction import ExtractionError, body_schema, extract_profile, system_prompt
+from finagent.extraction import ExtractionError, body_schema, extract_profile, salvage_profile, system_prompt
 from finagent.llm import Message, UsageLog, scripted_model
 from finagent.schema import FinancialProfile, MemoryMethod, Meta
 
@@ -58,13 +58,43 @@ def test_retries_after_invalid_json():
 
 def test_retry_message_lists_schema_errors():
     bad = json.loads(json.dumps(BODY))
-    bad["recurring_expenses"][0]["category"] = "rent"
+    bad["recurring_expenses"][0]["amount"] = -5
     bad["debts"][0]["bonus"] = 1
     model = scripted_model(json.dumps(bad), json.dumps(BODY))
     extract_profile(model, CONTEXT, META)
     feedback = model.calls[1][-1].content
-    assert "recurring_expenses/0/category" in feedback
+    assert "recurring_expenses/0/amount" in feedback
     assert "debts/0/bonus" in feedback
+
+
+def test_unknown_category_and_debt_type_become_other():
+    odd = json.loads(json.dumps(BODY))
+    odd["recurring_expenses"][0]["category"] = "rent"
+    odd["debts"][0]["type"] = "payday_loan"
+    model = scripted_model(json.dumps(odd))
+    profile = extract_profile(model, CONTEXT, META)
+    assert len(model.calls) == 1  # no retry needed
+    assert profile.recurring_expenses[0].category.value == "other"
+    assert profile.debts[0].type.value == "other"
+
+
+def test_changes_notes_are_dropped_before_validation():
+    noted = {"changes": ["[2] rent rises to 1620 from 2027-03-01: replace the old rent"], **BODY}
+    model = scripted_model(json.dumps(noted))
+    profile = extract_profile(model, CONTEXT, META)
+    assert len(model.calls) == 1  # the extra key doesn't trigger a schema retry
+    assert profile.current_savings_balance == 5000
+
+
+def test_frequency_synonyms_are_mapped_and_unknown_ones_cleared():
+    odd = json.loads(json.dumps(BODY))
+    odd["recurring_expenses"][0]["frequency"] = "yearly"
+    odd["income"][0]["frequency"] = "irregular"
+    model = scripted_model(json.dumps(odd))
+    profile = extract_profile(model, CONTEXT, META)
+    assert len(model.calls) == 1
+    assert profile.recurring_expenses[0].frequency.value == "annual"
+    assert profile.income[0].frequency is None
 
 
 def test_retries_after_empty_reply():
@@ -84,3 +114,46 @@ def test_missing_fields_default_rather_than_fail():
     # Missing optional keys are filled with schema defaults; the completeness check (step 4) catches gaps.
     profile = extract_profile(scripted_model(json.dumps({"income": [{"source": "Job"}]})), CONTEXT, META)
     assert profile.income[0].amount is None and profile.recurring_expenses == []
+
+
+def test_keeps_partial_profile_when_retries_keep_failing_schema():
+    bad = json.loads(json.dumps(BODY))
+    bad["recurring_expenses"][0]["amount"] = -5  # invalid on every attempt
+    bad["current_savings_balance"] = "lots"
+    model = scripted_model(*[json.dumps(bad)] * 3)
+    profile = extract_profile(model, CONTEXT, META, max_retries=2)
+    assert len(model.calls) == 3  # the model still gets its retries first
+    assert profile.recurring_expenses[0].amount is None  # only the bad field is cleared
+    assert len(profile.recurring_expenses) == len(BODY["recurring_expenses"])
+    assert profile.current_savings_balance is None  # unknown, so the completeness check asks again
+    assert profile.income[0].amount == 5000
+
+
+def test_salvage_drops_item_when_field_cannot_be_null():
+    bad = json.loads(json.dumps(BODY))
+    bad["recurring_expenses"][0] = "not an item"
+    profile = salvage_profile(bad, META)
+    assert profile is not None
+    assert len(profile.recurring_expenses) == len(BODY["recurring_expenses"]) - 1
+
+
+def test_near_json_with_trailing_commas_and_comments_parses():
+    text = json.dumps(BODY, indent=2)
+    text = text.replace('"income": [', '"income": [  // take-home pay', 1)
+    text = text[: text.rindex("}")] + ",\n}"
+    profile = extract_profile(scripted_model(text), CONTEXT, META)
+    assert profile.income[0].amount == 5000
+
+
+def test_salvage_removes_unknown_keys_but_keeps_the_item():
+    bad = json.loads(json.dumps(BODY))
+    bad["one_time_expenses"] = [{"name": "Gift", "amount": 100, "date": "2027-01-01", "need_or_want": "both"}]
+    model = scripted_model(*[json.dumps(bad)] * 3)
+    profile = extract_profile(model, CONTEXT, META)
+    assert [(o.name, o.amount, o.need_or_want) for o in profile.one_time_expenses] == [("Gift", 100, None)]
+
+
+def test_retry_after_unparseable_reply_asks_for_short_changes():
+    model = scripted_model('{"changes": ["[1] ...", ', json.dumps(BODY))
+    extract_profile(model, CONTEXT, META)
+    assert "empty `changes` list" in model.calls[1][-1].content

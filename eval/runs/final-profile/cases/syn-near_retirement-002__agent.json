@@ -1,0 +1,710 @@
+{
+ "scenario_id": "syn-near_retirement-002",
+ "archetype": "near_retirement",
+ "tags": [
+  "near_retirement",
+  "event:hobby_class",
+  "event:cancel_subscription",
+  "needs_clarification"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 5100.0,
+   "actual": 5100.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2100.0,
+   "actual": 2100.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 753.3333,
+   "actual": 753.3333,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 130.0,
+   "actual": 130.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2116.6667,
+   "actual": 2116.6667,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 2550.0,
+    "want_max": 1530.0,
+    "savings_min": 1020.0
+   },
+   "actual": {
+    "need_max": 2550.0,
+    "want_max": 1530.0,
+    "savings_min": 1020.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 5100.0,
+   "actual": 5100.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2100.0,
+   "actual": 2100.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1530.00",
+   "actual": 753.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 753.3333,
+   "actual": 753.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1020.00",
+   "actual": 2246.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 2709.375,
+    "want_max": 1625.625,
+    "savings_min": 765.0
+   },
+   "actual": {
+    "need_max": 2709.375,
+    "want_max": 1625.625,
+    "savings_min": 765.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 5100.0,
+   "actual": 5100.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2100.0,
+   "actual": 2100.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1625.62",
+   "actual": 753.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 753.3333,
+   "actual": 753.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 765.00",
+   "actual": 2246.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1066500.0,
+   "actual": 1066500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1066500.0,
+   "actual": 1066500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 74.25",
+   "actual": 71.6667,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1066500.0,
+   "actual": 1066500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 74.25",
+   "actual": 71.6667,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[high_apr_debt:Credit card]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "credit card"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[retirement_gap]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "retire"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "Several lines have concrete dollar amounts, but the advice relies on a budget-framework label and a vague 'consider cutting back' with no amounts for shopping or the class. It gives no start point, no sensible order, and its changes overlap.",
+     "evidence": {
+      "A1": "Change 5 is \"Consider cutting back on discretionary spending, such as shopping and classes\" with no amounts, and change 1 \"Switch to the 50/30/20 budget\" is a framework label. Changes 2-4 do have dollar figures.",
+      "A2": "$2,058.06/mo retirement, $155.27/mo to the card, $33.33/mo to the emergency fund.",
+      "A3": "Refers to the 18.9% card, shopping, classes, the $130 retirement contribution and the age 67 target.",
+      "A4": "No start date or first step, and no order for carrying out the changes.",
+      "A5": "Retirement is put first, and the 18.9% card gets only $155 extra. Allocating $2,058 to retirement while the card gets $155 and the emergency fund $33 is not prioritised by cost or risk.",
+      "A6": "Change 1 says retire at 71.67 instead of 78.08; the others say the debt payment will save interest and the emergency fund will help.",
+      "A7": "Change 1 (the 50/30/20 switch) already contains changes 2-4, so they repeat it. The summary also names two alternative budgets, and change 5's vague cut overlaps with the budget."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5450,
+    "completion_tokens": 600,
+    "total_tokens": 6050,
+    "cost": 0.0169
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "yes",
+      "F7": "yes"
+     },
+     "reasoning": "The core allocation is arithmetically feasible, and essentials are untouched. But it cites an invented $31,300 cash balance that contradicts the user's $5,900 savings, gives a vague, unquantified cut recommendation, and gives no path to the age-67 target.",
+     "evidence": {
+      "F1": "Needs (rent, groceries, gas, card minimum) are not cut. The only cuts suggested are to \"shopping and classes\".",
+      "F2": "$2,058 + $155 + $33 = $2,246, plus $2,100 needs leaves about $754 for wants, which matches their $753 of shopping and painting. The plan fits within $5,100.",
+      "F3": "\"Consider cutting back on discretionary spending, such as shopping and classes\" gives no amount and no trade-off. The numbers already fit without cuts, so the advice is also internally inconsistent.",
+      "F4": "\"Your current budget has a healthy cash balance of $31,300\" is not in their facts, since they have $5,900 saved. The \"50/30/20\" label for a 44% savings plan is also misleading.",
+      "F5": "It states the 71.67 retirement age misses the target of 67, but offers no realistic path to 67 or to the 15% savings goal. It just says the gap is \"reduced\".",
+      "F6": "It puts an extra $155/mo toward the 18.9% card and $33/mo toward the nearly funded emergency fund. Paying the card off faster before the large retirement contribution would be better, but this is still reasonable.",
+      "F7": "The painting class is treated as a want and the cancelled gym membership is not counted. The budget uses the corrected take-home pay of $5,100."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "yes",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5688,
+    "completion_tokens": 2027,
+    "total_tokens": 7715,
+    "cost": 0.031646
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "yes",
+      "T7": "na",
+      "T8": "no"
+     },
+     "reasoning": "The tone is respectful, honest and non-shaming, with no promised returns or named funds. But it reads as templated, with jargon and false-precision figures (e.g., '71.67', '$2,058.06'), which weakens clarity and personalization.",
+     "evidence": {
+      "T1": "Says 'Consider cutting back on discretionary spending' without blaming or scolding; no shaming language.",
+      "T2": "States plainly 'projecting a retirement age of 78.08, which is significantly beyond your target of 67' and that the low savings rate is 'insufficient'.",
+      "T3": "Measured, non-alarmist wording; no pressure or catastrophising.",
+      "T4": "Strengths: 'You have no cash shortfall months... good cash flow management.'",
+      "T5": "Uses unexplained jargon such as 'Goals + 5:3 budget', '50/30/20', and 'APR' with no explanation, plus spurious precision like '71.67' and '$2,058.06'.",
+      "T6": "'I recommend switching...' and 'Consider cutting back'; no return promises or named funds/tickers.",
+      "T7": "The user expresses no stress or life event (painting class and cancelled gym are not distress), so nothing to acknowledge.",
+      "T8": "Opens with generic 'You are currently facing challenges with your financial plan' and reads like templated output; it's not very personalized to their situation (e.g., doesn't mention painting class or their stated 15% goal specifically)."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "yes",
+    "T7": "na",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5555,
+    "completion_tokens": 614,
+    "total_tokens": 6169,
+    "cost": 0.01725
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are currently facing challenges with your financial plan. The current budget is not sustainable for retirement, projecting a retirement age of 78.08, which is significantly beyond your target of 67. I recommend switching to the 50/30/20 or Goals + 5:3 budget, both of which are on track for retirement at age 71.67. These budgets allow for a healthier savings rate and better management of your debts.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "This budget restructures your spending to allocate 44.1% to savings, which is significantly higher than the 2.5% in your current budget. It also allows for debt repayment and emergency fund contributions.",
+    "impact": "This change will help you retire at age 71.67 instead of 78.08, reducing the gap to your target age by 6.41 years."
+   },
+   {
+    "title": "Increase retirement contributions to $2,058.06/mo",
+    "detail": "By reallocating your budget, you can increase your retirement contributions significantly from $130 to $2,058.06 per month.",
+    "impact": "This will help you reach your retirement goal more effectively, reducing the required monthly amount to hit your target age."
+   },
+   {
+    "title": "Allocate $155.27/mo to pay off high-interest credit card debt",
+    "detail": "This budget allows you to put an extra $155.27 towards your credit card debt, which has an 18.9% APR.",
+    "impact": "Paying off this debt will save you money on interest and improve your overall financial health."
+   },
+   {
+    "title": "Set aside $33.33/mo for an emergency fund",
+    "detail": "You can allocate $33.33 per month towards building an emergency fund, which is essential for financial stability.",
+    "impact": "This will help you reach your emergency fund goal of three months of needs, improving your financial security."
+   },
+   {
+    "title": "Reduce discretionary spending on wants",
+    "detail": "Consider cutting back on discretionary spending, such as shopping and classes, to prioritize savings and debt repayment.",
+    "impact": "This will free up more funds for savings and debt repayment, improving your overall financial situation."
+   }
+  ],
+  "strengths": [
+   "You have no cash shortfall months in any budget, indicating good cash flow management.",
+   "Your current budget has a healthy cash balance of $31,300."
+  ],
+  "risks": [
+   "Your current budget's low savings rate of 2.5% is insufficient for retirement planning.",
+   "You have high-interest debt that could hinder your financial progress if not addressed."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Retirement contribution: raised from $130 to $2,058/mo",
+   "Emergency fund: raised from $0 to $33/mo",
+   "Credit card (extra payment): raised from $0 to $155/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 36184.0,
+  "completion_tokens": 1642.0,
+  "total_tokens": 37826.0,
+  "cost": 0.0044544,
+  "latency_ms": 18538.18120798678
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-22",
+    "text": "I get paid $5,100 monthly. Rent is $1,500 a month. I spend about $75 a week on groceries. I spend about $200 a month on gas. There's $2,500 on my credit card at 18.9% and I pay the $75 minimum. For fun I spend a $65 per month gym membership and about $450 monthly on shopping. Overall I want to save 15% of my income. I'm 53 and would like to retire at 67. I have $95,100 in my retirement account and put $130 a month into it. I think I'll need about $1,066,500. Right now I've got $5,900 saved."
+   },
+   {
+    "timestamp": "2026-10-22",
+    "text": "Oh sorry, that's my take-home pay, after taxes."
+   },
+   {
+    "timestamp": "2026-10-31",
+    "text": "I started taking a painting class, it's $70 a week."
+   },
+   {
+    "timestamp": "2026-11-02",
+    "text": "I cancelled my gym membership, so that's gone now."
+   }
+  ],
+  "facts": [
+   "Take-home income: $5,100/mo",
+   "Current budget: needs $2,100 (41%), wants $753 (15%), savings $130 (3%), unassigned $2,117 (42%)",
+   "Essential costs (never cut): Rent $1,500/mo; Groceries $325/mo; Gas $200/mo; Credit card (minimum payment) $75/mo",
+   "Discretionary spending: Shopping $450/mo; Painting class $303/mo",
+   "Debts: Credit card $2,500 at 18.9% APR, minimum $75/mo",
+   "Cash savings: $5,900 = 2.8 months of essential costs (guideline: 3)",
+   "Retirement: age 53, target 67; current budget gets there at about age 78"
+  ]
+ },
+ "seconds": 48.17
+}

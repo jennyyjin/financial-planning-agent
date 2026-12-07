@@ -18,7 +18,7 @@ from typing import Optional, Union
 from finagent.output import budget as budget_ops
 from finagent.output import forecast as forecast_ops
 from finagent.output import retirement as retirement_ops
-from finagent.output.advice import PlanContext, fallback_recommendation
+from finagent.output.advice import PlanContext, fallback_recommendation, mark_first_step
 from finagent.output.agents.advisor import advise_with_agent
 from finagent.output.agents.restructurer import make_agent_restructurer
 from finagent.output.agents.runtime import AgentResult, ChatModel
@@ -125,7 +125,7 @@ def _recommend(
     results.append(result)
     if rec.generated_by is GeneratedBy.fallback:
         warnings.append(_fallback_warning("advisor", result.error))
-    return rec
+    return mark_first_step(rec)
 
 
 def generate_plan(

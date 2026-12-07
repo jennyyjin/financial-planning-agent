@@ -1,0 +1,986 @@
+{
+ "scenario_id": "syn-overspender-001",
+ "archetype": "overspender",
+ "tags": [
+  "overspender",
+  "event:trip_goal"
+ ],
+ "system": "agent",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 4200.0,
+   "actual": 4200.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2671.6667,
+   "actual": 2671.6667,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1150.0,
+   "actual": 1150.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1050.0,
+   "actual": 1050.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": -671.6667,
+   "actual": -671.6667,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 2100.0,
+    "want_max": 1260.0,
+    "savings_min": 840.0
+   },
+   "actual": {
+    "need_max": 2100.0,
+    "want_max": 1260.0,
+    "savings_min": 840.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 4200.0,
+   "actual": 4200.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2671.6667,
+   "actual": 2671.6667,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 688.33",
+   "actual": 688.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_overcut",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 688.32",
+   "actual": 688.3333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 571.6667,
+   "actual": 571.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 1024.739583333333,
+    "want_max": 614.8437499999999,
+    "savings_min": 2560.416666666667
+   },
+   "actual": {
+    "need_max": 1024.739583333333,
+    "want_max": 614.8437499999999,
+    "savings_min": 2560.416666666667
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 4200.0,
+   "actual": 4200.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2671.6667,
+   "actual": 2671.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_overcut",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= -80.01",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1646.9271,
+   "actual": 1646.9271,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Wedding]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1816.67",
+   "actual": 1050.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Moving deposit]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 293.75",
+   "actual": 28.3333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Italy trip]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 450.00",
+   "actual": 450.0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1816.6667,
+   "actual": 1816.6667,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": 293.75,
+   "actual": 293.75,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 450.0,
+   "actual": 450.0,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1816.6667,
+   "actual": 1816.6667,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": 293.75,
+   "actual": 293.75,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 450.0,
+   "actual": 450.0,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[Wedding]",
+   "group": "goals",
+   "passed": true,
+   "expected": 1816.6667,
+   "actual": 1816.6667,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[Moving deposit]",
+   "group": "goals",
+   "passed": true,
+   "expected": 293.75,
+   "actual": 293.75,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Italy trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1146500.0,
+   "actual": 1146500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 63.33",
+   "actual": 59.8333,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1008000.0,
+   "actual": 1008000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 64.83",
+   "actual": 60.5,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 801500.0,
+   "actual": 801500.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 51.92",
+   "actual": 49.9167,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "at_risk",
+   "actual": "at_risk",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 5,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Wedding]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "wedding",
+    "goal:wedding"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Moving deposit]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "moving deposit",
+    "goal:moving-deposit"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Italy trip]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "italy trip",
+    "goal:italy-trip"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[high_apr_debt:Credit card]",
+   "group": "advice",
+   "passed": false,
+   "expected": [
+    "credit card"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[recommended_cuts]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "rideshares",
+    "hair and nails",
+    "gym membership",
+    "video games",
+    "shopping"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 4,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 5,
+  "goals_5_3.lines_dropped": 5,
+  "grounded_rate": 1.0,
+  "fallback": true
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "A1"
+     ],
+     "checklist": {
+      "A1": "no",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The goal-savings figures are specific, but the discretionary cuts and the emergency fund step are vague. The 29% credit card is ignored, there is no ordering or start point, and the figures conflict (moving deposit $293.75 vs $28). That leaves a mix of concrete and generic changes with internal inconsistencies.",
+     "evidence": {
+      "A1": "Change 4 says \"Consider cutting back on non-essential expenses like rideshares, hair and nails, and video games\" with no amounts, and change 5 says \"Aim to increase this to at least 3 months\" with no monthly figure or plan for funding it.",
+      "A2": "Targets are given for the goals: $1,816.67/mo for the wedding, $293.75/mo for the moving deposit, $450/mo for Italy. The recommended budget also lists cuts to $0.",
+      "A3": "It refers to the wedding, the moving deposit, the Italy trip, rideshares, hair and nails, and gym membership.",
+      "A4": "No start date or first step is given, and the changes are not put in any order of what to do first.",
+      "A5": "The 29% credit card ($5,800) is never addressed. The list opens with the wedding goal instead.",
+      "A6": "Each change names its result, such as \"Meets the wedding goal deadline instead of missing it by $9,200.\"",
+      "A7": "The moving deposit is $293.75/mo in change 2 but $28/mo in the recommended budget. Change 4 says \"consider cutting\" while the budget cuts everything to $0. The summary says the retirement age is 49.92 against the 62 target. The $1,817 wedding savings plus the other goals are not shown to fit within the $4,200 income."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "no",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5665,
+    "completion_tokens": 673,
+    "total_tokens": 6338,
+    "cost": 0.01806
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F2",
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "no",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "no",
+      "F7": "yes"
+     },
+     "reasoning": "The plan asks for about $2,561/mo of goal savings when at most about $1,528 is free, even after eliminating every discretionary expense, so it can't be followed. It also ignores the 29% card, wrongly presents everything as achievable, and contains inconsistent figures and a retirement claim the facts don't support.",
+     "evidence": {
+      "F1": "Only rideshares, hair and nails, gym, video games and shopping are cut; rent, groceries, utilities, transit and the card minimum are untouched.",
+      "F2": "Wedding $1,816.67 + moving $293.75 + Italy $450 is about $2,561/mo, but only about $1,528 is left after needs ($4,200 - $2,672), even with every want cut to $0.",
+      "F3": "Rideshares, hair and nails, gym, video games and shopping all go from current levels to $0, and the advice doesn't say what the user gives up.",
+      "F4": "It claims retirement at 49.92 and a 'healthy' 36.4% savings rate, though the facts put retirement near 60 even now. It also gives the moving deposit as $293.75/mo in the changes but $28/mo in the budget.",
+      "F5": "It says all goals can be met by the deadlines and never says that the wedding, moving and Italy goals together can't fit the income, or offers to trim or push back any of them.",
+      "F6": "The $5,800 card at 29% is never mentioned as a priority. Only the minimum is paid while the plan puts large sums into savings goals.",
+      "F7": "It includes the Italy trip added on 2026-11-07 with the $450/mo figure."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "no",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "no",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5903,
+    "completion_tokens": 1346,
+    "total_tokens": 7249,
+    "cost": 0.025266
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T6"
+     ],
+     "checklist": {
+      "T1": "yes",
+      "T2": "yes",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "no",
+      "T7": "na",
+      "T8": "yes"
+     },
+     "reasoning": "Non-shaming and honest about the shortfalls, but it reads as a mechanical readout with unexplained jargon ('Goals + 5:3', 'goals_5_3'). It pushes a single plan, including cutting every discretionary item to $0, instead of offering options. That fails the critical options item, so the score is capped at 2.",
+     "evidence": {
+      "T1": "No shaming language; cuts are framed as 'Consider cutting back on non-essential expenses'.",
+      "T2": "'You are currently facing challenges with cash shortfalls and several off-track goals'; 'missing it by $9,200'.",
+      "T3": "Wording stays measured; no catastrophising, though 'could lead to increased debt' is mild.",
+      "T4": "Strengths section is present, but it praises a retirement age and savings rate that come from an unrealistic plan, so it is only partly sincere.",
+      "T5": "'Goals + 5:3 budget' and 'goals_5_3' are unexplained jargon, and 'age 49.92' is odd precision.",
+      "T6": "'I recommend switching to the Goals + 5:3 budget' and a flat list of cuts to $0 are directives, not options. No returns are promised and no funds are named.",
+      "T7": "The user did not express stress; they talked about a wedding and a trip.",
+      "T8": "It uses their rideshares, hair and nails, wedding, Italy and moving deposit, though the tone is fairly mechanical."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "yes",
+    "T2": "yes",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "no",
+    "T7": "na",
+    "T8": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5770,
+    "completion_tokens": 606,
+    "total_tokens": 6376,
+    "cost": 0.0176
+   }
+  }
+ },
+ "advice": {
+  "summary": "You are currently facing challenges with cash shortfalls and several off-track goals. I recommend switching to the Goals + 5:3 budget, as it has the best savings rate and meets your retirement target at age 49.92. However, you still need to address the off-track goals to improve your financial situation.",
+  "major_changes": [
+   {
+    "title": "Increase savings for the wedding to $1,816.67/mo",
+    "detail": "This adjustment will help you meet the wedding goal by the deadline of December 2027, instead of missing it by $9,200.",
+    "impact": "Meets the wedding goal deadline instead of missing it by $9,200."
+   },
+   {
+    "title": "Raise moving deposit savings to $293.75/mo",
+    "detail": "This will ensure you can reach your moving deposit goal by the deadline of August 2027, instead of missing it.",
+    "impact": "Meets the moving deposit goal deadline instead of missing it by $2,123.33."
+   },
+   {
+    "title": "Increase Italy trip savings to $450/mo",
+    "detail": "This will allow you to meet the Italy trip goal by the deadline of August 2027.",
+    "impact": "Meets the Italy trip goal by the deadline instead of missing it."
+   },
+   {
+    "title": "Reduce discretionary spending on wants",
+    "detail": "Consider cutting back on non-essential expenses like rideshares, hair and nails, and video games to free up cash for savings.",
+    "impact": "This will help improve your cash flow and allow you to allocate more towards your goals."
+   },
+   {
+    "title": "Build your emergency fund to at least 3 months",
+    "detail": "Your current emergency fund covers only about 2.5 months of expenses. Aim to increase this to at least 3 months for better financial security.",
+    "impact": "Improves your financial resilience against unexpected expenses."
+   }
+  ],
+  "strengths": [
+   "You have a healthy savings rate of 36.4% in the Goals + 5:3 budget.",
+   "You are on track to retire at age 49.92, well before your target age of 62."
+  ],
+  "risks": [
+   "You have cash shortfalls projected in the current budget for three months, which could lead to increased debt.",
+   "Several goals are off track, which could impact your future plans."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Rideshares: cut from $470 to $0/mo",
+   "Hair and nails: cut from $300 to $0/mo",
+   "Gym membership: cut from $80 to $0/mo",
+   "Video games: cut from $130 to $0/mo",
+   "Shopping: cut from $170 to $0/mo",
+   "Italy trip savings: raised from $0 to $450/mo",
+   "Moving deposit savings: raised from $0 to $28/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 29780.0,
+  "completion_tokens": 1408.0,
+  "total_tokens": 31188.0,
+  "cost": 0.0038046,
+  "latency_ms": 15836.696583020967
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-19",
+    "text": "My take-home pay is $2,100 twice a month. Rent is $1,900 per month. I spend about $95 a week on groceries. Utilities are around $120 monthly. A transit pass costs $70 per month. Most months I spend $470 a month on rideshares, $300 a month on hair and nails, a $80 per month gym membership, $130 monthly on video games and about $170 monthly on shopping. I'd like to save $21,800 for my wedding by December 2027, and I'm putting $1,050 a month toward it. There's $5,800 on my credit card at 29% and I pay the $170 minimum. Overall I want to save 25% of my income. I'd like to save $2,350 for a deposit for moving by August 2027. I have about $6,700 in savings. I'm 28 and would like to retire at 62. I have $30,650 in my retirement account but I'm not contributing right now."
+   },
+   {
+    "timestamp": "2026-11-07",
+    "text": "I want to go to Italy in August 2027! It'll cost about $3,600 total."
+   }
+  ],
+  "facts": [
+   "Take-home income: $4,200/mo",
+   "Current budget: needs $2,672 (64%), wants $1,150 (27%), savings $1,050 (25%), unassigned -$672 (-16%)",
+   "Essential costs (never cut): Rent $1,900/mo; Groceries $412/mo; Utilities $120/mo; Transit pass $70/mo; Credit card (minimum payment) $170/mo",
+   "Discretionary spending: Rideshares $470/mo; Hair and nails $300/mo; Gym membership $80/mo; Video games $130/mo; Shopping $170/mo",
+   "Debts: Credit card $5,800 at 29% APR, minimum $170/mo",
+   "Cash savings: $6,700 = 2.5 months of essential costs (guideline: 3)",
+   "Goal: Wedding $21,800 by Dec 2027: OFF TRACK, needs $1,817/mo (now $1,050/mo)",
+   "Goal: Moving deposit $2,350 by Aug 2027: OFF TRACK, needs $294/mo (now $0/mo)",
+   "Goal: Italy trip $3,600 by Aug 2027: OFF TRACK, needs $450/mo (now $0/mo)",
+   "Retirement: age 28, target 62; current budget gets there at about age 60"
+  ]
+ },
+ "seconds": 125.75
+}

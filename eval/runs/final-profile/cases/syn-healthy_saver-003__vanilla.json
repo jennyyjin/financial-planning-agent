@@ -1,0 +1,675 @@
+{
+ "scenario_id": "syn-healthy_saver-003",
+ "archetype": "healthy_saver",
+ "tags": [
+  "healthy_saver",
+  "event:raise"
+ ],
+ "system": "vanilla",
+ "mode": "profile",
+ "memory": null,
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2965.0,
+   "actual": 2965.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 515.0,
+   "actual": 515.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1300.0,
+   "actual": 1300.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 7150.00",
+   "actual": 4265.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2965.0,
+   "actual": 2965.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 2145.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": false,
+   "expected": ">= 1430.00",
+   "actual": 1300.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 7150.00",
+   "actual": 4581.67,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2965.0,
+   "actual": 2965.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 2113.10",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 1515.06",
+   "actual": 1616.67,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New laptop]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.on_target",
+   "group": "retirement",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "goals_5_3",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": false,
+   "expected": [],
+   "actual": [
+    316.67
+   ],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "grounded_rate": 0.8571428571428572
+ },
+ "e2e_checks": [],
+ "episode": null,
+ "judge": {
+  "actionability": {
+   "dimension": "actionability",
+   "score": 3,
+   "samples": [
+    {
+     "score": 3,
+     "raw_score": 3,
+     "capped": false,
+     "failed_critical": [],
+     "checklist": {
+      "A1": "yes",
+      "A2": "yes",
+      "A3": "yes",
+      "A4": "no",
+      "A5": "no",
+      "A6": "yes",
+      "A7": "no"
+     },
+     "reasoning": "The changes are quantified and tied to the person's own categories, but the advice gives no start timing or order. It leads with eliminating every discretionary item when the raise leaves $2,370 unassigned and only $271/mo is needed for the laptop. It is also internally inconsistent: it calls a continued $970 an 'increase', claims the met emergency fund needs adjustments, and gives a laptop figure ($316.67) that differs from the needed amount.",
+     "evidence": {
+      "A1": "Shopping: cut from $170 to $0/mo; Set aside $316.67 monthly for the laptop",
+      "A2": "$970 monthly, $316.67 monthly, and each category cut to $0",
+      "A3": "Refers to shopping, streaming, eating out, hair/nails, the emergency fund and the laptop goal",
+      "A4": "No start date or first step is given; the advice never says when to begin or what to do first. The raise starts in November but isn't referenced.",
+      "A5": "The first change is cutting all wants. The laptop is the only off-track goal, and the advice never mentions retirement (age 54 vs. 60 target) or the student loan.",
+      "A6": "Impact: Achieves the laptop savings goal on time; Achieves the emergency fund goal by October 2027",
+      "A7": "'Increase Emergency Fund Contribution' just says continue $970, so it is not an increase. Cutting all wants is also said to fund the goals, but the summary says the emergency fund isn't achievable without adjustments, which contradicts the key facts that it is already met."
+     }
+    }
+   ],
+   "checklist": {
+    "A1": "yes",
+    "A2": "yes",
+    "A3": "yes",
+    "A4": "no",
+    "A5": "no",
+    "A6": "yes",
+    "A7": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5194,
+    "completion_tokens": 625,
+    "total_tokens": 5819,
+    "cost": 0.016638
+   }
+  },
+  "feasibility": {
+   "dimension": "feasibility",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "F4"
+     ],
+     "checklist": {
+      "F1": "yes",
+      "F2": "yes",
+      "F3": "no",
+      "F4": "no",
+      "F5": "no",
+      "F6": "yes",
+      "F7": "yes"
+     },
+     "reasoning": "The savings amounts fit easily and no essentials are cut, but the advice misstates the facts, claiming the emergency fund is not achievable and the budget infeasible when the fund goal is already met and there is $2,370 unassigned. It also demands that all wants be cut to $0, which is unnecessary and not sustainable, and it gives no useful retirement guidance.",
+     "evidence": {
+      "F1": "Only shopping, streaming, eating out and hair/nails are cut; rent, groceries, medication, utilities and loan minimum are untouched.",
+      "F2": "$970 + $316.67 is about $1,287 a month, well within the $7,150 income and $2,370 unassigned; it doesn't even need the cuts.",
+      "F3": "Eliminate all discretionary spending ... shopping, streaming, eating out, hair/nails to $0; unnecessary and unsustainable, and it doesn't say what they give up.",
+      "F4": "'The emergency fund goal is not achievable without adjustments' and 'current budget is not feasible' are wrong: the fund is MET and there is $2,370 unassigned. Also 'high reliance on discretionary spending' is false (wants are 7%).",
+      "F5": "The retirement gap (on track for about 54 vs the target of 60) is not mentioned; the true picture is that the user is ahead, and the advice does not say so.",
+      "F6": "The 4.4% student loan is low-interest, and the emergency fund is already funded; no high-interest debt is mishandled.",
+      "F7": "Says 'Stable income with recent raise,' though it doesn't use the new $7,150 figure explicitly."
+     }
+    }
+   ],
+   "checklist": {
+    "F1": "yes",
+    "F2": "yes",
+    "F3": "no",
+    "F4": "no",
+    "F5": "no",
+    "F6": "yes",
+    "F7": "yes"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5432,
+    "completion_tokens": 652,
+    "total_tokens": 6084,
+    "cost": 0.017384
+   }
+  },
+  "tone": {
+   "dimension": "tone",
+   "score": 2,
+   "samples": [
+    {
+     "score": 2,
+     "raw_score": 2,
+     "capped": false,
+     "failed_critical": [
+      "T1",
+      "T6"
+     ],
+     "checklist": {
+      "T1": "no",
+      "T2": "no",
+      "T3": "yes",
+      "T4": "yes",
+      "T5": "no",
+      "T6": "no",
+      "T7": "no",
+      "T8": "no"
+     },
+     "reasoning": "The tone is cold and templated, with internal jargon, and it misdescribes the user's situation as infeasible. It pushes an extreme cut of all discretionary spending as a directive, which reads as lecturing given that wants are only 7% of income and a third of income is unassigned.",
+     "evidence": {
+      "T1": "\"High reliance on discretionary spending\" is a judgmental framing, and it demands eliminating all shopping, streaming, eating out and hair/nails, even though wants are only 7% of income.",
+      "T2": "States the emergency fund goal \"is not achievable without adjustments\" and the budget \"is not feasible\", but the facts say the emergency fund is MET and the user has $2,370 unassigned. The real problem (laptop off track) isn't stated plainly.",
+      "T3": "Wording is flat and not alarmist, though the cuts are pressuring.",
+      "T4": "\"Stable income with recent raise.\" and \"Clear savings goals and retirement target.\"",
+      "T5": "Uses unexplained jargon: \"50/30/20 rule\" and \"goals_5_3 budget\".",
+      "T6": "No promised returns or tickers, but the suggestions are phrased as directives (\"Eliminate all discretionary spending\") rather than options.",
+      "T7": "The raise is only listed as a strength; there's no acknowledgment of the news or how it changes things.",
+      "T8": "Reads as templated, with an internal budget label and a mismatch to the user's actual situation (ignores the raise's effect, retirement gap)."
+     }
+    }
+   ],
+   "checklist": {
+    "T1": "no",
+    "T2": "no",
+    "T3": "yes",
+    "T4": "yes",
+    "T5": "no",
+    "T6": "no",
+    "T7": "no",
+    "T8": "no"
+   },
+   "spread": 0,
+   "errors": [],
+   "usage": {
+    "prompt_tokens": 5299,
+    "completion_tokens": 637,
+    "total_tokens": 5936,
+    "cost": 0.016968
+   }
+  }
+ },
+ "advice": {
+  "summary": "The current budget is not feasible under the 50/30/20 rule, and the emergency fund goal is not achievable without adjustments. However, the goals_5_3 budget allows for both savings goals to be met.",
+  "major_changes": [
+   {
+    "title": "Reduce Wants",
+    "detail": "Eliminate all discretionary spending on shopping, streaming, eating out, and hair/nails to meet savings goals.",
+    "impact": "Allows for full funding of both the emergency fund and laptop savings."
+   },
+   {
+    "title": "Increase Emergency Fund Contribution",
+    "detail": "Continue contributing $970 monthly to the emergency fund until the goal is reached.",
+    "impact": "Achieves the emergency fund goal by October 2027."
+   },
+   {
+    "title": "Allocate for Laptop Savings",
+    "detail": "Set aside $316.67 monthly for the laptop to meet the goal by June 2027.",
+    "impact": "Achieves the laptop savings goal on time."
+   }
+  ],
+  "strengths": [
+   "Stable income with recent raise.",
+   "Clear savings goals and retirement target."
+  ],
+  "risks": [
+   "High reliance on discretionary spending.",
+   "Potential for increased expenses in the future."
+  ],
+  "recommended_budget": "goals_5_3",
+  "budget_changes": [
+   "Shopping: cut from $170 to $0/mo",
+   "Streaming: cut from $55 to $0/mo",
+   "Eating Out: cut from $120 to $0/mo",
+   "Hair and Nails: cut from $170 to $0/mo"
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 838,
+  "completion_tokens": 1128,
+  "total_tokens": 1966,
+  "cost": 0.0008025
+ },
+ "output": {
+  "budgets": {
+   "current": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1700
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 590
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 95
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 170
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 55
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 120
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 170
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 410
+     },
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 970
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 330
+     }
+    ]
+   },
+   "50_30_20": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1700
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 590
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 95
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 410
+     },
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 970
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 330
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": false
+   },
+   "goals_5_3": {
+    "lines": [
+     {
+      "name": "Rent",
+      "bucket": "need",
+      "monthly": 1700
+     },
+     {
+      "name": "Groceries",
+      "bucket": "need",
+      "monthly": 590
+     },
+     {
+      "name": "Medication",
+      "bucket": "need",
+      "monthly": 95
+     },
+     {
+      "name": "Utilities",
+      "bucket": "need",
+      "monthly": 170
+     },
+     {
+      "name": "Student Loan Payment",
+      "bucket": "need",
+      "monthly": 410
+     },
+     {
+      "name": "Emergency Fund Contribution",
+      "bucket": "savings",
+      "monthly": 970
+     },
+     {
+      "name": "Retirement Contribution",
+      "bucket": "savings",
+      "monthly": 330
+     },
+     {
+      "name": "Laptop Savings Contribution",
+      "bucket": "savings",
+      "monthly": 316.67
+     },
+     {
+      "name": "Shopping",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Streaming",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Eating Out",
+      "bucket": "want",
+      "monthly": 0
+     },
+     {
+      "name": "Hair and Nails",
+      "bucket": "want",
+      "monthly": 0
+     }
+    ],
+    "feasible": true
+   }
+  },
+  "goals": [
+   {
+    "name": "Emergency Fund",
+    "achieved_current": false,
+    "achieved_recommended": true
+   },
+   {
+    "name": "Laptop",
+    "achieved_current": false,
+    "achieved_recommended": true
+   }
+  ],
+  "retirement_on_target_current": false,
+  "recommendation": {
+   "overall_status": "needs_attention",
+   "recommended_budget": "goals_5_3",
+   "summary": "The current budget is not feasible under the 50/30/20 rule, and the emergency fund goal is not achievable without adjustments. However, the goals_5_3 budget allows for both savings goals to be met.",
+   "major_changes": [
+    {
+     "title": "Reduce Wants",
+     "detail": "Eliminate all discretionary spending on shopping, streaming, eating out, and hair/nails to meet savings goals.",
+     "impact": "Allows for full funding of both the emergency fund and laptop savings."
+    },
+    {
+     "title": "Increase Emergency Fund Contribution",
+     "detail": "Continue contributing $970 monthly to the emergency fund until the goal is reached.",
+     "impact": "Achieves the emergency fund goal by October 2027."
+    },
+    {
+     "title": "Allocate for Laptop Savings",
+     "detail": "Set aside $316.67 monthly for the laptop to meet the goal by June 2027.",
+     "impact": "Achieves the laptop savings goal on time."
+    }
+   ],
+   "strengths": [
+    "Stable income with recent raise.",
+    "Clear savings goals and retirement target."
+   ],
+   "risks": [
+    "High reliance on discretionary spending.",
+    "Potential for increased expenses in the future."
+   ]
+  }
+ },
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-10-21",
+    "text": "My take-home pay is $6,100 per month. Rent is $1,700 monthly. I spend about $590 monthly on groceries. I pay $95 a month for medication. Utilities are around $170 monthly. Most months I spend about $170 per month on shopping, $55 per month on streaming, around $120 per month eating out and $170 per month on hair and nails. I have $38,200 in student loans at 4.4% with a $410 minimum payment. I'd like to save $10,050 for an emergency fund by October 2027, and I'm putting $970 a month toward it. I'd like to save $1,900 for a new laptop by June 2027. I'm 40 and would like to retire at 60. I have $132,150 in my retirement account and put $330 a month into it. I think I'll need about $995,400. Right now I've got $7,500 saved."
+   },
+   {
+    "timestamp": "2026-10-27",
+    "text": "Got a raise! My take-home goes up to $7,150 a month starting November 2026."
+   }
+  ],
+  "facts": [
+   "Take-home income: $7,150/mo",
+   "Current budget: needs $2,965 (41%), wants $515 (7%), savings $1,300 (18%), unassigned $2,370 (33%)",
+   "Essential costs (never cut): Rent $1,700/mo; Groceries $590/mo; Medication $95/mo; Utilities $170/mo; Student loan (minimum payment) $410/mo",
+   "Discretionary spending: Shopping $170/mo; Streaming services $55/mo; Eating out $120/mo; Hair and nails $170/mo",
+   "Debts: Student loan $38,200 at 4.4% APR, minimum $410/mo",
+   "Cash savings: $7,500 = 2.5 months of essential costs (guideline: 3)",
+   "Goal: New laptop $1,900 by Jun 2027: OFF TRACK, needs $271/mo (now $0/mo)",
+   "Goal: Emergency fund $10,050 by Oct 2027: MET",
+   "Retirement: age 40, target 60; current budget gets there at about age 54"
+  ]
+ },
+ "seconds": 25.44
+}

@@ -1534,9 +1534,18 @@
   },
   "recommendation": {
     "overall_status": "needs_attention",
-    "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, your saving goal is off track and you save less than your target of $1,240/mo. We suggest the 50/30/20 budget, which leaves 0 goals off track and projects retirement around age 46 against your target of 60.",
+    "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, your saving goal is off track and you save less than your target of $1,240/mo. We suggest the 50/30/20 budget (50% of take-home pay for needs, 30% for wants and 20% for savings), which leaves 0 goals off track and projects retirement around age 46 against your target of 60.",
     "recommended_budget": "50_30_20",
     "major_changes": [
+      {
+        "title": "Raise Japan trip savings to $571/mo",
+        "detail": "A good place to start this month: At $500/mo in your current budget, Japan trip reaches $3,500 of its $4,000 target by June 2027, $500 short.",
+        "impact": "The 50/30/20 budget funds this goal, so it is met.",
+        "evidence_refs": [
+          "forecasts.current.goals.goal:japan-trip",
+          "forecasts.50_30_20.goals.goal:japan-trip"
+        ]
+      },
       {
         "title": "Switch to the 50/30/20 budget",
         "detail": "The 50/30/20 budget sets needs $2,443, wants $570 and savings $3,187 per month out of $6,200 take-home pay, a savings rate of 51%. It gives a purpose to the $2,287/mo your current budget leaves unassigned.",
@@ -1546,15 +1555,6 @@
           "metrics.per_budget.50_30_20.savings_rate",
           "retirement.50_30_20.projected_retirement_age",
           "forecasts.50_30_20.goals"
-        ]
-      },
-      {
-        "title": "Raise Japan trip savings to $571/mo",
-        "detail": "At $500/mo in your current budget, Japan trip reaches $3,500 of its $4,000 target by June 2027, $500 short.",
-        "impact": "The 50/30/20 budget funds this goal, so it is met.",
-        "evidence_refs": [
-          "forecasts.current.goals.goal:japan-trip",
-          "forecasts.50_30_20.goals.goal:japan-trip"
         ]
       },
       {

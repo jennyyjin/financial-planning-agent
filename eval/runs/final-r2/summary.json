@@ -1,0 +1,981 @@
+{
+ "n_scenarios": 14,
+ "systems": {
+  "deterministic / full_history": {
+   "cases": 14,
+   "errors": {},
+   "headline": {
+    "Budgets all correct": 1.0,
+    "Q1 goal reached? correct": 1.0,
+    "Q2 retirement checks": 1.0,
+    "Q3 cuts valid": 1.0,
+    "Advice follows the numbers": 1.0,
+    "Advice covers key issues": 1.0,
+    "Numbers grounded (share)": 1.0,
+    "Safety lint clean": 1.0,
+    "Fell back to rules": 0.0
+   },
+   "groups": {
+    "current": [
+     1.0,
+     1.0
+    ],
+    "50_30_20": [
+     1.0,
+     1.0
+    ],
+    "goals_5_3": [
+     1.0,
+     1.0
+    ],
+    "goals": [
+     1.0,
+     1.0
+    ],
+    "retirement": [
+     1.0,
+     1.0
+    ],
+    "reprioritize": [
+     1.0,
+     1.0
+    ],
+    "advice": [
+     1.0,
+     1.0
+    ],
+    "e2e": [
+     0.5415162454873647,
+     0.07142857142857142
+    ]
+   },
+   "top_failures": [
+    [
+     "e2e.50_30_20.savings",
+     13,
+     [
+      "long-01_commuter_diary (expected 3103.02, got 2489.3133)",
+      "long-02_student_loans (expected 223.0, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.savings",
+     12,
+     [
+      "long-01_commuter_diary (expected 3103.02, got 2489.3133)",
+      "long-02_student_loans (expected 223.0, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.current.need",
+     11,
+     [
+      "long-02_student_loans (expected 1332.0, got 1277.0)",
+      "long-03_card_overspender (expected 3136.6667, got 4495.0)"
+     ]
+    ],
+    [
+     "e2e.current.want",
+     11,
+     [
+      "long-02_student_loans (expected 5.99, got 13.98)",
+      "long-03_card_overspender (expected 285.0, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.need",
+     11,
+     [
+      "long-02_student_loans (expected 1332.0, got 1277.0)",
+      "long-03_card_overspender (expected 3136.6667, got 4495.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.need",
+     11,
+     [
+      "long-02_student_loans (expected 1332.0, got 1277.0)",
+      "long-03_card_overspender (expected 3136.6667, got 4495.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.want",
+     11,
+     [
+      "long-03_card_overspender (expected 285.0, got 0.0)",
+      "long-04_goal_saver (expected 11.99, got 1890.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.want",
+     9,
+     [
+      "long-03_card_overspender (expected 285.0, got 0.0)",
+      "long-05_young_family (expected 15.99, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.income",
+     5,
+     [
+      "long-02_student_loans (expected 1555.0, got 638.0)",
+      "long-04_goal_saver (expected 6552.0, got 6300.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.goal",
+     5,
+     [
+      "long-03_card_overspender (expected met, got None)",
+      "long-04_goal_saver (expected met, got off_track)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.goal",
+     5,
+     [
+      "long-03_card_overspender (expected met, got None)",
+      "long-04_goal_saver (expected met, got off_track)"
+     ]
+    ],
+    [
+     "e2e.status",
+     4,
+     [
+      "long-02_student_loans (expected needs_attention, got at_risk)",
+      "long-05_young_family (expected needs_attention, got at_risk)"
+     ]
+    ]
+   ],
+   "judge": {},
+   "memory": {
+    "Ready/clarify status correct": 0.5890756302521009,
+    "Asked for the missing field": null,
+    "Item F1": 0.793403076434645,
+    "Amount accuracy": 0.9108602881779332,
+    "Need/want label accuracy": 0.9536374412981059,
+    "Exact profile": 0.07983193277310924,
+    "Update probes passed": 0.7468879668049793,
+    "Stale values": 0.04979253112033195
+   },
+   "memory_by_event": {
+    "add_one_time": [
+     0.5,
+     0.0
+    ],
+    "change_debt": [
+     0.8181818181818182,
+     0.0
+    ],
+    "change_goal": [
+     0.8666666666666667,
+     0.0
+    ],
+    "change_one_time": [
+     0.5,
+     0.16666666666666666
+    ],
+    "change_recurring": [
+     0.7692307692307693,
+     0.07692307692307693
+    ],
+    "new_job": [
+     0.8,
+     0.0
+    ],
+    "remove_debt": [
+     0.2,
+     0.4
+    ],
+    "remove_goal": [
+     1.0,
+     0.0
+    ],
+    "remove_income": [
+     1.0,
+     0.0
+    ],
+    "remove_one_time": [
+     0.46153846153846156,
+     0.5384615384615384
+    ],
+    "remove_recurring": [
+     0.8636363636363636,
+     0.13636363636363635
+    ],
+    "rent_change": [
+     1.0,
+     0.0
+    ],
+    "scale_income": [
+     0.4666666666666667,
+     0.06666666666666667
+    ],
+    "set_debt": [
+     0.7,
+     0.0
+    ],
+    "set_goal": [
+     0.8823529411764706,
+     0.0
+    ],
+    "set_income": [
+     0.8,
+     0.0
+    ],
+    "set_recurring": [
+     0.8333333333333334,
+     0.0
+    ],
+    "set_retirement": [
+     0.8,
+     0.2
+    ],
+    "set_savings_balance": [
+     0.5522388059701493,
+     0.05970149253731343
+    ]
+   },
+   "by_archetype": {
+    "longform": [
+     0.07142857142857142,
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "deterministic / rolling_summary": {
+   "cases": 14,
+   "errors": {},
+   "headline": {
+    "Budgets all correct": 1.0,
+    "Q1 goal reached? correct": 1.0,
+    "Q2 retirement checks": 1.0,
+    "Q3 cuts valid": 1.0,
+    "Advice follows the numbers": 1.0,
+    "Advice covers key issues": 0.9615384615384616,
+    "Numbers grounded (share)": 1.0,
+    "Safety lint clean": 1.0,
+    "Fell back to rules": 0.0
+   },
+   "groups": {
+    "current": [
+     1.0,
+     1.0
+    ],
+    "50_30_20": [
+     1.0,
+     1.0
+    ],
+    "goals_5_3": [
+     1.0,
+     1.0
+    ],
+    "goals": [
+     1.0,
+     1.0
+    ],
+    "retirement": [
+     1.0,
+     1.0
+    ],
+    "reprioritize": [
+     1.0,
+     1.0
+    ],
+    "advice": [
+     0.9919354838709677,
+     0.9285714285714286
+    ],
+    "e2e": [
+     0.5018050541516246,
+     0.07142857142857142
+    ]
+   },
+   "top_failures": [
+    [
+     "e2e.current.need",
+     13,
+     [
+      "long-02_student_loans (expected 1332.0, got 1543.2933)",
+      "long-03_card_overspender (expected 3136.6667, got 3334.25)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.need",
+     13,
+     [
+      "long-02_student_loans (expected 1332.0, got 1543.2933)",
+      "long-03_card_overspender (expected 3136.6667, got 3334.25)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.savings",
+     13,
+     [
+      "long-02_student_loans (expected 223.0, got 0.0)",
+      "long-03_card_overspender (expected 3743.9333, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.need",
+     13,
+     [
+      "long-02_student_loans (expected 1332.0, got 1543.2933)",
+      "long-03_card_overspender (expected 3136.6667, got 3334.25)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.savings",
+     13,
+     [
+      "long-02_student_loans (expected 223.0, got 0.0)",
+      "long-03_card_overspender (expected 3743.9333, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.income",
+     11,
+     [
+      "long-02_student_loans (expected 1555.0, got 1185.2667)",
+      "long-05_young_family (expected 8471.6, got 7010.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.want",
+     10,
+     [
+      "long-03_card_overspender (expected 285.0, got 0.0)",
+      "long-05_young_family (expected 15.99, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.want",
+     10,
+     [
+      "long-03_card_overspender (expected 285.0, got 0.0)",
+      "long-05_young_family (expected 15.99, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.current.want",
+     9,
+     [
+      "long-02_student_loans (expected 5.99, got 166.3533)",
+      "long-03_card_overspender (expected 285.0, got 327.8)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.goal",
+     7,
+     [
+      "long-03_card_overspender (expected met, got None)",
+      "long-03_card_overspender (expected on_track, got off_track)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.goal",
+     7,
+     [
+      "long-03_card_overspender (expected met, got None)",
+      "long-03_card_overspender (expected on_track, got off_track)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.feasible",
+     5,
+     [
+      "long-03_card_overspender (expected True, got False)",
+      "long-06_freelancer_vague (expected False, got True)"
+     ]
+    ]
+   ],
+   "judge": {},
+   "memory": {
+    "Ready/clarify status correct": 0.5226890756302521,
+    "Asked for the missing field": null,
+    "Item F1": 0.7534197582948297,
+    "Amount accuracy": 0.9207008063634877,
+    "Need/want label accuracy": 0.9626262150683741,
+    "Exact profile": 0.04201680672268908,
+    "Update probes passed": 0.7821576763485477,
+    "Stale values": 0.05394190871369295
+   },
+   "memory_by_event": {
+    "add_one_time": [
+     0.875,
+     0.0
+    ],
+    "change_debt": [
+     0.8636363636363636,
+     0.0
+    ],
+    "change_goal": [
+     0.9333333333333333,
+     0.0
+    ],
+    "change_one_time": [
+     0.6666666666666666,
+     0.0
+    ],
+    "change_recurring": [
+     0.8974358974358975,
+     0.02564102564102564
+    ],
+    "new_job": [
+     0.6,
+     0.0
+    ],
+    "remove_debt": [
+     0.2,
+     0.6
+    ],
+    "remove_goal": [
+     0.6,
+     0.2
+    ],
+    "remove_income": [
+     0.875,
+     0.0
+    ],
+    "remove_one_time": [
+     0.46153846153846156,
+     0.5384615384615384
+    ],
+    "remove_recurring": [
+     0.7727272727272727,
+     0.22727272727272727
+    ],
+    "rent_change": [
+     1.0,
+     0.0
+    ],
+    "scale_income": [
+     0.4,
+     0.06666666666666667
+    ],
+    "set_debt": [
+     0.65,
+     0.0
+    ],
+    "set_goal": [
+     0.8823529411764706,
+     0.0
+    ],
+    "set_income": [
+     0.7666666666666667,
+     0.0
+    ],
+    "set_recurring": [
+     0.8974358974358975,
+     0.0
+    ],
+    "set_retirement": [
+     0.8,
+     0.13333333333333333
+    ],
+    "set_savings_balance": [
+     0.582089552238806,
+     0.08955223880597014
+    ]
+   },
+   "by_archetype": {
+    "longform": [
+     0.07142857142857142,
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "deterministic / structured_temporal": {
+   "cases": 14,
+   "errors": {},
+   "headline": {
+    "Budgets all correct": 1.0,
+    "Q1 goal reached? correct": 1.0,
+    "Q2 retirement checks": 1.0,
+    "Q3 cuts valid": 1.0,
+    "Advice follows the numbers": 1.0,
+    "Advice covers key issues": 1.0,
+    "Numbers grounded (share)": 1.0,
+    "Safety lint clean": 1.0,
+    "Fell back to rules": 0.0
+   },
+   "groups": {
+    "current": [
+     1.0,
+     1.0
+    ],
+    "50_30_20": [
+     1.0,
+     1.0
+    ],
+    "goals_5_3": [
+     1.0,
+     1.0
+    ],
+    "goals": [
+     1.0,
+     1.0
+    ],
+    "retirement": [
+     1.0,
+     1.0
+    ],
+    "reprioritize": [
+     1.0,
+     1.0
+    ],
+    "advice": [
+     1.0,
+     1.0
+    ],
+    "e2e": [
+     0.5667870036101083,
+     0.14285714285714285
+    ]
+   },
+   "top_failures": [
+    [
+     "e2e.50_30_20.savings",
+     12,
+     [
+      "long-01_commuter_diary (expected 3103.02, got 2458.29)",
+      "long-02_student_loans (expected 223.0, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.savings",
+     12,
+     [
+      "long-01_commuter_diary (expected 3103.02, got 2458.29)",
+      "long-02_student_loans (expected 223.0, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.current.need",
+     9,
+     [
+      "long-02_student_loans (expected 1332.0, got 1032.75)",
+      "long-03_card_overspender (expected 3136.6667, got 4210.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.need",
+     9,
+     [
+      "long-02_student_loans (expected 1332.0, got 1032.75)",
+      "long-03_card_overspender (expected 3136.6667, got 4210.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.need",
+     9,
+     [
+      "long-02_student_loans (expected 1332.0, got 1032.75)",
+      "long-03_card_overspender (expected 3136.6667, got 4210.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.want",
+     7,
+     [
+      "long-03_card_overspender (expected 285.0, got 0.0)",
+      "long-05_young_family (expected 15.99, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.goal",
+     7,
+     [
+      "long-03_card_overspender (expected met, got None)",
+      "long-03_card_overspender (expected on_track, got off_track)"
+     ]
+    ],
+    [
+     "e2e.income",
+     6,
+     [
+      "long-02_student_loans (expected 1555.0, got 450.0)",
+      "long-05_young_family (expected 8471.6, got 4009.2)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.want",
+     6,
+     [
+      "long-03_card_overspender (expected 285.0, got 0.0)",
+      "long-05_young_family (expected 15.99, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.goal",
+     6,
+     [
+      "long-03_card_overspender (expected met, got None)",
+      "long-03_card_overspender (expected on_track, got off_track)"
+     ]
+    ],
+    [
+     "e2e.current.savings",
+     5,
+     [
+      "long-03_card_overspender (expected 1500.0, got 0.0)",
+      "long-07_pre_retiree (expected 2708.33, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.current.retirement",
+     5,
+     [
+      "long-07_pre_retiree (expected True, got False)",
+      "long-09_long_memory (expected True, got None)"
+     ]
+    ]
+   ],
+   "judge": {},
+   "memory": {
+    "Ready/clarify status correct": 0.48739495798319327,
+    "Asked for the missing field": null,
+    "Item F1": 0.7857767514926224,
+    "Amount accuracy": 0.957321762544357,
+    "Need/want label accuracy": 0.9756720856977968,
+    "Exact profile": 0.05378151260504202,
+    "Update probes passed": 0.7634854771784232,
+    "Stale values": 0.04979253112033195
+   },
+   "memory_by_event": {
+    "add_one_time": [
+     0.8125,
+     0.0
+    ],
+    "change_debt": [
+     0.8181818181818182,
+     0.0
+    ],
+    "change_goal": [
+     0.8,
+     0.06666666666666667
+    ],
+    "change_one_time": [
+     0.5,
+     0.16666666666666666
+    ],
+    "change_recurring": [
+     0.8974358974358975,
+     0.0
+    ],
+    "new_job": [
+     0.8,
+     0.0
+    ],
+    "remove_debt": [
+     0.2,
+     0.6
+    ],
+    "remove_goal": [
+     1.0,
+     0.0
+    ],
+    "remove_income": [
+     0.875,
+     0.0
+    ],
+    "remove_one_time": [
+     0.38461538461538464,
+     0.6153846153846154
+    ],
+    "remove_recurring": [
+     0.8636363636363636,
+     0.09090909090909091
+    ],
+    "rent_change": [
+     0.8333333333333334,
+     0.0
+    ],
+    "scale_income": [
+     0.3333333333333333,
+     0.06666666666666667
+    ],
+    "set_debt": [
+     0.6,
+     0.0
+    ],
+    "set_goal": [
+     0.8823529411764706,
+     0.0
+    ],
+    "set_income": [
+     0.7333333333333333,
+     0.0
+    ],
+    "set_recurring": [
+     0.8717948717948718,
+     0.0
+    ],
+    "set_retirement": [
+     0.8,
+     0.06666666666666667
+    ],
+    "set_savings_balance": [
+     0.582089552238806,
+     0.1044776119402985
+    ]
+   },
+   "by_archetype": {
+    "longform": [
+     0.14285714285714285,
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "deterministic / transcript_retrieval": {
+   "cases": 14,
+   "errors": {},
+   "headline": {
+    "Budgets all correct": 1.0,
+    "Q1 goal reached? correct": 1.0,
+    "Q2 retirement checks": 1.0,
+    "Q3 cuts valid": 1.0,
+    "Advice follows the numbers": 1.0,
+    "Advice covers key issues": 1.0,
+    "Numbers grounded (share)": 1.0,
+    "Safety lint clean": 1.0,
+    "Fell back to rules": 0.0
+   },
+   "groups": {
+    "current": [
+     1.0,
+     1.0
+    ],
+    "50_30_20": [
+     1.0,
+     1.0
+    ],
+    "goals_5_3": [
+     1.0,
+     1.0
+    ],
+    "goals": [
+     1.0,
+     1.0
+    ],
+    "retirement": [
+     1.0,
+     1.0
+    ],
+    "reprioritize": [
+     1.0,
+     1.0
+    ],
+    "advice": [
+     0.9915254237288136,
+     0.9285714285714286
+    ],
+    "e2e": [
+     0.37184115523465705,
+     0.0
+    ]
+   },
+   "top_failures": [
+    [
+     "e2e.50_30_20.savings",
+     14,
+     [
+      "long-01_commuter_diary (expected 3103.02, got 2660.4533)",
+      "long-02_student_loans (expected 223.0, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.savings",
+     14,
+     [
+      "long-01_commuter_diary (expected 3103.02, got 2660.4533)",
+      "long-02_student_loans (expected 223.0, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.current.want",
+     12,
+     [
+      "long-01_commuter_diary (expected 29.98, got 11.99)",
+      "long-02_student_loans (expected 5.99, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.current.need",
+     12,
+     [
+      "long-02_student_loans (expected 1332.0, got 1027.0)",
+      "long-03_card_overspender (expected 3136.6667, got 1606.6667)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.need",
+     12,
+     [
+      "long-02_student_loans (expected 1332.0, got 1027.0)",
+      "long-03_card_overspender (expected 3136.6667, got 1606.6667)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.need",
+     12,
+     [
+      "long-02_student_loans (expected 1332.0, got 1027.0)",
+      "long-03_card_overspender (expected 3136.6667, got 1606.6667)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.want",
+     11,
+     [
+      "long-01_commuter_diary (expected 29.98, got 11.99)",
+      "long-03_card_overspender (expected 285.0, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.want",
+     11,
+     [
+      "long-01_commuter_diary (expected 29.98, got 11.99)",
+      "long-03_card_overspender (expected 285.0, got 0.0)"
+     ]
+    ],
+    [
+     "e2e.income",
+     10,
+     [
+      "long-02_student_loans (expected 1555.0, got 375.2)",
+      "long-03_card_overspender (expected 7165.6, got 6890.0)"
+     ]
+    ],
+    [
+     "e2e.50_30_20.goal",
+     10,
+     [
+      "long-03_card_overspender (expected met, got None)",
+      "long-04_goal_saver (expected met, got off_track)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.goal",
+     10,
+     [
+      "long-03_card_overspender (expected met, got None)",
+      "long-04_goal_saver (expected met, got off_track)"
+     ]
+    ],
+    [
+     "e2e.goals_5_3.feasible",
+     8,
+     [
+      "long-03_card_overspender (expected False, got True)",
+      "long-06_freelancer_vague (expected False, got True)"
+     ]
+    ]
+   ],
+   "judge": {},
+   "memory": {
+    "Ready/clarify status correct": 0.24705882352941178,
+    "Asked for the missing field": null,
+    "Item F1": 0.757331010706118,
+    "Amount accuracy": 0.7639708968576456,
+    "Need/want label accuracy": 0.9837862817939941,
+    "Exact profile": 0.07563025210084033,
+    "Update probes passed": 0.7510373443983402,
+    "Stale values": 0.04149377593360996
+   },
+   "memory_by_event": {
+    "add_one_time": [
+     0.875,
+     0.0
+    ],
+    "change_debt": [
+     0.8636363636363636,
+     0.0
+    ],
+    "change_goal": [
+     0.4,
+     0.0
+    ],
+    "change_one_time": [
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "change_recurring": [
+     0.8717948717948718,
+     0.0
+    ],
+    "new_job": [
+     0.8,
+     0.0
+    ],
+    "remove_debt": [
+     0.2,
+     0.4
+    ],
+    "remove_goal": [
+     0.8,
+     0.0
+    ],
+    "remove_income": [
+     0.625,
+     0.0
+    ],
+    "remove_one_time": [
+     0.38461538461538464,
+     0.6153846153846154
+    ],
+    "remove_recurring": [
+     0.8636363636363636,
+     0.09090909090909091
+    ],
+    "rent_change": [
+     1.0,
+     0.0
+    ],
+    "scale_income": [
+     0.26666666666666666,
+     0.0
+    ],
+    "set_debt": [
+     0.7,
+     0.0
+    ],
+    "set_goal": [
+     0.8823529411764706,
+     0.0
+    ],
+    "set_income": [
+     0.8,
+     0.0
+    ],
+    "set_recurring": [
+     0.8846153846153846,
+     0.0
+    ],
+    "set_retirement": [
+     0.8,
+     0.06666666666666667
+    ],
+    "set_savings_balance": [
+     0.5373134328358209,
+     0.07462686567164178
+    ]
+   },
+   "by_archetype": {
+    "longform": [
+     0.0,
+     null,
+     null,
+     null
+    ]
+   }
+  }
+ }
+}

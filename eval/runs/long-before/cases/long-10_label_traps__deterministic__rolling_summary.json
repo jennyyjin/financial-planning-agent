@@ -1,0 +1,2518 @@
+{
+ "scenario_id": "long-10_label_traps",
+ "archetype": "longform",
+ "tags": [
+  "longform"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "rolling_summary",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 3630.0,
+   "actual": 3630.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2110.9,
+   "actual": 2110.9,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 40.0,
+   "actual": 40.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1479.1,
+   "actual": 1479.1,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 1815.0,
+    "want_max": 1089.0,
+    "savings_min": 726.0
+   },
+   "actual": {
+    "need_max": 1815.0,
+    "want_max": 1089.0,
+    "savings_min": 726.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3630.0,
+   "actual": 3630.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2110.9,
+   "actual": 2110.9,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 793.10",
+   "actual": 40.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 40.0,
+   "actual": 40.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 295.9,
+   "actual": 295.9,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 2041.875,
+    "want_max": 1225.125,
+    "savings_min": 363.0
+   },
+   "actual": {
+    "need_max": 2041.875,
+    "want_max": 1225.125,
+    "savings_min": 363.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3630.0,
+   "actual": 3630.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2110.9,
+   "actual": 2110.9,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1156.10",
+   "actual": 40.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 40.0,
+   "actual": 40.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 69.025,
+   "actual": 69.025,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": false,
+   "expected": 3435.0,
+   "actual": 3630.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1963.2333,
+   "actual": 2110.9,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 39.99,
+   "actual": 40.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1963.2333,
+   "actual": 2110.9,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 39.99,
+   "actual": 40.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1431.7767,
+   "actual": 1479.1,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1963.2333,
+   "actual": 2110.9,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 39.99,
+   "actual": 40.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1431.7767,
+   "actual": 1479.1,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 1,
+    "event": "set_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 0.5,
+     "label_acc": null,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.008264462809917356,
+     "exact": false,
+     "errors": [
+      "income: 'Tutoring' is 360.0, expected 390.0",
+      "retirement.current_age is 62, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 1.0,
+     "item_f1": 0.8571428571428571,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Mortgage'"
+     ]
+    }
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 1.0,
+     "item_f1": 0.923076923076923,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Mortgage payment'"
+     ]
+    }
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 1.0,
+     "item_f1": 0.9411764705882353,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Water and sewer' is 15.333333333333332, expected 46.0",
+      "recurring_expenses: extra 'Mortgage payment'"
+     ]
+    }
+   },
+   {
+    "turn": 5,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 1.0,
+     "item_f1": 0.9411764705882353,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Water and sewer' is 15.333333333333332, expected 46.0",
+      "recurring_expenses: extra 'Mortgage payment'"
+     ]
+    }
+   },
+   {
+    "turn": 6,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 1.0,
+     "item_f1": 0.9411764705882353,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Water and sewer' is 15.333333333333332, expected 46.0",
+      "recurring_expenses: extra 'Mortgage payment'"
+     ]
+    }
+   },
+   {
+    "turn": 7,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 1.0,
+     "item_f1": 0.9411764705882353,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Water and sewer' is 15.333333333333332, expected 46.0",
+      "recurring_expenses: extra 'Mortgage payment'"
+     ]
+    }
+   },
+   {
+    "turn": 8,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 1.0,
+     "item_f1": 0.9411764705882353,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Water and sewer' is 15.333333333333332, expected 46.0",
+      "recurring_expenses: extra 'Mortgage payment'"
+     ]
+    }
+   },
+   {
+    "turn": 9,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9,
+     "item_recall": 1.0,
+     "item_f1": 0.9473684210526316,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Mortgage payment'"
+     ]
+    }
+   },
+   {
+    "turn": 10,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 1.0,
+     "item_f1": 0.9523809523809523,
+     "amount_acc": 0.9,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Water and sewer' is 15.333333333333332, expected 46.0",
+      "recurring_expenses: extra 'Mortgage payment'"
+     ]
+    }
+   },
+   {
+    "turn": 11,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 1.0,
+     "item_f1": 0.9523809523809523,
+     "amount_acc": 0.9,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Water and sewer' is 15.333333333333332, expected 46.0",
+      "recurring_expenses: extra 'Mortgage payment'"
+     ]
+    }
+   },
+   {
+    "turn": 12,
+    "event": "add_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9166666666666666,
+     "item_recall": 1.0,
+     "item_f1": 0.9565217391304348,
+     "amount_acc": 0.9090909090909091,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Water and sewer' is 15.333333333333332, expected 46.0",
+      "recurring_expenses: extra 'Mortgage payment'"
+     ]
+    }
+   },
+   {
+    "turn": 13,
+    "event": "change_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8695652173913043,
+     "amount_acc": 0.9,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Water and sewer' is 15.333333333333332, expected 46.0",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'"
+     ]
+    }
+   },
+   {
+    "turn": 14,
+    "event": "clarify",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8695652173913043,
+     "amount_acc": 0.9,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Water and sewer' is 15.333333333333332, expected 46.0",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'"
+     ]
+    }
+   },
+   {
+    "turn": 15,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8695652173913043,
+     "amount_acc": 0.9,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Water and sewer' is 15.333333333333332, expected 46.0",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'"
+     ]
+    }
+   },
+   {
+    "turn": 16,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8333333333333333,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'"
+     ]
+    }
+   },
+   {
+    "turn": 17,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8333333333333333,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'"
+     ]
+    }
+   },
+   {
+    "turn": 18,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8333333333333333,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'"
+     ]
+    }
+   },
+   {
+    "turn": 19,
+    "event": "add_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7857142857142857,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.8461538461538461,
+     "amount_acc": 0.9090909090909091,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Water and sewer' is 15.333333333333332, expected 46.0",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'"
+     ]
+    }
+   },
+   {
+    "turn": 20,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7857142857142857,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.8461538461538461,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'"
+     ]
+    }
+   },
+   {
+    "turn": 21,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7333333333333333,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.8148148148148148,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'",
+      "one_time_expenses: extra 'Hearing aid batteries'"
+     ]
+    }
+   },
+   {
+    "turn": 22,
+    "event": "clarify",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7333333333333333,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.8148148148148148,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Hearing aid batteries'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'"
+     ]
+    }
+   },
+   {
+    "turn": 23,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.8275862068965517,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Hearing aid batteries'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'"
+     ]
+    }
+   },
+   {
+    "turn": 24,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7058823529411765,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.8000000000000002,
+     "amount_acc": 0.9166666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Water and sewer' is 15.333333333333332, expected 46.0",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Hearing aid batteries'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'",
+      "one_time_expenses: extra 'Space heater'"
+     ]
+    }
+   },
+   {
+    "turn": 25,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7058823529411765,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.8000000000000002,
+     "amount_acc": 0.9166666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Blood pressure medication' is 22.0, expected 7.333333333333333",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Hearing aid batteries'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'",
+      "one_time_expenses: extra 'Space heater'"
+     ]
+    }
+   },
+   {
+    "turn": 26,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7058823529411765,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.8000000000000002,
+     "amount_acc": 0.9166666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Blood pressure medication' is 22.0, expected 7.333333333333333",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Hearing aid batteries'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'",
+      "one_time_expenses: extra 'Space heater'"
+     ]
+    }
+   },
+   {
+    "turn": 27,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.7741935483870968,
+     "amount_acc": 0.9166666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Hearing aid batteries'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'",
+      "one_time_expenses: extra 'Space heater'",
+      "one_time_expenses: extra 'Glenlivet 18'"
+     ]
+    }
+   },
+   {
+    "turn": 28,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.631578947368421,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.7499999999999999,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Hearing aid batteries'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'",
+      "one_time_expenses: extra 'Space heater'",
+      "one_time_expenses: extra 'Glenlivet 18'",
+      "one_time_expenses: extra 'New trousers and two shirts'"
+     ]
+    }
+   },
+   {
+    "turn": 29,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.7272727272727274,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Hearing aid batteries'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'",
+      "one_time_expenses: extra 'Space heater'",
+      "one_time_expenses: extra 'Glenlivet 18'",
+      "one_time_expenses: extra 'New trousers'",
+      "one_time_expenses: extra 'Two shirts'"
+     ]
+    }
+   },
+   {
+    "turn": 30,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5714285714285714,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.7058823529411765,
+     "amount_acc": 0.9166666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Blood pressure medication' is 22.0, expected 7.333333333333333",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Hearing aid batteries'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'",
+      "one_time_expenses: extra 'Space heater'",
+      "one_time_expenses: extra 'Glenlivet 18'",
+      "one_time_expenses: extra 'New trousers'",
+      "one_time_expenses: extra 'Two shirts'",
+      "one_time_expenses: extra 'Flight to Phoenix'"
+     ]
+    }
+   },
+   {
+    "turn": 31,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5454545454545454,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.6857142857142856,
+     "amount_acc": 0.9166666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Water and sewer' is 15.333333333333332, expected 46.0",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Minimum monthly payment for the mortgage'",
+      "recurring_expenses: extra 'Hearing aid batteries'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'",
+      "one_time_expenses: extra 'Space heater'",
+      "one_time_expenses: extra 'Glenlivet 18'",
+      "one_time_expenses: extra 'New trousers'",
+      "one_time_expenses: extra 'Two shirts'",
+      "one_time_expenses: extra 'Flight to Phoenix'"
+     ]
+    }
+   },
+   {
+    "turn": 32,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5555555555555556,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.6451612903225806,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'",
+      "one_time_expenses: extra 'Space heater'",
+      "one_time_expenses: extra 'Glenlivet 18'",
+      "one_time_expenses: extra 'New trousers'",
+      "one_time_expenses: extra 'Two shirts'",
+      "one_time_expenses: extra 'Flight to Phoenix'"
+     ]
+    }
+   },
+   {
+    "turn": 33,
+    "event": "correct_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5454545454545454,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.6857142857142856,
+     "amount_acc": 0.9166666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Blood pressure medication' is 22.0, expected 7.333333333333333",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Minimum monthly payment for the mortgage'",
+      "recurring_expenses: extra 'Hearing aid batteries'",
+      "one_time_expenses: missing 'Furnace replacement'",
+      "one_time_expenses: extra 'New furnace installation'",
+      "one_time_expenses: extra 'Spring bulbs'",
+      "one_time_expenses: extra 'Space heater'",
+      "one_time_expenses: extra 'Glenlivet 18'",
+      "one_time_expenses: extra 'New trousers'",
+      "one_time_expenses: extra 'Two shirts'",
+      "one_time_expenses: extra 'Flight to Phoenix'"
+     ]
+    }
+   },
+   {
+    "turn": 34,
+    "event": "remove_one_time",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.5882352941176471,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.6896551724137931,
+     "amount_acc": 0.9,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: extra 'Spring bulbs'",
+      "one_time_expenses: extra 'Space heater'",
+      "one_time_expenses: extra 'Glenlivet 18'",
+      "one_time_expenses: extra 'New trousers'",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "one_time_expenses: extra 'Returned Kohl's shirt'",
+      "current_savings_balance is 350.0, expected 35150.0"
+     ]
+    }
+   },
+   {
+    "turn": 35,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.625,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7142857142857143,
+     "amount_acc": 0.9,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: extra 'Ordered three large-print crossword books'",
+      "one_time_expenses: extra 'Space heater'",
+      "one_time_expenses: extra 'Glenlivet 18'",
+      "one_time_expenses: extra 'New trousers'",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 350.0, expected 35150.0"
+     ]
+    }
+   },
+   {
+    "turn": 36,
+    "event": "change_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.625,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7142857142857143,
+     "amount_acc": 0.9,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: extra 'Space heater'",
+      "one_time_expenses: extra 'Glenlivet 18'",
+      "one_time_expenses: extra 'New trousers'",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "one_time_expenses: extra 'Ordered three large-print crossword books'",
+      "current_savings_balance is 41500.0, expected 35150.0"
+     ]
+    }
+   },
+   {
+    "turn": 37,
+    "event": "correct_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7692307692307692,
+     "amount_acc": 0.9,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "one_time_expenses: extra 'Glenlivet 18'",
+      "one_time_expenses: extra 'Ordered three large-print crossword books'",
+      "current_savings_balance is 41500.0, expected 35150.0"
+     ]
+    }
+   },
+   {
+    "turn": 38,
+    "event": "clarify",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8,
+     "amount_acc": 0.9,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "one_time_expenses: extra 'Large-print crossword books'",
+      "current_savings_balance is 41500.0, expected 35150.0"
+     ]
+    }
+   },
+   {
+    "turn": 39,
+    "event": "change_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8333333333333334,
+     "amount_acc": 0.9,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 41500.0, expected 35150.0"
+     ]
+    }
+   },
+   {
+    "turn": 40,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8,
+     "amount_acc": 0.9,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "label: 'Lawn care (Tyler)' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Minimum monthly payment for the mortgage'",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 41500.0, expected 35150.0"
+     ]
+    }
+   },
+   {
+    "turn": 41,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7407407407407408,
+     "amount_acc": 0.9,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "label: 'Lawn care (Tyler)' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Minimum monthly payment for the mortgage'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "one_time_expenses: extra 'Gift for granddaughter'",
+      "current_savings_balance is 41500.0, expected 35150.0"
+     ]
+    }
+   },
+   {
+    "turn": 42,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7407407407407408,
+     "amount_acc": 0.9,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "label: 'Lawn care (Tyler)' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Minimum monthly payment for the mortgage'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "one_time_expenses: extra 'Granddaughter's birthday gift'",
+      "current_savings_balance is 41500.0, expected 35150.0"
+     ]
+    }
+   },
+   {
+    "turn": 43,
+    "event": "add_one_time",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7333333333333333,
+     "item_recall": 0.8461538461538461,
+     "item_f1": 0.7857142857142856,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "label: 'Lawn care (Tyler)' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Minimum monthly payment for the mortgage'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 41500.0, expected 35150.0"
+     ]
+    }
+   },
+   {
+    "turn": 44,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7333333333333333,
+     "item_recall": 0.8461538461538461,
+     "item_f1": 0.7857142857142856,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "label: 'Lawn care (Tyler)' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "one_time_expenses: extra 'Bouquet for Margaret's grave'",
+      "current_savings_balance is 41500.0, expected 35150.0"
+     ]
+    }
+   },
+   {
+    "turn": 45,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7333333333333333,
+     "item_recall": 0.8461538461538461,
+     "item_f1": 0.7857142857142856,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "label: 'Lawn care (Tyler)' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "one_time_expenses: extra 'Bouquet for Margaret's grave'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 46,
+    "event": "set_savings_target",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7857142857142857,
+     "item_recall": 0.8461538461538461,
+     "item_f1": 0.8148148148148148,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "label: 'Lawn care (Tyler)' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 47,
+    "event": "remove_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7692307692307692,
+     "amount_acc": 0.8,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "label: 'Lawn care (Tyler)' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Dental crown'",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 48,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8,
+     "amount_acc": 0.8,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "label: 'Lawn care (Tyler)' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 49,
+    "event": "scale_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8,
+     "amount_acc": 0.7,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.056768558951965066,
+     "exact": false,
+     "errors": [
+      "income: 'Tutoring' is 390.0, expected 195.0",
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "label: 'Lawn care (Tyler)' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 50,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8,
+     "amount_acc": 0.7,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.056768558951965066,
+     "exact": false,
+     "errors": [
+      "income: 'Tutoring' is 390.0, expected 195.0",
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "label: 'Lawn care (Tyler)' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 51,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8,
+     "amount_acc": 0.7,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.056768558951965066,
+     "exact": false,
+     "errors": [
+      "income: 'Tutoring' is 390.0, expected 195.0",
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "label: 'Lawn care (Tyler)' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 52,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7692307692307692,
+     "amount_acc": 0.7,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.056768558951965066,
+     "exact": false,
+     "errors": [
+      "income: 'Tutoring' is 390.0, expected 195.0",
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "label: 'Lawn care (Tyler)' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee at the diner'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 53,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8,
+     "amount_acc": 0.7,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.056768558951965066,
+     "exact": false,
+     "errors": [
+      "income: 'Tutoring' is 390.0, expected 195.0",
+      "recurring_expenses: 'Lawn care (Tyler)' is 70.0, expected 75.83333333333333",
+      "label: 'Lawn care (Tyler)' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 54,
+    "event": "remove_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.8181818181818182,
+     "item_f1": 0.7826086956521738,
+     "amount_acc": 0.7777777777777778,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.056768558951965066,
+     "exact": false,
+     "errors": [
+      "income: 'Tutoring' is 390.0, expected 195.0",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 55,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6923076923076923,
+     "item_recall": 0.8181818181818182,
+     "item_f1": 0.7500000000000001,
+     "amount_acc": 0.7777777777777778,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.056768558951965066,
+     "exact": false,
+     "errors": [
+      "income: 'Tutoring' is 390.0, expected 195.0",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee at the diner'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 56,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.8181818181818182,
+     "item_f1": 0.7826086956521738,
+     "amount_acc": 0.7777777777777778,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.056768558951965066,
+     "exact": false,
+     "errors": [
+      "income: 'Tutoring' is 390.0, expected 195.0",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 57,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.8181818181818182,
+     "item_f1": 0.7826086956521738,
+     "amount_acc": 0.6666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.056768558951965066,
+     "exact": false,
+     "errors": [
+      "income: 'Tutoring' is 390.0, expected 195.0",
+      "recurring_expenses: 'Water and sewer' is 138.0, expected 46.0",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 58,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.8181818181818182,
+     "item_f1": 0.7826086956521738,
+     "amount_acc": 0.7777777777777778,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.056768558951965066,
+     "exact": false,
+     "errors": [
+      "income: 'Tutoring' is 390.0, expected 195.0",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 59,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.47368421052631576,
+     "item_recall": 0.8181818181818182,
+     "item_f1": 0.6,
+     "amount_acc": 0.7777777777777778,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.056768558951965066,
+     "exact": false,
+     "errors": [
+      "income: 'Tutoring' is 390.0, expected 195.0",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee at the diner'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2180.0, expected 1680.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "one_time_expenses: extra 'Dental crown'",
+      "one_time_expenses: extra 'Bouquet for Margaret's grave'",
+      "one_time_expenses: extra 'Thanksgiving groceries'",
+      "one_time_expenses: extra 'Donation to food pantry'",
+      "one_time_expenses: extra 'Gave grandson $1,200 toward his spring semester at Ohio University'",
+      "one_time_expenses: extra 'Winter preparations at the hardware store'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   },
+   {
+    "turn": 60,
+    "event": "change_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.8181818181818182,
+     "item_f1": 0.7826086956521738,
+     "amount_acc": 0.7777777777777778,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8571428571428571,
+     "income_rel_error": 0.056768558951965066,
+     "exact": false,
+     "errors": [
+      "income: 'Tutoring' is 390.0, expected 195.0",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Blood pressure medication'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: 'Caribbean cruise balance' is 2680.0, expected 2320.0",
+      "one_time_expenses: extra 'Flight to Phoenix'",
+      "current_savings_balance is 42500.0, expected 36150.0"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 3240.0,
+    "expected": 3240.0
+   },
+   {
+    "turn": 1,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 3600.0,
+    "expected": 3630.0
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     118000.0
+    ],
+    "expected": 118000.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     95.0
+    ],
+    "expected": 95.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     65.0
+    ],
+    "expected": 65.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     46.0
+    ],
+    "expected": 46.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [
+     412.0
+    ],
+    "expected": 95.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     412.0
+    ],
+    "expected": 412.0
+   },
+   {
+    "turn": 5,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 41500.0,
+    "expected": 41500.0
+   },
+   {
+    "turn": 9,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     7.33
+    ],
+    "expected": 7.33
+   },
+   {
+    "turn": 10,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     34.99
+    ],
+    "expected": 34.99
+   },
+   {
+    "turn": 12,
+    "event": "add_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     7350.0
+    ],
+    "expected": 7350.0
+   },
+   {
+    "turn": 13,
+    "event": "change_one_time",
+    "passed": false,
+    "stale": true,
+    "actual": [
+     7350.0
+    ],
+    "expected": 6350.0
+   },
+   {
+    "turn": 16,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     72.4
+    ],
+    "expected": 72.4
+   },
+   {
+    "turn": 19,
+    "event": "add_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1500.0
+    ],
+    "expected": 1500.0
+   },
+   {
+    "turn": 23,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     412.0,
+     75.83333333333333
+    ],
+    "expected": 75.83
+   },
+   {
+    "turn": 34,
+    "event": "remove_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 34,
+    "event": "remove_one_time",
+    "passed": false,
+    "stale": false,
+    "actual": 350.0,
+    "expected": 35150.0
+   },
+   {
+    "turn": 36,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     39.99
+    ],
+    "expected": 39.99
+   },
+   {
+    "turn": 39,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     118.0
+    ],
+    "expected": 118.0
+   },
+   {
+    "turn": 43,
+    "event": "add_one_time",
+    "passed": false,
+    "stale": false,
+    "actual": [
+     2180.0
+    ],
+    "expected": 1680.0
+   },
+   {
+    "turn": 45,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": 42500.0,
+    "expected": 36150.0
+   },
+   {
+    "turn": 47,
+    "event": "remove_one_time",
+    "passed": false,
+    "stale": true,
+    "actual": [
+     "Dental crown"
+    ],
+    "expected": null
+   },
+   {
+    "turn": 49,
+    "event": "scale_income",
+    "passed": false,
+    "stale": true,
+    "actual": 3630.0,
+    "expected": 3435.0
+   },
+   {
+    "turn": 51,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     438.0
+    ],
+    "expected": 438.0
+   },
+   {
+    "turn": 60,
+    "event": "change_one_time",
+    "passed": false,
+    "stale": false,
+    "actual": [
+     2680.0
+    ],
+    "expected": 2320.0
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your finances look on track. In your current budget, you save less than your target of $363/mo. We suggest the 50/30/20 budget.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $2,111, wants $40 and savings $1,479 per month out of $3,630 take-home pay, a savings rate of 41%. It gives a purpose to the $1,479/mo your current budget leaves unassigned.",
+    "impact": "Gives every dollar of income a planned use."
+   },
+   {
+    "title": "Add your retirement details",
+    "detail": "Retirement could not be projected because your retirement details are missing.",
+    "impact": "With your age and retirement savings, the plan can check whether you are on track to retire."
+   },
+   {
+    "title": "Protect your savings rate",
+    "detail": "The 50/30/20 budget saves 41% of take-home pay, at or above the 20% guideline.",
+    "impact": "Automating transfers on payday makes the savings happen before spending does."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "None of your debts charge 8% APR or more.",
+   "Your savings cover 20.1 months of needs, meeting the 3-month emergency-fund guideline."
+  ],
+  "risks": [
+   "Retirement could not be projected because your retirement details are missing.",
+   "Mortgage has no payment in your profile, so no budget pays it down: its $118,000 balance stays as it is.",
+   "Your current budget saves less than your target of $363/mo.",
+   "The 50/30/20 budget cannot fully meet its targets (misses need by $296/mo).",
+   "The Goals + 5:3 budget cannot fully meet its targets (misses need by $69/mo).",
+   "Data note: Debt 'Mortgage' has no minimum payment; counted as 0."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "General savings: raised from $0 to $1,479/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-09-08",
+    "text": "Good morning. My daughter has persuaded me to try this program, and so I shall endeavor to be thorough. I retired from teaching high school history this past June after thirty-four years. My pension from the State Teachers Retirement System is deposited on the first of each month: $3,240, after taxes are withheld."
+   },
+   {
+    "timestamp": "2026-09-08",
+    "text": "I should add that I tutor 2 students in American history, each for 1 hour per week, at $45 an hour. They pay me in cash at the end of each week, which I keep in an envelope in the desk like my father did."
+   },
+   {
+    "timestamp": "2026-09-08",
+    "text": "The house. The mortgage payment is $1,186.50 per month, with roughly $118,000 of principal outstanding at 3.25 percent. Some eleven years remain, God willing."
+   },
+   {
+    "timestamp": "2026-09-08",
+    "text": "Other regular obligations, as best I can recall them: the electric company, which averages about $95 a month; the telephone, $65 a month; and the water and sewer bill, which arrives quarterly at $138."
+   },
+   {
+    "timestamp": "2026-09-08",
+    "text": "Two more, before I forget. Automobile insurance is paid once a year, in March, $1,140. Medicare Part B and my supplemental plan together come to $412 per month."
+   },
+   {
+    "timestamp": "2026-09-09",
+    "text": "My savings account at the credit union holds $41,500, give or take. I keep a small cushion in checking as well, which I do not count."
+   },
+   {
+    "timestamp": "2026-09-10",
+    "text": "Went to Kroger this morning. Milk $3.49, a dozen eggs $4.29, two cans of soup at $1.89 each, a loaf of rye $4.79, coffee $11.99, and bananas, $1.62. Eggs have become a luxury good, it seems."
+   },
+   {
+    "timestamp": "2026-09-10",
+    "text": "The maples on our street are beginning to turn already. Margaret always said an early autumn meant a hard winter. I have no idea whether she was right, but I do miss hearing her say it."
+   },
+   {
+    "timestamp": "2026-09-11",
+    "text": "Picked up the newspaper and a coffee at the diner on Main Street, two fifty for the both of them, which is less than I paid for the same in 1995, I am fairly certain."
+   },
+   {
+    "timestamp": "2026-09-12",
+    "text": "My blood pressure prescription came due: $22 for the ninety-day supply. I confess I resent spending money on a pill every morning. It feels like a tax on getting old."
+   },
+   {
+    "timestamp": "2026-09-14",
+    "text": "I have no cable, only the antenna, but I have decided that I simply must have the sports streaming package, $34.99 a month. A man needs his Buckeyes on a Saturday afternoon; it is not optional in this household."
+   },
+   {
+    "timestamp": "2026-09-15",
+    "text": "Gave twenty bucks to the church's school supply drive after the service yesterday."
+   },
+   {
+    "timestamp": "2026-09-16",
+    "text": "Rather bad news. The furnace man came for the annual inspection and informs me the heat exchanger is cracked. A new furnace, installed, will be $7,350; I intend to have it done before the first hard frost, around the middle of October."
+   },
+   {
+    "timestamp": "2026-09-17",
+    "text": "I wrote him a check for a grand as the deposit this morning. The balance is due upon installation, which he has scheduled for October 14th."
+   },
+   {
+    "timestamp": "2026-09-18",
+    "text": "My phone bill went up again. I did not even read the letter properly; I sighed and put it in the drawer with the others."
+   },
+   {
+    "timestamp": "2026-09-19",
+    "text": "Bought spring bulbs for the front bed at the hardware store, three bags of tulips at $12.99 apiece, and two bags of mulch at $4.97 a bag. Planting them in October is one of the small joys left to me."
+   },
+   {
+    "timestamp": "2026-09-20",
+    "text": "I found the letter. The telephone company has raised me from $65 to $72.40 per month, effective with the October bill."
+   },
+   {
+    "timestamp": "2026-09-21",
+    "text": "At the mall with my granddaughter I saw a lovely camel-hair coat at Macy's, $400, and I did not buy it. I am too old to start dressing like a banker."
+   },
+   {
+    "timestamp": "2026-09-22",
+    "text": "Diner, coffee and the paper, two fifty as always. The waitress, Donna, asked after my daughter."
+   },
+   {
+    "timestamp": "2026-09-23",
+    "text": "The dentist tells me I need a crown on the lower left molar. After the insurance pays its share, my portion will be roughly fifteen hundred dollars. The appointment is set for November 4th."
+   },
+   {
+    "timestamp": "2026-09-24",
+    "text": "Lunch with my old department colleagues at the Italian place on Fourth; my share came to thirty-one dollars and twenty cents, with the tip. Jim has not changed one bit in twenty years."
+   },
+   {
+    "timestamp": "2026-09-26",
+    "text": "Hearing aid batteries, $28.99 for a sixty-pack. A frivolous thing to spend money on, perhaps, but the television is unbearable without them."
+   },
+   {
+    "timestamp": "2026-09-28",
+    "text": "I have engaged Tyler, the young man next door, to mow and rake for the rest of the season, as my knees are not what they were. We shook hands on it, but I neglected to write down what he quoted me, or how often he intends to come."
+   },
+   {
+    "timestamp": "2026-09-29",
+    "text": "Tyler says it is $35 each time and he will come every other week."
+   },
+   {
+    "timestamp": "2026-09-30",
+    "text": "The house is cold in the mornings now. I bought a space heater at Target for $59.99 to tide me over until the furnace is installed."
+   },
+   {
+    "timestamp": "2026-10-01",
+    "text": "Pension arrived as usual. I paid the mortgage and the telephone."
+   },
+   {
+    "timestamp": "2026-10-02",
+    "text": "A bottle of Glenlivet 18, $95, which is a necessity for a civilized evening by the fire, as my father would have said."
+   },
+   {
+    "timestamp": "2026-10-03",
+    "text": "Kroger again. Chicken thighs $6.49, butter $3.49, a block of cheddar $8.99, three cans of tomatoes at $2.79, and a bag of apples, $5.29."
+   },
+   {
+    "timestamp": "2026-10-05",
+    "text": "New trousers and two shirts at Kohl's for the fall, as mine are wearing through at the elbows: trousers $39.99, the shirts $24.99 each."
+   },
+   {
+    "timestamp": "2026-10-06",
+    "text": "Diner. Two fifty. Donna's grandson has started at Ohio State."
+   },
+   {
+    "timestamp": "2026-10-07",
+    "text": "I booked my flight to Phoenix this evening to spend Christmas with my daughter and her family. $412.60, round trip, which the young lady on the telephone assured me is a good price."
+   },
+   {
+    "timestamp": "2026-10-09",
+    "text": "The mechanic did the front brakes on the Buick, two fifty for parts and labor, which I thought was fair."
+   },
+   {
+    "timestamp": "2026-10-11",
+    "text": "My brother-in-law insists that a certain electric truck company is a sure thing at $14 a share. I have bought nothing, and I intend to keep it that way."
+   },
+   {
+    "timestamp": "2026-10-12",
+    "text": "Returned one of the Kohl's shirts; it did not fit through the shoulders. $24.99 back on the card."
+   },
+   {
+    "timestamp": "2026-10-14",
+    "text": "The new furnace is in, and the house is warm again. I paid the installer the remaining $6,350, which I drew from savings, and I do not mind telling you it stung."
+   },
+   {
+    "timestamp": "2026-10-16",
+    "text": "Ordered three large-print crossword books from the bookstore at $12.95 each. Winter evenings are long."
+   },
+   {
+    "timestamp": "2026-10-20",
+    "text": "I see the sports package has gone up as well, now $39.99. I suppose the Buckeyes are worth five dollars more."
+   },
+   {
+    "timestamp": "2026-10-20",
+    "text": "Took the space heater back to Target now that the furnace is in. It was within the thirty days and they refunded the full $59.99."
+   },
+   {
+    "timestamp": "2026-10-22",
+    "text": "The electric bill has crept up as well, now that the evenings are dark. I shall look at the statement tonight and let you know."
+   },
+   {
+    "timestamp": "2026-10-22",
+    "text": "Electric: $118 this month, and the woman on the telephone said to expect about that through the winter, so let us call it $118 a month from here on."
+   },
+   {
+    "timestamp": "2026-10-24",
+    "text": "Kroger. Bread $4.29, orange juice $3.49, ground beef $7.89, a bag of onions $2.50, and laundry detergent $9.99."
+   },
+   {
+    "timestamp": "2026-10-25",
+    "text": "My granddaughter turns eleven on Tuesday. I bought her a set of watercolors, $34.50, and a card with twenty dollars tucked inside, so let us say fifty-four fifty all told."
+   },
+   {
+    "timestamp": "2026-10-27",
+    "text": "Diner, two fifty."
+   },
+   {
+    "timestamp": "2026-10-29",
+    "text": "My doctor has suggested that the cruise my sister keeps talking about would do wonders for my nerves. So I have booked it: seven nights in the Caribbean, departing February 14th, $2,180 in all. I paid the $500 deposit today and the balance is due January 5th. It is, I would argue, practically medically necessary."
+   },
+   {
+    "timestamp": "2026-11-01",
+    "text": "Margaret's birthday would have been today. I bought a small bouquet for her grave, eighteen dollars."
+   },
+   {
+    "timestamp": "2026-11-02",
+    "text": "I put a grand into savings this morning from the tutoring money that had piled up in the desk envelope."
+   },
+   {
+    "timestamp": "2026-11-03",
+    "text": "My savings target, as I have explained to my daughter more than once, is ten percent of whatever comes in."
+   },
+   {
+    "timestamp": "2026-11-04",
+    "text": "Crown done, and my jaw is still numb. The final bill after insurance was $1,385, a bit less than the fifteen hundred they quoted."
+   },
+   {
+    "timestamp": "2026-11-06",
+    "text": "Gave my grandson 1.2k toward his spring semester at Ohio University. His mother does not know, and I would prefer it stay that way."
+   },
+   {
+    "timestamp": "2026-11-08",
+    "text": "The Patterson girl has finished her exam preparation, so I am down to one tutoring student, still one hour a week."
+   },
+   {
+    "timestamp": "2026-11-10",
+    "text": "The diner has raised the coffee by a quarter, so it is two seventy-five now with the paper. Donna apologized as though it were her doing."
+   },
+   {
+    "timestamp": "2026-11-12",
+    "text": "The letter about next year's Medicare supplement has come. The new combined figure with Part B will be $438 a month, starting in January."
+   },
+   {
+    "timestamp": "2026-11-14",
+    "text": "My son and his family are coming for Thanksgiving, so a large shop: turkey $27.84, potatoes $5.99, two bags of cranberries at $2.49, stuffing mix $3.29, and a pumpkin pie from the bakery counter, $12.99."
+   },
+   {
+    "timestamp": "2026-11-16",
+    "text": "A gentleman at church is selling his 2019 Buick for fourteen thousand. A fine automobile; I am content with mine."
+   },
+   {
+    "timestamp": "2026-11-18",
+    "text": "Tyler has finished for the season; the leaves are all down and bagged. No more lawn payments until spring."
+   },
+   {
+    "timestamp": "2026-11-20",
+    "text": "Diner, two seventy-five."
+   },
+   {
+    "timestamp": "2026-11-22",
+    "text": "Put fifty in the collection plate for the food pantry this morning."
+   },
+   {
+    "timestamp": "2026-11-24",
+    "text": "I meant to say: the water bill this quarter was the same $138. Nothing to report there, for once."
+   },
+   {
+    "timestamp": "2026-11-26",
+    "text": "A lovely Thanksgiving. The grandchildren argued about football and I let them. My son carved, badly. A good day."
+   },
+   {
+    "timestamp": "2026-11-28",
+    "text": "Winter preparations at the hardware store: a snow shovel $29.99, a bag of ice melt $12.49, and a pair of work gloves $9.99. Winter is coming whether I like it or not."
+   },
+   {
+    "timestamp": "2026-11-29",
+    "text": "On the subject of the cruise: my sister has decided to come along, and so I have upgraded us to a balcony cabin, which adds $640 to the balance due in January. Indulgent, I admit."
+   }
+  ],
+  "facts": [
+   "Take-home income: $3,435/mo",
+   "Some income may be before-tax pay, so real take-home pay is probably lower",
+   "Current budget: needs $1,963 (57%), wants $40 (1%), savings $0 (0%), unassigned $1,432 (42%)",
+   "Essential costs (never cut): Electric bill $118/mo; Phone bill $72/mo; Water and sewer $46/mo; Car insurance $95/mo; Medicare and supplemental plan $438/mo; Blood pressure medication $7/mo; Mortgage (minimum payment) $1,186/mo",
+   "Discretionary spending: Sports streaming package $40/mo",
+   "Debts: Mortgage $118,000 at 3.25% APR, minimum $1,186/mo",
+   "Cash savings: $36,150 = 18.4 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Caribbean cruise balance $2,320 in Jan 2027",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 835.5
+}

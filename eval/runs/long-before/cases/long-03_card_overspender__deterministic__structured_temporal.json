@@ -1,0 +1,2767 @@
+{
+ "scenario_id": "long-03_card_overspender",
+ "archetype": "longform",
+ "tags": [
+  "longform"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "structured_temporal",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 6890.0,
+   "actual": 6890.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3161.4,
+   "actual": 3161.4,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 285.0,
+   "actual": 285.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3443.6,
+   "actual": 3443.6,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 3445.0,
+    "want_max": 2067.0,
+    "savings_min": 1378.0
+   },
+   "actual": {
+    "need_max": 3445.0,
+    "want_max": 2067.0,
+    "savings_min": 1378.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 6890.0,
+   "actual": 6890.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1205.6,
+   "actual": 1205.6,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3161.4,
+   "actual": 3161.4,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1145.00",
+   "actual": 285.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 285.0,
+   "actual": 285.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1378.00",
+   "actual": 2238.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 3825.480769230769,
+    "want_max": 2295.2884615384614,
+    "savings_min": 769.2307692307693
+   },
+   "actual": {
+    "need_max": 3825.480769230769,
+    "want_max": 2295.2884615384614,
+    "savings_min": 769.2307692307693
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 6890.0,
+   "actual": 6890.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1205.6,
+   "actual": 1205.6,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3161.4,
+   "actual": 3161.4,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1753.77",
+   "actual": 285.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 285.0,
+   "actual": 285.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 769.23",
+   "actual": 2238.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Emergency fund]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 769.23",
+   "actual": 769.2308,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": 769.2308,
+   "actual": 769.2308,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Emergency fund]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 4,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Emergency fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency fund",
+    "goal:emergency-fund"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[high_apr_debt:Sapphire]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "sapphire"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": false,
+   "expected": 7165.6,
+   "actual": 6890.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3136.6667,
+   "actual": 3161.4,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 285.0,
+   "actual": 285.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1500.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[Pay off Sapphire card]",
+   "group": "e2e",
+   "passed": false,
+   "expected": "off_track",
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[Emergency fund]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3136.6667,
+   "actual": 3161.4,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 285.0,
+   "actual": 285.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 3743.9333,
+   "actual": 2238.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[Pay off Sapphire card]",
+   "group": "e2e",
+   "passed": false,
+   "expected": "met",
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[Emergency fund]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3136.6667,
+   "actual": 3161.4,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 285.0,
+   "actual": 285.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 3743.9333,
+   "actual": 2238.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[Pay off Sapphire card]",
+   "group": "e2e",
+   "passed": false,
+   "expected": "met",
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[Emergency fund]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 1,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 3,
+    "event": "set_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 5,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 6,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 7,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 8,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 9,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 10,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9,
+     "item_recall": 0.9,
+     "item_f1": 0.9,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: extra 'Therapist'"
+     ]
+    }
+   },
+   {
+    "turn": 11,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.9090909090909091,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: extra 'Therapist'"
+     ]
+    }
+   },
+   {
+    "turn": 12,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.9090909090909091,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: extra 'Therapist'"
+     ]
+    }
+   },
+   {
+    "turn": 13,
+    "event": "change_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8695652173913043,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: extra 'Therapist'",
+      "one_time_expenses: extra 'Bottega Andiamo'"
+     ]
+    }
+   },
+   {
+    "turn": 14,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8695652173913043,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: extra 'Therapist'",
+      "one_time_expenses: extra 'Bottega Andiamo'"
+     ]
+    }
+   },
+   {
+    "turn": 15,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8695652173913043,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: extra 'Therapist'",
+      "one_time_expenses: extra 'Bottega Andiamo'"
+     ]
+    }
+   },
+   {
+    "turn": 16,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8333333333333333,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Bottega Andiamo'"
+     ]
+    }
+   },
+   {
+    "turn": 17,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7692307692307692,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Bottega Andiamo'",
+      "one_time_expenses: extra 'Renter's insurance'"
+     ]
+    }
+   },
+   {
+    "turn": 18,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7692307692307692,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Bottega Andiamo'",
+      "one_time_expenses: extra 'Renter's insurance'"
+     ]
+    }
+   },
+   {
+    "turn": 19,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7692307692307692,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Bottega Andiamo'",
+      "one_time_expenses: extra 'Renter's insurance'"
+     ]
+    }
+   },
+   {
+    "turn": 20,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7692307692307692,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Bottega Andiamo'",
+      "one_time_expenses: extra 'Renter's insurance'"
+     ]
+    }
+   },
+   {
+    "turn": 21,
+    "event": "change_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.7692307692307692,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Bottega Andiamo'",
+      "one_time_expenses: extra 'Renter's insurance'"
+     ]
+    }
+   },
+   {
+    "turn": 22,
+    "event": "set_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7407407407407408,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Bottega Andiamo'",
+      "one_time_expenses: extra 'Renter's insurance'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 23,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7407407407407408,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Bottega Andiamo'",
+      "one_time_expenses: extra 'Renter's insurance'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 24,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7407407407407408,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Bottega Andiamo'",
+      "one_time_expenses: extra 'Renter's insurance'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 25,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7407407407407408,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Bottega Andiamo'",
+      "one_time_expenses: extra 'Renter's insurance'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 26,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7407407407407408,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Bottega Andiamo'",
+      "one_time_expenses: extra 'Renter's insurance'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 27,
+    "event": "change_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7407407407407408,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Bottega Andiamo'",
+      "one_time_expenses: extra 'Renter's insurance'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 28,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7692307692307693,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 29,
+    "event": "change_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7692307692307693,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 30,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7692307692307693,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 31,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7407407407407408,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Gel mani'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 32,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7407407407407408,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Gel mani'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 33,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7407407407407408,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Gel mani'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 34,
+    "event": "change_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7407407407407408,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Gel mani'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 35,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7142857142857142,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 36,
+    "event": "change_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7142857142857142,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 37,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.7142857142857142,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 38,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.625,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.6896551724137931,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 39,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.625,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.6896551724137931,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 40,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.625,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.6896551724137931,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 41,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.5263157894736842,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.625,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 42,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.5263157894736842,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.625,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 43,
+    "event": "change_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.6060606060606061,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Manolos'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 44,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.6060606060606061,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Manolos'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 45,
+    "event": "remove_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.47368421052631576,
+     "item_recall": 0.75,
+     "item_f1": 0.5806451612903226,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Manolos'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 46,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.47368421052631576,
+     "item_recall": 0.75,
+     "item_f1": 0.5806451612903226,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Manolos'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 47,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.47368421052631576,
+     "item_recall": 0.75,
+     "item_f1": 0.5806451612903226,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Manolos'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 48,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.45,
+     "item_recall": 0.75,
+     "item_f1": 0.5625000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.3200213378416957e-16,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Manolos'",
+      "one_time_expenses: extra 'Trader Joe's'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 49,
+    "event": "scale_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.45,
+     "item_recall": 0.75,
+     "item_f1": 0.5625000000000001,
+     "amount_acc": 0.8888888888888888,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.03846153846153839,
+     "exact": false,
+     "errors": [
+      "income: 'Brand strategist salary' is 6890.0, expected 7165.599999999999",
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Manolos'",
+      "one_time_expenses: extra 'Trader Joe's'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 50,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.45,
+     "item_recall": 0.75,
+     "item_f1": 0.5625000000000001,
+     "amount_acc": 0.8888888888888888,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.03846153846153839,
+     "exact": false,
+     "errors": [
+      "income: 'Brand strategist salary' is 6890.0, expected 7165.599999999999",
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Manolos'",
+      "one_time_expenses: extra 'Trader Joe's'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 51,
+    "event": "change_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.45,
+     "item_recall": 0.75,
+     "item_f1": 0.5625000000000001,
+     "amount_acc": 0.8888888888888888,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.03846153846153839,
+     "exact": false,
+     "errors": [
+      "income: 'Brand strategist salary' is 6890.0, expected 7165.599999999999",
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Manolos'",
+      "one_time_expenses: extra 'Trader Joe's'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 52,
+    "event": "change_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.45,
+     "item_recall": 0.75,
+     "item_f1": 0.5625000000000001,
+     "amount_acc": 0.8888888888888888,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.03846153846153839,
+     "exact": false,
+     "errors": [
+      "income: 'Brand strategist salary' is 6890.0, expected 7165.599999999999",
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Manolos'",
+      "one_time_expenses: extra 'Trader Joe's'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 53,
+    "event": "remove_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.42105263157894735,
+     "item_recall": 0.7272727272727273,
+     "item_f1": 0.5333333333333333,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.03846153846153839,
+     "exact": false,
+     "errors": [
+      "income: 'Brand strategist salary' is 6890.0, expected 7165.599999999999",
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Manolos'",
+      "one_time_expenses: extra 'Trader Joe's'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 54,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.42105263157894735,
+     "item_recall": 0.7272727272727273,
+     "item_f1": 0.5333333333333333,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.03846153846153839,
+     "exact": false,
+     "errors": [
+      "income: 'Brand strategist salary' is 6890.0, expected 7165.599999999999",
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Manolos'",
+      "one_time_expenses: extra 'Trader Joe's'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 55,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.36363636363636365,
+     "item_recall": 0.7272727272727273,
+     "item_f1": 0.4848484848484849,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.03846153846153839,
+     "exact": false,
+     "errors": [
+      "income: 'Brand strategist salary' is 6890.0, expected 7165.599999999999",
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Manolos'",
+      "one_time_expenses: extra 'Trader Joe's'",
+      "one_time_expenses: extra 'Holiday gifts for mom'",
+      "one_time_expenses: extra 'Holiday gifts for dad'",
+      "one_time_expenses: extra 'Holiday gifts for niece'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 56,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.36363636363636365,
+     "item_recall": 0.7272727272727273,
+     "item_f1": 0.4848484848484849,
+     "amount_acc": 0.875,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.03846153846153839,
+     "exact": false,
+     "errors": [
+      "income: 'Brand strategist salary' is 6890.0, expected 7165.599999999999",
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Manolos'",
+      "one_time_expenses: extra 'Trader Joe's'",
+      "one_time_expenses: extra 'Holiday gifts for mom'",
+      "one_time_expenses: extra 'Holiday gifts for dad'",
+      "one_time_expenses: extra 'Holiday gifts for niece'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 57,
+    "event": "set_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.391304347826087,
+     "item_recall": 0.75,
+     "item_f1": 0.5142857142857143,
+     "amount_acc": 0.8888888888888888,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.03846153846153839,
+     "exact": false,
+     "errors": [
+      "income: 'Brand strategist salary' is 6890.0, expected 7165.599999999999",
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Manolos'",
+      "one_time_expenses: extra 'Trader Joe's'",
+      "one_time_expenses: extra 'Holiday gifts for mom'",
+      "one_time_expenses: extra 'Holiday gifts for dad'",
+      "one_time_expenses: extra 'Holiday gifts for niece'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 58,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.391304347826087,
+     "item_recall": 0.75,
+     "item_f1": 0.5142857142857143,
+     "amount_acc": 0.8888888888888888,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.03846153846153839,
+     "exact": false,
+     "errors": [
+      "income: 'Brand strategist salary' is 6890.0, expected 7165.599999999999",
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Manolos'",
+      "one_time_expenses: extra 'Trader Joe's'",
+      "one_time_expenses: extra 'Holiday gifts for mom'",
+      "one_time_expenses: extra 'Holiday gifts for dad'",
+      "one_time_expenses: extra 'Holiday gifts for niece'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 59,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.375,
+     "item_recall": 0.75,
+     "item_f1": 0.5,
+     "amount_acc": 0.8888888888888888,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.03846153846153839,
+     "exact": false,
+     "errors": [
+      "income: 'Brand strategist salary' is 6890.0, expected 7165.599999999999",
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Manolos'",
+      "one_time_expenses: extra 'Trader Joe's'",
+      "one_time_expenses: extra 'Holiday gifts for mom'",
+      "one_time_expenses: extra 'Holiday gifts for dad'",
+      "one_time_expenses: extra 'Holiday gifts for niece'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Toteme cashmere scarf'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   },
+   {
+    "turn": 60,
+    "event": "change_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.375,
+     "item_recall": 0.75,
+     "item_f1": 0.5,
+     "amount_acc": 0.8888888888888888,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.03846153846153839,
+     "exact": false,
+     "errors": [
+      "income: 'Brand strategist salary' is 6890.0, expected 7165.599999999999",
+      "recurring_expenses: missing 'Therapy copay'",
+      "recurring_expenses: missing 'Renter's insurance'",
+      "recurring_expenses: extra 'Therapist'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gel mani'",
+      "one_time_expenses: extra 'Celine sunglasses'",
+      "one_time_expenses: extra 'Sweetgreen'",
+      "one_time_expenses: extra 'Flight'",
+      "one_time_expenses: extra 'Airbnb'",
+      "one_time_expenses: extra 'Group dinner and pool cabana'",
+      "one_time_expenses: extra 'Manolos'",
+      "one_time_expenses: extra 'Trader Joe's'",
+      "one_time_expenses: extra 'Holiday gifts for mom'",
+      "one_time_expenses: extra 'Holiday gifts for dad'",
+      "one_time_expenses: extra 'Holiday gifts for niece'",
+      "one_time_expenses: extra 'Whole Foods'",
+      "one_time_expenses: extra 'Toteme cashmere scarf'",
+      "savings_goals: missing 'Pay off Sapphire card'"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 6889.999999999999,
+    "expected": 6890.0
+   },
+   {
+    "turn": 1,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     2350.0
+    ],
+    "expected": 2350.0
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     8920.0
+    ],
+    "expected": 8920.0
+   },
+   {
+    "turn": 3,
+    "event": "set_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1340.0
+    ],
+    "expected": 1340.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     85.0
+    ],
+    "expected": 85.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     60.0
+    ],
+    "expected": 60.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     70.0
+    ],
+    "expected": 70.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     265.0
+    ],
+    "expected": 265.0
+   },
+   {
+    "turn": 5,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 2600.0,
+    "expected": 2600.0
+   },
+   {
+    "turn": 6,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     85.0
+    ],
+    "expected": 85.0
+   },
+   {
+    "turn": 10,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 173.33
+   },
+   {
+    "turn": 11,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     49.0
+    ],
+    "expected": 49.0
+   },
+   {
+    "turn": 13,
+    "event": "change_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     13110.9
+    ],
+    "expected": 13110.9
+   },
+   {
+    "turn": 17,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 15.0
+   },
+   {
+    "turn": 21,
+    "event": "change_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     12261.95
+    ],
+    "expected": 12261.95
+   },
+   {
+    "turn": 22,
+    "event": "set_goal",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 12261.95
+   },
+   {
+    "turn": 27,
+    "event": "change_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1838.0
+    ],
+    "expected": 1838.0
+   },
+   {
+    "turn": 29,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     285.0
+    ],
+    "expected": 285.0
+   },
+   {
+    "turn": 34,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     95.0
+    ],
+    "expected": 95.0
+   },
+   {
+    "turn": 36,
+    "event": "change_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     11508.8
+    ],
+    "expected": 11508.8
+   },
+   {
+    "turn": 37,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 1600.0,
+    "expected": 1600.0
+   },
+   {
+    "turn": 37,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     10508.8
+    ],
+    "expected": 10508.8
+   },
+   {
+    "turn": 43,
+    "event": "change_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     12651.6
+    ],
+    "expected": 12651.6
+   },
+   {
+    "turn": 45,
+    "event": "remove_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 49,
+    "event": "scale_income",
+    "passed": false,
+    "stale": true,
+    "actual": 6890.0,
+    "expected": 7165.6
+   },
+   {
+    "turn": 51,
+    "event": "change_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 216.67
+   },
+   {
+    "turn": 52,
+    "event": "change_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     11379.95
+    ],
+    "expected": 11379.95
+   },
+   {
+    "turn": 57,
+    "event": "set_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     10000.0
+    ],
+    "expected": 10000.0
+   },
+   {
+    "turn": 60,
+    "event": "change_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     11959.25
+    ],
+    "expected": 11959.25
+   },
+   {
+    "turn": 60,
+    "event": "change_debt",
+    "passed": true,
+    "stale": false,
+    "actual": 1850.0,
+    "expected": 1850.0
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, your saving goal is off track. We suggest the 50/30/20 budget, which leaves 0 goals off track.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $3,161, wants $285 and savings $2,238 per month out of $6,890 take-home pay, a savings rate of 32%. It also keeps $1,206/mo in cash for upcoming one-time costs. It gives a purpose to the $3,444/mo your current budget leaves unassigned.",
+    "impact": "In this budget, off-track goals go from 1 to 0."
+   },
+   {
+    "title": "Pay down Sapphire first",
+    "detail": "Sapphire charges 27.49% APR on a $11,959 balance, far above the 5% real return assumed for investments. The 50/30/20 budget adds $906/mo on top of the minimum.",
+    "impact": "Projected balance after 12 months: $0 in the 50/30/20 budget. Paying it down first is a guaranteed saving on interest."
+   },
+   {
+    "title": "Raise Emergency fund savings to $769/mo",
+    "detail": "Your current budget sets nothing aside for Emergency fund, so it would be $10,000 short of its $10,000 target by December 2027.",
+    "impact": "The 50/30/20 budget funds this goal, so it is on track."
+   },
+   {
+    "title": "Build a 3-month emergency fund",
+    "detail": "Your $1,850 of savings covers 0.6 months of needs; the guideline is 3 months, or $9,484. The 50/30/20 budget has no money left to set aside for it.",
+    "impact": "A cash cushion keeps an unexpected bill from turning into high-interest debt."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "The 50/30/20 budget puts every saving goal back on track using your existing income."
+  ],
+  "risks": [
+   "Retirement could not be projected because your retirement details are missing.",
+   "Sapphire charges 27.49% APR, so its balance grows quickly if only the minimum is paid.",
+   "Your savings cover only 0.6 months of needs.",
+   "Data note: Expense 'Therapist' is labelled a want but its category 'healthcare' is protected; it is counted as a need and will not be cut.",
+   "Data note: One-time expense 'Gel mani' has no date; assumed in the first forecast month.",
+   "Data note: One-time expense 'Celine sunglasses' has no date; assumed in the first forecast month."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Emergency fund savings: raised from $0 to $769/mo",
+   "Sapphire (extra payment): raised from $0 to $906/mo",
+   "General savings: raised from $0 to $563/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-09-01",
+    "text": "Okay. New month, new me. I'm doing this because my sister staged an actual intervention over brunch. Basics: I'm a brand strategist, I take home $3,180 every two weeks after taxes and my 401k."
+   },
+   {
+    "timestamp": "2026-09-01",
+    "text": "Rent is $2,350 a month for a one-bedroom in the Mission. Yes I know. I love it there though."
+   },
+   {
+    "timestamp": "2026-09-01",
+    "text": "The ugly part. My main credit card, the Sapphire, has $8,920 on it. APR is 27.49%, which my sister said out loud like three times. Minimum is $245."
+   },
+   {
+    "timestamp": "2026-09-01",
+    "text": "Oh and the Nordstrom card. $1,340 at 29.99%, minimum $40. I literally only opened it for the 20% off a coat two years ago."
+   },
+   {
+    "timestamp": "2026-09-01",
+    "text": "Other bills off the top of my head: phone $85, internet $60, PG&E is usually around $70, and Equinox, which is $265 a month but that one's non-negotiable, it is LITERALLY my mental health."
+   },
+   {
+    "timestamp": "2026-09-02",
+    "text": "I have $2,600 in savings, which feels like a lot until I look at the Sapphire."
+   },
+   {
+    "timestamp": "2026-09-03",
+    "text": "ADHD meds refilled today. $85 a month even WITH insurance. Such a waste honestly, I should just stop taking them and drink more cold brew."
+   },
+   {
+    "timestamp": "2026-09-03",
+    "text": "Sweetgreen at my desk, $17.45. Harvest bowl, obsessed."
+   },
+   {
+    "timestamp": "2026-09-04",
+    "text": "Omakase with the girls tonight. $240 a person before tip... okay $288 with tip. Worth every piece of uni. On the Sapphire obviously."
+   },
+   {
+    "timestamp": "2026-09-06",
+    "text": "Bottomless brunch, $68. It's Saturday, leave me alone."
+   },
+   {
+    "timestamp": "2026-09-08",
+    "text": "Started seeing a therapist again. $40 copay every week. Kind of self-indulgent, paying someone to listen to me complain about my mom, but whatever."
+   },
+   {
+    "timestamp": "2026-09-09",
+    "text": "Also signed up for ClassPass on top of Equinox because reformer pilates is a different workout, it's $49 a month. Don't say it."
+   },
+   {
+    "timestamp": "2026-09-09",
+    "text": "Sweetgreen $17.45 again"
+   },
+   {
+    "timestamp": "2026-09-10",
+    "text": "Okay. I bought the Bottega Andiamo. $3,800. Before you judge me: I NEED it for client meetings, you cannot walk into a pitch with a canvas tote. It's an investment piece. It's basically a work expense. Sapphire is at $13,110.90 now, which, fine."
+   },
+   {
+    "timestamp": "2026-09-11",
+    "text": "Woke up feeling sick about the bag. Not returning it though. It's so pretty."
+   },
+   {
+    "timestamp": "2026-09-12",
+    "text": "Two cocktails at the new place on Valencia, $54 total, SF is insane. Then a $31.20 Uber home because heels."
+   },
+   {
+    "timestamp": "2026-09-14",
+    "text": "Whole Foods, $96.40. Groceries are a need, see, I'm being responsible."
+   },
+   {
+    "timestamp": "2026-09-15",
+    "text": "Renter's insurance auto-renewed, $180 for the year. Feels pointless since nothing has ever happened to my apartment."
+   },
+   {
+    "timestamp": "2026-09-16",
+    "text": "Sephora haul: moisturizer $68, the Dior lip oil $40, new foundation $52. The moisturizer is skincare which is basically health."
+   },
+   {
+    "timestamp": "2026-09-18",
+    "text": "Sweetgreen $17.45"
+   },
+   {
+    "timestamp": "2026-09-19",
+    "text": "Rooftop bar for Jess's birthday. My tab was $112. I genuinely do not remember ordering that much."
+   },
+   {
+    "timestamp": "2026-09-21",
+    "text": "Paid $1,500 on the Sapphire this month instead of the minimum!! Balance is $12,261.95 now."
+   },
+   {
+    "timestamp": "2026-09-22",
+    "text": "My sister and I made a deal. I'm paying off the Sapphire completely by June 30 next year. $1,500 a month minimum. I'm serious this time. Like actually."
+   },
+   {
+    "timestamp": "2026-09-24",
+    "text": "Sweetgreen $17.45. I know. I KNOW."
+   },
+   {
+    "timestamp": "2026-09-26",
+    "text": "Saw the Loewe puzzle bag in person today. $3,900. I did NOT buy it. Growth."
+   },
+   {
+    "timestamp": "2026-09-28",
+    "text": "DoorDash Thai, $42.80. Too tired to function."
+   },
+   {
+    "timestamp": "2026-10-01",
+    "text": "Rent paid, meds refilled, therapy is Tuesday. Look at me adulting."
+   },
+   {
+    "timestamp": "2026-10-02",
+    "text": "Nordstrom fall sale. Got the Stuart Weitzman boots, $498 down from $695, on the Nordstrom card obviously. Card's at $1,838 now."
+   },
+   {
+    "timestamp": "2026-10-04",
+    "text": "Whole Foods $88.15"
+   },
+   {
+    "timestamp": "2026-10-05",
+    "text": "Equinox raised dues to $285. Still non-negotiable. Still my mental health."
+   },
+   {
+    "timestamp": "2026-10-07",
+    "text": "Client lunch at Zuni, $134, but it went on my corporate card so it's not my money for once."
+   },
+   {
+    "timestamp": "2026-10-09",
+    "text": "Gel mani, $65 with tip. Needed for the pitch on Friday."
+   },
+   {
+    "timestamp": "2026-10-10",
+    "text": "Wine bar date. $96 and he did not even offer to split. Not seeing him again."
+   },
+   {
+    "timestamp": "2026-10-12",
+    "text": "Sweetgreen $17.45"
+   },
+   {
+    "timestamp": "2026-10-13",
+    "text": "Pharmacy says my ADHD meds are $95 a month now because my insurance moved them up a tier. Ridiculous for something I probably don't even need."
+   },
+   {
+    "timestamp": "2026-10-15",
+    "text": "Got the Celine sunglasses, $420. Before anyone says anything, UV protection is a health thing, my eye doctor literally said to wear sunglasses."
+   },
+   {
+    "timestamp": "2026-10-17",
+    "text": "Paid $1,500 on the Sapphire again. Balance after the payment: $11,508.80."
+   },
+   {
+    "timestamp": "2026-10-18",
+    "text": "Moved $1,000 out of savings and threw it at the Sapphire too. Sapphire is at $10,508.80, savings down to $1,600. Scary but good scary."
+   },
+   {
+    "timestamp": "2026-10-20",
+    "text": "Sweetgreen $17.45"
+   },
+   {
+    "timestamp": "2026-10-21",
+    "text": "Therapist says I spend money to regulate my mood. Rude. Correct, but rude. Still feels indulgent paying for it every week."
+   },
+   {
+    "timestamp": "2026-10-23",
+    "text": "Uber to SFO, $58, for Jess's bachelorette in Scottsdale!!"
+   },
+   {
+    "timestamp": "2026-10-26",
+    "text": "Back from Scottsdale. Total damage: flight $340, my share of the Airbnb $620, and $210 for the group dinner and the pool cabana. I need a nap for a week."
+   },
+   {
+    "timestamp": "2026-10-27",
+    "text": "Whole Foods $102.35, restocking after the trip"
+   },
+   {
+    "timestamp": "2026-10-29",
+    "text": "Halloween: I'm going as Carrie Bradshaw so obviously I needed real Manolos. $795. They're an investment, I'll wear them forever. Sapphire's back up to $12,651.60. I know."
+   },
+   {
+    "timestamp": "2026-11-01",
+    "text": "Rent day. Ugh."
+   },
+   {
+    "timestamp": "2026-11-02",
+    "text": "Doing a no-buy November. Step one: cancelled ClassPass, which I used twice in two months."
+   },
+   {
+    "timestamp": "2026-11-04",
+    "text": "Brought lunch from home!!! Tuesday win."
+   },
+   {
+    "timestamp": "2026-11-05",
+    "text": "Sweetgreen $17.45 because I left my lunch on the counter lol"
+   },
+   {
+    "timestamp": "2026-11-07",
+    "text": "No-buy status: only groceries this week. Trader Joe's $64.90."
+   },
+   {
+    "timestamp": "2026-11-09",
+    "text": "GOT A RAISE. 4%!!! Starts with the Nov 14 paycheck."
+   },
+   {
+    "timestamp": "2026-11-10",
+    "text": "Celebrated the raise at Nopa, $146. That doesn't break no-buy, food is a need."
+   },
+   {
+    "timestamp": "2026-11-12",
+    "text": "New insurance plan kicked in this month and my therapy copay is $50 a session now. Treat-yourself tax, I guess."
+   },
+   {
+    "timestamp": "2026-11-15",
+    "text": "Paid $1,500 on the Sapphire. Balance $11,379.95."
+   },
+   {
+    "timestamp": "2026-11-15",
+    "text": "ALSO paid off the Nordstrom card completely!!! $1,838, gone. Cutting it up tonight."
+   },
+   {
+    "timestamp": "2026-11-17",
+    "text": "Sweetgreen $17.45"
+   },
+   {
+    "timestamp": "2026-11-19",
+    "text": "Holiday gifts early to avoid the rush: candle for my mom $48, sweater for my dad $89, a Jellycat for my niece $35."
+   },
+   {
+    "timestamp": "2026-11-21",
+    "text": "Whole Foods $91.25"
+   },
+   {
+    "timestamp": "2026-11-22",
+    "text": "My sister says I also need an emergency fund. Fine. $10,000 by the end of next year, once the card is gone."
+   },
+   {
+    "timestamp": "2026-11-25",
+    "text": "Black Friday preview: the Celine Triomphe is $3,200 and I am NOT buying it. Screenshotting this as proof."
+   },
+   {
+    "timestamp": "2026-11-28",
+    "text": "Okay I caved on ONE thing. Toteme cashmere scarf, $260 down from $340. It's freezing, I genuinely need a scarf."
+   },
+   {
+    "timestamp": "2026-11-30",
+    "text": "Month-end check: Sapphire is at $11,959.25 after the scarf and gifts and some DoorDash I didn't log. Savings is $1,850 because I put $250 in. Small wins!!"
+   }
+  ],
+  "facts": [
+   "Take-home income: $7,166/mo",
+   "Current budget: needs $3,137 (44%), wants $285 (4%), savings $1,500 (21%), unassigned $2,244 (31%)",
+   "Essential costs (never cut): Rent $2,350/mo; Phone bill $85/mo; Internet $60/mo; PG&E $70/mo; ADHD medication $95/mo; Therapy copay $217/mo; Renter's insurance $15/mo; Sapphire card (minimum payment) $245/mo",
+   "Discretionary spending: Equinox membership $285/mo",
+   "Debts: Sapphire card $11,959 at 27.49% APR, minimum $245/mo",
+   "Cash savings: $1,850 = 0.6 months of essential costs (guideline: 3)",
+   "Goal: Pay off Sapphire card $12,262 by Jun 2027: OFF TRACK, needs $1,752/mo (now $0/mo)",
+   "Goal: Emergency fund $10,000 by Dec 2027: OFF TRACK, needs $769/mo (now $0/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 440.58
+}

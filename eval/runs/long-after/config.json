@@ -1,0 +1,22 @@
+{
+ "args": {
+  "cmd": "run",
+  "scenarios": [
+   "eval/scenarios-longform"
+  ],
+  "systems": "deterministic",
+  "mode": "episode",
+  "memory": "full_history,rolling_summary,structured_temporal,transcript_retrieval",
+  "judge": false,
+  "samples": 1,
+  "no_examples": false,
+  "limit": null,
+  "filter": null,
+  "workers": 2,
+  "overwrite": false,
+  "out": "eval/runs/long-after",
+  "fn": null
+ },
+ "agent_model": null,
+ "judge_model": null
+}

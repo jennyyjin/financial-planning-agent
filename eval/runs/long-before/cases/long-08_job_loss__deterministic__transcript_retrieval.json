@@ -1,0 +1,3164 @@
+{
+ "scenario_id": "long-08_job_loss",
+ "archetype": "longform",
+ "tags": [
+  "longform"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "transcript_retrieval",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 109.25,
+   "actual": 109.25,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 300.0,
+   "actual": 300.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": -409.25,
+   "actual": -409.25,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 0.0
+   },
+   "actual": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 0.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 109.25,
+   "actual": 109.25,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 109.25,
+   "actual": 109.25,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 750.0
+   },
+   "actual": {
+    "need_max": 0.0,
+    "want_max": 0.0,
+    "savings_min": 750.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 109.25,
+   "actual": 109.25,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 109.25,
+   "actual": 109.25,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Trip to Lisbon]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 750.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Trip to Lisbon]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Trip to Lisbon]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Trip to Lisbon]",
+   "group": "goals",
+   "passed": true,
+   "expected": 750.0,
+   "actual": 750.0,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Trip to Lisbon]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Trip to Lisbon]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.required_monthly[Trip to Lisbon]",
+   "group": "goals",
+   "passed": true,
+   "expected": 750.0,
+   "actual": 750.0,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Trip to Lisbon]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Trip to Lisbon]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.required_monthly[Trip to Lisbon]",
+   "group": "goals",
+   "passed": true,
+   "expected": 750.0,
+   "actual": 750.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "at_risk",
+   "actual": "at_risk",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Trip to Lisbon]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "trip to lisbon",
+    "goal:trip-to-lisbon"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": false,
+   "expected": 7063.3333,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 2525.6667,
+   "actual": 109.25,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 36.48,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 865.0,
+   "actual": 300.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[Lisbon trip]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 2525.6667,
+   "actual": 109.25,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 36.48,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 4501.1867,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[Lisbon trip]",
+   "group": "e2e",
+   "passed": false,
+   "expected": "met",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 2525.6667,
+   "actual": 109.25,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 36.48,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 4501.1867,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": false,
+   "expected": true,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[Lisbon trip]",
+   "group": "e2e",
+   "passed": false,
+   "expected": "met",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": false,
+   "expected": "needs_attention",
+   "actual": "at_risk",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 1,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 1.0,
+     "item_f1": 0.9090909090909091,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Car Payment'"
+     ]
+    }
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9,
+     "item_recall": 1.0,
+     "item_f1": 0.9473684210526316,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Car Payment'"
+     ]
+    }
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 1.0,
+     "item_f1": 0.9600000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Car Payment'"
+     ]
+    }
+   },
+   {
+    "turn": 5,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8695652173913043,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Car insurance'",
+      "debts: missing 'Auto loan'",
+      "debts: extra 'Car Loan'"
+     ]
+    }
+   },
+   {
+    "turn": 6,
+    "event": "set_goal",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.8461538461538461,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Car insurance'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 7,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.8333333333333333,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 5.060728744948477e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Health insurance (employer)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 8,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.7692307692307693,
+     "item_f1": 0.8695652173913044,
+     "amount_acc": 0.6,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 5.060728744948477e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Netflix' is None, expected 17.99",
+      "recurring_expenses: 'Max' is None, expected 16.99",
+      "recurring_expenses: 'Hulu' is None, expected 9.99",
+      "recurring_expenses: 'Gym membership' is None, expected 49.0",
+      "recurring_expenses: missing 'Health insurance (employer)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 9,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.5384615384615384,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Gym membership'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: extra 'Gas'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 10,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.3076923076923077,
+     "item_f1": 0.47058823529411764,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Gym membership'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 11,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.3076923076923077,
+     "item_f1": 0.47058823529411764,
+     "amount_acc": 0.75,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.06249999999999992,
+     "exact": false,
+     "errors": [
+      "income: 'Salary - Corvane Logistics' is 6175.0, expected 6586.666666666666",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Gym membership'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 12,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 0.46153846153846156,
+     "item_f1": 0.6,
+     "amount_acc": 0.5,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.06249999999999992,
+     "exact": false,
+     "errors": [
+      "income: 'Salary - Corvane Logistics' is 6175.0, expected 6586.666666666666",
+      "recurring_expenses: 'Phone' is None, expected 70.0",
+      "recurring_expenses: 'Internet' is None, expected 65.0",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Gym membership'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 13,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8,
+     "item_recall": 0.3076923076923077,
+     "item_f1": 0.4444444444444444,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Gym membership'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: extra 'Groceries'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 14,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.3076923076923077,
+     "item_f1": 0.42105263157894735,
+     "amount_acc": 0.25,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Corvane Logistics'",
+      "recurring_expenses: 'Electric' is None, expected 95.0",
+      "recurring_expenses: 'Phone' is None, expected 70.0",
+      "recurring_expenses: 'Internet' is None, expected 65.0",
+      "recurring_expenses: missing 'Health insurance (employer)'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Gym membership'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "retirement.current_age is None, expected 35"
+     ]
+    }
+   },
+   {
+    "turn": 15,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.3076923076923077,
+     "item_f1": 0.42105263157894735,
+     "amount_acc": 0.25,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Corvane Logistics'",
+      "recurring_expenses: 'Electric' is None, expected 95.0",
+      "recurring_expenses: 'Internet' is None, expected 65.0",
+      "recurring_expenses: 'Phone' is None, expected 70.0",
+      "recurring_expenses: missing 'Health insurance (employer)'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Gym membership'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Emergency vet visit for Biscuit'",
+      "debts: missing 'Auto loan'",
+      "retirement.current_age is None, expected 35"
+     ]
+    }
+   },
+   {
+    "turn": 16,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.2,
+     "item_recall": 0.07692307692307693,
+     "item_f1": 0.1111111111111111,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Corvane Logistics'",
+      "recurring_expenses: missing 'Health insurance (employer)'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Gym membership'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Emergency vet visit for Biscuit'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 17,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.25,
+     "item_recall": 0.07692307692307693,
+     "item_f1": 0.11764705882352941,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Corvane Logistics'",
+      "recurring_expenses: missing 'Health insurance (employer)'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Gym membership'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Gas'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 18,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.25,
+     "item_recall": 0.07692307692307693,
+     "item_f1": 0.11764705882352941,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Corvane Logistics'",
+      "recurring_expenses: missing 'Health insurance (employer)'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Gym membership'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Gas'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 19,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.2,
+     "item_recall": 0.07692307692307693,
+     "item_f1": 0.1111111111111111,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Corvane Logistics'",
+      "recurring_expenses: missing 'Health insurance (employer)'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Gym membership'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Gas'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 20,
+    "event": "remove_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.25,
+     "item_recall": 0.08333333333333333,
+     "item_f1": 0.125,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Health insurance (employer)'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Gym membership'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Gas'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 21,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3333333333333333,
+     "item_recall": 0.08333333333333333,
+     "item_f1": 0.13333333333333333,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Health insurance (employer)'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Gym membership'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 22,
+    "event": "remove_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.16666666666666666,
+     "item_f1": 0.25,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Gym membership'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 23,
+    "event": "remove_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3333333333333333,
+     "item_recall": 0.1111111111111111,
+     "item_f1": 0.16666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 520.0"
+     ]
+    }
+   },
+   {
+    "turn": 24,
+    "event": "set_retirement",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3333333333333333,
+     "item_recall": 0.1111111111111111,
+     "item_f1": 0.16666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 25,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3333333333333333,
+     "item_recall": 0.1111111111111111,
+     "item_f1": 0.16666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 26,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3333333333333333,
+     "item_recall": 0.1111111111111111,
+     "item_f1": 0.16666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 27,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3333333333333333,
+     "item_recall": 0.1111111111111111,
+     "item_f1": 0.16666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 28,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.0,
+     "item_recall": 0.0,
+     "item_f1": 0.0,
+     "amount_acc": null,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Trip to Lisbon'",
+      "savings_goals: missing 'Lisbon trip'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 29,
+    "event": "set_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.2,
+     "item_f1": 0.28571428571428575,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 9400.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 30,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3333333333333333,
+     "item_recall": 0.1,
+     "item_f1": 0.15384615384615383,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is 8812.0, expected 18212.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 31,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3333333333333333,
+     "item_recall": 0.1,
+     "item_f1": 0.15384615384615383,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 18212.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 32,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.4,
+     "item_recall": 0.2,
+     "item_f1": 0.26666666666666666,
+     "amount_acc": 0.5,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "recurring_expenses: 'Rent' is 1200.0, expected 1450.0",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'COBRA'",
+      "recurring_expenses: extra 'Groceries'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 33,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3333333333333333,
+     "item_recall": 0.1,
+     "item_f1": 0.15384615384615383,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Coffee'",
+      "recurring_expenses: extra 'Gas'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 34,
+    "event": "set_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.18181818181818182,
+     "item_f1": 0.26666666666666666,
+     "amount_acc": 0.5,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.9651741293532338,
+     "exact": false,
+     "errors": [
+      "income: 'Contract - Pallet & Pine' is 151.66666666666666, expected 2275.0",
+      "income: missing 'Unemployment benefits'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Coffee'",
+      "recurring_expenses: extra 'Gas'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 35,
+    "event": "scale_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.36363636363636365,
+     "item_f1": 0.4705882352941177,
+     "amount_acc": 0.25,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "income: missing 'Contract - Pallet & Pine'",
+      "recurring_expenses: 'Electric' is None, expected 95.0",
+      "recurring_expenses: 'Internet' is None, expected 65.0",
+      "recurring_expenses: 'Phone' is None, expected 70.0",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Gas'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 36,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.18181818181818182,
+     "item_f1": 0.26666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "income: missing 'Contract - Pallet & Pine'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Coffee'",
+      "recurring_expenses: extra 'Gas'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 37,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.09090909090909091,
+     "item_f1": 0.15384615384615385,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "income: missing 'Contract - Pallet & Pine'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Groceries'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 38,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.25,
+     "item_recall": 0.09090909090909091,
+     "item_f1": 0.13333333333333333,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "income: missing 'Contract - Pallet & Pine'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Coffee'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Running shoes'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 39,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.18181818181818182,
+     "item_f1": 0.28571428571428575,
+     "amount_acc": 0.5,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "income: missing 'Contract - Pallet & Pine'",
+      "recurring_expenses: 'Rent' is 0.0, expected 1450.0",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'COBRA'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 40,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.0,
+     "item_recall": 0.0,
+     "item_f1": 0.0,
+     "amount_acc": null,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "income: missing 'Contract - Pallet & Pine'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "one_time_expenses: extra 'Trip to Lisbon'",
+      "savings_goals: missing 'Lisbon trip'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 41,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3333333333333333,
+     "item_recall": 0.09090909090909091,
+     "item_f1": 0.14285714285714288,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "income: missing 'Contract - Pallet & Pine'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Gas'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 42,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.09090909090909091,
+     "item_f1": 0.15384615384615385,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "income: missing 'Contract - Pallet & Pine'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Groceries'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 43,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.3333333333333333,
+     "item_recall": 0.09090909090909091,
+     "item_f1": 0.14285714285714288,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "income: missing 'Contract - Pallet & Pine'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Coffee'",
+      "recurring_expenses: extra 'Gas'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 44,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.18181818181818182,
+     "item_f1": 0.3076923076923077,
+     "amount_acc": 0.5,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "income: missing 'Contract - Pallet & Pine'",
+      "recurring_expenses: 'Electric' is 128.0, expected 95.0",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 45,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.0,
+     "item_recall": 0.0,
+     "item_f1": 0.0,
+     "amount_acc": null,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "income: missing 'Contract - Pallet & Pine'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "one_time_expenses: extra 'Trip to Lisbon'",
+      "savings_goals: missing 'Lisbon trip'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 46,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.09090909090909091,
+     "item_f1": 0.15384615384615385,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "income: missing 'Contract - Pallet & Pine'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'Haircut'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 47,
+    "event": "remove_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.0,
+     "item_recall": 0.0,
+     "item_f1": 0.0,
+     "amount_acc": null,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "one_time_expenses: extra 'Trip to Lisbon'",
+      "savings_goals: missing 'Lisbon trip'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 17012.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 48,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.3,
+     "item_f1": 0.4285714285714285,
+     "amount_acc": 0.3333333333333333,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "recurring_expenses: 'Rent' is None, expected 1450.0",
+      "recurring_expenses: 'Car insurance' is None, expected 84.0",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: extra 'COBRA'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 15512.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 49,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.18181818181818182,
+     "item_f1": 0.3076923076923077,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 0.2274881516587677,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 15512.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 50,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.18181818181818182,
+     "item_f1": 0.28571428571428575,
+     "amount_acc": 0.5,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: 'Salary - Halberd Freight' is None, expected 7063.333333333333",
+      "income: missing 'Unemployment benefits'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "one_time_expenses: extra 'Celebration dinner with my sister'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 15512.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 51,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.16666666666666666,
+     "item_f1": 0.2857142857142857,
+     "amount_acc": 0.5,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "income: missing 'Salary - Halberd Freight'",
+      "recurring_expenses: 'Health insurance (Halberd)' is 172.0, expected 372.66666666666663",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 15512.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 52,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.08333333333333333,
+     "item_f1": 0.14285714285714285,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Unemployment benefits'",
+      "income: missing 'Salary - Halberd Freight'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: missing 'Health insurance (Halberd)'",
+      "recurring_expenses: extra 'Groceries'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 15512.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 53,
+    "event": "remove_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.0,
+     "item_recall": 0.0,
+     "item_f1": 0.0,
+     "amount_acc": null,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Halberd Freight'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: missing 'Health insurance (Halberd)'",
+      "one_time_expenses: extra 'Trip to Lisbon'",
+      "savings_goals: missing 'Lisbon trip'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 15512.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 52000.0",
+      "retirement.monthly_contribution is None, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 54,
+    "event": "set_retirement",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.0,
+     "item_recall": 0.0,
+     "item_f1": 0.0,
+     "amount_acc": null,
+     "label_acc": null,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Halberd Freight'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (COBRA)'",
+      "recurring_expenses: missing 'Health insurance (Halberd)'",
+      "one_time_expenses: extra 'Trip to Lisbon'",
+      "savings_goals: missing 'Lisbon trip'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 15512.0",
+      "retirement.current_age is None, expected 35"
+     ]
+    }
+   },
+   {
+    "turn": 55,
+    "event": "remove_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.0,
+     "item_recall": 0.0,
+     "item_f1": 0.0,
+     "amount_acc": null,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Halberd Freight'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (Halberd)'",
+      "one_time_expenses: extra 'Trip to Lisbon'",
+      "savings_goals: missing 'Lisbon trip'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 15512.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 49800.0",
+      "retirement.monthly_contribution is None, expected 565.0"
+     ]
+    }
+   },
+   {
+    "turn": 56,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.18181818181818182,
+     "item_f1": 0.28571428571428575,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Halberd Freight'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (Halberd)'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 15512.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 49800.0",
+      "retirement.monthly_contribution is None, expected 565.0"
+     ]
+    }
+   },
+   {
+    "turn": 57,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.09090909090909091,
+     "item_f1": 0.15384615384615385,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Halberd Freight'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (Halberd)'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: extra 'Coffee'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 15512.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 49800.0",
+      "retirement.monthly_contribution is None, expected 565.0"
+     ]
+    }
+   },
+   {
+    "turn": 58,
+    "event": "change_goal",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.09090909090909091,
+     "item_f1": 0.16666666666666669,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Halberd Freight'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (Halberd)'",
+      "recurring_expenses: missing 'Max'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 15512.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 49800.0",
+      "retirement.monthly_contribution is None, expected 565.0"
+     ]
+    }
+   },
+   {
+    "turn": 59,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.09090909090909091,
+     "item_f1": 0.15384615384615385,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Halberd Freight'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (Halberd)'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: extra 'Gas'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 15512.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 49800.0",
+      "retirement.monthly_contribution is None, expected 565.0"
+     ]
+    }
+   },
+   {
+    "turn": 60,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.0,
+     "item_recall": 0.0,
+     "item_f1": 0.0,
+     "amount_acc": null,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Halberd Freight'",
+      "income: extra 'Halberd'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (Halberd)'",
+      "recurring_expenses: missing 'Max'",
+      "one_time_expenses: extra 'Trip to Lisbon'",
+      "savings_goals: missing 'Lisbon trip'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 15512.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 49800.0",
+      "retirement.monthly_contribution is None, expected 565.0"
+     ]
+    }
+   },
+   {
+    "turn": 61,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 0.09090909090909091,
+     "item_f1": 0.15384615384615385,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 0.3333333333333333,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Salary - Halberd Freight'",
+      "recurring_expenses: missing 'Rent'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Netflix'",
+      "recurring_expenses: missing 'Phone'",
+      "recurring_expenses: missing 'Internet'",
+      "recurring_expenses: missing 'Electric'",
+      "recurring_expenses: missing 'Health insurance (Halberd)'",
+      "recurring_expenses: missing 'Max'",
+      "recurring_expenses: extra 'Groceries'",
+      "debts: missing 'Auto loan'",
+      "current_savings_balance is None, expected 15512.0",
+      "retirement.current_age is None, expected 35",
+      "retirement.current_balance is None, expected 49800.0",
+      "retirement.monthly_contribution is None, expected 565.0"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 6586.666666666666,
+    "expected": 6586.67
+   },
+   {
+    "turn": 0,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     411.66666666666663
+    ],
+    "expected": 411.67
+   },
+   {
+    "turn": 1,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1450.0
+    ],
+    "expected": 1450.0
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     14200.0
+    ],
+    "expected": 14200.0
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     389.0,
+     138.0
+    ],
+    "expected": 138.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     49.0
+    ],
+    "expected": 49.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     17.99
+    ],
+    "expected": 17.99
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     9.99
+    ],
+    "expected": 9.99
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     16.99
+    ],
+    "expected": 16.99
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     70.0
+    ],
+    "expected": 70.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     65.0
+    ],
+    "expected": 65.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     95.0
+    ],
+    "expected": 95.0
+   },
+   {
+    "turn": 5,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 9400.0,
+    "expected": 9400.0
+   },
+   {
+    "turn": 5,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 520.0,
+    "expected": 520.0
+   },
+   {
+    "turn": 6,
+    "event": "set_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     4500.0
+    ],
+    "expected": 4500.0
+   },
+   {
+    "turn": 20,
+    "event": "remove_income",
+    "passed": true,
+    "stale": false,
+    "actual": 0,
+    "expected": 0.0
+   },
+   {
+    "turn": 22,
+    "event": "remove_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     742.0
+    ],
+    "expected": 742.0
+   },
+   {
+    "turn": 23,
+    "event": "remove_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 23,
+    "event": "remove_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 23,
+    "event": "remove_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 24,
+    "event": "set_retirement",
+    "passed": false,
+    "stale": false,
+    "actual": null,
+    "expected": 0.0
+   },
+   {
+    "turn": 24,
+    "event": "set_retirement",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     4500.0
+    ],
+    "expected": 4500.0
+   },
+   {
+    "turn": 29,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 2080.0,
+    "expected": 2080.0
+   },
+   {
+    "turn": 30,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": 8812.0,
+    "expected": 18212.0
+   },
+   {
+    "turn": 32,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": null,
+    "expected": 17012.0
+   },
+   {
+    "turn": 34,
+    "event": "set_income",
+    "passed": false,
+    "stale": false,
+    "actual": 151.66666666666666,
+    "expected": 4355.0
+   },
+   {
+    "turn": 35,
+    "event": "scale_income",
+    "passed": false,
+    "stale": false,
+    "actual": 0,
+    "expected": 3271.67
+   },
+   {
+    "turn": 36,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     84.0
+    ],
+    "expected": 84.0
+   },
+   {
+    "turn": 47,
+    "event": "remove_income",
+    "passed": false,
+    "stale": false,
+    "actual": 0,
+    "expected": 2080.0
+   },
+   {
+    "turn": 47,
+    "event": "remove_income",
+    "passed": false,
+    "stale": false,
+    "actual": 0,
+    "expected": 2080.0
+   },
+   {
+    "turn": 48,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": null,
+    "expected": 15512.0
+   },
+   {
+    "turn": 49,
+    "event": "set_income",
+    "passed": false,
+    "stale": false,
+    "actual": 7063.333333333333,
+    "expected": 9143.33
+   },
+   {
+    "turn": 51,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 372.67
+   },
+   {
+    "turn": 53,
+    "event": "remove_income",
+    "passed": false,
+    "stale": false,
+    "actual": 0,
+    "expected": 7063.33
+   },
+   {
+    "turn": 54,
+    "event": "set_retirement",
+    "passed": true,
+    "stale": false,
+    "actual": 565.0,
+    "expected": 565.0
+   },
+   {
+    "turn": 56,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     18.49
+    ],
+    "expected": 18.49
+   },
+   {
+    "turn": 58,
+    "event": "change_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     4500.0
+    ],
+    "expected": 4500.0
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your plan is at risk and needs changes soon. In your current budget, your saving goal is off track and cash runs negative in 12 of the next 12 months. We suggest the 50/30/20 budget, which leaves 1 goal off track.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $109, wants $0 and savings $0 per month out of $0 take-home pay.",
+    "impact": "Gives every dollar of income a planned use."
+   },
+   {
+    "title": "Raise Trip to Lisbon savings to $750/mo",
+    "detail": "At $300/mo in your current budget, Trip to Lisbon reaches $1,800 of its $4,500 target by May 2027, $2,700 short.",
+    "impact": "Even the 50/30/20 budget leaves it $4,500 short; consider a later deadline or a smaller target."
+   },
+   {
+    "title": "Build a 3-month emergency fund",
+    "detail": "Your $0 of savings covers 0.0 months of needs; the guideline is 3 months, or $328. The 50/30/20 budget has no money left to set aside for it.",
+    "impact": "A cash cushion keeps an unexpected bill from turning into high-interest debt."
+   }
+  ],
+  "strengths": [
+   "You carry no debt."
+  ],
+  "risks": [
+   "Your current budget runs out of cash in 12 of the next 12 months.",
+   "Retirement could not be projected because your retirement details are missing.",
+   "Your savings cover only 0.0 months of needs.",
+   "The 50/30/20 budget cannot fully meet its targets (misses need by $109/mo).",
+   "The Goals + 5:3 budget cannot fully meet its targets (misses need by $109/mo, savings by $750/mo).",
+   "The 50/30/20 budget cannot fully fund: Trip to Lisbon.",
+   "Data note: No usable income; budget shares cannot be computed."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Trip to Lisbon savings: cut from $300 to $0/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-05-04",
+    "text": "Morning. Figured it's time I stopped running my finances on vibes. I'm 35, ops analyst at Corvane Logistics, paid every other Friday. The check is $3,040 after taxes, then my health insurance comes out of it, $190 a paycheck, so what actually lands is $2,850. Life's good. Let's get organized."
+   },
+   {
+    "timestamp": "2026-05-04",
+    "text": "Rent is $1,450 a month for a one-bedroom in Clintonville. Biscuit (dog, 4, professional napper) gets the couch, I get the rest."
+   },
+   {
+    "timestamp": "2026-05-04",
+    "text": "Car: 2022 Mazda3, still owe $14,200 on it at 6.4%, payment's $389 a month. Insurance on it is another $138 a month."
+   },
+   {
+    "timestamp": "2026-05-04",
+    "text": "Subscriptions, the embarrassing part: gym $49/month (I go. Mostly.), Netflix $17.99, Hulu $9.99, Max $16.99. I know. Three streaming services for one guy and a dog."
+   },
+   {
+    "timestamp": "2026-05-04",
+    "text": "Phone $70, internet $65, electric runs about $95 but it bounces around with the AC."
+   },
+   {
+    "timestamp": "2026-05-04",
+    "text": "$9,400 in a high-yield savings account. 401k is at about $52,000 and I put in roughly $520 a month (6%)."
+   },
+   {
+    "timestamp": "2026-05-05",
+    "text": "Goal: Lisbon next spring. $4,500 by May 1, 2027. I'll set aside $300 a month. Medium priority, it's a trip, not a kidney."
+   },
+   {
+    "timestamp": "2026-05-06",
+    "text": "Coffee from the place by the office, $4.75. Same order for three years. They start making it when I walk in."
+   },
+   {
+    "timestamp": "2026-05-08",
+    "text": "Kroger run: $112.40. Biscuit's food is in there too, $38 of it, the fancy salmon one because he has a sensitive stomach and a sense of entitlement."
+   },
+   {
+    "timestamp": "2026-05-11",
+    "text": "Gas, $48.20."
+   },
+   {
+    "timestamp": "2026-05-13",
+    "text": "Team lunch, my share $18.60. We're celebrating closing out the Q2 carrier contracts early. Feeling very employee-of-the-month."
+   },
+   {
+    "timestamp": "2026-05-17",
+    "text": "Beers with the guys after softball, $34. We lost 14-2 but I hit a double, so I count it as a personal win."
+   },
+   {
+    "timestamp": "2026-05-22",
+    "text": "Mid-year review went great. My manager literally used the word \"indispensable.\" Not bragging. (Bragging a little.)"
+   },
+   {
+    "timestamp": "2026-05-25",
+    "text": "Groceries $96.15."
+   },
+   {
+    "timestamp": "2026-05-29",
+    "text": "Coffee $4.75."
+   },
+   {
+    "timestamp": "2026-06-01",
+    "text": "Biscuit ate a sock. $210 at the emergency vet to make him throw it up. He seems proud of himself."
+   },
+   {
+    "timestamp": "2026-06-05",
+    "text": "Gas $51.10, ugh."
+   },
+   {
+    "timestamp": "2026-06-17",
+    "text": "Weird all-hands today. Leadership said \"restructuring\" four times and \"family\" twice. Everyone's on Slack pretending to work."
+   },
+   {
+    "timestamp": "2026-06-19",
+    "text": "Skipped the bar tonight. Just in case. Probably nothing."
+   },
+   {
+    "timestamp": "2026-06-22",
+    "text": "Groceries, $88.70. Bought the store brand everything. Again, just in case."
+   },
+   {
+    "timestamp": "2026-06-26",
+    "text": "They laid off 40 of us today. Me included. 20-minute Zoom, then my laptop locked. Today was my last day, final paycheck comes next Friday and that's it. \"Indispensable.\" Cool."
+   },
+   {
+    "timestamp": "2026-06-26",
+    "text": "severance is 8 weeks, paid as a lump sum in a couple weeks they said. i have no idea what it'll be after taxes. i should sleep. i'm not going to sleep."
+   },
+   {
+    "timestamp": "2026-06-28",
+    "text": "COBRA packet came. To keep the exact same plan I had, it's $742 a month starting July 1, because my work insurance ends June 30. Same doctors, same card, four times the price. Paying it anyway. Biscuit isn't the only one in this house who needs a doctor."
+   },
+   {
+    "timestamp": "2026-06-28",
+    "text": "Cancelled the gym, Hulu, and Max tonight. Kept Netflix because I'm not a monster. Running outside is free and Biscuit is a better trainer anyway."
+   },
+   {
+    "timestamp": "2026-06-29",
+    "text": "No paycheck means no 401k contributions, obviously. And I'm pausing the Lisbon money. Not cancelling the trip. Pausing."
+   },
+   {
+    "timestamp": "2026-06-29",
+    "text": "Filed for unemployment. The state website looks like it was built in 2003 and judged me for every answer."
+   },
+   {
+    "timestamp": "2026-07-01",
+    "text": "Made coffee at home. Probably saving like $25 a week. Look at me, a financial genius."
+   },
+   {
+    "timestamp": "2026-07-03",
+    "text": "last paycheck hit. weird feeling. like watching the last bus leave."
+   },
+   {
+    "timestamp": "2026-07-05",
+    "text": "Groceries $74.30. Rice, beans, eggs, a rotisserie chicken. Biscuit's food is the only premium thing in this cart."
+   },
+   {
+    "timestamp": "2026-07-08",
+    "text": "Unemployment approved: $480 a week, first payment covers the week starting July 13. They don't withhold taxes unless you opt in, and I didn't, so that's before taxes. I'll deal with it in April."
+   },
+   {
+    "timestamp": "2026-07-09",
+    "text": "Severance landed: $8,812 after taxes. Moved every cent straight into savings. That's the \"do not touch unless the house is on fire\" money now."
+   },
+   {
+    "timestamp": "2026-07-12",
+    "text": "applied to 14 jobs this week. 2 rejections, 12 silences. one of the rejections came 9 minutes after i applied. a robot read my resume and laughed."
+   },
+   {
+    "timestamp": "2026-07-14",
+    "text": "Moved $1,200 from savings to checking to cover rent plus the first COBRA bill. Watching that number go down hurts in a physical way."
+   },
+   {
+    "timestamp": "2026-07-16",
+    "text": "Gas, $39.80. Barely driving these days, mostly to the park."
+   },
+   {
+    "timestamp": "2026-07-18",
+    "text": "Small win. A former coworker's startup, Pallet & Pine, needs someone to untangle their warehouse ops. 15 hours a week at $35/hr for about six weeks, 1099, starting Monday. It's not a job. But it's not nothing."
+   },
+   {
+    "timestamp": "2026-07-21",
+    "text": "Reported the contract hours to unemployment like a good citizen. Benefit drops to $230 a week while I'm working it."
+   },
+   {
+    "timestamp": "2026-07-23",
+    "text": "Called around and switched the car insurance to a pay-per-mile plan since the car mostly sits there now. $84 a month instead of $138."
+   },
+   {
+    "timestamp": "2026-07-26",
+    "text": "Groceries $81.55."
+   },
+   {
+    "timestamp": "2026-07-30",
+    "text": "Bought a used pair of running shoes off a neighbor for $40 since I'm a \"runs outside\" guy now."
+   },
+   {
+    "timestamp": "2026-08-02",
+    "text": "i keep doing the math. savings minus cobra minus rent divided by however many months. i don't love any of the answers. biscuit put his head on my knee like he knows."
+   },
+   {
+    "timestamp": "2026-08-06",
+    "text": "Got a second interview at Halberd Freight!! Trying not to get excited. Failing."
+   },
+   {
+    "timestamp": "2026-08-09",
+    "text": "Gas $42.65. Drove to Halberd for the in-person round. Wore the good shirt."
+   },
+   {
+    "timestamp": "2026-08-13",
+    "text": "Groceries $79.20. Chili week. Big pot, five dinners, zero joy, zero dollars wasted."
+   },
+   {
+    "timestamp": "2026-08-18",
+    "text": "Third round at Halberd. Panel interview, five people, one of them asked me to \"walk them through a time I failed.\" Sir, I am currently living it. (I did not say that.)"
+   },
+   {
+    "timestamp": "2026-08-22",
+    "text": "electric bill was $128 this month. the AC and me being home all day. great."
+   },
+   {
+    "timestamp": "2026-08-26",
+    "text": "halberd's gone quiet. checking my email every four minutes. biscuit and i went on a two-hour walk just to not be near the laptop."
+   },
+   {
+    "timestamp": "2026-08-29",
+    "text": "Haircut, $22 at the cheap place. If they call me in I want to look like someone you'd give a badge to."
+   },
+   {
+    "timestamp": "2026-09-04",
+    "text": "Pallet & Pine contract wrapped today. They said they'd call if more comes up. Reported it, so unemployment goes back to the full $480 next week."
+   },
+   {
+    "timestamp": "2026-09-06",
+    "text": "Pulled another $1,500 from savings. Rent, COBRA, car payment. Sigh."
+   },
+   {
+    "timestamp": "2026-09-09",
+    "text": "OFFER. Halberd Freight. Senior ops analyst. $3,260 every two weeks after taxes, insurance comes out of that same as before. Start date September 28. I said yes before she finished the sentence. I'm sitting in the car in their parking lot shaking."
+   },
+   {
+    "timestamp": "2026-09-09",
+    "text": "Celebration dinner with my sister, $68.40. She cried more than I did."
+   },
+   {
+    "timestamp": "2026-09-12",
+    "text": "Benefits paperwork: Halberd insurance starts October 1, $172 a paycheck. I'll cancel COBRA the second it kicks in."
+   },
+   {
+    "timestamp": "2026-09-16",
+    "text": "Groceries $102.90. Bought real coffee beans. Things are looking up."
+   },
+   {
+    "timestamp": "2026-09-28",
+    "text": "First day done. Badge photo is terrible, people are nice, the coffee machine is free. Told the unemployment office I'm officially employed, so that's done."
+   },
+   {
+    "timestamp": "2026-09-29",
+    "text": "Enrolled in the Halberd 401k at 6%, which works out to about $565 a month. Checked the old balance while I was at it: $49,800. The market and I had a rough summer."
+   },
+   {
+    "timestamp": "2026-10-01",
+    "text": "New insurance is live. Cancelled COBRA this morning. Best phone call I've made all year."
+   },
+   {
+    "timestamp": "2026-10-03",
+    "text": "Treating myself: Max is back. It's $18.49 now apparently, they raised it while I was gone. Hulu can stay dead."
+   },
+   {
+    "timestamp": "2026-10-05",
+    "text": "Coffee $5.25. Different place now, near the new office. They don't know my order yet. Give it time."
+   },
+   {
+    "timestamp": "2026-10-08",
+    "text": "Restarting the Lisbon fund at $300 a month. Pushing the trip to next fall though, let's say by September 30, 2027. I need to refill the emergency money first."
+   },
+   {
+    "timestamp": "2026-10-10",
+    "text": "Gas $46.30. Commuting again. Never thought I'd be happy to sit in traffic on 315."
+   },
+   {
+    "timestamp": "2026-10-16",
+    "text": "First Halberd paycheck landed. I just looked at it for a while. Not going to lie, I teared up a bit. Okay. Back to normal. A more careful normal."
+   },
+   {
+    "timestamp": "2026-10-19",
+    "text": "Groceries $109.25, and yes, Biscuit got the salmon food again. He earned it. He was the only one who never panicked."
+   }
+  ],
+  "facts": [
+   "Take-home income: $7,063/mo",
+   "Current budget: needs $2,526 (36%), wants $36 (1%), savings $865 (12%), unassigned $3,636 (51%)",
+   "Essential costs (never cut): Rent $1,450/mo; Car insurance $84/mo; Phone $70/mo; Internet $65/mo; Electric $95/mo; Health insurance (Halberd) $373/mo; Auto loan (minimum payment) $389/mo",
+   "Discretionary spending: Netflix $18/mo; Max $18/mo",
+   "Debts: Auto loan $14,200 at 6.4% APR, minimum $389/mo",
+   "Cash savings: $15,512 = 6.1 months of essential costs (guideline: 3)",
+   "Goal: Lisbon trip $4,500 by Sep 2027: OFF TRACK, needs $409/mo (now $300/mo)",
+   "Retirement: age 35, target None; current budget gets there at about age 46"
+  ]
+ },
+ "seconds": 239.6
+}

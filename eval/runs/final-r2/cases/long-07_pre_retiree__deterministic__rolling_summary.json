@@ -1,0 +1,2465 @@
+{
+ "scenario_id": "long-07_pre_retiree",
+ "archetype": "longform",
+ "tags": [
+  "longform"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "rolling_summary",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 10803.0,
+   "actual": 10803.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2535.9667,
+   "actual": 2535.9667,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 75.0,
+   "actual": 75.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2708.0,
+   "actual": 2708.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 5484.0333,
+   "actual": 5484.0333,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 5401.5,
+    "want_max": 3240.9,
+    "savings_min": 2160.6
+   },
+   "actual": {
+    "need_max": 5401.5,
+    "want_max": 3240.9,
+    "savings_min": 2160.6
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 10803.0,
+   "actual": 10803.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2535.9667,
+   "actual": 2535.9667,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 3240.90",
+   "actual": 75.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 75.0,
+   "actual": 75.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 2160.60",
+   "actual": 8192.0333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 5059.375,
+    "want_max": 3035.625,
+    "savings_min": 2708.0
+   },
+   "actual": {
+    "need_max": 5059.375,
+    "want_max": 3035.625,
+    "savings_min": 2708.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 10803.0,
+   "actual": 10803.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2535.9667,
+   "actual": 2535.9667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 3035.62",
+   "actual": 75.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 75.0,
+   "actual": 75.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 2708.00",
+   "actual": 8192.0333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[New glasses]",
+   "group": "goals",
+   "passed": true,
+   "expected": "no_deadline",
+   "actual": "no_deadline",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[New glasses]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[New glasses]",
+   "group": "goals",
+   "passed": true,
+   "expected": "no_deadline",
+   "actual": "no_deadline",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[New glasses]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[New glasses]",
+   "group": "goals",
+   "passed": true,
+   "expected": "no_deadline",
+   "actual": "no_deadline",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[New glasses]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1600000.0,
+   "actual": 1600000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 73.25",
+   "actual": 63.5833,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1600000.0,
+   "actual": 1600000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 64.83",
+   "actual": 63.25,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 1600000.0,
+   "actual": 1600000.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.matches_target",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 64.83",
+   "actual": 63.25,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": false,
+   "expected": 10272.5,
+   "actual": 10803.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 2411.3333,
+   "actual": 2535.9667,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 425.0,
+   "actual": 75.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 2708.33,
+   "actual": 2708.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 2411.3333,
+   "actual": 2535.9667,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 425.0,
+   "actual": 75.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 7436.1667,
+   "actual": 8192.0333,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 2411.3333,
+   "actual": 2535.9667,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 425.0,
+   "actual": 75.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 7436.1667,
+   "actual": 8192.0333,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 1,
+    "event": "set_retirement",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 3.9246467817753614e-05,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.6666666666666666,
+     "item_f1": 0.6666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 3.9246467817753614e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: extra 'Mortgage payment'"
+     ]
+    }
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.75,
+     "item_f1": 0.75,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.9246467817753614e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "retirement.current_balance is 909900.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 0.8888888888888888,
+     "item_f1": 0.8888888888888888,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.9246467817753614e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "retirement.current_balance is 909900.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 5,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 0.8,
+     "item_f1": 0.8421052631578948,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.9246467817753614e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "retirement.current_balance is 1055650.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 6,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 0.8,
+     "item_f1": 0.8421052631578948,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.9246467817753614e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "retirement.current_balance is 1055650.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 7,
+    "event": "set_retirement",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 0.8,
+     "item_f1": 0.8421052631578948,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.9246467817753614e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "retirement.current_balance is 1203400.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 8,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 0.8,
+     "item_f1": 0.8421052631578948,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.9246467817753614e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "retirement.current_balance is 1203400.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 9,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9,
+     "item_recall": 0.8181818181818182,
+     "item_f1": 0.8571428571428572,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.9246467817753614e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "retirement.current_balance is 1354150.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 10,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9,
+     "item_recall": 0.8181818181818182,
+     "item_f1": 0.8571428571428572,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.9246467817753614e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "retirement.current_balance is 1354150.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 11,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9,
+     "item_recall": 0.8181818181818182,
+     "item_f1": 0.8571428571428572,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.9246467817753614e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "retirement.current_balance is 1504900.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 12,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8695652173913043,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.9246467817753614e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "retirement.current_balance is 1504900.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 13,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 0.8571428571428571,
+     "item_f1": 0.888888888888889,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.9246467817753614e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "retirement.current_balance is 1654650.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 14,
+    "event": "set_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.8666666666666667,
+     "item_f1": 0.8666666666666667,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.085467448307196e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "retirement.current_balance is 1654650.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 15,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.8666666666666667,
+     "item_f1": 0.8666666666666667,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.085467448307196e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: extra 'Garden center purchase'",
+      "retirement.current_balance is 1803400.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 16,
+    "event": "add_one_time",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7647058823529411,
+     "item_recall": 0.8125,
+     "item_f1": 0.787878787878788,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.085467448307196e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: missing 'Alaska cruise'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'Alaska cruise'",
+      "retirement.current_balance is 1803400.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 17,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7222222222222222,
+     "item_recall": 0.8125,
+     "item_f1": 0.7647058823529411,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.085467448307196e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: missing 'Alaska cruise'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "one_time_expenses: extra 'Glasses'",
+      "savings_goals: extra 'Alaska cruise'",
+      "retirement.current_balance is 1954150.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 18,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7368421052631579,
+     "item_recall": 0.875,
+     "item_f1": 0.7999999999999999,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.085467448307196e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'Alaska cruise'",
+      "retirement.current_balance is 1954150.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 19,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7368421052631579,
+     "item_recall": 0.875,
+     "item_f1": 0.7999999999999999,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 3.085467448307196e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'Alaska cruise'",
+      "retirement.current_balance is 2104900.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 20,
+    "event": "set_retirement",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7,
+     "item_recall": 0.875,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'Alaska cruise'",
+      "retirement.current_balance is 2104900.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 21,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7,
+     "item_recall": 0.875,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'Alaska cruise'",
+      "retirement.current_balance is 2154850.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 22,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7,
+     "item_recall": 0.875,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 0.9,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'Alaska cruise'",
+      "retirement.current_balance is 2154850.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 23,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7,
+     "item_recall": 0.875,
+     "item_f1": 0.7777777777777777,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 0.9,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'Alaska cruise'",
+      "retirement.current_balance is 2300000.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 24,
+    "event": "clarify",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5833333333333334,
+     "item_recall": 0.875,
+     "item_f1": 0.7000000000000001,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 0.8,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'Alaska cruise'",
+      "savings_goals: extra 'New glasses'",
+      "retirement.current_balance is 2300000.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 25,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5833333333333334,
+     "item_recall": 0.875,
+     "item_f1": 0.7000000000000001,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 0.9,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'Alaska cruise'",
+      "savings_goals: extra 'New glasses'",
+      "retirement.current_balance is 2348750.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 26,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5833333333333334,
+     "item_recall": 0.875,
+     "item_f1": 0.7000000000000001,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 0.9,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'Alaska cruise'",
+      "savings_goals: extra 'New glasses'",
+      "retirement.current_balance is 2348750.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 27,
+    "event": "change_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6086956521739131,
+     "item_recall": 0.875,
+     "item_f1": 0.717948717948718,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 0.8,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'",
+      "retirement.current_balance is 2348750.0, expected 761150.0"
+     ]
+    }
+   },
+   {
+    "turn": 28,
+    "event": "set_retirement",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5416666666666666,
+     "item_recall": 0.8125,
+     "item_f1": 0.65,
+     "amount_acc": 1.0,
+     "label_acc": 0.8,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: missing 'My salary (net)'",
+      "income: extra 'Civil engineer salary'",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'Alaska cruise'",
+      "savings_goals: extra 'New glasses'",
+      "retirement.current_balance is 588900.0, expected 730100.0"
+     ]
+    }
+   },
+   {
+    "turn": 29,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5652173913043478,
+     "item_recall": 0.8125,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 1.0,
+     "label_acc": 0.9,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: missing 'My salary (net)'",
+      "income: extra 'Employment'",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'"
+     ]
+    }
+   },
+   {
+    "turn": 30,
+    "event": "remove_debt",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5416666666666666,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.6842105263157894,
+     "amount_acc": 0.9230769230769231,
+     "label_acc": 0.8,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'Alaska cruise'",
+      "savings_goals: extra 'New glasses'",
+      "debts: extra 'Mortgage'",
+      "current_savings_balance is 92187.82, expected 73187.82"
+     ]
+    }
+   },
+   {
+    "turn": 31,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5652173913043478,
+     "item_recall": 0.8125,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 0.9230769230769231,
+     "label_acc": 0.8,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Property tax'",
+      "recurring_expenses: missing 'Homeowners insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'",
+      "debts: extra 'Mortgage'"
+     ]
+    }
+   },
+   {
+    "turn": 32,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6,
+     "item_recall": 0.9375,
+     "item_f1": 0.7317073170731707,
+     "amount_acc": 0.9333333333333333,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'",
+      "debts: extra 'Mortgage'"
+     ]
+    }
+   },
+   {
+    "turn": 33,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5769230769230769,
+     "item_recall": 0.9375,
+     "item_f1": 0.7142857142857143,
+     "amount_acc": 0.9333333333333333,
+     "label_acc": 0.8333333333333334,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Lunch at the diner by the courthouse'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'",
+      "debts: extra 'Mortgage'"
+     ]
+    }
+   },
+   {
+    "turn": 34,
+    "event": "set_retirement",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.56,
+     "item_recall": 0.875,
+     "item_f1": 0.6829268292682927,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 0.8181818181818182,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Homeowners insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "recurring_expenses: extra 'Mortgage payment'",
+      "one_time_expenses: extra 'Lunch at the diner by the courthouse'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'",
+      "debts: extra 'Mortgage'",
+      "retirement.current_balance is 73000.0, expected 730100.0"
+     ]
+    }
+   },
+   {
+    "turn": 35,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5833333333333334,
+     "item_recall": 0.875,
+     "item_f1": 0.7000000000000001,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 0.8181818181818182,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Grandchildren's savings gifts'",
+      "recurring_expenses: extra 'Savings for grandchildren'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Lunch at the diner by the courthouse'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'"
+     ]
+    }
+   },
+   {
+    "turn": 36,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5833333333333334,
+     "item_recall": 0.875,
+     "item_f1": 0.7000000000000001,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 0.8181818181818182,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Grandchildren's savings gifts'",
+      "recurring_expenses: extra 'Savings for grandchildren'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lunch at the diner by the courthouse'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'"
+     ]
+    }
+   },
+   {
+    "turn": 37,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5833333333333334,
+     "item_recall": 0.875,
+     "item_f1": 0.7000000000000001,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 0.8181818181818182,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Grandchildren's savings gifts'",
+      "recurring_expenses: extra 'Savings for grandchildren'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lunch at the diner by the courthouse'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'"
+     ]
+    }
+   },
+   {
+    "turn": 38,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.56,
+     "item_recall": 0.875,
+     "item_f1": 0.6829268292682927,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 0.8181818181818182,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Grandchildren's savings gifts'",
+      "recurring_expenses: extra 'Savings for grandchildren'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lunch at the diner by the courthouse'",
+      "one_time_expenses: extra 'Annual physical copay'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'"
+     ]
+    }
+   },
+   {
+    "turn": 39,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.56,
+     "item_recall": 0.875,
+     "item_f1": 0.6829268292682927,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 0.8181818181818182,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Grandchildren's savings gifts'",
+      "recurring_expenses: extra 'Savings for grandchildren'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lunch at the diner by the courthouse'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Annual physical copay'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'"
+     ]
+    }
+   },
+   {
+    "turn": 40,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5384615384615384,
+     "item_recall": 0.875,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 0.8181818181818182,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Grandchildren's savings gifts'",
+      "recurring_expenses: extra 'Savings for grandchildren'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lunch at the diner by the courthouse'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Annual physical copay'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'",
+      "debts: extra 'Mortgage'"
+     ]
+    }
+   },
+   {
+    "turn": 41,
+    "event": "remove_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5416666666666666,
+     "item_recall": 0.8666666666666667,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 0.9230769230769231,
+     "label_acc": 0.8,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Grandchildren's savings gifts'",
+      "recurring_expenses: extra 'Savings for grandchildren'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lunch at the diner by the courthouse'",
+      "one_time_expenses: extra 'Annual physical copay'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'"
+     ]
+    }
+   },
+   {
+    "turn": 42,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.52,
+     "item_recall": 0.8666666666666667,
+     "item_f1": 0.65,
+     "amount_acc": 0.9230769230769231,
+     "label_acc": 0.8,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Church pledge' is need, expected want",
+      "label: 'Phone and internet' is want, expected need",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Grandchildren's savings gifts'",
+      "recurring_expenses: extra 'Savings for grandchildren'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Donation to hospice'",
+      "one_time_expenses: extra 'Annual physical copay'",
+      "one_time_expenses: extra 'Lunch at the diner by the courthouse'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'"
+     ]
+    }
+   },
+   {
+    "turn": 43,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.52,
+     "item_recall": 0.8666666666666667,
+     "item_f1": 0.65,
+     "amount_acc": 0.9230769230769231,
+     "label_acc": 0.8,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Church pledge' is need, expected want",
+      "label: 'Phone and internet' is want, expected need",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Grandchildren's savings gifts'",
+      "recurring_expenses: extra 'Savings for grandchildren'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lunch at the diner by the courthouse'",
+      "one_time_expenses: extra 'Annual physical copay'",
+      "one_time_expenses: extra 'Donation to hospice'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Truck fuel'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'"
+     ]
+    }
+   },
+   {
+    "turn": 44,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5416666666666666,
+     "item_recall": 0.8666666666666667,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 0.9230769230769231,
+     "label_acc": 0.8,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Phone and internet' is want, expected need",
+      "label: 'Church pledge' is need, expected want",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Grandchildren's savings gifts'",
+      "recurring_expenses: extra 'Savings for grandchildren'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lunch at the diner by the courthouse'",
+      "one_time_expenses: extra 'Annual physical copay'",
+      "one_time_expenses: extra 'Donation to hospice'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Granddaughter's art set'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'"
+     ]
+    }
+   },
+   {
+    "turn": 45,
+    "event": "set_retirement",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5416666666666666,
+     "item_recall": 0.8666666666666667,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 0.9230769230769231,
+     "label_acc": 0.8,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Church pledge' is need, expected want",
+      "label: 'Phone and internet' is want, expected need",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Grandchildren's savings gifts'",
+      "recurring_expenses: extra 'Savings for grandchildren'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lunch at the diner by the courthouse'",
+      "one_time_expenses: extra 'Annual physical copay'",
+      "one_time_expenses: extra 'Donation to hospice'",
+      "one_time_expenses: extra 'Oil change and tire rotation on the truck'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Dining out'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'",
+      "retirement.current_balance is None, expected 750200.0"
+     ]
+    }
+   },
+   {
+    "turn": 46,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5652173913043478,
+     "item_recall": 0.8666666666666667,
+     "item_f1": 0.6842105263157895,
+     "amount_acc": 0.9230769230769231,
+     "label_acc": 0.8,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.05164273545874909,
+     "exact": false,
+     "errors": [
+      "income: 'My salary (net)' is 8493.0, expected 7962.499999999999",
+      "label: 'Church pledge' is need, expected want",
+      "label: 'Phone and internet' is want, expected need",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Grandchildren's savings gifts'",
+      "recurring_expenses: extra 'Savings for grandchildren'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Lunch at the diner by the courthouse'",
+      "one_time_expenses: extra 'Annual physical copay'",
+      "one_time_expenses: extra 'Donation to hospice'",
+      "one_time_expenses: extra 'Oil change and tire rotation on the truck'",
+      "one_time_expenses: extra 'New glasses'",
+      "one_time_expenses: extra 'Lawn mower repair'",
+      "one_time_expenses: extra 'Garden center purchases'",
+      "savings_goals: extra 'New glasses'"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 8493.333333333332,
+    "expected": 8493.33
+   },
+   {
+    "turn": 1,
+    "event": "set_retirement",
+    "passed": true,
+    "stale": false,
+    "actual": 2000.0,
+    "expected": 2000.0
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     21300.0
+    ],
+    "expected": 21300.0
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "passed": false,
+    "stale": false,
+    "actual": [
+     1850.0
+    ],
+    "expected": 610.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     125.0
+    ],
+    "expected": 125.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     290.0
+    ],
+    "expected": 290.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     140.0
+    ],
+    "expected": 140.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     118.0
+    ],
+    "expected": 118.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     850.0
+    ],
+    "expected": 850.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     131.67
+    ],
+    "expected": 131.67
+   },
+   {
+    "turn": 5,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     85.0
+    ],
+    "expected": 85.0
+   },
+   {
+    "turn": 6,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 92600.0,
+    "expected": 92600.0
+   },
+   {
+    "turn": 9,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 150.0
+   },
+   {
+    "turn": 12,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     200.0
+    ],
+    "expected": 200.0
+   },
+   {
+    "turn": 13,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     168.0
+    ],
+    "expected": 168.0
+   },
+   {
+    "turn": 13,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     32.0
+    ],
+    "expected": 32.0
+   },
+   {
+    "turn": 14,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 10803.0,
+    "expected": 10803.33
+   },
+   {
+    "turn": 16,
+    "event": "add_one_time",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 9800.0
+   },
+   {
+    "turn": 20,
+    "event": "set_retirement",
+    "passed": true,
+    "stale": false,
+    "actual": 2708.0,
+    "expected": 2708.33
+   },
+   {
+    "turn": 20,
+    "event": "set_retirement",
+    "passed": false,
+    "stale": true,
+    "actual": 10803.0,
+    "expected": 10272.5
+   },
+   {
+    "turn": 26,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     136.67
+    ],
+    "expected": 136.67
+   },
+   {
+    "turn": 27,
+    "event": "change_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     11200.0
+    ],
+    "expected": 11200.0
+   },
+   {
+    "turn": 30,
+    "event": "remove_debt",
+    "passed": false,
+    "stale": true,
+    "actual": [
+     "Mortgage"
+    ],
+    "expected": null
+   },
+   {
+    "turn": 30,
+    "event": "remove_debt",
+    "passed": false,
+    "stale": true,
+    "actual": [
+     "Mortgage payment"
+    ],
+    "expected": null
+   },
+   {
+    "turn": 30,
+    "event": "remove_debt",
+    "passed": false,
+    "stale": true,
+    "actual": 92187.82,
+    "expected": 73187.82
+   },
+   {
+    "turn": 31,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 470.0
+   },
+   {
+    "turn": 31,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [
+     136.66666666666666
+    ],
+    "expected": 140.0
+   },
+   {
+    "turn": 35,
+    "event": "change_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 225.0
+   },
+   {
+    "turn": 36,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 74850.0,
+    "expected": 74850.0
+   },
+   {
+    "turn": 38,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     62.0
+    ],
+    "expected": 62.0
+   },
+   {
+    "turn": 41,
+    "event": "remove_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 43,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     159.0
+    ],
+    "expected": 159.0
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your finances look on track. In your current budget, your saving goal has no deadline, with nothing set aside for it yet. We suggest the 50/30/20 budget (50% of take-home pay for needs, 30% for wants and 20% for savings), which projects retirement around age 63 against your target of 64.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "A good place to start this month: The 50/30/20 budget sets needs $2,536, wants $75 and savings $8,192 per month out of $10,803 take-home pay, a savings rate of 76%. It gives a purpose to the $5,484/mo your current budget leaves unassigned.",
+    "impact": "In this budget, projected retirement age moves from about 64 to about 63."
+   },
+   {
+    "title": "Stay the course on retirement investing",
+    "detail": "The 50/30/20 budget reaches the retirement number of $1,600,000 around age 63, at or before your target of 64.",
+    "impact": "Keeping contributions steady protects that timeline."
+   },
+   {
+    "title": "Protect your savings rate",
+    "detail": "The 50/30/20 budget saves 76% of take-home pay, at or above the 20% guideline.",
+    "impact": "Automating transfers on payday makes the savings happen before spending does."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "You already save 25% of take-home pay, above the 20% guideline.",
+   "You carry no debt.",
+   "Your savings cover 29.5 months of needs, meeting the 3-month emergency-fund guideline.",
+   "Your current budget projects retirement around age 64, at or before your target of 64."
+  ],
+  "risks": [
+   "Data note: Expense 'Phone and internet' is labelled a want but its category 'utilities' is protected; it is counted as a need and will not be cut.",
+   "Data note: Goal 'New glasses' has neither a deadline nor a contribution.",
+   "Data note: One-time expense 'Lunch at the diner by the courthouse' has no date; assumed in the first forecast month."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Retirement contribution: raised from $2,708 to $8,192/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-06-08",
+    "text": "Good morning. My daughter set this up for me and suggested I tell it everything, so I will try. I am 58 years old and I have been a civil engineer with the county for twenty-six years. My wife Carol and I have been talking seriously about retirement, and my plan is to retire at 63. My take-home pay is $3,920 every other Friday."
+   },
+   {
+    "timestamp": "2026-06-08",
+    "text": "As for the retirement accounts: my 401(k) was $612,400 on the last statement, and I have a Roth IRA with $148,750 in it. I put $2,000 a month into the 401(k). The county also matches 4 percent, but I have never counted the match in my own figures and I would rather not start now."
+   },
+   {
+    "timestamp": "2026-06-09",
+    "text": "We still have a little left on the house. The balance is about $21,300 at 3.25 percent. The monthly payment is $1,850; $1,240 of that is principal and interest and $610 goes into escrow for the property taxes and the homeowners insurance. We refinanced in 2012 and I have never regretted it."
+   },
+   {
+    "timestamp": "2026-06-09",
+    "text": "Our homeowners association dues are $375 a quarter. That covers the common areas and the snow plowing, which at my age I am more grateful for every winter."
+   },
+   {
+    "timestamp": "2026-06-10",
+    "text": "The other regular bills, as best I can reckon them. Utilities run about $290 a month. Phone and internet are $140. Cable television is $118, which Carol says is robbery, and she is right. Groceries come to roughly $850 a month for the two of us, more when the grandchildren visit. Car insurance I pay once a year, in March, $1,580 for both cars."
+   },
+   {
+    "timestamp": "2026-06-10",
+    "text": "Medications. Between my blood pressure pill, my statin, and Carol's thyroid medication, we pay about $85 a month out of pocket."
+   },
+   {
+    "timestamp": "2026-06-11",
+    "text": "Savings outside of retirement: $42,600 in our savings account at the credit union, and two CDs of $25,000 each that mature next spring."
+   },
+   {
+    "timestamp": "2026-06-12",
+    "text": "Our advisor at the credit union suggested we aim for $1.6 million in the retirement accounts by the time I stop working. That number sounded enormous to me when she said it, but she walked us through it."
+   },
+   {
+    "timestamp": "2026-06-13",
+    "text": "We spent the afternoon at our grandson's T-ball game. He hit the ball off the tee on the fourth try and ran to third base instead of first. Everyone cheered anyway, which I think is the right approach to T-ball."
+   },
+   {
+    "timestamp": "2026-06-15",
+    "text": "Every month we put $50 into a savings account for each of our 3 grandchildren. It isn't much, but my own grandfather did the same for me and I remember what it meant."
+   },
+   {
+    "timestamp": "2026-06-17",
+    "text": "Had lunch with two fellows I used to work with in the roads division. My share was $34.80."
+   },
+   {
+    "timestamp": "2026-06-19",
+    "text": "Filled the truck this morning, $58.40."
+   },
+   {
+    "timestamp": "2026-06-21",
+    "text": "I should mention that we pledge $200 a month to our church. We have done so for many years and do not intend to stop."
+   },
+   {
+    "timestamp": "2026-06-23",
+    "text": "Carol turns 65 on October 14th, so she will go onto Medicare on November 1st and come off my county health plan. We have been comparing supplemental policies. The Medigap Plan G quote we like is $168 a month, and a Part D drug plan would be about $32 a month. Both would start November 1st."
+   },
+   {
+    "timestamp": "2026-06-25",
+    "text": "Carol worked twenty years at the gas company before she stayed home with her mother, and she has a pension from them. It begins December 1st: $2,310 a month before taxes."
+   },
+   {
+    "timestamp": "2026-06-27",
+    "text": "Carol and I went to the garden center and came home with tomato plants, two hydrangeas, and a bag of mulch that nearly put my back out. $112.75."
+   },
+   {
+    "timestamp": "2026-06-30",
+    "text": "We have finally decided to take the Alaska cruise we have been talking about for twenty years. It sails next June 14th. The travel agent estimates $9,800 for the two of us, all in."
+   },
+   {
+    "timestamp": "2026-07-02",
+    "text": "New glasses. Progressive lenses, since apparently my arms are no longer long enough. $420 after the vision insurance paid its part."
+   },
+   {
+    "timestamp": "2026-07-05",
+    "text": "Fourth of July at our daughter's house yesterday. All three grandchildren, a lot of hot dogs, and fireworks the neighbors set off that I suspect were not entirely legal. I brought my potato salad, as is my duty."
+   },
+   {
+    "timestamp": "2026-07-08",
+    "text": "Gas, $61.20."
+   },
+   {
+    "timestamp": "2026-07-10",
+    "text": "I met with HR today and raised my 401(k) contribution to the maximum, including the catch-up contribution they allow after age 50. For 2026 that is $24,500 plus $8,000, so $32,500 a year, or about $2,708 a month. They estimate my take-home pay will go down by about $245 a paycheck."
+   },
+   {
+    "timestamp": "2026-07-13",
+    "text": "Thirty-four years married as of yesterday. We went to the Italian place where we had our first date, which has changed owners three times but still has the same booths. $96.40 with the tip."
+   },
+   {
+    "timestamp": "2026-07-16",
+    "text": "Our granddaughter turns seven on Saturday. We bought her the art set she has been asking about, $75."
+   },
+   {
+    "timestamp": "2026-07-19",
+    "text": "The lawn mower would not start, so I took it to the small engine shop. $86 for a new carburetor and a tune-up. I could have done it myself thirty years ago."
+   },
+   {
+    "timestamp": "2026-07-22",
+    "text": "The homeowners association voted on a dues increase at last night's meeting. I left before the end, and the treasurer has not sent out the new figures yet."
+   },
+   {
+    "timestamp": "2026-07-24",
+    "text": "Gas, $57.90."
+   },
+   {
+    "timestamp": "2026-07-27",
+    "text": "The HOA letter came. Dues go from $375 to $410 a quarter starting October 1st. They are repaving the pool deck, which I have never once used."
+   },
+   {
+    "timestamp": "2026-07-30",
+    "text": "Carol talked me into a balcony cabin for the cruise. I did not need much talking. The new total is $11,200 instead of $9,800."
+   },
+   {
+    "timestamp": "2026-08-03",
+    "text": "The market has had a poor few weeks. As of Friday the 401(k) is $588,900 and the Roth is $141,200. I know I am not supposed to look, but I looked."
+   },
+   {
+    "timestamp": "2026-08-05",
+    "text": "Carol reminded me tonight that we lived through 2000 and 2008 and came out fine both times. She is usually right about these things. I am going to try to check the accounts once a month and no more."
+   },
+   {
+    "timestamp": "2026-08-14",
+    "text": "We paid off the house this morning. The payoff amount was $19,412.18, and we took it out of the savings account. Carol baked a cake that says FREE AND CLEAR on it in blue icing. I have to admit I got a little choked up."
+   },
+   {
+    "timestamp": "2026-08-17",
+    "text": "Now that there is no escrow, we pay the property tax and the homeowners insurance ourselves. The county bills the property tax once a year, due in November: $5,640. The insurance renews every February, $1,680 for the year."
+   },
+   {
+    "timestamp": "2026-08-20",
+    "text": "Lunch at the diner by the courthouse, $28.60."
+   },
+   {
+    "timestamp": "2026-08-23",
+    "text": "Gas, $59.75."
+   },
+   {
+    "timestamp": "2026-08-26",
+    "text": "Carol and I talked it over at length. Between the dip in the accounts, the cruise, and the fact that I honestly still enjoy my work, I am going to retire at 64 instead of 63. One more year. It feels like the sensible thing."
+   },
+   {
+    "timestamp": "2026-08-29",
+    "text": "With the mortgage gone, we are raising the grandchildren's accounts to $75 each a month."
+   },
+   {
+    "timestamp": "2026-09-01",
+    "text": "Savings account plus the CDs now come to $74,850, after the house payoff."
+   },
+   {
+    "timestamp": "2026-09-03",
+    "text": "Saw the doctor for my annual physical. The $40 copay surprised me because I thought it was covered."
+   },
+   {
+    "timestamp": "2026-09-05",
+    "text": "Good news from the pharmacy: my blood pressure medication has a generic now. Our medications should come to about $62 a month instead of $85."
+   },
+   {
+    "timestamp": "2026-09-08",
+    "text": "Our son called to say he has taken a job in Denver. We are happy for him, though it means the grandchildren will be a plane ride away instead of a twenty-minute drive. Carol is already looking at flights for Thanksgiving."
+   },
+   {
+    "timestamp": "2026-09-10",
+    "text": "Gas, $56.30."
+   },
+   {
+    "timestamp": "2026-09-12",
+    "text": "We finally cancelled the cable. Carol was right all along. We will watch the ball games at our daughter's house."
+   },
+   {
+    "timestamp": "2026-09-15",
+    "text": "We made a donation of $250 to the hospice that cared for my mother in her last months. They were very good to her."
+   },
+   {
+    "timestamp": "2026-09-18",
+    "text": "Carol found a different insurer offering the same Medigap Plan G for $159 a month instead of $168. Same coverage, so she is going with that one. Still starting November 1st."
+   },
+   {
+    "timestamp": "2026-09-21",
+    "text": "Oil change and tire rotation on the truck, $79.95."
+   },
+   {
+    "timestamp": "2026-09-24",
+    "text": "My once-a-month look at the accounts: the 401(k) has come back up to $604,300 and the Roth is at $145,900. I turn 59 at the end of October, which my granddaughter finds hilarious."
+   },
+   {
+    "timestamp": "2026-09-26",
+    "text": "We took the whole family out for brunch before our son leaves for Denver. Eleven of us. $214.60, and worth every cent."
+   }
+  ],
+  "facts": [
+   "Take-home income: $10,272/mo",
+   "Some income may be before-tax pay, so real take-home pay is probably lower",
+   "Current budget: needs $2,411 (23%), wants $425 (4%), savings $2,708 (26%), unassigned $4,728 (46%)",
+   "Essential costs (never cut): HOA dues $137/mo; Utilities $290/mo; Phone and internet $140/mo; Groceries $850/mo; Car insurance $132/mo; Prescription medications $62/mo; Carol's Medigap Plan G $159/mo; Carol's Part D drug plan $32/mo; Property tax $470/mo; Homeowners insurance $140/mo",
+   "Discretionary spending: Grandchildren's savings gifts $225/mo; Church pledge $200/mo",
+   "Debts: none",
+   "Cash savings: $74,850 = 31.0 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Alaska cruise $11,200 in Jun 2027",
+   "Retirement: age 58, target 64; current budget gets there at about age 64"
+  ]
+ },
+ "seconds": 869.94
+}

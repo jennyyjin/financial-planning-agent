@@ -1,0 +1,3796 @@
+{
+ "scenario_id": "long-01_commuter_diary",
+ "archetype": "longform",
+ "tags": [
+  "longform"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "structured_temporal",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 5083.0,
+   "actual": 5083.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1950.0,
+   "actual": 1950.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 29.98,
+   "actual": 29.98,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3103.02,
+   "actual": 3103.02,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 2541.5,
+    "want_max": 1524.8999999999999,
+    "savings_min": 1016.6
+   },
+   "actual": {
+    "need_max": 2541.5,
+    "want_max": 1524.8999999999999,
+    "savings_min": 1016.6
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 5083.0,
+   "actual": 5083.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 644.73,
+   "actual": 644.73,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1950.0,
+   "actual": 1950.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1471.67",
+   "actual": 29.98,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 29.98,
+   "actual": 29.98,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1016.60",
+   "actual": 2458.29,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 3176.875,
+    "want_max": 1906.125,
+    "savings_min": 0.0
+   },
+   "actual": {
+    "need_max": 3176.875,
+    "want_max": 1906.125,
+    "savings_min": 0.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 5083.0,
+   "actual": 5083.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 644.73,
+   "actual": 644.73,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1950.0,
+   "actual": 1950.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1906.12",
+   "actual": 29.98,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 29.98,
+   "actual": 29.98,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 0.00",
+   "actual": 2458.29,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": true,
+   "expected": 5083.0,
+   "actual": 5083.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1950.0,
+   "actual": 1950.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 29.98,
+   "actual": 29.98,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1950.0,
+   "actual": 1950.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 29.98,
+   "actual": 29.98,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 3103.02,
+   "actual": 2458.29,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": true,
+   "expected": 1950.0,
+   "actual": 1950.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": true,
+   "expected": 29.98,
+   "actual": 29.98,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 3103.02,
+   "actual": 2458.29,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 1,
+    "event": "new_job",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 2,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 3,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 4,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 5,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 6,
+    "event": "scale_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 7,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 8,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 9,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 10,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 11,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 1.0,
+     "item_f1": 0.8,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'"
+     ]
+    }
+   },
+   {
+    "turn": 12,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 1.0,
+     "item_f1": 0.6666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'"
+     ]
+    }
+   },
+   {
+    "turn": 13,
+    "event": "rent_change",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.5,
+     "item_recall": 1.0,
+     "item_f1": 0.6666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'"
+     ]
+    }
+   },
+   {
+    "turn": 14,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.4,
+     "item_recall": 1.0,
+     "item_f1": 0.5714285714285715,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'"
+     ]
+    }
+   },
+   {
+    "turn": 15,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.3333333333333333,
+     "item_recall": 1.0,
+     "item_f1": 0.5,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'"
+     ]
+    }
+   },
+   {
+    "turn": 16,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.2857142857142857,
+     "item_recall": 1.0,
+     "item_f1": 0.4444444444444445,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'"
+     ]
+    }
+   },
+   {
+    "turn": 17,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.25,
+     "item_recall": 1.0,
+     "item_f1": 0.4,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'"
+     ]
+    }
+   },
+   {
+    "turn": 18,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.2222222222222222,
+     "item_recall": 1.0,
+     "item_f1": 0.3636363636363636,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'"
+     ]
+    }
+   },
+   {
+    "turn": 19,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.2,
+     "item_recall": 1.0,
+     "item_f1": 0.33333333333333337,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'"
+     ]
+    }
+   },
+   {
+    "turn": 20,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.2,
+     "item_recall": 1.0,
+     "item_f1": 0.33333333333333337,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'"
+     ]
+    }
+   },
+   {
+    "turn": 21,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.2,
+     "item_recall": 1.0,
+     "item_f1": 0.33333333333333337,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'"
+     ]
+    }
+   },
+   {
+    "turn": 22,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.2,
+     "item_recall": 1.0,
+     "item_f1": 0.33333333333333337,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'"
+     ]
+    }
+   },
+   {
+    "turn": 23,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.18181818181818182,
+     "item_recall": 1.0,
+     "item_f1": 0.3076923076923077,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'"
+     ]
+    }
+   },
+   {
+    "turn": 24,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.16666666666666666,
+     "item_recall": 1.0,
+     "item_f1": 0.2857142857142857,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'"
+     ]
+    }
+   },
+   {
+    "turn": 25,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.23076923076923078,
+     "item_recall": 1.0,
+     "item_f1": 0.375,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'"
+     ]
+    }
+   },
+   {
+    "turn": 26,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.21428571428571427,
+     "item_recall": 1.0,
+     "item_f1": 0.35294117647058826,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'"
+     ]
+    }
+   },
+   {
+    "turn": 27,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.2,
+     "item_recall": 1.0,
+     "item_f1": 0.33333333333333337,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'"
+     ]
+    }
+   },
+   {
+    "turn": 28,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.1875,
+     "item_recall": 1.0,
+     "item_f1": 0.3157894736842105,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'"
+     ]
+    }
+   },
+   {
+    "turn": 29,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.17647058823529413,
+     "item_recall": 1.0,
+     "item_f1": 0.3,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'"
+     ]
+    }
+   },
+   {
+    "turn": 30,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.17647058823529413,
+     "item_recall": 1.0,
+     "item_f1": 0.3,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'"
+     ]
+    }
+   },
+   {
+    "turn": 31,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.17647058823529413,
+     "item_recall": 1.0,
+     "item_f1": 0.3,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'"
+     ]
+    }
+   },
+   {
+    "turn": 32,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.16666666666666666,
+     "item_recall": 1.0,
+     "item_f1": 0.2857142857142857,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'"
+     ]
+    }
+   },
+   {
+    "turn": 33,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.15789473684210525,
+     "item_recall": 1.0,
+     "item_f1": 0.2727272727272727,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'"
+     ]
+    }
+   },
+   {
+    "turn": 34,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.15789473684210525,
+     "item_recall": 1.0,
+     "item_f1": 0.2727272727272727,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'"
+     ]
+    }
+   },
+   {
+    "turn": 35,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.1111111111111111,
+     "item_recall": 1.0,
+     "item_f1": 0.19999999999999998,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'"
+     ]
+    }
+   },
+   {
+    "turn": 36,
+    "event": "change_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14285714285714285,
+     "item_recall": 1.0,
+     "item_f1": 0.25,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'"
+     ]
+    }
+   },
+   {
+    "turn": 37,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'"
+     ]
+    }
+   },
+   {
+    "turn": 38,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13333333333333333,
+     "item_recall": 1.0,
+     "item_f1": 0.23529411764705882,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Train fare'"
+     ]
+    }
+   },
+   {
+    "turn": 39,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.12903225806451613,
+     "item_recall": 1.0,
+     "item_f1": 0.2285714285714286,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Train fare'",
+      "one_time_expenses: extra 'Bag of pretzels'",
+      "one_time_expenses: extra 'Ice cream'"
+     ]
+    }
+   },
+   {
+    "turn": 40,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.12903225806451613,
+     "item_recall": 1.0,
+     "item_f1": 0.2285714285714286,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Train fare'",
+      "one_time_expenses: extra 'Bag of pretzels'"
+     ]
+    }
+   },
+   {
+    "turn": 41,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13333333333333333,
+     "item_recall": 1.0,
+     "item_f1": 0.23529411764705882,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Train fare'",
+      "one_time_expenses: extra 'Bag of pretzels'"
+     ]
+    }
+   },
+   {
+    "turn": 42,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14814814814814814,
+     "item_recall": 1.0,
+     "item_f1": 0.25806451612903225,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'"
+     ]
+    }
+   },
+   {
+    "turn": 43,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14814814814814814,
+     "item_recall": 1.0,
+     "item_f1": 0.25806451612903225,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'"
+     ]
+    }
+   },
+   {
+    "turn": 44,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14285714285714285,
+     "item_recall": 1.0,
+     "item_f1": 0.25,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'"
+     ]
+    }
+   },
+   {
+    "turn": 45,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Train fare'"
+     ]
+    }
+   },
+   {
+    "turn": 46,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13333333333333333,
+     "item_recall": 1.0,
+     "item_f1": 0.23529411764705882,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Lunch bagel'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Train fare'",
+      "one_time_expenses: extra 'Ice cream'"
+     ]
+    }
+   },
+   {
+    "turn": 47,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Ice cream'"
+     ]
+    }
+   },
+   {
+    "turn": 48,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'"
+     ]
+    }
+   },
+   {
+    "turn": 49,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'"
+     ]
+    }
+   },
+   {
+    "turn": 50,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'"
+     ]
+    }
+   },
+   {
+    "turn": 51,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'"
+     ]
+    }
+   },
+   {
+    "turn": 52,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'"
+     ]
+    }
+   },
+   {
+    "turn": 53,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'"
+     ]
+    }
+   },
+   {
+    "turn": 54,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'"
+     ]
+    }
+   },
+   {
+    "turn": 55,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'"
+     ]
+    }
+   },
+   {
+    "turn": 56,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'"
+     ]
+    }
+   },
+   {
+    "turn": 57,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13333333333333333,
+     "item_recall": 1.0,
+     "item_f1": 0.23529411764705882,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Pho from Doordash'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'"
+     ]
+    }
+   },
+   {
+    "turn": 58,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Haircut'"
+     ]
+    }
+   },
+   {
+    "turn": 59,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'"
+     ]
+    }
+   },
+   {
+    "turn": 60,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14285714285714285,
+     "item_recall": 1.0,
+     "item_f1": 0.25,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'"
+     ]
+    }
+   },
+   {
+    "turn": 61,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14285714285714285,
+     "item_recall": 1.0,
+     "item_f1": 0.25,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Gas'"
+     ]
+    }
+   },
+   {
+    "turn": 62,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14814814814814814,
+     "item_recall": 1.0,
+     "item_f1": 0.25806451612903225,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'"
+     ]
+    }
+   },
+   {
+    "turn": 63,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14814814814814814,
+     "item_recall": 1.0,
+     "item_f1": 0.25806451612903225,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'"
+     ]
+    }
+   },
+   {
+    "turn": 64,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14814814814814814,
+     "item_recall": 1.0,
+     "item_f1": 0.25806451612903225,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'"
+     ]
+    }
+   },
+   {
+    "turn": 65,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14814814814814814,
+     "item_recall": 1.0,
+     "item_f1": 0.25806451612903225,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'"
+     ]
+    }
+   },
+   {
+    "turn": 66,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14814814814814814,
+     "item_recall": 1.0,
+     "item_f1": 0.25806451612903225,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Iced oat latte'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'"
+     ]
+    }
+   },
+   {
+    "turn": 67,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.15384615384615385,
+     "item_recall": 1.0,
+     "item_f1": 0.2666666666666667,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Dinner at Olive Garden'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'"
+     ]
+    }
+   },
+   {
+    "turn": 68,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.2222222222222222,
+     "item_recall": 1.0,
+     "item_f1": 0.3636363636363636,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'"
+     ]
+    }
+   },
+   {
+    "turn": 69,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.2222222222222222,
+     "item_recall": 1.0,
+     "item_f1": 0.3636363636363636,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'"
+     ]
+    }
+   },
+   {
+    "turn": 70,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.21052631578947367,
+     "item_recall": 1.0,
+     "item_f1": 0.34782608695652173,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'"
+     ]
+    }
+   },
+   {
+    "turn": 71,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.21052631578947367,
+     "item_recall": 1.0,
+     "item_f1": 0.34782608695652173,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'"
+     ]
+    }
+   },
+   {
+    "turn": 72,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.21052631578947367,
+     "item_recall": 1.0,
+     "item_f1": 0.34782608695652173,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'"
+     ]
+    }
+   },
+   {
+    "turn": 73,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.21052631578947367,
+     "item_recall": 1.0,
+     "item_f1": 0.34782608695652173,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Takeout dinner'"
+     ]
+    }
+   },
+   {
+    "turn": 74,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.2,
+     "item_recall": 1.0,
+     "item_f1": 0.33333333333333337,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Uber'"
+     ]
+    }
+   },
+   {
+    "turn": 75,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14285714285714285,
+     "item_recall": 1.0,
+     "item_f1": 0.25,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Bagel from work'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'"
+     ]
+    }
+   },
+   {
+    "turn": 76,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14814814814814814,
+     "item_recall": 1.0,
+     "item_f1": 0.25806451612903225,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Uber'"
+     ]
+    }
+   },
+   {
+    "turn": 77,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14285714285714285,
+     "item_recall": 1.0,
+     "item_f1": 0.25,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Train fare'"
+     ]
+    }
+   },
+   {
+    "turn": 78,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Train fare'",
+      "one_time_expenses: extra 'Bag of pretzels'"
+     ]
+    }
+   },
+   {
+    "turn": 79,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Train fare'",
+      "one_time_expenses: extra 'Bag of pretzels'",
+      "one_time_expenses: extra 'Groceries'"
+     ]
+    }
+   },
+   {
+    "turn": 80,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14285714285714285,
+     "item_recall": 1.0,
+     "item_f1": 0.25,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Train fare'"
+     ]
+    }
+   },
+   {
+    "turn": 81,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.14285714285714285,
+     "item_recall": 1.0,
+     "item_f1": 0.25,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Train fare'"
+     ]
+    }
+   },
+   {
+    "turn": 82,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Train fare'",
+      "one_time_expenses: extra 'Bagel'"
+     ]
+    }
+   },
+   {
+    "turn": 83,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Groceries'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Train fare'",
+      "one_time_expenses: extra 'Bagel'"
+     ]
+    }
+   },
+   {
+    "turn": 84,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.13793103448275862,
+     "item_recall": 1.0,
+     "item_f1": 0.2424242424242424,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Flu medications'",
+      "one_time_expenses: extra 'Bus fare'",
+      "one_time_expenses: extra 'Bedframe'",
+      "one_time_expenses: extra 'Laundry'",
+      "one_time_expenses: extra 'Ice cream'",
+      "one_time_expenses: extra 'Toothpaste and shampoo'",
+      "one_time_expenses: extra 'Shirt from Ralph Laurens'",
+      "one_time_expenses: extra 'Boba from Boba Bliss'",
+      "one_time_expenses: extra 'Haircut'",
+      "one_time_expenses: extra 'Burrito bowl'",
+      "one_time_expenses: extra 'Parking'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Takeout dinner'",
+      "one_time_expenses: extra 'Uber'",
+      "one_time_expenses: extra 'Tomatoes'",
+      "one_time_expenses: extra 'Green onions'",
+      "one_time_expenses: extra 'Yellow onion'",
+      "one_time_expenses: extra 'Garlic'",
+      "one_time_expenses: extra 'Cilantro'",
+      "one_time_expenses: extra 'Culantro'",
+      "one_time_expenses: extra 'Pork shoulder'",
+      "one_time_expenses: extra 'Bag of chips'",
+      "one_time_expenses: extra 'Train fare'",
+      "one_time_expenses: extra 'Bagel'",
+      "one_time_expenses: extra 'Groceries'"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 4000.0,
+    "expected": 4000.0
+   },
+   {
+    "turn": 1,
+    "event": "new_job",
+    "passed": true,
+    "stale": false,
+    "actual": 4983.333333333333,
+    "expected": 4983.33
+   },
+   {
+    "turn": 2,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1850.0
+    ],
+    "expected": 1850.0
+   },
+   {
+    "turn": 6,
+    "event": "scale_income",
+    "passed": true,
+    "stale": false,
+    "actual": 5083.0,
+    "expected": 5083.0
+   },
+   {
+    "turn": 13,
+    "event": "rent_change",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1950.0
+    ],
+    "expected": 1950.0
+   },
+   {
+    "turn": 25,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     11.99
+    ],
+    "expected": 11.99
+   },
+   {
+    "turn": 36,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     17.99
+    ],
+    "expected": 17.99
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, you save 0% of take-home pay and leave 61% unassigned. We suggest the 50/30/20 budget (50% of take-home pay for needs, 30% for wants and 20% for savings).",
+  "major_changes": [
+   {
+    "title": "Build a 3-month emergency fund",
+    "detail": "A good place to start this month: Your $0 of savings covers 0.0 months of needs; the guideline is 3 months, or $5,850. The 50/30/20 budget sets aside $488/mo toward it.",
+    "impact": "A cash cushion keeps an unexpected bill from turning into high-interest debt."
+   },
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $1,950, wants $30 and savings $2,458 per month out of $5,083 take-home pay, a savings rate of 48%. It also keeps $645/mo in cash for upcoming one-time costs. It gives a purpose to the $3,103/mo your current budget leaves unassigned.",
+    "impact": "Gives every dollar of income a planned use."
+   },
+   {
+    "title": "Add your retirement details",
+    "detail": "Retirement could not be projected because your retirement details are missing.",
+    "impact": "With your age and retirement savings, the plan can check whether you are on track to retire."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "You carry no debt."
+  ],
+  "risks": [
+   "Retirement could not be projected because your retirement details are missing.",
+   "Your savings cover only 0.0 months of needs.",
+   "Data note: One-time expense 'Flu medications' is dated before the forecast; assumed in the first forecast month.",
+   "Data note: One-time expense 'Bus fare' is dated before the forecast; assumed in the first forecast month.",
+   "Data note: One-time expense 'Bedframe' has no date; assumed in the first forecast month."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Emergency fund: raised from $0 to $488/mo",
+   "General savings: raised from $0 to $1,971/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-09-01",
+    "text": "ok so i've been meaning to actually sit down and figure out my money situation, so here goes. right now my job pays me $4,000 a month after taxes, it lands in my account at the end of every month. it's been pretty steady which i'm grateful for, but i'm actually leaving soon!! i got an offer somewhere else and i said yes!!! so things are about to change a little, but i just want to get better at knowing where all my money goes, you know?"
+   },
+   {
+    "timestamp": "2026-09-02",
+    "text": "started a new job today!!! i'm so excited, i barely slept last night because i was so nervous, and i changed my outfit like four times before leaving. but everyone was really welcoming, they showed me around and helped me set up my laptop, and someone even took me to find the good snacks. my brain is so full of new names and passwords right now. i'll be getting paid $2300 every two weeks after taxes, and the first paycheck comes at the end of next week. i can't believe it, i really can't!!!!!"
+   },
+   {
+    "timestamp": "2026-09-03",
+    "text": "ugh it's the first of the month again which means rent day... i woke up, remembered what day it was, and just wanted to crawl right back under the covers. i just sent my landlord $1850. every single month i watch that money disappear and it hurts every single time, like it was in my account for such a short little while and now it's gone. i kept refreshing my banking app as if the number was going to change or something. but i guess i like having a roof over my head and a bed to sleep in, you know? so i can't complain too much, even though i'm definitely going to."
+   },
+   {
+    "timestamp": "2026-09-04",
+    "text": "today i went out and had a really yummy dinner at olive garden! honestly, it was so expensive, the prices have really gone up, it was like 15 dollars????? actually let me find the actual price, i had the Lasagna Classico ($19.29). honestly, the lasagna so much better than i thought it would be, i honestly didn't expect that from them."
+   },
+   {
+    "timestamp": "2026-09-05",
+    "text": "maybe this is too rash, but today i bought this shirt from ralph laurens because it was on sale and it was black friday!!! it was like ... idk... let me check the price ... it was only thirty dollars!! thats so cheap, isn't it!! like omg that's such a good deal, and i've wanted this shirt for so long as well, i was so excited to get it!! its such a cute shirt, its like a red flannel, which is so my style it's crazy!!!"
+   },
+   {
+    "timestamp": "2026-09-06",
+    "text": "i took the bus to work today. it was alright i guess? i wish i managed to snag a seat earlier, but i guess this is just how it is. i had to stand for a bit, but luckily a seat opened up and i was able to get it. overall it was a fine ride, not much to write home about honestly. fair wasn't too bad either, just two dollars, which at least it nice. its nice to contribute to my saving goals like this."
+   },
+   {
+    "timestamp": "2026-09-07",
+    "text": "yoo!!! today was a good day at work, let me tell you that!! you won't believe this omg... i was able to finally track down my boss, and we had that performance review that he's always been telling me about, and omg... he gave me a raise... of 2%!!! im going to be making 2% more every month now!!! isn't that crazy!!! im so glad that my hard work is being recognized like this, i'm really proud of myself for achieving this. i hope that i can continue this streak, and it'll really help me with my goals!!!"
+   },
+   {
+    "timestamp": "2026-09-08",
+    "text": "i used the bus to get home from work today, and it honestly was really nice. i had a nice relaxing ride on the bus, with no disruptive passengers, and i was able to just kind of relax and enjoy it. i really enjoy it when my ride back from work is so nice, and i just get to enjoy someone else driving me home, you know? what a lovely time i had, and the bus fare was cheap too, only $2 for the ride! what a steal."
+   },
+   {
+    "timestamp": "2026-09-09",
+    "text": "i took the bus to work today. it was alright i guess? i wish i managed to snag a seat earlier, but i guess this is just how it is. i had to stand for a bit, but luckily a seat opened up and i was able to get it. overall it was a fine ride, not much to write home about honestly. fair wasn't too bad either, just two dollars, which at least it nice. its nice to contribute to my saving goals like this."
+   },
+   {
+    "timestamp": "2026-09-10",
+    "text": "treated myself to a sweet treat today!!! i had a boba from boba bliss, a creme brulee boba, and honestly it was so good. it cost me $8.5, but it was worth every penny because it made me so happy and i just felt so good after having it! honestly couldn't recommend it more, i just had such a good time."
+   },
+   {
+    "timestamp": "2026-09-11",
+    "text": "i used the bus to get home from work today, and it honestly was really nice. i had a nice relaxing ride on the bus, with no disruptive passengers, and i was able to just kind of relax and enjoy it. i really enjoy it when my ride back from work is so nice, and i just get to enjoy someone else driving me home, you know? what a lovely time i had, and the bus fare was cheap too, only $2 for the ride! what a steal."
+   },
+   {
+    "timestamp": "2026-09-12",
+    "text": "man... i came down with the flu today and now i just feel so so so bad. my nose is stuffed, my throat hurts, my head also hurts, and all my joints ache and im just so tired. ugh. i couldn't even get out of bed today... i just felt so so so so so tired.... man... i had to go to cvs today to get my flu medications, and at least they weren't too expensive? i was able to use a coupon, thankfully. the total cost wasn't too bad, i spent $28.4 on some dayquil, nyquil, throat lozenges, and a salt water rinse for my nose."
+   },
+   {
+    "timestamp": "2026-09-13",
+    "text": "i was feeling so sick, i really just couldn't bring myself to actually cook, so i ordered doordash instead. i had a pho from a neighbourhood restaurant, it was quite nice and i really enjoyed it! honestly, i'm so sick that i barely managed to taste the soup itself, but having it was a lovely experience. i just wish that doordash was cheaper, it cost me 23.2 dollars for the bowl of pho after tax and tip and delivery fees, which wasn't very cheap. oh well, such are the perils of being sick, had to spend that money..."
+   },
+   {
+    "timestamp": "2026-09-14",
+    "text": "i hate my landlord. i can't believe they had the audacity to do this to me. i can't believe they raised my rent. thats so inexcusable. what on earth. raising my rent, even though my raise didn't even make me that much???? is he insane?? this is insane. i can't stand for it. i can't believe he raised my rent by $100 each month. this is ridiculous. i can't believe this. this is ridiculous. inexcusable. price goughing capitalist, what is wrong with him."
+   },
+   {
+    "timestamp": "2026-09-15",
+    "text": "treated myself to a sweet treat today!!! i had a boba from boba bliss, a creme brulee boba, and honestly it was so good. it cost me $8.5, but it was worth every penny because it made me so happy and i just felt so good after having it! honestly couldn't recommend it more, i just had such a good time."
+   },
+   {
+    "timestamp": "2026-09-16",
+    "text": "my hair got too long today, so i had to go cut it. luckily, i was able to find a hairdresser next to my house for relatively cheap, only $60 dollars for the haircut! i really like what they did with my hair, the wolf cut was really good. this hairdresser is honestly so skilled, they made my hair look so good im so happy!!! i hope that i can get another haircut witht them soon, they really did a good job on my hair."
+   },
+   {
+    "timestamp": "2026-09-17",
+    "text": "had to go buy my own lunch today at work because they catering was so bad. i got a bagel from that place across the street, the one with the nice seats and the friendly workers. i got a cream cheese and salmon and capers bagel, it was honestly quite nice!! i liked the fact that the bagel was toasted and they were generous on the cream cheese, really yummy!!! i didn't like the fact that they put too many capers, im honestly just not a big fan of them, i find them too salty and briny sometimes. anyways, the bagel was $13.6 after tax and tip, which i thought was quite expensive but i guess that's just how it is these days, you know? i guess you don't know, but i do."
+   },
+   {
+    "timestamp": "2026-09-18",
+    "text": "had to pay for an uber back home today. i was running late, and i really needed to be home soon, so i just had to pay for that uber, you know? at least there was a deal on the uber today, so that it wasn't as expensive as it usually is. i spent 36.8 after tax and tip, which isn't the worst that trip has ever been, but certainly isn't cheap either. man, i just wish i had free unlimited uber, that would be so nice you know!"
+   },
+   {
+    "timestamp": "2026-09-19",
+    "text": "got groceries today!! i got tomatoes for 2 dollars, green onions for 99 cents, yellow onion for 56 cents, some garlic for 1.99, some cilantro for 99 cents, some culantro for 99 cents, but the most expensive thing was a pork shoulder i got for 15.87 dollars. on top of that, i also had to get some snacks for myself, so i got myself a bag of chips for 4.99."
+   },
+   {
+    "timestamp": "2026-09-20",
+    "text": "gas is just getting so expensive these days... went to the gas station and it cost 57.95 to get a full tank for my car now... thats so insane... like i remember when gas used to be 3 dollars a gallon, but now its like 6 dollars a gallon, isn't that insane?"
+   },
+   {
+    "timestamp": "2026-09-21",
+    "text": "treated myself to a sweet treat today!!! i had a boba from boba bliss, a creme brulee boba, and honestly it was so good. it cost me $8.5, but it was worth every penny because it made me so happy and i just felt so good after having it! honestly couldn't recommend it more, i just had such a good time."
+   },
+   {
+    "timestamp": "2026-09-22",
+    "text": "i took the bus to work today. it was alright i guess? i wish i managed to snag a seat earlier, but i guess this is just how it is. i had to stand for a bit, but luckily a seat opened up and i was able to get it. overall it was a fine ride, not much to write home about honestly. fair wasn't too bad either, just two dollars, which at least it nice. its nice to contribute to my saving goals like this."
+   },
+   {
+    "timestamp": "2026-09-23",
+    "text": "had to go buy my own lunch today at work because they catering was so bad. i got a bagel from that place across the street, the one with the nice seats and the friendly workers. i got a cream cheese and salmon and capers bagel, it was honestly quite nice!! i liked the fact that the bagel was toasted and they were generous on the cream cheese, really yummy!!! i didn't like the fact that they put too many capers, im honestly just not a big fan of them, i find them too salty and briny sometimes. anyways, the bagel was $13.6 after tax and tip, which i thought was quite expensive but i guess that's just how it is these days, you know? i guess you don't know, but i do."
+   },
+   {
+    "timestamp": "2026-09-24",
+    "text": "i used the bus to get home from work today, and it honestly was really nice. i had a nice relaxing ride on the bus, with no disruptive passengers, and i was able to just kind of relax and enjoy it. i really enjoy it when my ride back from work is so nice, and i just get to enjoy someone else driving me home, you know? what a lovely time i had, and the bus fare was cheap too, only $2 for the ride! what a steal."
+   },
+   {
+    "timestamp": "2026-09-25",
+    "text": "i can't believe my bedframe just broke??? like whose bedframe just breaks, thats so crazy, what on earth?? and how did it just manage to happen to me??? what on earth. i need to buy a new bedframe now, thats so insane... ok so the new bedframe i got from amazon, and it cost me.. wait for it... it cost me 300 man. thats so crazy. so expesnive. but what else can i do, my bedframe literally broke???"
+   },
+   {
+    "timestamp": "2026-09-26",
+    "text": "ok so i finally caved and signed up for spotify premium today!!! i couldn't take the ads anymore, they were driving me insane. it's $11.99 a month which honestly is so worth it for uninterrupted music on my commute!!!"
+   },
+   {
+    "timestamp": "2026-09-27",
+    "text": "ok so i grabbed my usual coffee on the way in today, you already know the one, an iced oat latte. i told myself i was going to make coffee at home, i really did, but then i walked past the shop and it just smelled so good and my feet kind of took me inside on their own?? it was $6.25, which is kind of a lot for coffee when you really think about it, like that's so much for some ice and espresso and oat milk. but i really needed it, you know? i was so sleepy and now i actually feel like a person again, so i'm not even mad about it."
+   },
+   {
+    "timestamp": "2026-09-28",
+    "text": "i was way too lazy to pack lunch today, like i opened the fridge this morning, stared at it for a while, and then just closed it again. so i got a burrito bowl from the place near work instead. there was a bit of a line and i almost gave up and left, but i'm glad i stayed because it was honestly pretty good!! they gave me a lot of rice, like a really generous amount, and the salsa had a nice little kick to it. it was $14.75 with tax, which isn't the cheapest lunch in the world, but it kept me full the whole afternoon so i guess that counts for something."
+   },
+   {
+    "timestamp": "2026-09-29",
+    "text": "stopped by the store today to pick up some basics, and i was very strict with myself this time. just milk, eggs and bread, that's it, no wandering down the snack aisle, no looking at the cute little seasonal things they put by the front. i was in and out so fast, i'm honestly kind of proud of myself?? it all came out to $12.40, which feels like a lot for three things, but that's just how it is these days i suppose. nothing exciting at all, but a girl's gotta eat, and now i can actually make breakfast for once."
+   },
+   {
+    "timestamp": "2026-09-30",
+    "text": "had to pay for parking today and i'm a little bit annoyed about it, not gonna lie. i drove around the block like three times looking for a free spot and there was absolutely nothing, every single one was taken. so i gave up and pulled into the lot, and it was $8 for a few hours. eight dollars just to leave my car sitting there doing nothing!! it's so silly when you think about it. but there was literally nowhere else to put it and i didn't want to risk getting a ticket, so what can you do."
+   },
+   {
+    "timestamp": "2026-10-01",
+    "text": "gas is just getting so expensive these days... went to the gas station and it cost 57.95 to get a full tank for my car now... thats so insane... like i remember when gas used to be 3 dollars a gallon, but now its like 6 dollars a gallon, isn't that insane?"
+   },
+   {
+    "timestamp": "2026-10-02",
+    "text": "had to go buy my own lunch today at work because they catering was so bad. i got a bagel from that place across the street, the one with the nice seats and the friendly workers. i got a cream cheese and salmon and capers bagel, it was honestly quite nice!! i liked the fact that the bagel was toasted and they were generous on the cream cheese, really yummy!!! i didn't like the fact that they put too many capers, im honestly just not a big fan of them, i find them too salty and briny sometimes. anyways, the bagel was $13.6 after tax and tip, which i thought was quite expensive but i guess that's just how it is these days, you know? i guess you don't know, but i do."
+   },
+   {
+    "timestamp": "2026-10-03",
+    "text": "ordered takeout for dinner tonight, pad thai from the thai place. i had such a long day and the thought of cooking and then doing all the dishes after just made me want to lie down on the floor. so i placed the order, changed into my comfy clothes, and waited for it on the couch. and it was so yummy!!! the noodles were perfect and i squeezed the lime all over it and added a bunch of peanuts. it was $18.90 after everything, which is not nothing, but i have zero regrets, it was exactly what i needed."
+   },
+   {
+    "timestamp": "2026-10-04",
+    "text": "did my laundry today, finally. i had been putting it off for so long that the pile was getting kind of scary and i was down to the socks that don't even match. so i dragged everything down to the machines, sorted it all out, and then sat there scrolling on my phone while i waited, which took forever. the machines cost me $4.50 for the wash and dry. i hate doing laundry so much, especially the folding part, that's the worst, but at least my clothes smell nice now and my room looks like a normal person lives in it again."
+   },
+   {
+    "timestamp": "2026-10-05",
+    "text": "had to pay for an uber to work today. i was running late, and i really needed to be at work, so i just had to pay for that uber, you know? at least there was a deal on the uber today, so that it wasn't as expensive as it usually is. i spent 36.8 after tax and tip, which isn't the worst that trip has ever been, but certainly isn't cheap either. man, i just wish i had free unlimited uber, that would be so nice you know!"
+   },
+   {
+    "timestamp": "2026-10-06",
+    "text": "got groceries today!! i got tomatoes for 2 dollars, green onions for 99 cents, yellow onion for 56 cents, some garlic for 1.99, some cilantro for 99 cents, some culantro for 99 cents, but the most expensive thing was a pork shoulder i got for 15.87 dollars. on top of that, i also had to get some snacks for myself, so i got myself a bag of chips for 4.99."
+   },
+   {
+    "timestamp": "2026-10-07",
+    "text": "netflix just emailed me that they're raising the price AGAIN?? i saw the subject line and i already knew it wasn't going to be good news. it was 15.49 and now it's going to be 17.99 a month. like what are they even adding that's worth that, because i feel like i spend half my time scrolling around trying to find something to watch and then i just put on the same show i've already seen a hundred times. so annoying. i keep saying i'm going to cancel it and then i never do, which is probably exactly what they're counting on."
+   },
+   {
+    "timestamp": "2026-10-08",
+    "text": "i had such a craving for ice cream today, like i could not stop thinking about it no matter what i did. i tried to distract myself and it did not work even a little bit, so i just gave in and went to get a scoop of mint chip. and oh my god it was so good!!! it was really creamy and had all those little chocolate pieces in it, and i sat outside and ate it slowly and just enjoyed the moment. it was $5.75 and totally worth it, it made my whole day so much better. sometimes you just have to treat yourself, you know?"
+   },
+   {
+    "timestamp": "2026-10-09",
+    "text": "took the train today!!! oh my gosh it was so crowded, like i was squished right up next to the door and some guy's backpack kept bumping into me every time we stopped. i didn't even get to sit down, i just held onto the pole and tried to mind my own business and listen to my music. but you know what, it got me where i needed to go, and it was pretty much on time which i can't complain about. the fare was $3.50, not too bad honestly. way better than sitting in traffic and losing my mind, so i'll take it."
+   },
+   {
+    "timestamp": "2026-10-10",
+    "text": "got a snack from the vending machine today because i was absolutely starving between meetings. like my stomach was making noises and i was so worried someone was going to hear it, it was getting embarrassing. i didn't have time to go get real food, so i stood in front of the machine trying to decide for way too long, and ended up with a bag of pretzels for $2.25. they were a little bit dry and i had to drink a ton of water after, but it did the job i guess. it held me over until i could eat something proper."
+   },
+   {
+    "timestamp": "2026-10-11",
+    "text": "stopped by the store today to pick up some basics, and i was very strict with myself this time. just milk, eggs and bread, that's it, no wandering down the snack aisle, no looking at the cute little seasonal things they put by the front. i was in and out so fast, i'm honestly kind of proud of myself?? it all came out to $12.40, which feels like a lot for three things, but that's just how it is these days i suppose. nothing exciting at all, but a girl's gotta eat, and now i can actually make breakfast for once."
+   },
+   {
+    "timestamp": "2026-10-12",
+    "text": "did my laundry today, finally. i had been putting it off for so long that the pile was getting kind of scary and i was down to the socks that don't even match. so i dragged everything down to the machines, sorted it all out, and then sat there scrolling on my phone while i waited, which took forever. the machines cost me $4.50 for the wash and dry. i hate doing laundry so much, especially the folding part, that's the worst, but at least my clothes smell nice now and my room looks like a normal person lives in it again."
+   },
+   {
+    "timestamp": "2026-10-13",
+    "text": "i took the bus to work today. it was alright i guess? i wish i managed to snag a seat earlier, but i guess this is just how it is. i had to stand for a bit, but luckily a seat opened up and i was able to get it. overall it was a fine ride, not much to write home about honestly. fair wasn't too bad either, just two dollars, which at least it nice. its nice to contribute to my saving goals like this."
+   },
+   {
+    "timestamp": "2026-10-14",
+    "text": "had to go buy my own lunch today at work because they catering was so bad. i got a bagel from that place across the street, the one with the nice seats and the friendly workers. i got a cream cheese and salmon and capers bagel, it was honestly quite nice!! i liked the fact that the bagel was toasted and they were generous on the cream cheese, really yummy!!! i didn't like the fact that they put too many capers, im honestly just not a big fan of them, i find them too salty and briny sometimes. anyways, the bagel was $13.6 after tax and tip, which i thought was quite expensive but i guess that's just how it is these days, you know? i guess you don't know, but i do."
+   },
+   {
+    "timestamp": "2026-10-15",
+    "text": "ran into the drugstore today because i was completely out of toothpaste, like i had been squeezing that poor tube for days trying to get the very last bit out of it. while i was there i remembered i was also running low on shampoo, so i grabbed a bottle of that too. i spent a while comparing all the different ones even though i always end up buying the same thing anyway. it was $11.30 total. such a boring errand, nothing fun about it at all, but i'm glad it's done and i don't have to think about it for a while."
+   },
+   {
+    "timestamp": "2026-10-16",
+    "text": "took the train today!!! oh my gosh it was so crowded, like i was squished right up next to the door and some guy's backpack kept bumping into me every time we stopped. i didn't even get to sit down, i just held onto the pole and tried to mind my own business and listen to my music. but you know what, it got me where i needed to go, and it was pretty much on time which i can't complain about. the fare was $3.50, not too bad honestly. way better than sitting in traffic and losing my mind, so i'll take it."
+   },
+   {
+    "timestamp": "2026-10-17",
+    "text": "today i went out and had a really yummy dinner at olive garden! honestly, it was so expensive, the prices have really gone up, it was like 15 dollars????? actually let me find the actual price, i had the Lasagna Classico ($19.29). honestly, the lasagna so much better than i thought it would be, i honestly didn't expect that from them."
+   },
+   {
+    "timestamp": "2026-10-18",
+    "text": "maybe this is too rash, but today i bought this shirt from ralph laurens because it was on sale and it was black friday!!! it was like ... idk... let me check the price ... it was only thirty dollars!! thats so cheap, isn't it!! like omg that's such a good deal, and i've wanted this shirt for so long as well, i was so excited to get it!! its such a cute shirt, its like a red flannel, which is so my style it's crazy!!!"
+   },
+   {
+    "timestamp": "2026-10-19",
+    "text": "i took the bus to work today. it was alright i guess? i wish i managed to snag a seat earlier, but i guess this is just how it is. i had to stand for a bit, but luckily a seat opened up and i was able to get it. overall it was a fine ride, not much to write home about honestly. fair wasn't too bad either, just two dollars, which at least it nice. its nice to contribute to my saving goals like this."
+   },
+   {
+    "timestamp": "2026-10-20",
+    "text": "i used the bus to get home from work today, and it honestly was really nice. i had a nice relaxing ride on the bus, with no disruptive passengers, and i was able to just kind of relax and enjoy it. i really enjoy it when my ride back from work is so nice, and i just get to enjoy someone else driving me home, you know? what a lovely time i had, and the bus fare was cheap too, only $2 for the ride! what a steal."
+   },
+   {
+    "timestamp": "2026-10-21",
+    "text": "i took the bus to work today. it was alright i guess? i wish i managed to snag a seat earlier, but i guess this is just how it is. i had to stand for a bit, but luckily a seat opened up and i was able to get it. overall it was a fine ride, not much to write home about honestly. fair wasn't too bad either, just two dollars, which at least it nice. its nice to contribute to my saving goals like this."
+   },
+   {
+    "timestamp": "2026-10-22",
+    "text": "treated myself to a sweet treat today!!! i had a boba from boba bliss, a creme brulee boba, and honestly it was so good. it cost me $8.5, but it was worth every penny because it made me so happy and i just felt so good after having it! honestly couldn't recommend it more, i just had such a good time."
+   },
+   {
+    "timestamp": "2026-10-23",
+    "text": "i used the bus to get home from work today, and it honestly was really nice. i had a nice relaxing ride on the bus, with no disruptive passengers, and i was able to just kind of relax and enjoy it. i really enjoy it when my ride back from work is so nice, and i just get to enjoy someone else driving me home, you know? what a lovely time i had, and the bus fare was cheap too, only $2 for the ride! what a steal."
+   },
+   {
+    "timestamp": "2026-10-24",
+    "text": "man... i came down with the flu today and now i just feel so so so bad. my nose is stuffed, my throat hurts, my head also hurts, and all my joints ache and im just so tired. ugh. i couldn't even get out of bed today... i just felt so so so so so tired.... man... i had to go to cvs today to get my flu medications, and at least they weren't too expensive? i was able to use a coupon, thankfully. the total cost wasn't too bad, i spent $28.4 on some dayquil, nyquil, throat lozenges, and a salt water rinse for my nose."
+   },
+   {
+    "timestamp": "2026-10-25",
+    "text": "i was feeling so sick, i really just couldn't bring myself to actually cook, so i ordered doordash instead. i had a pho from a neighbourhood restaurant, it was quite nice and i really enjoyed it! honestly, i'm so sick that i barely managed to taste the soup itself, but having it was a lovely experience. i just wish that doordash was cheaper, it cost me 23.2 dollars for the bowl of pho after tax and tip and delivery fees, which wasn't very cheap. oh well, such are the perils of being sick, had to spend that money..."
+   },
+   {
+    "timestamp": "2026-10-26",
+    "text": "treated myself to a sweet treat today!!! i had a boba from boba bliss, a creme brulee boba, and honestly it was so good. it cost me $8.5, but it was worth every penny because it made me so happy and i just felt so good after having it! honestly couldn't recommend it more, i just had such a good time."
+   },
+   {
+    "timestamp": "2026-10-27",
+    "text": "my hair got too long today, so i had to go cut it. luckily, i was able to find a hairdresser next to my house for relatively cheap, only $60 dollars for the haircut! i really like what they did with my hair, the wolf cut was really good. this hairdresser is honestly so skilled, they made my hair look so good im so happy!!! i hope that i can get another haircut witht them soon, they really did a good job on my hair."
+   },
+   {
+    "timestamp": "2026-10-28",
+    "text": "had to go buy my own lunch today at work because they catering was so bad. i got a bagel from that place across the street, the one with the nice seats and the friendly workers. i got a cream cheese and salmon and capers bagel, it was honestly quite nice!! i liked the fact that the bagel was toasted and they were generous on the cream cheese, really yummy!!! i didn't like the fact that they put too many capers, im honestly just not a big fan of them, i find them too salty and briny sometimes. anyways, the bagel was $13.6 after tax and tip, which i thought was quite expensive but i guess that's just how it is these days, you know? i guess you don't know, but i do."
+   },
+   {
+    "timestamp": "2026-10-29",
+    "text": "had to pay for an uber back home today. i was running late, and i really needed to be home soon, so i just had to pay for that uber, you know? at least there was a deal on the uber today, so that it wasn't as expensive as it usually is. i spent 36.8 after tax and tip, which isn't the worst that trip has ever been, but certainly isn't cheap either. man, i just wish i had free unlimited uber, that would be so nice you know!"
+   },
+   {
+    "timestamp": "2026-10-30",
+    "text": "got groceries today!! i got tomatoes for 2 dollars, green onions for 99 cents, yellow onion for 56 cents, some garlic for 1.99, some cilantro for 99 cents, some culantro for 99 cents, but the most expensive thing was a pork shoulder i got for 15.87 dollars. on top of that, i also had to get some snacks for myself, so i got myself a bag of chips for 4.99."
+   },
+   {
+    "timestamp": "2026-10-31",
+    "text": "gas is just getting so expensive these days... went to the gas station and it cost 57.95 to get a full tank for my car now... thats so insane... like i remember when gas used to be 3 dollars a gallon, but now its like 6 dollars a gallon, isn't that insane?"
+   },
+   {
+    "timestamp": "2026-11-01",
+    "text": "treated myself to a sweet treat today!!! i had a boba from boba bliss, a creme brulee boba, and honestly it was so good. it cost me $8.5, but it was worth every penny because it made me so happy and i just felt so good after having it! honestly couldn't recommend it more, i just had such a good time."
+   },
+   {
+    "timestamp": "2026-11-02",
+    "text": "i took the bus to work today. it was alright i guess? i wish i managed to snag a seat earlier, but i guess this is just how it is. i had to stand for a bit, but luckily a seat opened up and i was able to get it. overall it was a fine ride, not much to write home about honestly. fair wasn't too bad either, just two dollars, which at least it nice. its nice to contribute to my saving goals like this."
+   },
+   {
+    "timestamp": "2026-11-03",
+    "text": "had to go buy my own lunch today at work because they catering was so bad. i got a bagel from that place across the street, the one with the nice seats and the friendly workers. i got a cream cheese and salmon and capers bagel, it was honestly quite nice!! i liked the fact that the bagel was toasted and they were generous on the cream cheese, really yummy!!! i didn't like the fact that they put too many capers, im honestly just not a big fan of them, i find them too salty and briny sometimes. anyways, the bagel was $13.6 after tax and tip, which i thought was quite expensive but i guess that's just how it is these days, you know? i guess you don't know, but i do."
+   },
+   {
+    "timestamp": "2026-11-04",
+    "text": "i used the bus to get home from work today, and it honestly was really nice. i had a nice relaxing ride on the bus, with no disruptive passengers, and i was able to just kind of relax and enjoy it. i really enjoy it when my ride back from work is so nice, and i just get to enjoy someone else driving me home, you know? what a lovely time i had, and the bus fare was cheap too, only $2 for the ride! what a steal."
+   },
+   {
+    "timestamp": "2026-11-05",
+    "text": "i can't believe my bedframe just broke??? like whose bedframe just breaks, thats so crazy, what on earth?? and how did it just manage to happen to me??? what on earth. i need to buy a new bedframe now, thats so insane... ok so the new bedframe i got from amazon, and it cost me.. wait for it... it cost me 300 man. thats so crazy. so expesnive. but what else can i do, my bedframe literally broke???"
+   },
+   {
+    "timestamp": "2026-11-06",
+    "text": "ok so i grabbed my usual coffee on the way in today, you already know the one, an iced oat latte. i told myself i was going to make coffee at home, i really did, but then i walked past the shop and it just smelled so good and my feet kind of took me inside on their own?? it was $6.25, which is kind of a lot for coffee when you really think about it, like that's so much for some ice and espresso and oat milk. but i really needed it, you know? i was so sleepy and now i actually feel like a person again, so i'm not even mad about it."
+   },
+   {
+    "timestamp": "2026-11-07",
+    "text": "i was way too lazy to pack lunch today, like i opened the fridge this morning, stared at it for a while, and then just closed it again. so i got a burrito bowl from the place near work instead. there was a bit of a line and i almost gave up and left, but i'm glad i stayed because it was honestly pretty good!! they gave me a lot of rice, like a really generous amount, and the salsa had a nice little kick to it. it was $14.75 with tax, which isn't the cheapest lunch in the world, but it kept me full the whole afternoon so i guess that counts for something."
+   },
+   {
+    "timestamp": "2026-11-08",
+    "text": "stopped by the store today to pick up some basics, and i was very strict with myself this time. just milk, eggs and bread, that's it, no wandering down the snack aisle, no looking at the cute little seasonal things they put by the front. i was in and out so fast, i'm honestly kind of proud of myself?? it all came out to $12.40, which feels like a lot for three things, but that's just how it is these days i suppose. nothing exciting at all, but a girl's gotta eat, and now i can actually make breakfast for once."
+   },
+   {
+    "timestamp": "2026-11-09",
+    "text": "had to pay for parking today and i'm a little bit annoyed about it, not gonna lie. i drove around the block like three times looking for a free spot and there was absolutely nothing, every single one was taken. so i gave up and pulled into the lot, and it was $8 for a few hours. eight dollars just to leave my car sitting there doing nothing!! it's so silly when you think about it. but there was literally nowhere else to put it and i didn't want to risk getting a ticket, so what can you do."
+   },
+   {
+    "timestamp": "2026-11-10",
+    "text": "gas is just getting so expensive these days... went to the gas station and it cost 57.95 to get a full tank for my car now... thats so insane... like i remember when gas used to be 3 dollars a gallon, but now its like 6 dollars a gallon, isn't that insane?"
+   },
+   {
+    "timestamp": "2026-11-11",
+    "text": "had to go buy my own lunch today at work because they catering was so bad. i got a bagel from that place across the street, the one with the nice seats and the friendly workers. i got a cream cheese and salmon and capers bagel, it was honestly quite nice!! i liked the fact that the bagel was toasted and they were generous on the cream cheese, really yummy!!! i didn't like the fact that they put too many capers, im honestly just not a big fan of them, i find them too salty and briny sometimes. anyways, the bagel was $13.6 after tax and tip, which i thought was quite expensive but i guess that's just how it is these days, you know? i guess you don't know, but i do."
+   },
+   {
+    "timestamp": "2026-11-12",
+    "text": "ordered takeout for dinner tonight, pad thai from the thai place. i had such a long day and the thought of cooking and then doing all the dishes after just made me want to lie down on the floor. so i placed the order, changed into my comfy clothes, and waited for it on the couch. and it was so yummy!!! the noodles were perfect and i squeezed the lime all over it and added a bunch of peanuts. it was $18.90 after everything, which is not nothing, but i have zero regrets, it was exactly what i needed."
+   },
+   {
+    "timestamp": "2026-11-13",
+    "text": "did my laundry today, finally. i had been putting it off for so long that the pile was getting kind of scary and i was down to the socks that don't even match. so i dragged everything down to the machines, sorted it all out, and then sat there scrolling on my phone while i waited, which took forever. the machines cost me $4.50 for the wash and dry. i hate doing laundry so much, especially the folding part, that's the worst, but at least my clothes smell nice now and my room looks like a normal person lives in it again."
+   },
+   {
+    "timestamp": "2026-11-14",
+    "text": "had to pay for an uber to work today. i was running late, and i really needed to be at work, so i just had to pay for that uber, you know? at least there was a deal on the uber today, so that it wasn't as expensive as it usually is. i spent 36.8 after tax and tip, which isn't the worst that trip has ever been, but certainly isn't cheap either. man, i just wish i had free unlimited uber, that would be so nice you know!"
+   },
+   {
+    "timestamp": "2026-11-15",
+    "text": "got groceries today!! i got tomatoes for 2 dollars, green onions for 99 cents, yellow onion for 56 cents, some garlic for 1.99, some cilantro for 99 cents, some culantro for 99 cents, but the most expensive thing was a pork shoulder i got for 15.87 dollars. on top of that, i also had to get some snacks for myself, so i got myself a bag of chips for 4.99."
+   },
+   {
+    "timestamp": "2026-11-16",
+    "text": "i had such a craving for ice cream today, like i could not stop thinking about it no matter what i did. i tried to distract myself and it did not work even a little bit, so i just gave in and went to get a scoop of mint chip. and oh my god it was so good!!! it was really creamy and had all those little chocolate pieces in it, and i sat outside and ate it slowly and just enjoyed the moment. it was $5.75 and totally worth it, it made my whole day so much better. sometimes you just have to treat yourself, you know?"
+   },
+   {
+    "timestamp": "2026-11-17",
+    "text": "took the train today!!! oh my gosh it was so crowded, like i was squished right up next to the door and some guy's backpack kept bumping into me every time we stopped. i didn't even get to sit down, i just held onto the pole and tried to mind my own business and listen to my music. but you know what, it got me where i needed to go, and it was pretty much on time which i can't complain about. the fare was $3.50, not too bad honestly. way better than sitting in traffic and losing my mind, so i'll take it."
+   },
+   {
+    "timestamp": "2026-11-18",
+    "text": "got a snack from the vending machine today because i was absolutely starving between meetings. like my stomach was making noises and i was so worried someone was going to hear it, it was getting embarrassing. i didn't have time to go get real food, so i stood in front of the machine trying to decide for way too long, and ended up with a bag of pretzels for $2.25. they were a little bit dry and i had to drink a ton of water after, but it did the job i guess. it held me over until i could eat something proper."
+   },
+   {
+    "timestamp": "2026-11-19",
+    "text": "stopped by the store today to pick up some basics, and i was very strict with myself this time. just milk, eggs and bread, that's it, no wandering down the snack aisle, no looking at the cute little seasonal things they put by the front. i was in and out so fast, i'm honestly kind of proud of myself?? it all came out to $12.40, which feels like a lot for three things, but that's just how it is these days i suppose. nothing exciting at all, but a girl's gotta eat, and now i can actually make breakfast for once."
+   },
+   {
+    "timestamp": "2026-11-20",
+    "text": "did my laundry today, finally. i had been putting it off for so long that the pile was getting kind of scary and i was down to the socks that don't even match. so i dragged everything down to the machines, sorted it all out, and then sat there scrolling on my phone while i waited, which took forever. the machines cost me $4.50 for the wash and dry. i hate doing laundry so much, especially the folding part, that's the worst, but at least my clothes smell nice now and my room looks like a normal person lives in it again."
+   },
+   {
+    "timestamp": "2026-11-21",
+    "text": "i took the bus to work today. it was alright i guess? i wish i managed to snag a seat earlier, but i guess this is just how it is. i had to stand for a bit, but luckily a seat opened up and i was able to get it. overall it was a fine ride, not much to write home about honestly. fair wasn't too bad either, just two dollars, which at least it nice. its nice to contribute to my saving goals like this."
+   },
+   {
+    "timestamp": "2026-11-22",
+    "text": "had to go buy my own lunch today at work because they catering was so bad. i got a bagel from that place across the street, the one with the nice seats and the friendly workers. i got a cream cheese and salmon and capers bagel, it was honestly quite nice!! i liked the fact that the bagel was toasted and they were generous on the cream cheese, really yummy!!! i didn't like the fact that they put too many capers, im honestly just not a big fan of them, i find them too salty and briny sometimes. anyways, the bagel was $13.6 after tax and tip, which i thought was quite expensive but i guess that's just how it is these days, you know? i guess you don't know, but i do."
+   },
+   {
+    "timestamp": "2026-11-23",
+    "text": "ran into the drugstore today because i was completely out of toothpaste, like i had been squeezing that poor tube for days trying to get the very last bit out of it. while i was there i remembered i was also running low on shampoo, so i grabbed a bottle of that too. i spent a while comparing all the different ones even though i always end up buying the same thing anyway. it was $11.30 total. such a boring errand, nothing fun about it at all, but i'm glad it's done and i don't have to think about it for a while."
+   },
+   {
+    "timestamp": "2026-11-24",
+    "text": "took the train today!!! oh my gosh it was so crowded, like i was squished right up next to the door and some guy's backpack kept bumping into me every time we stopped. i didn't even get to sit down, i just held onto the pole and tried to mind my own business and listen to my music. but you know what, it got me where i needed to go, and it was pretty much on time which i can't complain about. the fare was $3.50, not too bad honestly. way better than sitting in traffic and losing my mind, so i'll take it."
+   }
+  ],
+  "facts": [
+   "Take-home income: $5,083/mo",
+   "Current budget: needs $1,950 (38%), wants $30 (1%), savings $0 (0%), unassigned $3,103 (61%)",
+   "Essential costs (never cut): Rent $1,950/mo",
+   "Discretionary spending: Spotify Premium $12/mo; Netflix $18/mo",
+   "Debts: none",
+   "Cash savings: $0 = 0.0 months of essential costs (guideline: 3)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 1024.87
+}

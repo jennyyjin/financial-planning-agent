@@ -1,0 +1,21 @@
+{
+ "scenario_id": "long-14_sales_rep_rollercoaster",
+ "archetype": "longform",
+ "tags": [
+  "longform"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "structured_temporal",
+ "status": "error",
+ "error": "IncompleteRead: IncompleteRead(44 bytes read)",
+ "checks": [],
+ "info": {},
+ "e2e_checks": [],
+ "episode": null,
+ "judge": null,
+ "advice": null,
+ "usage": {},
+ "traceback": "Traceback (most recent call last):\n  File \"/Users/jennyjin/Applications/anaconda3/lib/python3.11/http/client.py\", line 573, in _get_chunk_left\n    chunk_left = self._read_next_chunk_size()\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jennyjin/Applications/anaconda3/lib/python3.11/http/client.py\", line 540, in _read_next_chunk_size\n    return int(line, 16)\n           ^^^^^^^^^^^^^\nValueError: invalid literal for int() with base 16: b''\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/Users/jennyjin/Applications/anaconda3/lib/python3.11/http/client.py\", line 590, in _read_chunked\n    chunk_left = self._get_chunk_left()\n                 ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jennyjin/Applications/anaconda3/lib/python3.11/http/client.py\", line 575, in _get_chunk_left\n    raise IncompleteRead(b'')\nhttp.client.IncompleteRead: IncompleteRead(0 bytes read)\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/Users/jennyjin/Financial-Planning-Agent/src/finagent/eval/run.py\", line 226, in run_case\n    results = run_input_phase(scenario, memory, process_message)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jennyjin/Financial-Planning-Agent/src/finagent/eval/run.py\", line 167, in run_input_phase\n    res = process_message(user_id, turn.text, MemoryMethod(memory), timestamp=turn.timestamp)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jennyjin/Financial-Planning-Agent/src/finagent/input_pipeline.py\", line 132, in process_message\n    profile = extract_profile(model, memory.extraction_context(), meta, log=log)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jennyjin/Financial-Planning-Agent/src/finagent/extraction.py\", line 137, in extract_profile\n    text = complete(model, messages, tag=\"extract\", log=log).text\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jennyjin/Financial-Planning-Agent/src/finagent/llm.py\", line 94, in complete\n    turn = model.chat(messages, tools=[])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nhttp.client.IncompleteRead: IncompleteRead(44 bytes read)\n",
+ "seconds": 918.69
+}

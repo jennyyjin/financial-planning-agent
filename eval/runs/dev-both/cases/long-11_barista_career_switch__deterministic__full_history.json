@@ -1,0 +1,4121 @@
+{
+ "scenario_id": "long-11_barista_career_switch",
+ "archetype": "longform",
+ "tags": [
+  "longform"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "full_history",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 3450.0,
+   "actual": 3450.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1476.0,
+   "actual": 1476.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 89.99,
+   "actual": 89.99,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 480.0,
+   "actual": 480.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1404.01,
+   "actual": 1404.01,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 1725.0,
+    "want_max": 1035.0,
+    "savings_min": 690.0
+   },
+   "actual": {
+    "need_max": 1725.0,
+    "want_max": 1035.0,
+    "savings_min": 690.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3450.0,
+   "actual": 3450.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1476.0,
+   "actual": 1476.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1035.00",
+   "actual": 89.99,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 89.99,
+   "actual": 89.99,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 690.00",
+   "actual": 1884.01,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 1700.0,
+    "want_max": 1020.0,
+    "savings_min": 730.0
+   },
+   "actual": {
+    "need_max": 1700.0,
+    "want_max": 1020.0,
+    "savings_min": 730.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3450.0,
+   "actual": 3450.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1476.0,
+   "actual": 1476.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1020.00",
+   "actual": 89.99,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 89.99,
+   "actual": 89.99,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 730.00",
+   "actual": 1884.01,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.goal_funded[Red Rock trip]",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 500.00",
+   "actual": 500.0,
+   "note": ""
+  },
+  {
+   "id": "goals.current.verdict[Red Rock trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "goals.current.achieved[Red Rock trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals.current.required_monthly[Red Rock trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": 500.0,
+   "actual": 500.0,
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.verdict[Red Rock trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.50_30_20.achieved[Red Rock trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.verdict[Red Rock trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "goals.goals_5_3.achieved[Red Rock trip]",
+   "group": "goals",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 469797.0,
+   "actual": 469797.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 60.17",
+   "actual": 44.3333,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 469797.0,
+   "actual": 469797.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 42.92",
+   "actual": 41.5,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.number",
+   "group": "retirement",
+   "passed": true,
+   "expected": 469797.0,
+   "actual": 469797.0,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.reachable_consistent",
+   "group": "retirement",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.age_not_too_late",
+   "group": "retirement",
+   "passed": true,
+   "expected": "<= 42.92",
+   "actual": 41.5,
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 4,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[off_track_goal:Red Rock trip]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "red rock trip",
+    "goal:red-rock-trip"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[high_apr_debt:Discover Card]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "discover card"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": true,
+   "expected": 3450.0,
+   "actual": 3450.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1830.0,
+   "actual": 1476.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 228.0,
+   "actual": 89.99,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 480.0,
+   "actual": 480.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[Red Rock climbing trip]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "off_track",
+   "actual": "off_track",
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1830.0,
+   "actual": 1476.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 228.0,
+   "actual": 89.99,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1392.0,
+   "actual": 1884.01,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[Red Rock climbing trip]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1830.0,
+   "actual": 1476.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 228.0,
+   "actual": 89.99,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1392.0,
+   "actual": 1884.01,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[Red Rock climbing trip]",
+   "group": "e2e",
+   "passed": true,
+   "expected": "met",
+   "actual": "met",
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": null,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 1,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 2,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 3,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Electric and gas (Xcel)' is 25.0, expected 50.0"
+     ]
+    }
+   },
+   {
+    "turn": 5,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 6,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 7,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 8,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 9,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 10,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 11,
+    "event": "set_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 12,
+    "event": "none",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 13,
+    "event": "add_expense",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 14,
+    "event": "set_retirement",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 15,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 16,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 17,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 18,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 1.0,
+     "item_f1": 0.9600000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Noodle's flea and tick meds'"
+     ]
+    }
+   },
+   {
+    "turn": 19,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 20,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 21,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 22,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 23,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 24,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 25,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.00012406947890824502,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 26,
+    "event": "scale_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 0.9230769230769231,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.014459224985540723,
+     "exact": false,
+     "errors": [
+      "income: 'Fernwood Coffee (shift lead)' is 2840.0, expected 2881.6666666666665"
+     ]
+    }
+   },
+   {
+    "turn": 27,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 0.9230769230769231,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.021399652978600296,
+     "exact": false,
+     "errors": [
+      "income: 'Fernwood Coffee (shift lead)' is 2820.0, expected 2881.6666666666665"
+     ]
+    }
+   },
+   {
+    "turn": 28,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.9230769230769231,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'"
+     ]
+    }
+   },
+   {
+    "turn": 29,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.9230769230769231,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'"
+     ]
+    }
+   },
+   {
+    "turn": 30,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.9230769230769231,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'"
+     ]
+    }
+   },
+   {
+    "turn": 31,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.9230769230769231,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'"
+     ]
+    }
+   },
+   {
+    "turn": 32,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.9230769230769231,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.17293233082706758,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'"
+     ]
+    }
+   },
+   {
+    "turn": 33,
+    "event": "set_goal",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9285714285714286,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.9285714285714286,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.45864661654135336,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'"
+     ]
+    }
+   },
+   {
+    "turn": 34,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9285714285714286,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.9285714285714286,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06766917293233084,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'"
+     ]
+    }
+   },
+   {
+    "turn": 35,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9285714285714286,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.9285714285714286,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'"
+     ]
+    }
+   },
+   {
+    "turn": 36,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.896551724137931,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06766917293233084,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Vet Exam and X-ray'"
+     ]
+    }
+   },
+   {
+    "turn": 37,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.896551724137931,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06766917293233084,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Vet Exam and X-ray for Noodle'"
+     ]
+    }
+   },
+   {
+    "turn": 38,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.896551724137931,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06766917293233084,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Vet Exam and X-ray for Noodle'"
+     ]
+    }
+   },
+   {
+    "turn": 39,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.896551724137931,
+     "amount_acc": 0.9230769230769231,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "recurring_expenses: 'Internet' is 40.0, expected 35.0",
+      "one_time_expenses: extra 'Vet Exam and X-ray for Noodle'"
+     ]
+    }
+   },
+   {
+    "turn": 40,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.896551724137931,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06766917293233084,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Vet Exam and X-ray for Noodle'"
+     ]
+    }
+   },
+   {
+    "turn": 41,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8125,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8666666666666666,
+     "amount_acc": 0.8461538461538461,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "recurring_expenses: 'Hulu' is 9.99, expected 11.99",
+      "recurring_expenses: 'Internet' is 40.0, expected 35.0",
+      "one_time_expenses: extra 'Vet bill for Noodle'",
+      "one_time_expenses: extra 'Oil change for Beans'"
+     ]
+    }
+   },
+   {
+    "turn": 42,
+    "event": "change_debt",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9333333333333333,
+     "item_recall": 1.0,
+     "item_f1": 0.9655172413793104,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.014459224985540723,
+     "exact": false,
+     "errors": [
+      "income: 'Fernwood Coffee (shift lead)' is 2840.0, expected 2881.6666666666665",
+      "one_time_expenses: extra 'Vet Exam and X-ray for Noodle'"
+     ]
+    }
+   },
+   {
+    "turn": 43,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7647058823529411,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8387096774193549,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06766917293233084,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Vet Exam and X-ray for Noodle'",
+      "one_time_expenses: extra 'Oil Change for Beans'",
+      "one_time_expenses: extra 'Emergency Room Bill'"
+     ]
+    }
+   },
+   {
+    "turn": 44,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8125,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06766917293233084,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Emergency Vet Exam and X-ray'",
+      "one_time_expenses: extra 'Target Run'"
+     ]
+    }
+   },
+   {
+    "turn": 45,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.896551724137931,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Emergency Vet Exam and X-ray'"
+     ]
+    }
+   },
+   {
+    "turn": 46,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.896551724137931,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Emergency Vet Exam'"
+     ]
+    }
+   },
+   {
+    "turn": 47,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9285714285714286,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.9285714285714286,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'"
+     ]
+    }
+   },
+   {
+    "turn": 48,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.896551724137931,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Emergency Vet Exam and X-ray'"
+     ]
+    }
+   },
+   {
+    "turn": 49,
+    "event": "add_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9333333333333333,
+     "item_recall": 0.9333333333333333,
+     "item_f1": 0.9333333333333333,
+     "amount_acc": 0.9285714285714286,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "debts: 'Credit card (Discover)' is 3400.0, expected 3180.0",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 50,
+    "event": "remove_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.896551724137931,
+     "amount_acc": 0.8461538461538461,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "recurring_expenses: 'Hulu' is 9.99, expected 11.99",
+      "recurring_expenses: 'Internet' is 40.0, expected 35.0",
+      "one_time_expenses: extra 'Mechanic Bill'"
+     ]
+    }
+   },
+   {
+    "turn": 51,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.896551724137931,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06766917293233084,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Car repair for Beans'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 52,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.896551724137931,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06766917293233084,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Car repair (Oxygen sensor)'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 53,
+    "event": "rent_change",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8125,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8666666666666666,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Emergency Vet Bill'",
+      "one_time_expenses: extra 'Car Repair (Oxygen Sensor)'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 54,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7222222222222222,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8125000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "recurring_expenses: extra 'Retirement Contribution (Roth IRA)'",
+      "one_time_expenses: extra 'Emergency Vet Exam for Noodle'",
+      "one_time_expenses: extra 'Beans' Check Engine Light Fix'",
+      "one_time_expenses: extra 'Car Repair (Oxygen Sensor)'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 55,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7647058823529411,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8387096774193549,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Beans' Check Engine Light Fix'",
+      "one_time_expenses: extra 'Climbing Shoes Resole'",
+      "one_time_expenses: extra 'Car Repair (Oxygen Sensor)'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 56,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7647058823529411,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8387096774193549,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Emergency Vet Exam and X-ray for Noodle'",
+      "one_time_expenses: extra 'Climbing Shoes Resole'",
+      "one_time_expenses: extra 'Oxygen Sensor Fix for Beans'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 57,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7222222222222222,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8125000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "recurring_expenses: extra 'Retirement Contribution (Roth IRA)'",
+      "one_time_expenses: extra 'Emergency Vet Exam for Noodle'",
+      "one_time_expenses: extra 'Oxygen Sensor Fix for Beans'",
+      "one_time_expenses: extra 'Climbing Shoes Resole'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 58,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7647058823529411,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8387096774193549,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Emergency Vet Exam and X-ray'",
+      "one_time_expenses: extra 'Beans' Check Engine Light Fix'",
+      "one_time_expenses: extra 'Climbing Shoes Resole'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 59,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7222222222222222,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8125000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "one_time_expenses: extra 'Noodle's Halloween Costume'",
+      "one_time_expenses: extra 'Emergency Vet Exam and X-ray'",
+      "one_time_expenses: extra 'Beans' Oxygen Sensor Fix'",
+      "one_time_expenses: extra 'Climbing Shoes Resole'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 60,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7222222222222222,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8125000000000001,
+     "amount_acc": 0.9230769230769231,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "one_time_expenses: extra 'Vet Exam and X-ray for Noodle'",
+      "one_time_expenses: extra 'Beans' Check Engine Light Fix'",
+      "one_time_expenses: extra 'Halloween Costume for Noodle'",
+      "one_time_expenses: extra 'Climbing Shoes Resole'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 61,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8125,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8666666666666666,
+     "amount_acc": 0.8461538461538461,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "recurring_expenses: 'Groceries' is 66.9, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: extra 'Emergency Room Bill'",
+      "one_time_expenses: extra 'Climbing Shoes Resole'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 62,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7647058823529411,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8387096774193549,
+     "amount_acc": 0.9230769230769231,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "one_time_expenses: extra 'Emergency Vet Exam and X-ray'",
+      "one_time_expenses: extra 'Beans' Check Engine Light Fix'",
+      "one_time_expenses: extra 'Climbing Shoes Resole'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 63,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.896551724137931,
+     "amount_acc": 0.8461538461538461,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "recurring_expenses: 'Groceries' is None, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "one_time_expenses: extra 'Climbing Shoes Resole'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 64,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.896551724137931,
+     "amount_acc": 0.8461538461538461,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.06755349913244645,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "income: extra 'Job at Fernwood Coffee'",
+      "recurring_expenses: 'Groceries' is 69.85, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "one_time_expenses: extra 'Climbing Shoes Resole'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 65,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.896551724137931,
+     "amount_acc": 0.8461538461538461,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "recurring_expenses: 'Groceries' is 69.85, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "one_time_expenses: extra 'Emergency vet exam and x-ray for Noodle'",
+      "one_time_expenses: extra 'Beans' check engine light fix'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 66,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8125,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8666666666666666,
+     "amount_acc": 0.8461538461538461,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Fernwood Coffee (shift lead)'",
+      "recurring_expenses: 'Groceries' is 69.85, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "one_time_expenses: extra 'Emergency Vet Exam and X-ray'",
+      "one_time_expenses: extra 'Car Repair (Oxygen Sensor)'",
+      "one_time_expenses: extra 'Climbing Shoes Resole'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 67,
+    "event": "remove_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 1.0,
+     "item_f1": 0.9285714285714286,
+     "amount_acc": 0.8461538461538461,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is None, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "one_time_expenses: extra 'Emergency vet exam and x-ray for Noodle'",
+      "one_time_expenses: extra 'Oxygen sensor fix for Beans'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 68,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 1.0,
+     "item_f1": 0.9285714285714286,
+     "amount_acc": 0.8461538461538461,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is None, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "one_time_expenses: extra 'Emergency Vet Exam'",
+      "one_time_expenses: extra 'Oxygen Sensor Fix'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 69,
+    "event": "remove_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 1.0,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is None, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "one_time_expenses: extra 'Emergency vet exam and x-ray for Noodle'",
+      "one_time_expenses: extra 'Beans' check engine light fix'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 70,
+    "event": "remove_goal",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.9,
+     "item_f1": 0.9473684210526316,
+     "amount_acc": 0.7777777777777778,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 69.85, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "current_savings_balance is 2150.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 71,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9,
+     "item_recall": 0.9,
+     "item_f1": 0.9,
+     "amount_acc": 0.8888888888888888,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "income: extra 'Unemployment benefits'",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 72,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9,
+     "item_recall": 0.9,
+     "item_f1": 0.9,
+     "amount_acc": 0.7777777777777778,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: extra 'Unemployment benefits'",
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 73,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9,
+     "item_recall": 0.9,
+     "item_f1": 0.9,
+     "amount_acc": 0.7777777777777778,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: extra 'Unemployment benefits'",
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 74,
+    "event": "set_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.9523809523809523,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "current_savings_balance is 2150.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 75,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.9523809523809523,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 76,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 77,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8695652173913043,
+     "amount_acc": 0.7,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.07692307692307684,
+     "exact": false,
+     "errors": [
+      "income: 'Unemployment benefits' is 1544.0, expected 1672.6666666666665",
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "one_time_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Pie from bakery'",
+      "current_savings_balance is 2650.0, expected 2550.0"
+     ]
+    }
+   },
+   {
+    "turn": 78,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.8181818181818182,
+     "item_f1": 0.9,
+     "amount_acc": 0.6666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.07692307692307684,
+     "exact": false,
+     "errors": [
+      "income: 'Unemployment benefits' is 1544.0, expected 1672.6666666666665",
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: missing 'Car insurance'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 79,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.9523809523809523,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 80,
+    "event": "change_debt",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.9090909090909091,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Hulu'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 81,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.8181818181818182,
+     "item_f1": 0.9,
+     "amount_acc": 0.6666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.07692307692307684,
+     "exact": false,
+     "errors": [
+      "income: 'Unemployment benefits' is 1544.0, expected 1672.6666666666665",
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: missing 'Car insurance'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 82,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.9090909090909091,
+     "amount_acc": 0.7,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.07692307692307684,
+     "exact": false,
+     "errors": [
+      "income: 'Unemployment benefits' is 1544.0, expected 1672.6666666666665",
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Hulu'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 83,
+    "event": "add_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.9565217391304348,
+     "amount_acc": 0.7272727272727273,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.07692307692307684,
+     "exact": false,
+     "errors": [
+      "income: 'Unemployment benefits' is 1544.0, expected 1672.6666666666665",
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 84,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.9565217391304348,
+     "amount_acc": 0.7272727272727273,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.07692307692307684,
+     "exact": false,
+     "errors": [
+      "income: 'Unemployment benefits' is 1544.0, expected 1672.6666666666665",
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 85,
+    "event": "new_job",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.9565217391304348,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 86,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9166666666666666,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Subscriptions (Hulu)'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 87,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9166666666666666,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Hulu'",
+      "current_savings_balance is 900.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 88,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9166666666666666,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.9166666666666666,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 48.75, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Hulu'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 89,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9230769230769231,
+     "item_recall": 1.0,
+     "item_f1": 0.9600000000000001,
+     "amount_acc": 0.8333333333333334,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 57.66, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: extra 'Hulu'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 90,
+    "event": "remove_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8695652173913043,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 57.66, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 91,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8695652173913043,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 57.66, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 92,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7857142857142857,
+     "item_recall": 1.0,
+     "item_f1": 0.88,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 57.66, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Car'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 93,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7857142857142857,
+     "item_recall": 1.0,
+     "item_f1": 0.88,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 57.66, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 94,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7333333333333333,
+     "item_recall": 1.0,
+     "item_f1": 0.846153846153846,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 57.66, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "one_time_expenses: extra 'Gas to Pueblo'",
+      "current_savings_balance is 1250.0, expected 1650.0"
+     ]
+    }
+   },
+   {
+    "turn": 95,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 57.66, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "one_time_expenses: extra 'Gas to Pueblo'",
+      "current_savings_balance is 2350.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 96,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 57.66, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "one_time_expenses: extra 'Work shoes'",
+      "current_savings_balance is 2350.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 97,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 57.66, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "one_time_expenses: extra 'Work shoes'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 2350.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 98,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8333333333333333,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 57.66, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for car'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1350.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 99,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8333333333333333,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 63.2, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Subscriptions (Hulu)'",
+      "one_time_expenses: extra 'Tires for car'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 2350.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 100,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8333333333333333,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 63.2, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for car'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 101,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7692307692307693,
+     "item_recall": 0.9090909090909091,
+     "item_f1": 0.8333333333333333,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 63.2, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for car'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 102,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8333333333333334,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is None, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 103,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8333333333333334,
+     "amount_acc": 0.8,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 63.2, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 104,
+    "event": "set_retirement",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 0.9166666666666666,
+     "item_f1": 0.8799999999999999,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 63.2, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 105,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8,
+     "item_recall": 0.9230769230769231,
+     "item_f1": 0.8571428571428571,
+     "amount_acc": 0.8333333333333334,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 63.2, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1850.0",
+      "overall_savings_target is 230.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 106,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 0.8461538461538461,
+     "item_f1": 0.8461538461538461,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 63.2, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 107,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 0.8461538461538461,
+     "item_f1": 0.8461538461538461,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 68.34, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 108,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7857142857142857,
+     "item_recall": 0.8461538461538461,
+     "item_f1": 0.8148148148148148,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 68.0, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1850.0",
+      "overall_savings_target is 230.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 109,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7857142857142857,
+     "item_recall": 0.8461538461538461,
+     "item_f1": 0.8148148148148148,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 68.0, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1850.0",
+      "overall_savings_target is 230.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 110,
+    "event": "change_debt",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 0.8461538461538461,
+     "item_f1": 0.8461538461538461,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 68.0, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 111,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 0.8461538461538461,
+     "item_f1": 0.8461538461538461,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 68.0, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 112,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8666666666666667,
+     "item_recall": 1.0,
+     "item_f1": 0.9285714285714286,
+     "amount_acc": 0.7692307692307693,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Eating out' is None, expected 150.0",
+      "recurring_expenses: 'Groceries' is None, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 113,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8461538461538461,
+     "item_recall": 0.8461538461538461,
+     "item_f1": 0.8461538461538461,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 68.0, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 1250.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 114,
+    "event": "set_goal",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7857142857142857,
+     "item_recall": 0.7857142857142857,
+     "item_f1": 0.7857142857142857,
+     "amount_acc": 0.8181818181818182,
+     "label_acc": 1.0,
+     "scalar_acc": 0.7142857142857143,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 68.0, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Eating out'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "savings_goals: missing 'Red Rock climbing trip'",
+      "current_savings_balance is 1250.0, expected 1850.0",
+      "overall_savings_target is 250.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 115,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8125,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.8666666666666666,
+     "amount_acc": 0.7692307692307693,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 68.0, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "savings_goals: missing 'Red Rock climbing trip'",
+      "debts: 'Credit card (Discover)' is 2310.0, expected 2710.0",
+      "current_savings_balance is 1250.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 116,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8235294117647058,
+     "item_recall": 1.0,
+     "item_f1": 0.9032258064516129,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 68.0, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 2150.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 117,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8235294117647058,
+     "item_recall": 1.0,
+     "item_f1": 0.9032258064516129,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 72.95, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "one_time_expenses: extra 'Christmas presents'",
+      "current_savings_balance is 900.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 118,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 1.0,
+     "item_f1": 0.9333333333333333,
+     "amount_acc": 0.8571428571428571,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Groceries' is 68.0, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: extra 'Hulu'",
+      "one_time_expenses: extra 'Tires for Beans'",
+      "current_savings_balance is 2150.0, expected 1850.0"
+     ]
+    }
+   },
+   {
+    "turn": 119,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9285714285714286,
+     "item_recall": 0.9285714285714286,
+     "item_f1": 0.9285714285714286,
+     "amount_acc": 0.7692307692307693,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Eating out' is None, expected 150.0",
+      "recurring_expenses: 'Groceries' is None, expected 280.0",
+      "recurring_expenses: 'Electric and gas (Xcel)' is 88.0, expected 50.0",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'Hulu'",
+      "current_savings_balance is 1250.0, expected 1850.0"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 1,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 2686.6666666666665,
+    "expected": 2686.67
+   },
+   {
+    "turn": 2,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     975.0
+    ],
+    "expected": 975.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 50.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     40.0
+    ],
+    "expected": 40.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     45.0
+    ],
+    "expected": 45.0
+   },
+   {
+    "turn": 5,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     280.0
+    ],
+    "expected": 280.0
+   },
+   {
+    "turn": 5,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     60.0
+    ],
+    "expected": 60.0
+   },
+   {
+    "turn": 7,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     11.99
+    ],
+    "expected": 11.99
+   },
+   {
+    "turn": 7,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     9.99
+    ],
+    "expected": 9.99
+   },
+   {
+    "turn": 8,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     79.0
+    ],
+    "expected": 79.0
+   },
+   {
+    "turn": 9,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     150.0
+    ],
+    "expected": 150.0
+   },
+   {
+    "turn": 10,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 2150.0,
+    "expected": 2150.0
+   },
+   {
+    "turn": 11,
+    "event": "set_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     3400.0
+    ],
+    "expected": 3400.0
+   },
+   {
+    "turn": 14,
+    "event": "set_retirement",
+    "passed": true,
+    "stale": false,
+    "actual": 50.0,
+    "expected": 50.0
+   },
+   {
+    "turn": 19,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 112.0
+   },
+   {
+    "turn": 26,
+    "event": "scale_income",
+    "passed": false,
+    "stale": false,
+    "actual": 2840.0,
+    "expected": 2881.67
+   },
+   {
+    "turn": 30,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     35.0
+    ],
+    "expected": 35.0
+   },
+   {
+    "turn": 33,
+    "event": "set_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1200.0
+    ],
+    "expected": 1200.0
+   },
+   {
+    "turn": 39,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     11.99
+    ],
+    "expected": 11.99
+   },
+   {
+    "turn": 42,
+    "event": "change_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     3180.0
+    ],
+    "expected": 3180.0
+   },
+   {
+    "turn": 47,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 2550.0,
+    "expected": 2550.0
+   },
+   {
+    "turn": 49,
+    "event": "add_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     240.0
+    ],
+    "expected": 240.0
+   },
+   {
+    "turn": 50,
+    "event": "remove_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 53,
+    "event": "rent_change",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1050.0
+    ],
+    "expected": 1050.0
+   },
+   {
+    "turn": 67,
+    "event": "remove_income",
+    "passed": true,
+    "stale": false,
+    "actual": 0,
+    "expected": 0.0
+   },
+   {
+    "turn": 69,
+    "event": "remove_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 69,
+    "event": "remove_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 70,
+    "event": "remove_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 74,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 1672.6666666666665,
+    "expected": 1672.67
+   },
+   {
+    "turn": 78,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": 1250.0,
+    "expected": 1650.0
+   },
+   {
+    "turn": 80,
+    "event": "change_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     3050.0
+    ],
+    "expected": 3050.0
+   },
+   {
+    "turn": 81,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     68.0
+    ],
+    "expected": 68.0
+   },
+   {
+    "turn": 83,
+    "event": "add_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     420.0
+    ],
+    "expected": 420.0
+   },
+   {
+    "turn": 85,
+    "event": "new_job",
+    "passed": true,
+    "stale": false,
+    "actual": 3450.0,
+    "expected": 3450.0
+   },
+   {
+    "turn": 90,
+    "event": "remove_one_time",
+    "passed": false,
+    "stale": true,
+    "actual": [
+     "Tires for Beans"
+    ],
+    "expected": null
+   },
+   {
+    "turn": 95,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": 2350.0,
+    "expected": 1850.0
+   },
+   {
+    "turn": 102,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     95.0
+    ],
+    "expected": 95.0
+   },
+   {
+    "turn": 104,
+    "event": "set_retirement",
+    "passed": true,
+    "stale": false,
+    "actual": 230.0,
+    "expected": 230.0
+   },
+   {
+    "turn": 105,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     69.0
+    ],
+    "expected": 69.0
+   },
+   {
+    "turn": 110,
+    "event": "change_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     2710.0
+    ],
+    "expected": 2710.0
+   },
+   {
+    "turn": 114,
+    "event": "set_goal",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 1000.0
+   },
+   {
+    "turn": 116,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     9.0
+    ],
+    "expected": 9.0
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, your saving goal is off track. We suggest the 50/30/20 budget (50% of take-home pay for needs, 30% for wants and 20% for savings), which leaves 0 goals off track.",
+  "major_changes": [
+   {
+    "title": "Pay down Discover Card first",
+    "detail": "A good place to start this month: Discover Card charges 27.99% APR on a $2,710 balance, far above the 5% real return assumed for investments. The 50/30/20 budget adds $167/mo on top of the minimum.",
+    "impact": "Projected balance after 12 months: $0 in the 50/30/20 budget. Every extra dollar paid on it saves interest you would otherwise owe."
+   },
+   {
+    "title": "Build a 3-month emergency fund",
+    "detail": "Your $1,250 of savings covers 0.8 months of needs; the guideline is 3 months, or $4,428. The 50/30/20 budget sets aside $265/mo toward it.",
+    "impact": "A cash cushion keeps an unexpected bill from turning into high-interest debt."
+   },
+   {
+    "title": "Raise Red Rock trip savings to $500/mo",
+    "detail": "At $250/mo in your current budget, Red Rock trip reaches $500 of its $1,000 target by March 2027, $500 short.",
+    "impact": "The 50/30/20 budget funds this goal, so it is met."
+   },
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $1,476, wants $90 and savings $1,884 per month out of $3,450 take-home pay, a savings rate of 55%. It gives a purpose to the $1,404/mo your current budget leaves unassigned.",
+    "impact": "In this budget, off-track goals go from 1 to 0; projected retirement age moves from about 44 to about 42."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "The 50/30/20 budget puts every saving goal back on track using your existing income."
+  ],
+  "risks": [
+   "Discover Card charges 27.99% APR, so its balance grows quickly if only the minimum is paid.",
+   "Your savings cover only 0.8 months of needs.",
+   "Data note: Expense 'Groceries' has no amount or frequency; counted as 0.",
+   "Data note: Expense 'Dining Out' has no amount or frequency; counted as 0."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Red Rock trip savings: raised from $250 to $500/mo",
+   "Retirement contribution: raised from $230 to $953/mo",
+   "Emergency fund: raised from $0 to $265/mo",
+   "Discover Card (extra payment): raised from $0 to $167/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-08-01",
+    "text": "ok hi. my roommate priya (unlicensed therapist, licensed dental hygienist) told me to stop guessing about money so here i am. i'm 26, i'm a shift lead at fernwood coffee in denver, and my money just leaves. like a cat. it doesn't even say goodbye."
+   },
+   {
+    "timestamp": "2026-08-01",
+    "text": "paychecks first i guess. i get paid every two weeks and it's usually right around $1,240 after taxes. tips get paid out on the check so that's already baked in."
+   },
+   {
+    "timestamp": "2026-08-01",
+    "text": "rent is $975 for my half of a two bedroom in sunnyside. priya has the bigger room but i have the window that gets the good light so we call it even."
+   },
+   {
+    "timestamp": "2026-08-02",
+    "text": "morning. i was told to sleep on it and instead i opened the shop at 5am. noodle (my dog, 60 pounds of anxiety, pit mix) says hi."
+   },
+   {
+    "timestamp": "2026-08-02",
+    "text": "utilities: xcel is like 50ish for my half, way more in the winter. internet is $40 for my half. my phone is $45 a month, i'm on visible."
+   },
+   {
+    "timestamp": "2026-08-02",
+    "text": "groceries i'd guess $280 a month? plus noodle's food, which is like 60 bucks a month. he eats better than i do and he knows it."
+   },
+   {
+    "timestamp": "2026-08-02",
+    "text": "spent the afternoon at sloan's lake with noodle. he tried to fight a goose. the goose won. decisively."
+   },
+   {
+    "timestamp": "2026-08-03",
+    "text": "subscriptions: spotify $11.99 and hulu $9.99. that's it. i'm a woman of simple streaming needs."
+   },
+   {
+    "timestamp": "2026-08-03",
+    "text": "and the important one. granite room, my climbing gym, $79 a month. it is my entire personality and i will not be taking questions."
+   },
+   {
+    "timestamp": "2026-08-04",
+    "text": "eating out is probably my problem area. i'd say i spend like $150 a month on food that isn't from my kitchen. coffee is free at least, we get a shift drink."
+   },
+   {
+    "timestamp": "2026-08-04",
+    "text": "savings: $2,150 in an ally account. it's technically my emergency fund but it's more of an emergency vibe."
+   },
+   {
+    "timestamp": "2026-08-05",
+    "text": "ok the shameful one. there's $3,400 on my discover card. the apr is 27.99% which feels like it should be illegal. minimum is $95 and i pay... the minimum. mostly from moving in here and a very ugly emergency room bill from a climbing fall last year."
+   },
+   {
+    "timestamp": "2026-08-06",
+    "text": "6am rush was brutal. a guy ordered a 12 shot iced americano and then asked me if it was 'strong'. sir. it's a crime scene in a cup."
+   },
+   {
+    "timestamp": "2026-08-06",
+    "text": "king soopers on the way home, $64.18."
+   },
+   {
+    "timestamp": "2026-08-07",
+    "text": "oh also, retirement, since my mom will ask you before you ask me. i have a roth ira she made me open, it has about $4,200 in it and i put $50 a month in. fernwood doesn't do a 401k, it's a coffee shop, not google."
+   },
+   {
+    "timestamp": "2026-08-08",
+    "text": "lunch at the taco window by the shop, $13.50. al pastor. i'd do it again."
+   },
+   {
+    "timestamp": "2026-08-09",
+    "text": "SENT MY PROJECT. the purple v4 with the horrible sloper. i screamed. a child looked at me with genuine concern."
+   },
+   {
+    "timestamp": "2026-08-10",
+    "text": "priya's boyfriend has basically moved in. he takes 40 minute showers. he does not pay rent. i'm not saying anything yet. i'm collecting data."
+   },
+   {
+    "timestamp": "2026-08-11",
+    "text": "noodle's flea and tick meds at the vet, $58. he acted like i was murdering him. it's a chewable."
+   },
+   {
+    "timestamp": "2026-08-12",
+    "text": "gas, $38.20. my car is a 2011 corolla named beans, she's held together by stickers and prayer. oh and i forgot her insurance, that's $112 a month."
+   },
+   {
+    "timestamp": "2026-08-14",
+    "text": "free shift drink today. i'm telling you this so i get credit for not spending money."
+   },
+   {
+    "timestamp": "2026-08-15",
+    "text": "dinner with my brother danny and he made me pay because 'you're the one with a job'. he's 29. $41.60 for both of us."
+   },
+   {
+    "timestamp": "2026-08-17",
+    "text": "chalk and finger tape for climbing, $22. the tape is for my dignity."
+   },
+   {
+    "timestamp": "2026-08-19",
+    "text": "king soopers again, $71.03. i bought a whole watermelon i physically cannot carry. walked home hugging it like a baby."
+   },
+   {
+    "timestamp": "2026-08-21",
+    "text": "is it normal to feel guilty every time you buy anything or is that a me thing. i bought a $3 lip balm today and thought about it for an hour."
+   },
+   {
+    "timestamp": "2026-08-24",
+    "text": "beans needed an oil change, $64.99 at the place on federal. they tried to sell me a $90 air filter. i said no like a grown up."
+   },
+   {
+    "timestamp": "2026-08-27",
+    "text": "GUESS WHO GOT A RAISE. my manager bumped me from $18 to $19.50 an hour because i've basically been running the morning crew alone. she said it should be about 90 bucks more per check after taxes."
+   },
+   {
+    "timestamp": "2026-08-27",
+    "text": "celebrated with priya at the brewery, $27 for two beers and a pretzel the size of my head."
+   },
+   {
+    "timestamp": "2026-08-30",
+    "text": "the boyfriend ate my leftover pad thai. i have labeled everything in the fridge now. even the butter. the butter says RORY in sharpie."
+   },
+   {
+    "timestamp": "2026-09-01",
+    "text": "groceries $58.40, mostly replacing the pad thai situation emotionally."
+   },
+   {
+    "timestamp": "2026-09-03",
+    "text": "wait. i finally looked at the actual xfinity bill. i told you internet was $40 for my half but it's $35, priya pays an extra 5 because she's the one who wanted the faster plan for her gaming."
+   },
+   {
+    "timestamp": "2026-09-05",
+    "text": "farmers market with my mom, she drove up from pueblo for the weekend. $9 on peaches and $15 on a candle that smells like 'campfire'. my apartment now smells like a forest fire. in a good way."
+   },
+   {
+    "timestamp": "2026-09-05",
+    "text": "at dinner my mom told me to 'get a real job' again. i love her. i make lattes for people with six figure salaries and they tip in exposure."
+   },
+   {
+    "timestamp": "2026-09-08",
+    "text": "ok NEW GOAL. my climbing crew is doing a trip to red rock outside vegas over spring break. i want $1,200 saved for it by march 1st. i can probably throw $150 a month at it."
+   },
+   {
+    "timestamp": "2026-09-09",
+    "text": "free shift drink again. i'm basically saving for vegas one oat milk latte at a time."
+   },
+   {
+    "timestamp": "2026-09-10",
+    "text": "gas $41.75."
+   },
+   {
+    "timestamp": "2026-09-12",
+    "text": "noodle ate an entire corn cob off the counter (it was the boyfriend's, so honestly good for noodle). emergency vet said to watch him. $185 for the exam and the x-ray."
+   },
+   {
+    "timestamp": "2026-09-12",
+    "text": "update: he's fine. he's snoring on my feet like nothing happened. i'm the one who's not fine."
+   },
+   {
+    "timestamp": "2026-09-14",
+    "text": "closing crew stayed late ranking customers by how they say 'oat milk'. there's a guy who says 'oath milk'. he's number one forever."
+   },
+   {
+    "timestamp": "2026-09-16",
+    "text": "hulu raised their price to $11.99. for WHAT. i watch the same three shows on loop."
+   },
+   {
+    "timestamp": "2026-09-18",
+    "text": "groceries, $66.90."
+   },
+   {
+    "timestamp": "2026-09-20",
+    "text": "climbed OUTSIDE today at eldorado canyon for the first time. i was terrified the entire time and i want to go back tomorrow. is this what love is."
+   },
+   {
+    "timestamp": "2026-09-21",
+    "text": "made a card payment. checked the app and discover is at $3,180 now. progress?? tiny progress."
+   },
+   {
+    "timestamp": "2026-09-23",
+    "text": "priya and i had The Talk with the boyfriend. he's going to start paying priya for part of the utilities. i don't think it changes my numbers since my half is my half, but i feel ten pounds lighter."
+   },
+   {
+    "timestamp": "2026-09-26",
+    "text": "target run for a new hoodie and dog shampoo, $46.80. the hoodie was most of that. it's green. it has a frog on it."
+   },
+   {
+    "timestamp": "2026-09-29",
+    "text": "beans' check engine light came on. i put a sticker over it. that counts as a fix, right."
+   },
+   {
+    "timestamp": "2026-10-02",
+    "text": "groceries $73.12. soup season has officially begun in this household."
+   },
+   {
+    "timestamp": "2026-10-04",
+    "text": "my nana sent me $400 for my birthday!! (i'm 27 now. ancient. dust.) put the whole thing straight into savings like a responsible adult."
+   },
+   {
+    "timestamp": "2026-10-04",
+    "text": "birthday dinner. priya covered my food but i bought a round for everyone, $52. worth it, i'm a delight."
+   },
+   {
+    "timestamp": "2026-10-06",
+    "text": "mechanic says beans' check engine light is an oxygen sensor. it's $240 to fix and he can do it friday."
+   },
+   {
+    "timestamp": "2026-10-09",
+    "text": "beans is fixed! but it came out to $265 because of 'labor', which i guess is the guy's time. fair. annoying, but fair."
+   },
+   {
+    "timestamp": "2026-10-11",
+    "text": "a regular left a $20 in the tip jar for 'the whole crew'. split six ways i got like three bucks. i'm framing it."
+   },
+   {
+    "timestamp": "2026-10-13",
+    "text": "gas $39.90. beans is purring now. or at least not screaming."
+   },
+   {
+    "timestamp": "2026-10-14",
+    "text": "ugh. landlord says rent goes up to $1,050 starting next month. that's for my half. he blamed 'property taxes' and then drove off in a brand new tesla."
+   },
+   {
+    "timestamp": "2026-10-14",
+    "text": "so that's like $75 more a month that i do not have. cool cool cool cool."
+   },
+   {
+    "timestamp": "2026-10-16",
+    "text": "my climbing shoes finally blew a hole in the toe. getting them resoled for $55 instead of buying new ones. growth."
+   },
+   {
+    "timestamp": "2026-10-18",
+    "text": "noodle learned how to open the pantry door. there is now a bungee cord on it. he is smarter than half my regulars."
+   },
+   {
+    "timestamp": "2026-10-20",
+    "text": "there's a rumor at work that corporate wants to close our location. we're 'the small one'. i'm choosing to not believe it."
+   },
+   {
+    "timestamp": "2026-10-23",
+    "text": "did some corporate espionage at a competitor. $6.50 for a cortado. it was worse than ours. i feel vindicated and also $6.50 poorer."
+   },
+   {
+    "timestamp": "2026-10-25",
+    "text": "bought noodle a halloween costume, he's going as a hot dog. $18. zero regrets."
+   },
+   {
+    "timestamp": "2026-10-28",
+    "text": "xcel bill was $88 this month because the heat kicked on. it's october. why is it like this."
+   },
+   {
+    "timestamp": "2026-10-31",
+    "text": "halloween climb night at the gym, everyone climbed in costume. i was a banana. noodle stayed home as a hot dog. we had a theme without trying."
+   },
+   {
+    "timestamp": "2026-11-01",
+    "text": "paid rent at the new price this morning. it hurt in a very specific spot."
+   },
+   {
+    "timestamp": "2026-11-03",
+    "text": "groceries $69.85."
+   },
+   {
+    "timestamp": "2026-11-06",
+    "text": "the rumor was true. they're closing our location on the 15th. they offered me a spot at the airport store but it's 40 minutes each way with 4am starts and i don't know if beans can survive that. thinking about it."
+   },
+   {
+    "timestamp": "2026-11-08",
+    "text": "applied to like six things tonight. two barista jobs, front desk at a climbing gym (dream), and an admin thing at a property management company because why not."
+   },
+   {
+    "timestamp": "2026-11-11",
+    "text": "'we're all doomed' team meeting at the shop today. our manager brought donuts. she's taking the airport store job herself. traitor. (i love her.)"
+   },
+   {
+    "timestamp": "2026-11-15",
+    "text": "today was my last shift. i turned down the airport store, i just can't do 4am plus that drive. so as of now i don't have a job. weird to type that."
+   },
+   {
+    "timestamp": "2026-11-15",
+    "text": "the crew went out after closing. $34 for my share. there was crying. there was karaoke. there was crying during karaoke."
+   },
+   {
+    "timestamp": "2026-11-16",
+    "text": "cancelled hulu. and granite room wanted $15 a month to freeze my membership which is a scam, so i just cancelled it. i can climb at eldo for free until it snows."
+   },
+   {
+    "timestamp": "2026-11-17",
+    "text": "and i told the crew i'm out for red rock. can't save for a vegas trip without a paycheck. please take that goal off, it's making me sad looking at it."
+   },
+   {
+    "timestamp": "2026-11-18",
+    "text": "filed for unemployment. the website asked me the same question four times in four different ways. like a cop in a movie."
+   },
+   {
+    "timestamp": "2026-11-20",
+    "text": "groceries, $48.75. rice and beans era has begun."
+   },
+   {
+    "timestamp": "2026-11-22",
+    "text": "priya made lasagna and wouldn't let me chip in. i cried a little into it. the boyfriend did the dishes. character development all around."
+   },
+   {
+    "timestamp": "2026-11-24",
+    "text": "unemployment approved! $386 a week, and they don't take taxes out unless you ask, which i didn't. first payment covers the week starting november 30."
+   },
+   {
+    "timestamp": "2026-11-26",
+    "text": "drove down to pueblo for thanksgiving. gas, $44.30. noodle rode shotgun with his head out the window the whole way."
+   },
+   {
+    "timestamp": "2026-11-27",
+    "text": "my mom asked about 'the job situation' eleven times. i counted. danny has been 'between opportunities' since 2023 and got asked zero times."
+   },
+   {
+    "timestamp": "2026-11-29",
+    "text": "bought a pie from the bakery for the drive home, $14. it's a need. (it is not a need.)"
+   },
+   {
+    "timestamp": "2026-12-01",
+    "text": "moved $900 from savings to checking to cover rent this month. watching that number go down is a full body experience."
+   },
+   {
+    "timestamp": "2026-12-02",
+    "text": "second interview at that property management company! the admin one i applied to on a whim. they asked what excel is and i said 'a vibe'. kidding. mostly."
+   },
+   {
+    "timestamp": "2026-12-03",
+    "text": "made a card payment, discover is at $3,050 now. slower going than i'd like, but it's not going up at least."
+   },
+   {
+    "timestamp": "2026-12-05",
+    "text": "the big bag of noodle's food went up to $68, so his food is $68 a month now. he's eating better than me AND it's inflation-proof."
+   },
+   {
+    "timestamp": "2026-12-07",
+    "text": "my mom mailed me a care package with frozen green chile from pueblo. i cried. again. it's been a very emotional fall for me."
+   },
+   {
+    "timestamp": "2026-12-08",
+    "text": "tire guy says beans really needs new tires before the next big snow. quoted me $420, getting them done on the 18th."
+   },
+   {
+    "timestamp": "2026-12-10",
+    "text": "climbed at eldo in the cold. my fingers turned white and then purple. worth it, probably. noodle waited in the car with the heat on, he's fine."
+   },
+   {
+    "timestamp": "2026-12-11",
+    "text": "I GOT THE JOB!!! office coordinator at summit ridge property management. $1,725 twice a month, that's after taxes and the 401k comes out. i start january 4th. unemployment stops once i start, obviously."
+   },
+   {
+    "timestamp": "2026-12-11",
+    "text": "celebration dinner with priya, $38 for my half. we got the fancy dumplings."
+   },
+   {
+    "timestamp": "2026-12-12",
+    "text": "the irony of me, an ex-barista, being the person who orders the office coffee. i am going to be so insufferable about it."
+   },
+   {
+    "timestamp": "2026-12-14",
+    "text": "thrifted two outfits for the new job, $62. business casual is a costume and i'm still learning the lines."
+   },
+   {
+    "timestamp": "2026-12-16",
+    "text": "groceries, $57.66."
+   },
+   {
+    "timestamp": "2026-12-18",
+    "text": "tires are on! it ended up $438 with the disposal fee. beans feels like a new woman."
+   },
+   {
+    "timestamp": "2026-12-20",
+    "text": "the boyfriend got noodle a christmas chew toy. we're friends now. one squeaky hedgehog healed this entire household."
+   },
+   {
+    "timestamp": "2026-12-22",
+    "text": "christmas presents for mom, danny, and nana, $95 total. danny is getting socks. he knows what he did."
+   },
+   {
+    "timestamp": "2026-12-24",
+    "text": "gas to pueblo again, $42.10."
+   },
+   {
+    "timestamp": "2026-12-25",
+    "text": "merry christmas. nana asked if property management means i manage property. i said yes. i don't actually know what it means yet either."
+   },
+   {
+    "timestamp": "2026-12-26",
+    "text": "nana slipped me $200 'for work shoes'. it's going into savings, i'll buy the shoes out of my own money like an adult."
+   },
+   {
+    "timestamp": "2026-12-27",
+    "text": "got the work shoes. plain black flats, $74.99 on sale. they're so boring. i love them."
+   },
+   {
+    "timestamp": "2026-12-29",
+    "text": "brewery with priya to say goodbye to my unemployed era, $19."
+   },
+   {
+    "timestamp": "2026-12-31",
+    "text": "new year's eve plan: noodle, a frozen pizza, and the fireworks he hates. very glamorous. happy new year to you, budget robot."
+   },
+   {
+    "timestamp": "2027-01-02",
+    "text": "groceries $63.20. stocking up on desk snacks."
+   },
+   {
+    "timestamp": "2027-01-04",
+    "text": "first day!! there's a printer everyone calls 'the beast'. i have a desk. i have a DESK DRAWER. i put snacks in it."
+   },
+   {
+    "timestamp": "2027-01-05",
+    "text": "told the unemployment office i'm working now, so that's done."
+   },
+   {
+    "timestamp": "2027-01-06",
+    "text": "nobody told me downtown parking costs money. the garage by the office is $95 a month and work doesn't cover it. beans has a home, at least."
+   },
+   {
+    "timestamp": "2027-01-07",
+    "text": "lunch with my new coworkers at the salad place, $14.80. i pretended to like the kale."
+   },
+   {
+    "timestamp": "2027-01-08",
+    "text": "did the 401k paperwork. 5%, which hr says is about $180 a month, and they match 3%. i'm keeping the $50 a month in the roth too, so it's $230 a month going to retirement total."
+   },
+   {
+    "timestamp": "2027-01-10",
+    "text": "ok granite room had a new year deal, $69 a month. she's back in the budget. i'm back on the wall."
+   },
+   {
+    "timestamp": "2027-01-10",
+    "text": "first session back and a v2 absolutely destroyed me. humbling. my forearms have forgotten who i am."
+   },
+   {
+    "timestamp": "2027-01-12",
+    "text": "groceries $68.34."
+   },
+   {
+    "timestamp": "2027-01-14",
+    "text": "the red rock crew says there's still a spot. they moved the trip to late march. i'm thinking about it. don't write anything down yet."
+   },
+   {
+    "timestamp": "2027-01-15",
+    "text": "first real paycheck. $1,725, exactly like they said. i looked at it for a really long time."
+   },
+   {
+    "timestamp": "2027-01-16",
+    "text": "paid $400 on the card this time instead of the minimum!! discover is at $2,710."
+   },
+   {
+    "timestamp": "2027-01-17",
+    "text": "i have to PAY for coffee now. $5.25. this is barbaric. i used to be royalty."
+   },
+   {
+    "timestamp": "2027-01-19",
+    "text": "priya's boyfriend proposed to her. in our kitchen. while i was in the shower. i'm so happy for them but also where am i going to live in a year."
+   },
+   {
+    "timestamp": "2027-01-21",
+    "text": "gas $40.60."
+   },
+   {
+    "timestamp": "2027-01-23",
+    "text": "ok i'm back in on red rock!! it's march 20 now and they found a cheaper campsite, so i only need like $1k by march 15. i'll put $250 a month in since i actually have a paycheck again."
+   },
+   {
+    "timestamp": "2027-01-24",
+    "text": "ramen with danny. he paid!! for once!! i didn't spend a cent. he got a job at a bike shop and he's insufferable about it. like brother like sister."
+   },
+   {
+    "timestamp": "2027-01-26",
+    "text": "priya and i switched to a spotify duo plan, my part is $9 now instead of $11.99."
+   },
+   {
+    "timestamp": "2027-01-27",
+    "text": "groceries, $72.95. bought actual vegetables. office life is changing me."
+   },
+   {
+    "timestamp": "2027-01-29",
+    "text": "a coworker asked if i want to split a costco membership with her. i said i'd think about it. this is who i am now. a woman who thinks about costco."
+   },
+   {
+    "timestamp": "2027-01-31",
+    "text": "end of january check in: i have a job, a dog, a climbing gym, a roommate who's getting married, and a car with new tires. thanks for keeping track of all this because my brain was absolutely not."
+   }
+  ],
+  "facts": [
+   "Take-home income: $3,450/mo",
+   "Current budget: needs $1,830 (53%), wants $228 (7%), savings $480 (14%), unassigned $912 (26%)",
+   "Essential costs (never cut): Rent $1,050/mo; Electric and gas (Xcel) $50/mo; Internet $35/mo; Phone plan $45/mo; Groceries $280/mo; Dog food $68/mo; Car insurance $112/mo; Work parking $95/mo; Credit card (Discover) (minimum payment) $95/mo",
+   "Discretionary spending: Spotify $9/mo; Eating out $150/mo; Climbing gym membership (Granite Room) $69/mo",
+   "Debts: Credit card (Discover) $2,710 at 27.99% APR, minimum $95/mo",
+   "Cash savings: $1,850 = 1.0 months of essential costs (guideline: 3)",
+   "Goal: Red Rock climbing trip $1,000 by Mar 2027: OFF TRACK, needs $500/mo (now $0/mo)",
+   "Retirement: age 27, target None; current budget gets there at about age 53"
+  ]
+ },
+ "seconds": 1267.14
+}

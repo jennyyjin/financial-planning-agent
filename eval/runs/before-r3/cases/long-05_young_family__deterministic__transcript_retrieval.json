@@ -1,0 +1,2712 @@
+{
+ "scenario_id": "long-05_young_family",
+ "archetype": "longform",
+ "tags": [
+  "longform"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "transcript_retrieval",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 5891.1667,
+   "actual": 5891.1667,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 5734.0,
+   "actual": 5734.0,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 157.1667,
+   "actual": 157.1667,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 2945.583333333333,
+    "want_max": 1767.3499999999997,
+    "savings_min": 1178.2333333333333
+   },
+   "actual": {
+    "need_max": 2945.583333333333,
+    "want_max": 1767.3499999999997,
+    "savings_min": 1178.2333333333333
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 5891.1667,
+   "actual": 5891.1667,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 5734.0,
+   "actual": 5734.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 2788.4167,
+   "actual": 2788.4167,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 3681.979166666666,
+    "want_max": 2209.1875,
+    "savings_min": 0.0
+   },
+   "actual": {
+    "need_max": 3681.979166666666,
+    "want_max": 2209.1875,
+    "savings_min": 0.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 5891.1667,
+   "actual": 5891.1667,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 5734.0,
+   "actual": 5734.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 157.17",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 2052.0208,
+   "actual": 2052.0208,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[emergency_fund]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "emergency"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": false,
+   "expected": 8471.6,
+   "actual": 5891.1667,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 6616.6667,
+   "actual": 5734.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 15.99,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 250.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.goal[June's 529]",
+   "group": "e2e",
+   "passed": false,
+   "expected": "off_track",
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 6616.6667,
+   "actual": 5734.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 15.99,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1838.9433,
+   "actual": 157.1667,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.goal[June's 529]",
+   "group": "e2e",
+   "passed": false,
+   "expected": "on_track",
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 6616.6667,
+   "actual": 5734.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 15.99,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1838.9433,
+   "actual": 157.1667,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.goal[June's 529]",
+   "group": "e2e",
+   "passed": false,
+   "expected": "on_track",
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "needs_attention",
+   "actual": "needs_attention",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.0,
+     "item_recall": 0.0,
+     "item_f1": 0.0,
+     "amount_acc": null,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'"
+     ]
+    }
+   },
+   {
+    "turn": 1,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.0,
+     "item_recall": 0.0,
+     "item_f1": 0.0,
+     "amount_acc": null,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "income: extra 'parks dept'"
+     ]
+    }
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.25,
+     "item_recall": 0.25,
+     "item_f1": 0.25,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "income: extra 'parks dept'",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: extra 'mortgage payment'"
+     ]
+    }
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.4,
+     "item_recall": 0.4,
+     "item_f1": 0.4000000000000001,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "income: extra 'parks dept'",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: extra 'mortgage payment'"
+     ]
+    }
+   },
+   {
+    "turn": 4,
+    "event": "set_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.42857142857142855,
+     "item_recall": 0.5,
+     "item_f1": 0.4615384615384615,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "income: extra 'parks dept'",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: extra 'mortgage payment'",
+      "recurring_expenses: extra 'car loan'"
+     ]
+    }
+   },
+   {
+    "turn": 5,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.5555555555555556,
+     "item_recall": 0.625,
+     "item_f1": 0.5882352941176471,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0357618097139054,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "income: extra 'parks dept'",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: extra 'mortgage payment'",
+      "recurring_expenses: extra 'car loan'"
+     ]
+    }
+   },
+   {
+    "turn": 6,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7272727272727273,
+     "item_recall": 0.7272727272727273,
+     "item_f1": 0.7272727272727273,
+     "amount_acc": 0.75,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.437125748502994,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "recurring_expenses: 'Groceries' is 920.0, expected 996.6666666666666",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: extra 'mortgage payment'",
+      "recurring_expenses: extra 'car loan'",
+      "debts: 'Mortgage' is None, expected 312400.0"
+     ]
+    }
+   },
+   {
+    "turn": 7,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.5454545454545454,
+     "item_f1": 0.631578947368421,
+     "amount_acc": 0.6666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.437125748502994,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "recurring_expenses: 'Groceries' is 920.0, expected 996.6666666666666",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Health insurance'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'car loan'",
+      "debts: 'Mortgage' is None, expected 312400.0"
+     ]
+    }
+   },
+   {
+    "turn": 8,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.5,
+     "item_f1": 0.6,
+     "amount_acc": 0.8333333333333334,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.47305389221556887,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "recurring_expenses: 'Daycare' is None, expected 1640.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Health insurance'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: extra 'car loan'",
+      "debts: missing 'Mortgage'"
+     ]
+    }
+   },
+   {
+    "turn": 9,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8181818181818182,
+     "item_recall": 0.6923076923076923,
+     "item_f1": 0.7500000000000001,
+     "amount_acc": 0.6666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.4291417165668663,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: 'Daycare' is None, expected 1640.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: extra 'car loan'",
+      "debts: missing 'Mortgage'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 10,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8181818181818182,
+     "item_recall": 0.6923076923076923,
+     "item_f1": 0.7500000000000001,
+     "amount_acc": 0.6666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.4291417165668663,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "recurring_expenses: 'Daycare' is None, expected 1640.0",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: extra 'rent'",
+      "debts: missing 'Mortgage'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 11,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8,
+     "item_recall": 0.6153846153846154,
+     "item_f1": 0.6956521739130435,
+     "amount_acc": 0.625,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.4291417165668663,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "recurring_expenses: 'Daycare' is None, expected 1640.0",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Disney+'",
+      "recurring_expenses: extra 'gas'",
+      "debts: missing 'Mortgage'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 12,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.6923076923076923,
+     "item_f1": 0.7199999999999999,
+     "amount_acc": 0.6666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.4291417165668663,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "recurring_expenses: 'Daycare' is None, expected 1640.0",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: extra 'rent'",
+      "one_time_expenses: extra 'pizza'",
+      "debts: missing 'Mortgage'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 13,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.5833333333333334,
+     "item_recall": 0.5384615384615384,
+     "item_f1": 0.5599999999999999,
+     "amount_acc": 0.5714285714285714,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "recurring_expenses: 'Daycare' is None, expected 1640.0",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Disney+'",
+      "recurring_expenses: extra 'rent'",
+      "one_time_expenses: extra 'urgent care copay'",
+      "one_time_expenses: extra 'amoxicillin'",
+      "one_time_expenses: extra 'pizza'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 14,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.5384615384615384,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 0.7142857142857143,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "one_time_expenses: extra 'pizza'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 15,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.5384615384615384,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 0.7142857142857143,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "one_time_expenses: extra 'new sneakers and sippy cup'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 16,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.5714285714285714,
+     "item_f1": 0.7272727272727273,
+     "amount_acc": 0.75,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 17,
+    "event": "set_goal",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.5333333333333333,
+     "item_f1": 0.6956521739130436,
+     "amount_acc": 0.75,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 18,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.4666666666666667,
+     "item_f1": 0.608695652173913,
+     "amount_acc": 0.7142857142857143,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: extra 'birthday gift'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 19,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 0.4,
+     "item_f1": 0.5454545454545455,
+     "amount_acc": 0.6666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Disney+'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'gas'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 20,
+    "event": "add_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.4375,
+     "item_f1": 0.6086956521739131,
+     "amount_acc": 0.7142857142857143,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is 13.99, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Disney+'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 21,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.4375,
+     "item_f1": 0.5833333333333334,
+     "amount_acc": 0.7142857142857143,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'coffee'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 22,
+    "event": "clarify",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 0.375,
+     "item_f1": 0.5217391304347825,
+     "amount_acc": 0.6666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Disney+'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'hospital pharmacy tech'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 23,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.4375,
+     "item_f1": 0.5833333333333334,
+     "amount_acc": 0.7142857142857143,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "one_time_expenses: extra 'children's tylenol and band-aids'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 24,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 0.5,
+     "item_f1": 0.64,
+     "amount_acc": 0.75,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'rent'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 25,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7777777777777778,
+     "item_recall": 0.4375,
+     "item_f1": 0.56,
+     "amount_acc": 0.7142857142857143,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "one_time_expenses: extra 'babysitter'",
+      "one_time_expenses: extra 'dinner'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 26,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6363636363636364,
+     "item_recall": 0.4375,
+     "item_f1": 0.5185185185185185,
+     "amount_acc": 0.5714285714285714,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Daycare' is None, expected 1785.0",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'hospital pharmacy tech'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "one_time_expenses: extra 'babysitter'",
+      "one_time_expenses: extra 'dinner'",
+      "one_time_expenses: extra 'gas'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 27,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6666666666666666,
+     "item_recall": 0.375,
+     "item_f1": 0.4800000000000001,
+     "amount_acc": 0.6666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'hospital pharmacy tech'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "one_time_expenses: extra 'babysitter'",
+      "one_time_expenses: extra 'dinner'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 28,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6,
+     "item_recall": 0.375,
+     "item_f1": 0.4615384615384615,
+     "amount_acc": 0.6666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is None, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'rent'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "one_time_expenses: extra 'babysitter'",
+      "one_time_expenses: extra 'dinner'",
+      "one_time_expenses: extra 'june's haircut'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 29,
+    "event": "set_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6363636363636364,
+     "item_recall": 0.4375,
+     "item_f1": 0.5185185185185185,
+     "amount_acc": 0.7142857142857143,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.844578313253012,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'rent'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "one_time_expenses: extra 'babysitter'",
+      "one_time_expenses: extra 'dinner'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 30,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7,
+     "item_recall": 0.4375,
+     "item_f1": 0.5384615384615384,
+     "amount_acc": 0.5714285714285714,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Daycare' is None, expected 1250.0",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'work shoes'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "one_time_expenses: extra 'babysitter'",
+      "one_time_expenses: extra 'dinner'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 31,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.375,
+     "item_f1": 0.5,
+     "amount_acc": 0.6666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "one_time_expenses: extra 'babysitter'",
+      "one_time_expenses: extra 'dinner'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 32,
+    "event": "change_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.4375,
+     "item_f1": 0.6086956521739131,
+     "amount_acc": 0.7142857142857143,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 33,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.4375,
+     "item_f1": 0.5833333333333334,
+     "amount_acc": 0.5714285714285714,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Daycare' is None, expected 1250.0",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'gas'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 34,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.375,
+     "item_f1": 0.5454545454545454,
+     "amount_acc": 0.6666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 35,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 0.375,
+     "item_f1": 0.5217391304347825,
+     "amount_acc": 0.5,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "one_time_expenses: extra 'thai takeout'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 9300.0"
+     ]
+    }
+   },
+   {
+    "turn": 36,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.375,
+     "item_f1": 0.5454545454545454,
+     "amount_acc": 0.5,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'"
+     ]
+    }
+   },
+   {
+    "turn": 37,
+    "event": "change_goal",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.875,
+     "item_recall": 0.4375,
+     "item_f1": 0.5833333333333334,
+     "amount_acc": 0.42857142857142855,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Daycare' is None, expected 1250.0",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra '529 contribution'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 10150.0"
+     ]
+    }
+   },
+   {
+    "turn": 38,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 0.375,
+     "item_f1": 0.5217391304347825,
+     "amount_acc": 0.5,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "one_time_expenses: extra 'pumpkin patch'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 10150.0"
+     ]
+    }
+   },
+   {
+    "turn": 39,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 0.375,
+     "item_f1": 0.5217391304347825,
+     "amount_acc": 0.5,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'gas'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 10150.0"
+     ]
+    }
+   },
+   {
+    "turn": 40,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 0.375,
+     "item_f1": 0.5217391304347825,
+     "amount_acc": 0.5,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "one_time_expenses: extra 'halloween costume'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 10150.0"
+     ]
+    }
+   },
+   {
+    "turn": 41,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.375,
+     "item_f1": 0.5454545454545454,
+     "amount_acc": 0.5,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 10150.0"
+     ]
+    }
+   },
+   {
+    "turn": 42,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 0.375,
+     "item_f1": 0.5217391304347825,
+     "amount_acc": 0.3333333333333333,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: 'Internet and phones' is 165.0, expected 140.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "one_time_expenses: extra 'daycare fundraiser'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 10150.0"
+     ]
+    }
+   },
+   {
+    "turn": 43,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.375,
+     "item_f1": 0.5454545454545454,
+     "amount_acc": 0.3333333333333333,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: 'Internet and phones' is 165.0, expected 140.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 10150.0"
+     ]
+    }
+   },
+   {
+    "turn": 44,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 0.375,
+     "item_f1": 0.5217391304347825,
+     "amount_acc": 0.3333333333333333,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: 'Internet and phones' is 165.0, expected 140.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: missing 'CR-V timing belt repair'",
+      "one_time_expenses: extra 'dentist visit copay'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 10150.0"
+     ]
+    }
+   },
+   {
+    "turn": 45,
+    "event": "remove_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 0.4,
+     "item_f1": 0.5454545454545455,
+     "amount_acc": 0.3333333333333333,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: 'Internet and phones' is 165.0, expected 140.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: extra 'CR-V repair'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 8851.6"
+     ]
+    }
+   },
+   {
+    "turn": 46,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 0.4,
+     "item_f1": 0.5454545454545455,
+     "amount_acc": 0.3333333333333333,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: 'Internet and phones' is 165.0, expected 140.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'gas'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 8851.6"
+     ]
+    }
+   },
+   {
+    "turn": 47,
+    "event": "clarify",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 0.3333333333333333,
+     "item_f1": 0.5,
+     "amount_acc": 0.4,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Car insurance' is 13.99, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: 'Internet and phones' is 165.0, expected 140.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Disney+'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 8851.6"
+     ]
+    }
+   },
+   {
+    "turn": 48,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8571428571428571,
+     "item_recall": 0.4,
+     "item_f1": 0.5454545454545455,
+     "amount_acc": 0.3333333333333333,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: 'Car insurance' is None, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: 'Internet and phones' is 165.0, expected 140.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "one_time_expenses: extra 'takeout'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 8851.6"
+     ]
+    }
+   },
+   {
+    "turn": 49,
+    "event": "scale_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 0.7142857142857143,
+     "item_recall": 0.3333333333333333,
+     "item_f1": 0.4545454545454545,
+     "amount_acc": 0.4,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.30454695689126016,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "recurring_expenses: 'Car insurance' is 13.99, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: 'Internet and phones' is 165.0, expected 140.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Disney+'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'rent'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "debts: missing 'Auto loan (CR-V)'",
+      "current_savings_balance is None, expected 8851.6"
+     ]
+    }
+   },
+   {
+    "turn": 50,
+    "event": "change_debt",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.4,
+     "item_f1": 0.5217391304347827,
+     "amount_acc": 0.5,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.30459810818892924,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "recurring_expenses: 'Car insurance' is 14.0, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: 'Internet and phones' is 165.0, expected 140.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Disney+'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'rent'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "current_savings_balance is None, expected 8851.6"
+     ]
+    }
+   },
+   {
+    "turn": 51,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.625,
+     "item_recall": 0.3333333333333333,
+     "item_f1": 0.43478260869565216,
+     "amount_acc": 0.2,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5714285714285714,
+     "income_rel_error": 0.3580905614051654,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "recurring_expenses: 'Utilities' is None, expected 260.0",
+      "recurring_expenses: 'Groceries' is None, expected 996.6666666666666",
+      "recurring_expenses: 'Internet and phones' is None, expected 140.0",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Health insurance'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'rent'",
+      "one_time_expenses: extra 'halloween candy'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'",
+      "current_savings_balance is None, expected 8851.6",
+      "retirement.monthly_contribution is 250.0, expected None",
+      "overall_savings_target is 20.0, expected None"
+     ]
+    }
+   },
+   {
+    "turn": 52,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7777777777777778,
+     "item_recall": 0.4666666666666667,
+     "item_f1": 0.5833333333333334,
+     "amount_acc": 0.14285714285714285,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.30459810818892924,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "recurring_expenses: 'Disney+' is 13.99, expected 15.99",
+      "recurring_expenses: 'Car insurance' is 14.0, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: 'Utilities' is None, expected 260.0",
+      "recurring_expenses: 'Groceries' is None, expected 996.6666666666666",
+      "recurring_expenses: 'Internet and phones' is None, expected 140.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'rent'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'"
+     ]
+    }
+   },
+   {
+    "turn": 53,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.4,
+     "item_f1": 0.5217391304347827,
+     "amount_acc": 0.16666666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.30459810818892924,
+     "exact": false,
+     "errors": [
+      "income: missing 'My paycheck (net)'",
+      "income: missing 'Sam's paycheck (net)'",
+      "income: extra 'hospital pharmacy tech'",
+      "recurring_expenses: 'Car insurance' is 14.0, expected 186.0",
+      "recurring_expenses: 'Health insurance' is 5720.0, expected 612.0",
+      "recurring_expenses: 'Utilities' is None, expected 260.0",
+      "recurring_expenses: 'Groceries' is None, expected 996.6666666666666",
+      "recurring_expenses: 'Internet and phones' is None, expected 140.0",
+      "recurring_expenses: missing 'Mortgage escrow (property tax + homeowners insurance)'",
+      "recurring_expenses: missing 'Daycare'",
+      "recurring_expenses: missing 'Disney+'",
+      "recurring_expenses: missing 'Diapers and wipes'",
+      "recurring_expenses: missing 'Term life insurance'",
+      "recurring_expenses: extra 'rent'",
+      "savings_goals: missing 'June's 529'",
+      "debts: missing 'Mortgage'"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 5720.0,
+    "expected": 5720.0
+   },
+   {
+    "turn": 1,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 10020.0,
+    "expected": 10020.0
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     312400.0
+    ],
+    "expected": 312400.0
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "passed": false,
+    "stale": false,
+    "actual": [
+     2650.0
+    ],
+    "expected": 470.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1640.0
+    ],
+    "expected": 1640.0
+   },
+   {
+    "turn": 4,
+    "event": "set_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     14850.0
+    ],
+    "expected": 14850.0
+   },
+   {
+    "turn": 5,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     612.0
+    ],
+    "expected": 612.0
+   },
+   {
+    "turn": 5,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1640.0,
+     389.0,
+     186.0
+    ],
+    "expected": 186.0
+   },
+   {
+    "turn": 6,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [
+     920.0
+    ],
+    "expected": 996.67
+   },
+   {
+    "turn": 6,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     260.0
+    ],
+    "expected": 260.0
+   },
+   {
+    "turn": 6,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     165.0
+    ],
+    "expected": 165.0
+   },
+   {
+    "turn": 7,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 9300.0,
+    "expected": 9300.0
+   },
+   {
+    "turn": 8,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     13.99
+    ],
+    "expected": 13.99
+   },
+   {
+    "turn": 9,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     95.0
+    ],
+    "expected": 95.0
+   },
+   {
+    "turn": 16,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     38.0
+    ],
+    "expected": 38.0
+   },
+   {
+    "turn": 17,
+    "event": "set_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     60000.0
+    ],
+    "expected": 60000.0
+   },
+   {
+    "turn": 20,
+    "event": "add_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1140.0
+    ],
+    "expected": 1140.0
+   },
+   {
+    "turn": 24,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1785.0
+    ],
+    "expected": 1785.0
+   },
+   {
+    "turn": 29,
+    "event": "set_income",
+    "passed": false,
+    "stale": false,
+    "actual": 1290.0,
+    "expected": 8300.0
+   },
+   {
+    "turn": 29,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1250.0
+    ],
+    "expected": 1250.0
+   },
+   {
+    "turn": 32,
+    "event": "change_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1320.0
+    ],
+    "expected": 1320.0
+   },
+   {
+    "turn": 34,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     15.99
+    ],
+    "expected": 15.99
+   },
+   {
+    "turn": 36,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 10150.0,
+    "expected": 10150.0
+   },
+   {
+    "turn": 37,
+    "event": "change_goal",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 60000.0
+   },
+   {
+    "turn": 41,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     140.0
+    ],
+    "expected": 140.0
+   },
+   {
+    "turn": 45,
+    "event": "remove_one_time",
+    "passed": false,
+    "stale": true,
+    "actual": [
+     "CR-V repair"
+    ],
+    "expected": null
+   },
+   {
+    "turn": 45,
+    "event": "remove_one_time",
+    "passed": false,
+    "stale": false,
+    "actual": null,
+    "expected": 8851.6
+   },
+   {
+    "turn": 49,
+    "event": "scale_income",
+    "passed": false,
+    "stale": false,
+    "actual": 5891.599999999999,
+    "expected": 8471.6
+   },
+   {
+    "turn": 50,
+    "event": "change_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     14120.0
+    ],
+    "expected": 14120.0
+   },
+   {
+    "turn": 52,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 9420.0,
+    "expected": 9420.0
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, you save 0% of take-home pay and leave 3% unassigned. We suggest the 50/30/20 budget.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $5,734, wants $0 and savings $157 per month out of $5,891 take-home pay, a savings rate of 3%. It gives a purpose to the $157/mo your current budget leaves unassigned.",
+    "impact": "Gives every dollar of income a planned use."
+   },
+   {
+    "title": "Build a 3-month emergency fund",
+    "detail": "Your $9,420 of savings covers 1.6 months of needs; the guideline is 3 months, or $17,202. The 50/30/20 budget sets aside $157/mo toward it.",
+    "impact": "A cash cushion keeps an unexpected bill from turning into high-interest debt."
+   },
+   {
+    "title": "Add your retirement details",
+    "detail": "Retirement could not be projected because your retirement details are missing.",
+    "impact": "With your age and retirement savings, the plan can check whether you are on track to retire."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months."
+  ],
+  "risks": [
+   "Retirement could not be projected because your retirement details are missing.",
+   "auto loan has no payment in your profile, so no budget pays it down: its $14,120 balance stays as it is.",
+   "The APR of auto loan is unknown, so its interest cost is not included.",
+   "Your savings cover only 1.6 months of needs.",
+   "The 50/30/20 budget cannot fully meet its targets (misses need by $2,788/mo, savings by $1,021/mo).",
+   "The Goals + 5:3 budget cannot fully meet its targets (misses need by $2,052/mo).",
+   "Data note: Income 'hospital pharmacy tech' may be gross pay; budgets assume it is take-home pay.",
+   "Data note: Expense 'rent' has no amount or frequency; counted as 0.",
+   "Data note: Expense 'groceries' has no amount or frequency; counted as 0."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Emergency fund: raised from $0 to $157/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-08-03",
+    "text": "ok baby is FINALLY asleep. third time's the charm. hi. i'm the money person in this house which mostly means i lie awake at night doing math. so: i'm a hospital pharmacy tech, i get $2,640 every other friday after taxes. there's more but i need to go refill my water first"
+   },
+   {
+    "timestamp": "2026-08-03",
+    "text": "ok back. my partner sam works at the parks dept and gets paid on the 1st and the 15th, $2,150 each time after taxes. so that's both of us. june (our daughter, 2, a tornado in tiny overalls) contributes nothing financially but a lot emotionally"
+   },
+   {
+    "timestamp": "2026-08-04",
+    "text": "house stuff. mortgage payment is $2,650 a month total, the statement says $2,180 is principal and interest and $470 is escrow (property tax + homeowners insurance). balance left is $312,400, rate is 6.125% (we bought in 2023, don't talk to me about rates)"
+   },
+   {
+    "timestamp": "2026-08-04",
+    "text": "daycare. $1,640 a month for 5 days a week. it's more than our car and our groceries combined and i would pay double because her teachers are angels. ms. rosa taught her to say 'please' in two languages"
+   },
+   {
+    "timestamp": "2026-08-04",
+    "text": "oh and the car loan. CR-V, $14,850 left, 5.9%, $389 a month. other car is a 2011 corolla that is paid off and held together by prayer"
+   },
+   {
+    "timestamp": "2026-08-05",
+    "text": "insurance: health insurance is $612/mo, we buy it on the marketplace bc my job's family plan was somehow worse. car insurance for both cars is $186/mo"
+   },
+   {
+    "timestamp": "2026-08-05",
+    "text": "the rest of the boring stuff, roughly: groceries about $230 a week (costco + safeway every sunday, a toddler eats like 9 bananas a day i swear), utilities around $260/mo for electric+gas+water, internet and both phones $165/mo"
+   },
+   {
+    "timestamp": "2026-08-06",
+    "text": "savings: $9,300. that's it, that's the whole cushion. it makes my chest tight when i think about it so i'm trying to think about it less, which is maybe the opposite of what this app is for lol"
+   },
+   {
+    "timestamp": "2026-08-07",
+    "text": "disney+ is $13.99 a month and before you say anything bluey is a member of this family"
+   },
+   {
+    "timestamp": "2026-08-08",
+    "text": "forgot one. diapers + wipes on amazon subscribe and save, about $95 a month. potty training is 'in progress' which means i also buy a lot of paper towels"
+   },
+   {
+    "timestamp": "2026-08-09",
+    "text": "june said 'love you mama' completely unprompted at breakfast. no money stuff i just needed to tell someone"
+   },
+   {
+    "timestamp": "2026-08-10",
+    "text": "gas $52.30"
+   },
+   {
+    "timestamp": "2026-08-12",
+    "text": "too tired to cook. pizza. $38.50 with tip. no regrets, some regrets"
+   },
+   {
+    "timestamp": "2026-08-14",
+    "text": "longest night. june spiked a 103 fever around 7 and we ended up at urgent care at 8:30. ear infection. copay was $175 (we haven't hit the deductible, of course) and the amoxicillin was $18.60. she's asleep on my chest right now and i'm typing one handed. she's ok. i'm ok. ish"
+   },
+   {
+    "timestamp": "2026-08-15",
+    "text": "sam has been floating the idea of going part-time so one of us is home more. we haven't decided anything. i don't know if we can afford it. that's partly why i'm doing all this"
+   },
+   {
+    "timestamp": "2026-08-17",
+    "text": "target: $64.27. june outgrew her shoes overnight (how) so new sneakers, plus a new sippy cup bc the old one is lost somewhere in the corolla forever"
+   },
+   {
+    "timestamp": "2026-08-19",
+    "text": "did a grown-up thing!! term life insurance for both of us, $38/mo total. sam made a joke about it and i did not laugh"
+   },
+   {
+    "timestamp": "2026-08-21",
+    "text": "opened a 529 for june tonight. the goal is $60,000 by the time she starts college, fall 2042 (i did the math three times, she'll be 18). $200 a month to start. medium priority bc honestly we need more of a cushion first"
+   },
+   {
+    "timestamp": "2026-08-23",
+    "text": "daycare friend's birthday party today, $25 gift (play-doh kitchen set). june ate cake with her hands. both hands"
+   },
+   {
+    "timestamp": "2026-08-25",
+    "text": "gas $49.80"
+   },
+   {
+    "timestamp": "2026-08-27",
+    "text": "took the CR-V in for the weird noise. mechanic says it's at 98k miles and needs the timing belt and water pump done before 105k. quote is $1,140. it's not urgent-urgent so we booked it for oct 17 when my dad can lend us his car for the day"
+   },
+   {
+    "timestamp": "2026-08-29",
+    "text": "coffee from the good place, $6.10. i'm a person with needs"
+   },
+   {
+    "timestamp": "2026-09-01",
+    "text": "daycare sent home a letter in june's backpack, rates are going up in october. i saw the word 'increase' and put it face down on the counter. will deal tomorrow"
+   },
+   {
+    "timestamp": "2026-09-03",
+    "text": "cvs run for children's tylenol and band-aids (bluey ones, obviously), $21.35"
+   },
+   {
+    "timestamp": "2026-09-04",
+    "text": "ok read the letter. daycare goes from $1,640 to $1,785 a month starting october 1. they said staff raises, which, good, they deserve it. still. oof"
+   },
+   {
+    "timestamp": "2026-09-06",
+    "text": "DATE NIGHT. first one in 4 months. babysitter was $80 for the evening and dinner was $72.40. we talked about june the whole time, obviously"
+   },
+   {
+    "timestamp": "2026-09-09",
+    "text": "gas $55.10"
+   },
+   {
+    "timestamp": "2026-09-11",
+    "text": "electric bill was $198 this month with that heat wave, normally it's more like $130. glad it's cooling off"
+   },
+   {
+    "timestamp": "2026-09-13",
+    "text": "june's first real haircut!! $18 at the kids place with the car seats. i kept a curl. i'm not crying you're crying"
+   },
+   {
+    "timestamp": "2026-09-15",
+    "text": "it's official. sam's going part-time starting november 1, 3 days a week. their checks go from $2,150 to $1,290 (60%). june will drop to 3 days at daycare, which is $1,250 a month at the new rates instead of $1,785. i ran it like 40 times and we can do it if we're careful. sam cried. i cried. june threw a spoon"
+   },
+   {
+    "timestamp": "2026-09-17",
+    "text": "my work shoes have an actual hole in them. $89.99 for new skechers. 12 hour shifts on my feet, not optional"
+   },
+   {
+    "timestamp": "2026-09-19",
+    "text": "june's 2 year checkup today, $0 copay (preventive care, the one thing that works). she's 90th percentile for height?? sam is 5'6 so idk where that came from"
+   },
+   {
+    "timestamp": "2026-09-21",
+    "text": "mechanic called. they want to do the serpentine belt while they're in there, makes sense, new quote for oct 17 is $1,320 instead of $1,140"
+   },
+   {
+    "timestamp": "2026-09-23",
+    "text": "gas $47.60"
+   },
+   {
+    "timestamp": "2026-09-25",
+    "text": "disney+ raised their price, $13.99 \u2192 $15.99. bluey stays. i'll cut something else"
+   },
+   {
+    "timestamp": "2026-09-27",
+    "text": "thai takeout $42.15. sam's pick. pad see ew for june who ate 3 noodles"
+   },
+   {
+    "timestamp": "2026-09-29",
+    "text": "savings is at $10,150. went UP this month. small win. i'm taking it"
+   },
+   {
+    "timestamp": "2026-10-01",
+    "text": "sam's mom asked what june wants for christmas and we said 'money in her 529' and she looked at us like we were monsters lol. anyway we're bumping our own 529 contribution to $250 a month"
+   },
+   {
+    "timestamp": "2026-10-03",
+    "text": "pumpkin patch!!! $46 for entry + hayride + one (1) pumpkin june refused to let go of"
+   },
+   {
+    "timestamp": "2026-10-05",
+    "text": "gas $51.25"
+   },
+   {
+    "timestamp": "2026-10-07",
+    "text": "halloween costume, $29.99, she's going to be a bumblebee. she says 'bzzz' at everything now"
+   },
+   {
+    "timestamp": "2026-10-09",
+    "text": "moved sam onto my phone plan finally, it saves $25 a month. internet + phones was $165, now $140"
+   },
+   {
+    "timestamp": "2026-10-11",
+    "text": "daycare fundraiser, gave $30. ms. rosa asked and i'm weak"
+   },
+   {
+    "timestamp": "2026-10-13",
+    "text": "sam took the 3am wakeup so i could sleep 6 whole hours in a row. i love this person. that's the update"
+   },
+   {
+    "timestamp": "2026-10-15",
+    "text": "june's first dentist visit, $60 copay. zero cavities, one bitten hygienist"
+   },
+   {
+    "timestamp": "2026-10-17",
+    "text": "CR-V is back! final bill was $1,298.40, they knocked a bit off the labor. paid it out of savings. thank you dad for the loaner, june 'drove' it in the driveway for an hour"
+   },
+   {
+    "timestamp": "2026-10-19",
+    "text": "gas $48.90"
+   },
+   {
+    "timestamp": "2026-10-21",
+    "text": "the hospital announced a cost of living adjustment for all staff!! mine starts with the first november paycheck. they didn't say how much yet, HR is 'finalizing'"
+   },
+   {
+    "timestamp": "2026-10-22",
+    "text": "takeout again, $36.75. it's been a week"
+   },
+   {
+    "timestamp": "2026-10-24",
+    "text": "HR email: the COLA is 3%. so my paycheck goes from $2,640 to like $2,719.20. doesn't cover the daycare increase but it helps"
+   },
+   {
+    "timestamp": "2026-10-26",
+    "text": "auto loan statement came, balance is down to $14,120 from $14,850 when i started tracking. slowly slowly"
+   },
+   {
+    "timestamp": "2026-10-27",
+    "text": "bought halloween candy for trick or treaters, $24.30. sam already ate the reese's. ALL the reese's"
+   },
+   {
+    "timestamp": "2026-10-29",
+    "text": "savings after the car repair and everything: $9,420. down from where it was but not as bad as i feared"
+   },
+   {
+    "timestamp": "2026-10-30",
+    "text": "halloween parade at daycare tomorrow. bumblebee costume is on the chair, antennae are glued back on. ok. bed. goodnight"
+   }
+  ],
+  "facts": [
+   "Take-home income: $8,472/mo",
+   "Current budget: needs $6,617 (78%), wants $16 (0%), savings $250 (3%), unassigned $1,589 (19%)",
+   "Essential costs (never cut): Mortgage escrow (property tax + homeowners insurance) $470/mo; Daycare $1,250/mo; Health insurance $612/mo; Car insurance $186/mo; Groceries $997/mo; Utilities $260/mo; Internet and phones $140/mo; Diapers and wipes $95/mo; Term life insurance $38/mo; Mortgage (minimum payment) $2,180/mo; Auto loan (CR-V) (minimum payment) $389/mo",
+   "Discretionary spending: Disney+ $16/mo",
+   "Debts: Mortgage $312,400 at 6.12% APR, minimum $2,180/mo; Auto loan (CR-V) $14,120 at 5.9% APR, minimum $389/mo",
+   "Cash savings: $9,420 = 1.4 months of essential costs (guideline: 3)",
+   "Goal: June's 529 $60,000 by Sep 2042: OFF TRACK, needs $316/mo (now $250/mo)",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 495.18
+}

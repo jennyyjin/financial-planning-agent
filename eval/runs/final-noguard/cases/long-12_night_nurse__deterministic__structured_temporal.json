@@ -1,0 +1,4280 @@
+{
+ "scenario_id": "long-12_night_nurse",
+ "archetype": "longform",
+ "tags": [
+  "longform"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "structured_temporal",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 5700.0,
+   "actual": 5700.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 1964.6333,
+   "actual": 1964.6333,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 186.99,
+   "actual": 186.99,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 650.0,
+   "actual": 650.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 2898.3767,
+   "actual": 2898.3767,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 2850.0,
+    "want_max": 1710.0,
+    "savings_min": 1140.0
+   },
+   "actual": {
+    "need_max": 2850.0,
+    "want_max": 1710.0,
+    "savings_min": 1140.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 5700.0,
+   "actual": 5700.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1964.6333,
+   "actual": 1964.6333,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 1710.00",
+   "actual": 186.99,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_cut_when_not_needed",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 186.99,
+   "actual": 186.99,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.savings_floor_met",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= 1140.00",
+   "actual": 3548.3767,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 3156.25,
+    "want_max": 1893.75,
+    "savings_min": 650.0
+   },
+   "actual": {
+    "need_max": 3156.25,
+    "want_max": 1893.75,
+    "savings_min": 650.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 5700.0,
+   "actual": 5700.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1964.6333,
+   "actual": 1964.6333,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 1893.75",
+   "actual": 186.99,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 186.99,
+   "actual": 186.99,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.savings_floor_met",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": ">= 650.00",
+   "actual": 3548.3767,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 0,
+  "50_30_20.lines_dropped": 0,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": true,
+   "expected": 5700.0,
+   "actual": 5700.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 3111.3333,
+   "actual": 1964.6333,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 173.98,
+   "actual": 186.99,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 300.0,
+   "actual": 650.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": false,
+   "expected": true,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 3111.3333,
+   "actual": 1964.6333,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 173.98,
+   "actual": 186.99,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 2414.6867,
+   "actual": 3548.3767,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": false,
+   "expected": false,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": false,
+   "expected": true,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 3111.3333,
+   "actual": 1964.6333,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 173.98,
+   "actual": 186.99,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 2414.6867,
+   "actual": 3548.3767,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": true,
+   "actual": true,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": false,
+   "expected": true,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 1,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 2,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 4,
+    "event": "set_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 5,
+    "event": "set_debt",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 6,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 7,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 8,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 9,
+    "event": "set_recurring",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 10,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 1.0,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 11,
+    "event": "set_retirement",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 12,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 13,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 14,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 15,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 16,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 17,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 18,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 19,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 20,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 21,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 22,
+    "event": "set_goal",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 23,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 24,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 25,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9523809523809523,
+     "item_recall": 1.0,
+     "item_f1": 0.975609756097561,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 26,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9523809523809523,
+     "item_recall": 1.0,
+     "item_f1": 0.975609756097561,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 27,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9523809523809523,
+     "item_recall": 1.0,
+     "item_f1": 0.975609756097561,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 28,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9523809523809523,
+     "item_recall": 1.0,
+     "item_f1": 0.975609756097561,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 29,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 1.0,
+     "item_f1": 0.9523809523809523,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 30,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 1.0,
+     "item_f1": 0.9523809523809523,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 31,
+    "event": "change_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 1.0,
+     "item_f1": 0.9523809523809523,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 32,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.9090909090909091,
+     "item_recall": 1.0,
+     "item_f1": 0.9523809523809523,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 5.534034311007695e-05,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 33,
+    "event": "scale_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8636363636363636,
+     "item_recall": 0.95,
+     "item_f1": 0.9047619047619048,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 34,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8636363636363636,
+     "item_recall": 0.95,
+     "item_f1": 0.9047619047619048,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 35,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8636363636363636,
+     "item_recall": 0.95,
+     "item_f1": 0.9047619047619048,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 36,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8636363636363636,
+     "item_recall": 0.95,
+     "item_f1": 0.9047619047619048,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 37,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8636363636363636,
+     "item_recall": 0.95,
+     "item_f1": 0.9047619047619048,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 38,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8636363636363636,
+     "item_recall": 0.95,
+     "item_f1": 0.9047619047619048,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 39,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.85,
+     "item_recall": 0.85,
+     "item_f1": 0.85,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 40,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.85,
+     "item_recall": 0.85,
+     "item_f1": 0.85,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 41,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.85,
+     "item_recall": 0.85,
+     "item_f1": 0.85,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 42,
+    "event": "change_debt",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.85,
+     "item_recall": 0.85,
+     "item_f1": 0.85,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 43,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.85,
+     "item_recall": 0.85,
+     "item_f1": 0.85,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 44,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.85,
+     "item_recall": 0.85,
+     "item_f1": 0.85,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 45,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.85,
+     "item_recall": 0.85,
+     "item_f1": 0.85,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 46,
+    "event": "rent_change",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.85,
+     "item_recall": 0.85,
+     "item_f1": 0.85,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 47,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.75,
+     "item_f1": 0.7894736842105262,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 48,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.75,
+     "item_f1": 0.7894736842105262,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 49,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.75,
+     "item_f1": 0.7894736842105262,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 50,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.75,
+     "item_f1": 0.7894736842105262,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 51,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.75,
+     "item_f1": 0.7894736842105262,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 52,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.75,
+     "item_f1": 0.7894736842105262,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 53,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.75,
+     "item_f1": 0.7894736842105262,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 54,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.75,
+     "item_f1": 0.7894736842105262,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 55,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.75,
+     "item_f1": 0.7894736842105262,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 56,
+    "event": "remove_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.7894736842105263,
+     "item_f1": 0.8108108108108109,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 57,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.7894736842105263,
+     "item_f1": 0.8108108108108109,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 58,
+    "event": "change_goal",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.7894736842105263,
+     "item_f1": 0.8108108108108109,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 59,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.7894736842105263,
+     "item_f1": 0.8108108108108109,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 60,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.7894736842105263,
+     "item_f1": 0.8108108108108109,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 61,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.7894736842105263,
+     "item_f1": 0.8108108108108109,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 62,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.7894736842105263,
+     "item_f1": 0.8108108108108109,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 63,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.7894736842105263,
+     "item_f1": 0.8108108108108109,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 64,
+    "event": "add_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8421052631578947,
+     "item_recall": 0.8,
+     "item_f1": 0.8205128205128205,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 65,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8421052631578947,
+     "item_recall": 0.8,
+     "item_f1": 0.8205128205128205,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.5384615384615384,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Lakeshore General (ICU nights)'",
+      "income: extra 'Night shift RN at Lakeshore General'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 66,
+    "event": "remove_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 0.8421052631578947,
+     "item_f1": 0.8648648648648649,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 67,
+    "event": "clarify",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 0.8421052631578947,
+     "item_f1": 0.8648648648648649,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 68,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8888888888888888,
+     "item_recall": 0.8421052631578947,
+     "item_f1": 0.8648648648648649,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.8333333333333334,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "retirement.current_age is None, expected 34"
+     ]
+    }
+   },
+   {
+    "turn": 69,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8421052631578947,
+     "item_recall": 0.8421052631578947,
+     "item_f1": 0.8421052631578947,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "income: extra 'Severance pay'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 70,
+    "event": "remove_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8333333333333334,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: extra 'Severance pay'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 71,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8333333333333334,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: extra 'Severance pay'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 72,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.8333333333333334,
+     "item_f1": 0.8333333333333334,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: extra 'Severance pay'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 73,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.7894736842105263,
+     "item_f1": 0.8108108108108109,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: extra 'Severance pay'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 74,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8333333333333334,
+     "item_recall": 0.7894736842105263,
+     "item_f1": 0.8108108108108109,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: extra 'Severance pay'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 75,
+    "event": "remove_goal",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8235294117647058,
+     "item_recall": 0.7777777777777778,
+     "item_f1": 0.7999999999999999,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: extra 'Severance pay'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 76,
+    "event": "remove_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7647058823529411,
+     "item_recall": 0.7647058823529411,
+     "item_f1": 0.7647058823529412,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: extra 'Severance pay'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 77,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7647058823529411,
+     "item_recall": 0.7647058823529411,
+     "item_f1": 0.7647058823529412,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: extra 'Severance pay'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "recurring_expenses: extra 'Book club'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 78,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8125,
+     "item_recall": 0.7647058823529411,
+     "item_f1": 0.787878787878788,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 79,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8125,
+     "item_recall": 0.7647058823529411,
+     "item_f1": 0.787878787878788,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 80,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8125,
+     "item_recall": 0.7647058823529411,
+     "item_f1": 0.787878787878788,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 81,
+    "event": "set_income",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8235294117647058,
+     "item_recall": 0.7777777777777778,
+     "item_f1": 0.7999999999999999,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "recurring_expenses: extra 'Book club'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 82,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8235294117647058,
+     "item_recall": 0.7777777777777778,
+     "item_f1": 0.7999999999999999,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 83,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8235294117647058,
+     "item_recall": 0.7777777777777778,
+     "item_f1": 0.7999999999999999,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "recurring_expenses: extra 'Book club'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 84,
+    "event": "remove_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8125,
+     "item_recall": 0.7647058823529411,
+     "item_f1": 0.787878787878788,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 85,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8125,
+     "item_recall": 0.7647058823529411,
+     "item_f1": 0.787878787878788,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 86,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7647058823529411,
+     "item_recall": 0.7647058823529411,
+     "item_f1": 0.7647058823529412,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "one_time_expenses: extra 'Winter coat'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 87,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7647058823529411,
+     "item_recall": 0.7647058823529411,
+     "item_f1": 0.7647058823529412,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "one_time_expenses: extra 'Winter coat'",
+      "current_savings_balance is 9350.0, expected 14990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 88,
+    "event": "change_debt",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7647058823529411,
+     "item_recall": 0.7647058823529411,
+     "item_f1": 0.7647058823529412,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "one_time_expenses: extra 'Winter coat'",
+      "current_savings_balance is 9350.0, expected 11990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 89,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7647058823529411,
+     "item_recall": 0.7647058823529411,
+     "item_f1": 0.7647058823529412,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "one_time_expenses: extra 'Winter coat'",
+      "current_savings_balance is 9350.0, expected 11990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 90,
+    "event": "remove_one_time",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8,
+     "item_recall": 0.75,
+     "item_f1": 0.7741935483870969,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 11990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 91,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8,
+     "item_recall": 0.75,
+     "item_f1": 0.7741935483870969,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 11990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 92,
+    "event": "new_job",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.8,
+     "item_recall": 0.75,
+     "item_f1": 0.7741935483870969,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 11990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 350.0, expected 0.0"
+     ]
+    }
+   },
+   {
+    "turn": 93,
+    "event": "remove_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7333333333333333,
+     "item_recall": 0.7333333333333333,
+     "item_f1": 0.7333333333333333,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 11990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 94,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7333333333333333,
+     "item_recall": 0.7333333333333333,
+     "item_f1": 0.7333333333333333,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 11990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 95,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.75,
+     "item_f1": 0.75,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "current_savings_balance is 9350.0, expected 11990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 96,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7058823529411765,
+     "item_recall": 0.75,
+     "item_f1": 0.7272727272727272,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Biscuit's annual vet visit and shots'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "current_savings_balance is 9350.0, expected 11990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 97,
+    "event": "set_recurring",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.7058823529411765,
+     "item_f1": 0.7272727272727272,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "current_savings_balance is 9350.0, expected 11990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 98,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.7058823529411765,
+     "item_f1": 0.7272727272727272,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "current_savings_balance is 9350.0, expected 11990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 99,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.75,
+     "item_recall": 0.7058823529411765,
+     "item_f1": 0.7272727272727272,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "current_savings_balance is 9350.0, expected 11990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 100,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7333333333333333,
+     "item_recall": 0.6470588235294118,
+     "item_f1": 0.6875,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "current_savings_balance is 9350.0, expected 11990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 101,
+    "event": "correct_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7333333333333333,
+     "item_recall": 0.6470588235294118,
+     "item_f1": 0.6875,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.5,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "current_savings_balance is 9350.0, expected 11990.0",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 102,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7333333333333333,
+     "item_recall": 0.6470588235294118,
+     "item_f1": 0.6875,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 103,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7333333333333333,
+     "item_recall": 0.6470588235294118,
+     "item_f1": 0.6875,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 104,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7333333333333333,
+     "item_recall": 0.6470588235294118,
+     "item_f1": 0.6875,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 105,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6875,
+     "item_recall": 0.6470588235294118,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "one_time_expenses: extra 'Navy scrubs'",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 106,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6875,
+     "item_recall": 0.6470588235294118,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "one_time_expenses: extra 'Navy scrubs'",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 107,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6875,
+     "item_recall": 0.6470588235294118,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "one_time_expenses: extra 'Navy scrubs'",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 108,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6875,
+     "item_recall": 0.6470588235294118,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 1.0,
+     "label_acc": 1.0,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "one_time_expenses: extra 'Navy scrubs'",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 109,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6875,
+     "item_recall": 0.6470588235294118,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 0.9090909090909091,
+     "label_acc": 1.0,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: 'Gas (Peoples Gas)' is 142.0, expected 55.0",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "one_time_expenses: extra 'Navy scrubs'",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 110,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6875,
+     "item_recall": 0.6470588235294118,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 0.9090909090909091,
+     "label_acc": 1.0,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: 'Gas (Peoples Gas)' is 142.0, expected 55.0",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "one_time_expenses: extra 'Navy scrubs'",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 111,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6875,
+     "item_recall": 0.6470588235294118,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 0.9090909090909091,
+     "label_acc": 1.0,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: 'Gas (Peoples Gas)' is 142.0, expected 55.0",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "one_time_expenses: extra 'Navy scrubs'",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 112,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.6875,
+     "item_recall": 0.6470588235294118,
+     "item_f1": 0.6666666666666667,
+     "amount_acc": 0.9090909090909091,
+     "label_acc": 1.0,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 1.0,
+     "exact": false,
+     "errors": [
+      "income: missing 'Paycheck - Evanston infusion clinic'",
+      "recurring_expenses: 'Gas (Peoples Gas)' is 142.0, expected 55.0",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "one_time_expenses: extra 'Navy scrubs'",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 113,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7058823529411765,
+     "item_recall": 0.7058823529411765,
+     "item_f1": 0.7058823529411765,
+     "amount_acc": 0.9166666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Gas (Peoples Gas)' is 142.0, expected 55.0",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "one_time_expenses: extra 'Navy scrubs'",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 114,
+    "event": "add_expense",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7058823529411765,
+     "item_recall": 0.7058823529411765,
+     "item_f1": 0.7058823529411765,
+     "amount_acc": 0.9166666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Gas (Peoples Gas)' is 142.0, expected 55.0",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "one_time_expenses: extra 'Navy scrubs'",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   },
+   {
+    "turn": 115,
+    "event": "none",
+    "status_ok": false,
+    "profile": {
+     "item_precision": 0.7058823529411765,
+     "item_recall": 0.7058823529411765,
+     "item_f1": 0.7058823529411765,
+     "amount_acc": 0.9166666666666666,
+     "label_acc": 1.0,
+     "scalar_acc": 0.6666666666666666,
+     "income_rel_error": 0.0,
+     "exact": false,
+     "errors": [
+      "recurring_expenses: 'Gas (Peoples Gas)' is 142.0, expected 55.0",
+      "recurring_expenses: missing 'Rent (Logan Square apartment)'",
+      "recurring_expenses: missing 'Car insurance'",
+      "recurring_expenses: missing 'Sertraline prescription'",
+      "recurring_expenses: missing 'Renters insurance'",
+      "recurring_expenses: missing 'Hulu'",
+      "recurring_expenses: extra 'Book club'",
+      "recurring_expenses: extra 'Health insurance'",
+      "recurring_expenses: extra 'Gas'",
+      "one_time_expenses: extra 'Christmas shopping'",
+      "one_time_expenses: extra 'Navy scrubs'",
+      "retirement.current_age is None, expected 34",
+      "retirement.monthly_contribution is 650.0, expected 300.0"
+     ]
+    }
+   }
+  ],
+  "probes": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 6023.333333333333,
+    "expected": 6023.33
+   },
+   {
+    "turn": 1,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1650.0
+    ],
+    "expected": 1650.0
+   },
+   {
+    "turn": 2,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 70.0
+   },
+   {
+    "turn": 2,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     55.0
+    ],
+    "expected": 55.0
+   },
+   {
+    "turn": 2,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     60.0
+    ],
+    "expected": 60.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     45.0
+    ],
+    "expected": 45.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     142.0
+    ],
+    "expected": 142.0
+   },
+   {
+    "turn": 4,
+    "event": "set_debt",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 11200.0
+   },
+   {
+    "turn": 5,
+    "event": "set_debt",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 18600.0
+   },
+   {
+    "turn": 6,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     368.3333333333333
+    ],
+    "expected": 368.33
+   },
+   {
+    "turn": 6,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 55.0
+   },
+   {
+    "turn": 7,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     90.0
+    ],
+    "expected": 90.0
+   },
+   {
+    "turn": 8,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     15.49
+    ],
+    "expected": 15.49
+   },
+   {
+    "turn": 8,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     11.99
+    ],
+    "expected": 11.99
+   },
+   {
+    "turn": 8,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     9.99
+    ],
+    "expected": 9.99
+   },
+   {
+    "turn": 9,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     25.0
+    ],
+    "expected": 25.0
+   },
+   {
+    "turn": 9,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     150.0
+    ],
+    "expected": 150.0
+   },
+   {
+    "turn": 10,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 6400.0,
+    "expected": 6400.0
+   },
+   {
+    "turn": 11,
+    "event": "set_retirement",
+    "passed": true,
+    "stale": false,
+    "actual": 350.0,
+    "expected": 350.0
+   },
+   {
+    "turn": 12,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     15.0
+    ],
+    "expected": 15.0
+   },
+   {
+    "turn": 13,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     16.0
+    ],
+    "expected": 16.0
+   },
+   {
+    "turn": 22,
+    "event": "set_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     4500.0
+    ],
+    "expected": 4500.0
+   },
+   {
+    "turn": 26,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     124.0
+    ],
+    "expected": 124.0
+   },
+   {
+    "turn": 31,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     11.99
+    ],
+    "expected": 11.99
+   },
+   {
+    "turn": 33,
+    "event": "scale_income",
+    "passed": false,
+    "stale": false,
+    "actual": 2960.0,
+    "expected": 6413.33
+   },
+   {
+    "turn": 42,
+    "event": "change_debt",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 18230.0
+   },
+   {
+    "turn": 46,
+    "event": "rent_change",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1735.0
+    ],
+    "expected": 1735.0
+   },
+   {
+    "turn": 53,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 8500.0,
+    "expected": 8500.0
+   },
+   {
+    "turn": 56,
+    "event": "remove_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 58,
+    "event": "change_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     5200.0
+    ],
+    "expected": 5200.0
+   },
+   {
+    "turn": 60,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 9350.0,
+    "expected": 9350.0
+   },
+   {
+    "turn": 64,
+    "event": "add_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     187.0,
+     780.0
+    ],
+    "expected": 780.0
+   },
+   {
+    "turn": 66,
+    "event": "remove_income",
+    "passed": true,
+    "stale": false,
+    "actual": 0,
+    "expected": 0.0
+   },
+   {
+    "turn": 69,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": true,
+    "actual": 9350.0,
+    "expected": 14990.0
+   },
+   {
+    "turn": 69,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": true,
+    "actual": 350.0,
+    "expected": 0.0
+   },
+   {
+    "turn": 70,
+    "event": "remove_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 73,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     612.0
+    ],
+    "expected": 612.0
+   },
+   {
+    "turn": 75,
+    "event": "remove_goal",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 76,
+    "event": "remove_recurring",
+    "passed": false,
+    "stale": true,
+    "actual": [
+     "Book club"
+    ],
+    "expected": null
+   },
+   {
+    "turn": 81,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 2990.0,
+    "expected": 2990.0
+   },
+   {
+    "turn": 84,
+    "event": "remove_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [],
+    "expected": null
+   },
+   {
+    "turn": 88,
+    "event": "change_debt",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 6850.0
+   },
+   {
+    "turn": 88,
+    "event": "change_debt",
+    "passed": false,
+    "stale": false,
+    "actual": 9350.0,
+    "expected": 11990.0
+   },
+   {
+    "turn": 90,
+    "event": "remove_one_time",
+    "passed": false,
+    "stale": true,
+    "actual": [
+     "Biscuit's annual vet visit and shots"
+    ],
+    "expected": null
+   },
+   {
+    "turn": 92,
+    "event": "new_job",
+    "passed": true,
+    "stale": false,
+    "actual": 5700.0,
+    "expected": 5700.0
+   },
+   {
+    "turn": 93,
+    "event": "remove_recurring",
+    "passed": false,
+    "stale": true,
+    "actual": [
+     "Health insurance"
+    ],
+    "expected": null
+   },
+   {
+    "turn": 93,
+    "event": "remove_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": 650.0,
+    "expected": 300.0
+   },
+   {
+    "turn": 95,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     40.0
+    ],
+    "expected": 40.0
+   },
+   {
+    "turn": 97,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     11.99
+    ],
+    "expected": 11.99
+   },
+   {
+    "turn": 102,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 11240.0,
+    "expected": 11240.0
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your finances look on track. In your current budget, you save 11% of take-home pay and leave 51% unassigned. We suggest the 50/30/20 budget (50% of take-home pay for needs, 30% for wants and 20% for savings).",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "A good place to start this month: The 50/30/20 budget sets needs $1,965, wants $187 and savings $3,548 per month out of $5,700 take-home pay, a savings rate of 62%. It gives a purpose to the $2,898/mo your current budget leaves unassigned.",
+    "impact": "Gives every dollar of income a planned use."
+   },
+   {
+    "title": "Add your retirement details",
+    "detail": "Retirement could not be projected because your current age are missing.",
+    "impact": "With your age and retirement savings, the plan can check whether you are on track to retire."
+   },
+   {
+    "title": "Protect your savings rate",
+    "detail": "The 50/30/20 budget saves 62% of take-home pay, at or above the 20% guideline.",
+    "impact": "Automating transfers on payday makes the savings happen before spending does."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "None of your debts charge 8% APR or more.",
+   "Your savings cover 5.7 months of needs, meeting the 3-month emergency-fund guideline."
+  ],
+  "risks": [
+   "Retirement could not be projected because your current age are missing.",
+   "Data note: One-time expense 'Christmas shopping' has no date; assumed in the first forecast month.",
+   "Data note: One-time expense 'Navy scrubs' has no date; assumed in the first forecast month."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "Retirement contribution: raised from $650 to $3,548/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-07-15",
+    "text": "ok so it's 3am and I just got home from a 12 in the ICU and I'm still in my scrubs eating cold pad thai over the sink, and my therapist said I should 'get a handle on my money' so here I am talking to a budgeting robot instead of sleeping, very healthy of me. hi. I'm 34, I'm a night shift RN at Lakeshore General here in Chicago, and I get paid every two weeks, $2,780 a check after taxes and insurance and all of it comes out"
+   },
+   {
+    "timestamp": "2026-07-15",
+    "text": "rent is $1,650 a month for a one bedroom in Logan Square with a radiator that clanks like it's trying to contact the dead. Biscuit loves it. Biscuit is my cat, she's orange, she has the one brain cell and she's not sharing it"
+   },
+   {
+    "timestamp": "2026-07-15",
+    "text": "woke up at 2:30pm which for me is basically dawn. utilities: ComEd is usually around $70 unless it's a heat wave, Peoples Gas is like $30 in summer and a horror movie in January so call it $55 on average, and internet is $60 flat"
+   },
+   {
+    "timestamp": "2026-07-16",
+    "text": "on my break, it's 4am, the vending machine ate my dollar. phone is $45 a month on Mint which I'm smug about. car insurance is $142 a month for the RAV4 which I am not smug about at all"
+   },
+   {
+    "timestamp": "2026-07-16",
+    "text": "and the RAV4 itself, I still owe about $11,200 on it at 6.4%, payment is $318 a month. I bought it in 2023 after my old Corolla died in a Jewel parking lot and I was too sad to negotiate"
+   },
+   {
+    "timestamp": "2026-07-17",
+    "text": "pre-shift, eating a granola bar in the car. student loans from nursing school: $18,600 left, 4.99%, minimum is $210 a month. I've paid the minimum since 2016 and the balance moves like a glacier, a glacier that is somehow not melting"
+   },
+   {
+    "timestamp": "2026-07-18",
+    "text": "groceries I'd guess about $85 a week, it's mostly greek yogurt, frozen dumplings and those tiny cucumbers. and Biscuit's food and litter is another $55 or so a month because she will only eat the pate that costs more than my yogurt"
+   },
+   {
+    "timestamp": "2026-07-18",
+    "text": "I also pay $90 a month for the hospital parking garage because taking the Blue Line home at 7:30am after a night shift is how you wake up at O'Hare"
+   },
+   {
+    "timestamp": "2026-07-19",
+    "text": "it's my 'lunch' (2:41am). subscriptions: Netflix $15.49, Spotify $11.99, Hulu $9.99. Hulu is purely for one british baking show, please do not judge me, the baking show is holding my life together"
+   },
+   {
+    "timestamp": "2026-07-19",
+    "text": "book club! we meet the second sunday of every month at Denise's and I buy the book new every single time like a sucker instead of using the library, so that's about $25 a month. and takeout... let's say $150 a month. it is not $150 a month. but let's pretend for now"
+   },
+   {
+    "timestamp": "2026-07-20",
+    "text": "savings: $6,400 sitting in Ally. that's my 'Biscuit swallows a hair tie' fund"
+   },
+   {
+    "timestamp": "2026-07-21",
+    "text": "weirdly calm night (I'm not allowed to say the q word, it's bad luck). retirement stuff since I'm here: my 403(b) has about $41,000 in it, I put in $350 a month and that's already taken out before the paycheck number I gave you. I'd like to stop at 62 if my knees and lower back agree to it"
+   },
+   {
+    "timestamp": "2026-07-21",
+    "text": "oh and the stupid one: my sertraline is $15 a month with insurance. I hate that I need a little pill to not cry in the med room but here we are, honest about it"
+   },
+   {
+    "timestamp": "2026-07-22",
+    "text": "forgot renters insurance, $16 a month through State Farm. my dad made me get it in 2014 and I've never cancelled it out of fear of him"
+   },
+   {
+    "timestamp": "2026-07-22",
+    "text": "leaving for work and Biscuit threw up in my left clog. not a money thing. just a me thing. the clog is fine. I am not"
+   },
+   {
+    "timestamp": "2026-07-23",
+    "text": "Dunkin on the drive home, $6.85, iced coffee and a hash brown, the breakfast of a woman about to go to sleep"
+   },
+   {
+    "timestamp": "2026-07-24",
+    "text": "lost a patient tonight. I'm fine. I'm writing this from my car on level 3 of the garage because I'm not ready to go upstairs yet. her daughter held my hand on the way out and said thank you and I don't know what to do with that"
+   },
+   {
+    "timestamp": "2026-07-25",
+    "text": "gas was $48.12 at the shell on Western"
+   },
+   {
+    "timestamp": "2026-07-26",
+    "text": "bought new compression socks, $38 for a 3-pack, and two sets of scrubs for $64.50 because my old ones went see-through in a place I won't describe. 12 hours on my feet, this is not fashion it's survival"
+   },
+   {
+    "timestamp": "2026-07-28",
+    "text": "book club picked a 700 page russian novel for august and I'm on page 41 and someone has already had three different names"
+   },
+   {
+    "timestamp": "2026-07-29",
+    "text": "my mom called, her cardiologist wants another echo. she says she's fine. she always says she's fine. she's 67 and she treats 'fine' like a vital sign"
+   },
+   {
+    "timestamp": "2026-07-31",
+    "text": "diner breakfast with two of the other night girls after shift, $18.40 with tip. we ate pancakes and talked about bowel movements for an hour, healthcare workers are disgusting and I love us"
+   },
+   {
+    "timestamp": "2026-08-02",
+    "text": "ok a real GOAL. my mom has wanted to go back to Ireland for like 20 years, her mom was from Galway, and I'm going to take her. next spring before it gets crowded. I'm thinking $4,500 for the two of us, saved by May 1, and I'll put $350 a month toward it. top priority honestly, she's not getting any younger and neither is her heart"
+   },
+   {
+    "timestamp": "2026-08-04",
+    "text": "3am, charting, and a patient's family brought the whole unit Portillo's. free italian beef. best night of my career"
+   },
+   {
+    "timestamp": "2026-08-05",
+    "text": "Dunkin, $5.49, just the coffee today, I'm being good"
+   },
+   {
+    "timestamp": "2026-08-06",
+    "text": "Biscuit's annual vet visit and shots, $187. she bit the vet tech. I apologized more than I have ever apologized for anything"
+   },
+   {
+    "timestamp": "2026-08-08",
+    "text": "wait, I was in the State Farm app on my break and my car insurance is $124 a month, not $142. I flipped the numbers, I told you that at hour 21 of being awake. the renters one was right though"
+   },
+   {
+    "timestamp": "2026-08-09",
+    "text": "book club at Denise's, I brought a bottle of wine, $17. literally nobody finished the russian novel. we talked about Denise's divorce for two hours instead. best meeting we've ever had"
+   },
+   {
+    "timestamp": "2026-08-11",
+    "text": "picked up an extra shift saturday because we're short again. time and a half. my body is a cash flow machine now. I'm a vending machine that dispenses heparin"
+   },
+   {
+    "timestamp": "2026-08-12",
+    "text": "gas, $51.30"
+   },
+   {
+    "timestamp": "2026-08-14",
+    "text": "Uber home, $31.60. I was on hour 16 after the extra shift and I did not trust myself behind the wheel, so the RAV4 is having a sleepover in the garage"
+   },
+   {
+    "timestamp": "2026-08-16",
+    "text": "Hulu went up to $11.99. for ONE baking show. I'm keeping it. the baking show is load bearing"
+   },
+   {
+    "timestamp": "2026-08-18",
+    "text": "a family member yelled at me tonight because the doctor hadn't come by yet. at 4am. I said I understand, sir, because I do, but also I'm one person with three patients on drips"
+   },
+   {
+    "timestamp": "2026-08-20",
+    "text": "UNION CONTRACT GOT RATIFIED. the step increase and the new night differential both hit starting this paycheck, so my checks go from $2,780 to $2,960 after taxes. I'm going to buy one (1) fancy candle to celebrate and then go to sleep"
+   },
+   {
+    "timestamp": "2026-08-21",
+    "text": "bought the candle. $34. it smells like an old library. zero regrets"
+   },
+   {
+    "timestamp": "2026-08-23",
+    "text": "$6.85 at dunkin again, the girl at the window knows my order, I'm a regular, this is my third place"
+   },
+   {
+    "timestamp": "2026-08-25",
+    "text": "mom's echo results came back. her valve thing is 'moderate' and they'll 'watch it.' I'm a nurse, I know exactly what watch it means and I hate it"
+   },
+   {
+    "timestamp": "2026-08-27",
+    "text": "they floated me to step-down tonight, which is like being sent to a different country where you know the language but not the snacks"
+   },
+   {
+    "timestamp": "2026-08-29",
+    "text": "cubs game with my brother, $46 for a bleacher seat and $14 for one (1) beer because wrigley is a crime scene. they lost. obviously"
+   },
+   {
+    "timestamp": "2026-09-01",
+    "text": "gas $49.75, the RAV4 is thirsty"
+   },
+   {
+    "timestamp": "2026-09-02",
+    "text": "one of the travel nurses on our unit makes like $3k a week in phoenix and keeps telling me to do it. I'm not doing it. Biscuit hates the car. but I did think about it for an entire bathroom break"
+   },
+   {
+    "timestamp": "2026-09-03",
+    "text": "full moon tonight. don't ask. I'm not allowed to talk about it"
+   },
+   {
+    "timestamp": "2026-09-05",
+    "text": "student loan statement came: $18,230 now. the glacier moved. a little"
+   },
+   {
+    "timestamp": "2026-09-07",
+    "text": "dunkin was closed (HOW) so I went to the fancy place next door, $6.25 for a cortado that was about the size of a shot glass"
+   },
+   {
+    "timestamp": "2026-09-09",
+    "text": "oil change and tire rotation, $79.99. the guy tried to sell me new wiper blades and I said no like a strong independent woman"
+   },
+   {
+    "timestamp": "2026-09-12",
+    "text": "book club picked a romantasy for october and Denise's sister literally cried with joy. already bought it on kindle, $18.99, dragons and a sad prince, I'm so in"
+   },
+   {
+    "timestamp": "2026-09-15",
+    "text": "lease renewal letter came under the door. rent goes up to $1,735 on the 1st. $85 more a month for the privilege of the clanking radiator. I signed it because moving would require being awake during business hours"
+   },
+   {
+    "timestamp": "2026-09-17",
+    "text": "Priya is leaving our unit for a cardiac cath lab job with no nights. I'm happy for her. I'm devastated. we were the 3am snack committee"
+   },
+   {
+    "timestamp": "2026-09-19",
+    "text": "sinus infection, finally caved and went to urgent care. $40 copay plus $12.80 for the amoxicillin. I could feel my face"
+   },
+   {
+    "timestamp": "2026-09-22",
+    "text": "$46.20 gas"
+   },
+   {
+    "timestamp": "2026-09-25",
+    "text": "Biscuit learned to open the cabinet where the treats live. she's smarter than at least two of the residents this rotation"
+   },
+   {
+    "timestamp": "2026-09-27",
+    "text": "mom's 68th birthday! took her to lunch at the irish pub in Forest Park as practice for Ireland, $72 for both of us, and I got her a wool scarf for $38. she cried a little, she said it was the onions"
+   },
+   {
+    "timestamp": "2026-10-01",
+    "text": "rent autopay went out, $1,735, first time at the new number. felt that one in my spine"
+   },
+   {
+    "timestamp": "2026-10-02",
+    "text": "!!! the hospital paid out the retention bonus for everyone who picked up 8+ extra shifts last quarter, $2,100 after taxes, and I put the whole thing straight into Ally before I could buy anything stupid"
+   },
+   {
+    "timestamp": "2026-10-04",
+    "text": "it's 4am and the snack committee is now just me. I ate a pudding cup alone in the break room like a ghost"
+   },
+   {
+    "timestamp": "2026-10-06",
+    "text": "gas $52 even"
+   },
+   {
+    "timestamp": "2026-10-09",
+    "text": "realized I've watched hulu exactly once since august. the baking show season is over. cancelling it. goodbye, sweet bakers"
+   },
+   {
+    "timestamp": "2026-10-11",
+    "text": "I hosted book club tonight so: cheese, crackers, grapes, two bottles of wine, those fig things, $54.30 at Trader Joe's. we spent 40 minutes on the book and 2 hours on Denise's new boyfriend"
+   },
+   {
+    "timestamp": "2026-10-14",
+    "text": "talked to mom and she wants a few extra days in Galway to see her cousins, so I'm bumping the Ireland budget to $5,200. same date, same $350 a month, I'll figure it out"
+   },
+   {
+    "timestamp": "2026-10-16",
+    "text": "we coded a guy for 40 minutes and got him back. I'm shaking a little. I'm going to eat a granola bar and chart and not think about it until I'm in the shower"
+   },
+   {
+    "timestamp": "2026-10-18",
+    "text": "checked Ally, savings is at $9,350. moving in the right direction for once"
+   },
+   {
+    "timestamp": "2026-10-20",
+    "text": "gas, forty seven eighty five"
+   },
+   {
+    "timestamp": "2026-10-23",
+    "text": "rumor on the unit that admin is 'consolidating' the ICUs between campuses. everyone's pretending not to be scared. I'm pretending extra hard"
+   },
+   {
+    "timestamp": "2026-10-25",
+    "text": "dunkin added a pumpkin thing to my coffee and I let them, $7.10"
+   },
+   {
+    "timestamp": "2026-10-28",
+    "text": "vet says Biscuit needs a dental cleaning and maybe two teeth pulled, estimate is $780, we scheduled it for december 9th. she has no idea. she's asleep in a sunbeam right now, innocent"
+   },
+   {
+    "timestamp": "2026-10-31",
+    "text": "halloween on nights. one of the docs wore a full lobster costume. a patient's wife asked if he was 'the real doctor.' he said yes. he is"
+   },
+   {
+    "timestamp": "2026-11-03",
+    "text": "so they did it. they're closing the night ICU at our campus and moving the beds downtown, and they only kept nurses with more seniority than me. I'm out. last paycheck is next friday. I'm sitting on the kitchen floor with Biscuit and I don't really know what to do with my hands"
+   },
+   {
+    "timestamp": "2026-11-03",
+    "text": "HR says there's severance, 'some number of weeks' based on years of service, they'll email me the details. I'll believe it when I see it"
+   },
+   {
+    "timestamp": "2026-11-04",
+    "text": "it's 3am and I'm wide awake with nowhere to be. my body still thinks I'm at work. I reorganized the spice rack. Biscuit supervised"
+   },
+   {
+    "timestamp": "2026-11-05",
+    "text": "HR email: 6 weeks of severance, $5,640 after taxes, it landed in my account this morning. and obviously no more 403(b) contributions since there's no more paycheck to take them out of"
+   },
+   {
+    "timestamp": "2026-11-06",
+    "text": "cutting stuff. cancelled netflix. keeping spotify because I need music in my ears or I'll spiral"
+   },
+   {
+    "timestamp": "2026-11-07",
+    "text": "applied to six jobs tonight. one of them asked me to describe myself in three words. I wrote 'tired, competent, available'"
+   },
+   {
+    "timestamp": "2026-11-09",
+    "text": "gas $44.10, driving to an interview in Oak Lawn"
+   },
+   {
+    "timestamp": "2026-11-10",
+    "text": "my health insurance ended with the job so I signed up for COBRA. it's $612 a month. SIX HUNDRED AND TWELVE. for the same plan I had last week"
+   },
+   {
+    "timestamp": "2026-11-11",
+    "text": "mom's cardiologist says the valve's worse and she needs a TAVR in the spring, and no long flights until she's recovered. I didn't tell her about my job yet. I can't do both conversations in one week"
+   },
+   {
+    "timestamp": "2026-11-12",
+    "text": "ok I've decided, Ireland is off. for now anyway. mom cried and then immediately told me to put the money toward rent, which is so her. it's just staying in savings"
+   },
+   {
+    "timestamp": "2026-11-14",
+    "text": "finally got a library card like a responsible adult and I'm using Libby for book club now, so no more buying the books"
+   },
+   {
+    "timestamp": "2026-11-16",
+    "text": "4am and I'm awake. not working, not sleeping, just existing in the kitchen light"
+   },
+   {
+    "timestamp": "2026-11-18",
+    "text": "Peloton is having a black friday thing, $1,100 off, my brother keeps sending me links. I'm unemployed, Kevin"
+   },
+   {
+    "timestamp": "2026-11-20",
+    "text": "second interview at an outpatient infusion clinic in Evanston, DAY shift. I bought a blazer for it, $68 at Nordstrom Rack, because my only other blazer is from my 2016 pinning ceremony"
+   },
+   {
+    "timestamp": "2026-11-22",
+    "text": "gas $41.90"
+   },
+   {
+    "timestamp": "2026-11-24",
+    "text": "signed with a nursing agency for per diem shifts until something permanent comes through. they guarantee me two 12s a week, which comes out to about $690 a week after taxes, paid every friday"
+   },
+   {
+    "timestamp": "2026-11-26",
+    "text": "thanksgiving at mom's in Oak Park. I brought two pies from Hoosier Mama, $46. I told her about the job. she said 'good, you looked tired for six years'"
+   },
+   {
+    "timestamp": "2026-11-28",
+    "text": "first agency shift at a hospital I've never been in. didn't know where the ice machine was. didn't know where the BATHROOM was. survived"
+   },
+   {
+    "timestamp": "2026-11-30",
+    "text": "just realized I'm still paying $90 a month for the Lakeshore parking garage. for a job I don't have. cancelled it. why was I still paying for that"
+   },
+   {
+    "timestamp": "2026-12-02",
+    "text": "dunkin, $6.85. some things don't change"
+   },
+   {
+    "timestamp": "2026-12-03",
+    "text": "my winter coat zipper finally died so I bought a new one, $139.99. it's december in chicago, I will not be taking questions"
+   },
+   {
+    "timestamp": "2026-12-04",
+    "text": "got my first agency check, $690 exactly like they said. it's weird getting paid on a friday every week, I feel like a teenager with a job at the mall"
+   },
+   {
+    "timestamp": "2026-12-05",
+    "text": "used some of the severance to throw $3,000 at the RAV4 loan. balance is down to $6,850. I feel powerful and broke"
+   },
+   {
+    "timestamp": "2026-12-07",
+    "text": "agency put me on a med-surg floor tonight. eight patients. I miss my two ICU patients and my one quiet hallway"
+   },
+   {
+    "timestamp": "2026-12-09",
+    "text": "Biscuit's dental is done, only one tooth pulled in the end, total was $612. she's on cat painkillers and walking into walls like a tiny orange drunk"
+   },
+   {
+    "timestamp": "2026-12-10",
+    "text": "$43.50 for gas"
+   },
+   {
+    "timestamp": "2026-12-12",
+    "text": "I GOT IT. the infusion clinic in Evanston offered me the job. monday to friday, 7 to 3:30, no nights, no weekends, no holidays, I may see the sun. starts january 11th. they pay twice a month, on the 15th and the last day, $2,850 a check after taxes. I'll drop the agency shifts once it starts"
+   },
+   {
+    "timestamp": "2026-12-12",
+    "text": "and benefits start day one so COBRA goes away in january. they have a 403(b) with a match, so I'm putting $300 a month back in to start"
+   },
+   {
+    "timestamp": "2026-12-14",
+    "text": "awake at 3am on purpose for maybe one of the last times. trying to flip my sleep schedule. melatonin and spite"
+   },
+   {
+    "timestamp": "2026-12-16",
+    "text": "the clinic has a staff lot, $40 a month, starting when I start"
+   },
+   {
+    "timestamp": "2026-12-18",
+    "text": "christmas shopping, $135, mostly for mom and my brother's two kids. the kids get slime. Kevin gets nothing, Kevin knows what he did"
+   },
+   {
+    "timestamp": "2026-12-20",
+    "text": "ok I resubscribed to hulu, $11.99, the baking show has a holiday special and I am a weak weak woman"
+   },
+   {
+    "timestamp": "2026-12-22",
+    "text": "last agency night shift before the holidays. a patient asked me if I was an angel. I said no, I'm a nurse, it's worse"
+   },
+   {
+    "timestamp": "2026-12-24",
+    "text": "christmas eve at mom's. she's doing ok. TAVR is scheduled for march. she made the same ham she's made since 1994"
+   },
+   {
+    "timestamp": "2026-12-26",
+    "text": "post christmas brain. Biscuit got a cardboard box from the Target delivery and that's her whole personality now"
+   },
+   {
+    "timestamp": "2026-12-28",
+    "text": "wait the christmas presents were actually $165 not $135, I forgot the Target order for the kids' stocking stuff"
+   },
+   {
+    "timestamp": "2026-12-30",
+    "text": "end of year check: Ally says $11,240. after a layoff. I'll take it"
+   },
+   {
+    "timestamp": "2027-01-02",
+    "text": "spent new year's eve asleep by 10:30 like a champion. woke up at 2am out of habit. happy new year from my kitchen"
+   },
+   {
+    "timestamp": "2027-01-03",
+    "text": "mom asked if we can still do Ireland in 2028 once her heart is fixed. I said yes and I meant it. not writing it down as a real thing yet though, one surgery at a time"
+   },
+   {
+    "timestamp": "2027-01-04",
+    "text": "the clinic wants navy scrubs, I only own teal and ceil blue, so two navy sets, $72"
+   },
+   {
+    "timestamp": "2027-01-05",
+    "text": "tried to go to bed at 10 like a day person. failed. watched three baking show episodes in the dark instead. day 2 of being a morning person: going great"
+   },
+   {
+    "timestamp": "2027-01-06",
+    "text": "book club's back after the break. Denise picked a 900 page one and I'm on the Libby waitlist, number 47. I'll be done by 2029"
+   },
+   {
+    "timestamp": "2027-01-07",
+    "text": "Kevin's kids called to say thank you for the slime. their mother did not call to say thank you for the slime. the slime is on her couch now. we are even"
+   },
+   {
+    "timestamp": "2027-01-08",
+    "text": "Peoples Gas bill came, $142. I told you. horror movie. it's january"
+   },
+   {
+    "timestamp": "2027-01-09",
+    "text": "last agency shift was last night. they gave me a card. I don't think I'll ever be back on nights and I don't know how to feel about that"
+   },
+   {
+    "timestamp": "2027-01-11",
+    "text": "first day at the clinic done. I saw the sun. on a MONDAY. my patients all brought snacks and one of them knitted during her infusion. this is a different planet"
+   },
+   {
+    "timestamp": "2027-01-12",
+    "text": "dunkin at 7am on my way IN to work instead of on my way home. $6.85. same order, different life"
+   },
+   {
+    "timestamp": "2027-01-13",
+    "text": "first clinic paycheck lands on the 15th and I keep checking the calendar like a kid waiting for christmas"
+   },
+   {
+    "timestamp": "2027-01-14",
+    "text": "gas, $44.30, Evanston is far"
+   },
+   {
+    "timestamp": "2027-01-15",
+    "text": "it's 9pm and I'm in bed like a grandma. Biscuit is very confused that I'm here at night. so am I. goodnight"
+   }
+  ],
+  "facts": [
+   "Take-home income: $5,700/mo",
+   "Current budget: needs $3,111 (55%), wants $174 (3%), savings $300 (5%), unassigned $2,115 (37%)",
+   "Essential costs (never cut): Rent (Logan Square apartment) $1,735/mo; Electric (ComEd) $70/mo; Gas (Peoples Gas) $55/mo; Internet $60/mo; Phone plan $45/mo; Car insurance $124/mo; Groceries $368/mo; Cat food and litter (Biscuit) $55/mo; Sertraline prescription $15/mo; Renters insurance $16/mo; Clinic parking $40/mo; Auto loan (RAV4) (minimum payment) $318/mo; Student loan (nursing school) (minimum payment) $210/mo",
+   "Discretionary spending: Spotify $12/mo; Takeout $150/mo; Hulu $12/mo",
+   "Debts: Auto loan (RAV4) $6,850 at 6.4% APR, minimum $318/mo; Student loan (nursing school) $18,230 at 4.99% APR, minimum $210/mo",
+   "Cash savings: $11,240 = 3.6 months of essential costs (guideline: 3)",
+   "Retirement: age 34, target 62; current budget gets there at about age 56"
+  ]
+ },
+ "seconds": 3281.95
+}

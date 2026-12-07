@@ -406,7 +406,7 @@ def ev_layoff(r, p, ts):
 
 def ev_raise(r, p, ts):
     job = p["income"][0] if p["income"] else None
-    if job is None or not job.get("is_net"):
+    if job is None or not job.get("is_net") or job["source"] == "Unemployment benefits":  # no raise after a layoff
         return None
     old = _income(p)
     job["amount"] = nice(job["amount"] * r.uniform(1.06, 1.18))

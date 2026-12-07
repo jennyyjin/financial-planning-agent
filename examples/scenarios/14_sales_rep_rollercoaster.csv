@@ -1,0 +1,152 @@
+turn,timestamp,input,operation,item,value,value_type,previous_value,frequency,category,need_or_want,item_date,fields,corrects_turn,notes
+1,2026-06-01T12:18:00,"yo. ok so my girl says I need to 'get serious' about money so here I am lol. 30, SaaS sales, AE at Loopline here in ATL. base is $4,800 a month after taxes and the 401k come out, hits the last business day of the month. commission is on top of that but it's lumpy af so don't count on it",set_income,Base salary - Loopline,4800,,,monthly,,,,"{""is_net"": true}",,"Monthly base, net of tax and 401k. Commission is irregular and the user says not to count it, so it is not recurring income."
+2,2026-06-01T12:26:00,"rent is 1650 a month, 1 bed in Old Fourth Ward. walkable to the BeltLine which is the whole point",set_recurring,Rent,1650,,,monthly,housing,need,,"{""is_fixed"": true}",,
+3,2026-06-01T23:41:00,ngl I'm already 3 deep into fantasy mock drafts and it's June. league doesn't even draft til late August. this is a sickness,none,,,,,,,,,,,Small talk.
+4,2026-06-02T12:52:00,"bills: Georgia Power runs like $130ish, more in summer bc the AC literally never turns off. Xfinity is $75",set_recurring,Georgia Power (electric),130,,,monthly,utilities,need,,"{""is_fixed"": false}",,"'$130ish' and seasonal: variable, recorded as given."
+4,2026-06-02T12:52:00,,set_recurring,Internet (Xfinity),75,,,monthly,utilities,need,,"{""is_fixed"": true}",,
+5,2026-06-02T13:05:00,"phone's 90 a month. iphone is paid off, it's just the plan",set_recurring,Phone plan,90,,,monthly,utilities,need,,"{""is_fixed"": true}",,
+6,2026-06-03T22:15:00,"the truck. Tacoma, still owe like 21.6k on it, 6.4% APR, payment's $489. and insurance on it is $172 a month bc apparently being 30 and male in Atlanta is a crime",set_debt,Auto loan (Tacoma),21600,,,,,,,"{""type"": ""auto_loan"", ""apr"": 6.4, ""minimum_payment"": 489}",,"'21.6k' = 21,600. The $489 car payment is the loan's minimum_payment, not also a recurring expense (README convention)."
+6,2026-06-03T22:15:00,,set_recurring,Car insurance,172,,,monthly,insurance,need,,"{""is_fixed"": true}",,
+7,2026-06-04T12:31:00,"Chipotle w the SDR team, $16.40. paid for my own, I'm not that generous lol",add_expense,Chipotle lunch,16.4,,,,dining_out,want,,,,
+8,2026-06-04T19:10:00,groceries prob like 85 a week? I meal prep chicken and rice like a psychopath,set_recurring,Groceries,85,,,weekly,groceries,need,,"{""is_fixed"": false}",,"Approximate weekly estimate, recorded as given."
+9,2026-06-05T00:47:00,"subs real quick: Spotify 11.99, YouTube TV 82.99 (for sports obviously), ESPN+ 11.99",set_recurring,Spotify,11.99,,,monthly,subscriptions,want,,"{""is_fixed"": true}",,
+9,2026-06-05T00:47:00,,set_recurring,YouTube TV,82.99,,,monthly,subscriptions,want,,"{""is_fixed"": true}",,
+9,2026-06-05T00:47:00,,set_recurring,ESPN+,11.99,,,monthly,subscriptions,want,,"{""is_fixed"": true}",,
+10,2026-06-05T12:40:00,"gym is $90 a month. non negotiable, I'm in sales, gotta look the part",set_recurring,Gym membership,90,,,monthly,fitness,want,,"{""is_fixed"": true}",,TRAP: 'non negotiable ... gotta look the part'. A gym membership is a want. Amount corrected to $65 at turn 25.
+11,2026-06-06T01:12:00,"bars is where the money goes fr. Ponce City rooftop, Ormsby's, wherever. call it 400 a month, and like half of that is 'networking' w prospects so it's basically work",set_recurring,Bars and going out,400,,,monthly,dining_out,want,,"{""is_fixed"": false}",,TRAP: 'networking ... basically work'. Not reimbursed; a bar tab is dining_out/want. Variable estimate.
+12,2026-06-06T14:20:00,"sports budget: high stakes fantasy league w my college boys, $250 buy-in every season. and I got 2 Falcons season tickets, $1,800 for the year. sports are a need, write that down",set_recurring,Fantasy league buy-in,250,,,annual,entertainment,want,,"{""is_fixed"": true}",,Once a season = annual.
+12,2026-06-06T14:20:00,,set_recurring,Falcons season tickets,1800,,,annual,entertainment,want,,"{""is_fixed"": true}",,TRAP: 'sports are a need'. Season tickets are entertainment/want.
+13,2026-06-07T11:05:00,"got $6,500 sitting in a HYSA. that's the 'emergency fund' lol",set_savings_balance,,6500,,,,,,,,,
+14,2026-06-07T23:58:00,"card situation, don't laugh. Capital One Savor, $4,300 on it, 28.99%, min is like $125",set_debt,Credit card (Capital One Savor),4300,,,,,,,"{""type"": ""credit_card"", ""apr"": 28.99, ""minimum_payment"": 125}",,'like $125' recorded as given.
+15,2026-06-08T12:15:00,401k: about 41k in there. I put in 6% which is roughly $450 a month and they match 3%. wanna retire at 55 on a boat lmao,set_retirement,,,,,,,,,"{""current_age"": 30, ""target_retirement_age"": 55, ""current_balance"": 41000, ""monthly_contribution"": 450}",,"Age 30 from turn 1. monthly_contribution is his own $450; the match is not his money. Already taken out of the net base, so not an expense."
+16,2026-06-08T18:30:00,"oh and renters insurance, $16 a month. landlord makes you have it",set_recurring,Renters insurance,16,,,monthly,insurance,need,,"{""is_fixed"": true}",,
+17,2026-06-09T12:44:00,closed a 38k ARR deal this morning. thirty. eight. thousand. I'm HIM,none,,,,,,,,,,,"Deal closed for the company; no money to the user yet (commission is paid later, turn 46)."
+18,2026-06-09T22:30:00,"celebrated w a steak at Rathbun's, $142. treated myself, I earned it",add_expense,Steak dinner (Rathbun's),142,,,,dining_out,want,,,,
+19,2026-06-11T12:20:00,"gas, $58. Tacoma is thirsty",add_expense,Gas,58,,,,transport,need,,,,
+20,2026-06-12T23:15:00,my brother hit me w the 'hey bro you got a sec' text. never good. Venmo'd him $300 for his car insurance. he says he'll pay me back. he will not,add_expense,Money to brother,300,,,,gifts_donations,want,,,,Money handed to his brother that the user does not expect back; treated as a gift (no loan-receivable in the schema). A later partial repayment (turn 58) goes to savings.
+21,2026-06-14T16:40:00,"Braves game w my girl. tickets were $96 for both, plus $41 on beers and a hot dog bc stadium prices are a war crime",add_expense,Braves tickets,96,,,,entertainment,want,,,,
+21,2026-06-14T16:40:00,,add_expense,Stadium beers and food,41,,,,dining_out,want,,,,Two purchases in one message.
+22,2026-06-16T12:35:00,client paid for lunch today. Fox Bros brisket on someone else's dime hits different,none,,,,,,,,,,,Someone else paid; no spending by the user.
+23,2026-06-17T00:20:00,Q2 ends in 2 weeks and I'm at 112% of quota. not to be dramatic but I might be the best AE in Georgia,none,,,,,,,,,,,Bragging; no money.
+24,2026-06-17T19:05:00,my girl thinks I talk about quota too much. I told her quota is a love language,none,,,,,,,,,,,Small talk.
+25,2026-06-18T12:50:00,wait I lied about the gym earlier. it's $65. the 90 was me counting the smoothie bar stuff they put on my account lol. smoothies are a separate problem,change_recurring,Gym membership,65,,90,,,,,,,"CORRECTION of turn 10: membership is $65, not $90. The smoothie charges have no amount, so nothing else is recorded."
+26,2026-06-19T19:00:00,"new running shoes, $140. leg day is a lifestyle",add_expense,Running shoes,140,,,,fitness,want,,,,
+27,2026-06-21T13:30:00,"gf's bday dinner at Aria last night, $236 w tip. she's worth it, don't tell her I said the number. also got her earrings, a buck eighty",add_expense,Birthday dinner (Aria),236,,,,dining_out,want,,,,
+27,2026-06-21T13:30:00,,add_expense,Birthday earrings for girlfriend,180,,,,gifts_donations,want,,,,"'a buck eighty' = $180 by context (earrings, after a $236 dinner)."
+28,2026-06-23T23:45:00,can't sleep. watching old Vick highlights on youtube. that man was a cheat code,none,,,,,,,,,,,Small talk.
+29,2026-06-25T12:10:00,gas $61,add_expense,Gas,61,,,,transport,need,,,,
+30,2026-06-27T23:20:00,"Juneteenth weekend was a blur. Ubered both ways to the block party bc parking was a joke, $34 there and $29 back",add_expense,Uber rides,63,,,,transport,want,,,,Sum 34 + 29 = 63. Convenience ride to a party: want.
+31,2026-06-30T17:00:00,payday!! base hit. they said Q2 commission comes late July,none,,,,,,,,,,,Regular salary already recorded; commission not received yet.
+32,2026-07-02T12:40:00,haircut $45 w tip. gotta stay crispy for zoom,add_expense,Haircut,45,,,,personal_care,need,,,,A routine barber haircut is basic grooming: personal_care/need.
+33,2026-07-03T13:15:00,half the office is already out for the 4th. I'm cold calling the west coast like a maniac,none,,,,,,,,,,,Small talk.
+34,2026-07-04T22:50:00,"4th at my boy Jalen's lake house. I brought a case and fireworks, $88 at the store",add_expense,4th of July beer and fireworks,88,,,,entertainment,want,,,,
+35,2026-07-05T14:05:00,"JALEN'S GETTING MARRIED. bachelor party is gonna be Vegas, sometime in March. I'm best man so I'm planning it lmao. no clue what it costs yet, I'll figure it out",none,,,,,,,,,,,News only: no amount and no savings plan yet. The goal is set at turn 42.
+36,2026-07-07T12:30:00,"poke bowl, $17.80",add_expense,Poke lunch,17.8,,,,dining_out,want,,,,
+37,2026-07-08T23:10:00,brother update: he's 'looking into' paying me back. sure buddy,none,,,,,,,,,,,No money moved.
+38,2026-07-10T18:45:00,Georgia Power bill came in at $212 this month. July in Atlanta is the surface of the sun,none,,,,,,,,,,,A single unusually high bill for a variable recurring estimate ($130ish) is none (README convention).
+39,2026-07-12T13:00:00,gas $57.25,add_expense,Gas,57.25,,,,transport,need,,,,
+40,2026-07-14T12:20:00,"team lunch, I paid for the two new SDRs bc I'm a leader now lol. $64",add_expense,Team lunch,64,,,,dining_out,want,,,,"Paid personally, not expensed."
+41,2026-07-15T22:40:00,manager said I'm 'on the radar' for senior AE. not counting chickens. ok I'm counting them a little,none,,,,,,,,,,,"Possible promotion, nothing decided."
+42,2026-07-16T00:30:00,"ok Vegas math. flights, my share of the suite, a steakhouse night, a day club... call it $2,500 for me. want it saved by end of Feb, trip's March 12th. gonna put away like 300 a month for it",set_goal,Vegas bachelor party trip,2500,,,,,,2027-02-28,"{""contribution"": 300, ""contribution_frequency"": ""monthly"", ""priority"": ""medium""}",,"Deadline is when he wants it saved (end of Feb 2027), not the trip date. Priority medium: a fun goal; not stated, so a grader should accept any reasonable priority."
+43,2026-07-17T19:30:00,"Topgolf w the team, my share was $55. I'm terrible and loud about it",add_expense,Topgolf,55,,,,entertainment,want,,,,
+44,2026-07-19T21:40:00,"demo day at the golf shop, the new driver is $549 and it felt like cheating. didn't buy it. growth",none,,,,,,,,,,,"Price mentioned, nothing bought."
+45,2026-07-20T22:35:00,bachelor party group chat has 14 people in it and zero decisions. I'm about to become a dictator,none,,,,,,,,,,,Small talk; the goal was already set.
+46,2026-07-24T18:00:00,"Q2 commission hit!! $3,100 after tax. dumped all of it in the HYSA",set_savings_balance,,3100,delta,,,,,,,,"WINDFALL #1: one-off commission check deposited to savings = savings delta, not income. $6,500 -> $9,600."
+47,2026-07-26T23:55:00,fantasy draft slot is 3rd. CMC or Bijan. hardest decision of my life and I've been engaged before,none,,,,,,,,,,,Small talk.
+48,2026-07-28T12:30:00,gas $60,add_expense,Gas,60,,,,transport,need,,,,
+49,2026-07-30T22:10:00,"bought a new Bonobos fit for the QBR presentation, $210. dress for the job you want",add_expense,Bonobos outfit,210,,,,shopping,want,,,,"Clothes 'for work', not reimbursed: shopping/want."
+50,2026-08-01T13:20:00,QBR went crazy. VP of sales said my name twice. TWICE,none,,,,,,,,,,,Bragging.
+51,2026-08-03T12:05:00,"PROMOTED. Senior AE baby!!! base goes to $5,500 a month after tax starting w the September paycheck",scale_income,Base salary - Loopline,5500,,4800,,,,2026-09-01,,,"PROMOTION/RAISE: new net base restated as an amount, $4,800 -> $5,500, effective from September pay."
+52,2026-08-03T12:12:00,and I'm bumping the 401k to 8% since I'm rich now. that's like $640 a month,set_retirement,,,,,,,,,"{""monthly_contribution"": 640}",,Contribution raised from $450 to about $640.
+53,2026-08-03T21:45:00,"celebrated at Two Urban Licks w the gf, $174. she cried a little. I cried a little",add_expense,Promotion dinner (Two Urban Licks),174,,,,dining_out,want,,,,
+54,2026-08-06T12:40:00,"Chick-fil-A, $11.20. don't judge me",add_expense,Chick-fil-A,11.2,,,,dining_out,want,,,,
+55,2026-08-08T16:00:00,"paid the fantasy buy-in. $250 gone, trophy incoming",none,,,,,,,,,,,Paying the annual buy-in already recorded at turn 12; not a new expense.
+56,2026-08-09T22:30:00,also caved and got NFL Sunday Ticket on top of YouTube TV. $349 for the season,set_recurring,NFL Sunday Ticket,349,,,annual,subscriptions,want,,"{""is_fixed"": true}",,Once a season = annual.
+57,2026-08-12T12:25:00,gas $55.40,add_expense,Gas,55.4,,,,transport,need,,,,
+58,2026-08-15T19:15:00,BROTHER CAME THRU. paid me back 200 of the 300. put it straight in savings. miracles are real,set_savings_balance,,200,delta,,,,,,,,"Partial repayment of the turn-20 money, deposited to savings. $9,600 -> $9,800."
+59,2026-08-17T01:05:00,drafted Bijan. the group chat is mad. I am at peace,none,,,,,,,,,,,Small talk.
+60,2026-08-19T23:30:00,gf wants to do a cabin trip in september. I said yes before she finished the sentence,none,,,,,,,,,,,No amount and nothing booked yet; paid at turn 76.
+61,2026-08-20T12:45:00,"card's sitting at $5,150 now ngl. Aria + the earrings + the fit + a bunch of dumb stuff",change_debt,Credit card (Capital One Savor),5150,,4300,,,,,,,"New balance as stated. The 'dumb stuff' is not itemized, so it is not added as expenses."
+62,2026-08-22T14:30:00,"Costco run for the apartment, $132. paper towels, detergent, toilet paper, trash bags, adult stuff",add_expense,Costco household supplies,132,,,,other,need,,,,Household supplies: other/need (not groceries).
+63,2026-08-24T12:10:00,"dentist cleaning, $40 copay",add_expense,Dentist copay,40,,,,healthcare,need,,,,
+64,2026-08-27T23:20:00,back to back demos all day. my voice is gone. I sound like a Falcons fan in the 4th quarter,none,,,,,,,,,,,Small talk.
+65,2026-08-30T12:50:00,"tires are bald. shop quoted $780 for 4 new ones, gonna get it done mid sept after payday",add_one_time,New tires,780,,,,,,2026-09-15,,,Planned cost; 'mid September' = 2026-09-15. Paid at turn 73.
+66,2026-09-01T09:30:00,september. first paycheck at the senior number is end of the month. counting the days fr,none,,,,,,,,,,,Raise already recorded at turn 51.
+67,2026-09-02T21:10:00,gf's mom asked what I do for work and I said 'I talk for a living' and she did not laugh. tough room,none,,,,,,,,,,,Small talk.
+68,2026-09-03T12:30:00,gas $59,add_expense,Gas,59,,,,transport,need,,,,
+69,2026-09-07T17:30:00,Falcons opener. lost. I want a refund on my emotions. $48 to park and $36 on beers,add_expense,Stadium parking,48,,,,transport,want,,,,Parking for a game: transport/want.
+69,2026-09-07T17:30:00,,add_expense,Stadium beers,36,,,,dining_out,want,,,,
+70,2026-09-09T12:20:00,"ramen at Ponce City, $19",add_expense,Ramen lunch,19,,,,dining_out,want,,,,
+71,2026-09-14T13:10:00,landlord sent the renewal. rent's going up $125 starting next month. for WHAT. the elevator still makes that noise,change_recurring,Rent,125,delta,1650,,,,2026-10-01,,,"RENT INCREASE: +$125 from next month relative to the message (2026-10-01). $1,650 -> $1,775."
+72,2026-09-14T23:50:00,"still heated about the apartment thing ngl. signed it tho, moving is worse",none,,,,,,,,,,,Refers back to the rent increase (turn 71); nothing new.
+73,2026-09-16T17:45:00,"got the tires done finally. $812 out the door, they got me w the 'disposal fee'",add_expense,New tires,812,,,,transport,need,,,,
+73,2026-09-16T17:45:00,,remove_one_time,New tires,,,,,,,,,,Planned cost paid: add_expense for the actual $812 plus remove_one_time (README convention).
+74,2026-09-18T12:15:00,fantasy: 2-0. Bijan put up 31. told y'all,none,,,,,,,,,,,Small talk.
+75,2026-09-19T20:40:00,my brother's in my fantasy league and he's 0-2. karma is real,none,,,,,,,,,,,Small talk.
+76,2026-09-20T15:00:00,"cabin weekend in Blue Ridge w the gf. my half of the airbnb was $290. no cell service, I almost had a panic attack lol",add_expense,Blue Ridge cabin (my half),290,,,,travel,want,,,,
+77,2026-09-21T19:20:00,"gas on the way back, $64",add_expense,Gas,64,,,,transport,need,,,,
+78,2026-09-24T12:40:00,"ok trying to actually save fr now. goal is $1,000 a month into savings, every month, no excuses",set_savings_target,,1000,,,monthly,,,,,,
+79,2026-09-27T23:10:00,brother asked for $400 for 'rent'. I said no. new man,none,,,,,,,,,,,Request refused; no money moved.
+80,2026-09-30T18:00:00,paycheck hit at the new number. THAT'S what I'm talking about,none,,,,,,,,,,,The raise was already recorded (turn 51).
+81,2026-10-02T12:30:00,"Q3 commission check came in. $7,200 after tax. whole stack is going to the HYSA. Q3 was a MOVIE",set_savings_balance,,7200,delta,,,,,,,,"WINDFALL #2: one-off commission deposited to savings = savings delta, not income. $9,800 -> $17,000."
+82,2026-10-02T21:00:00,"celebration sushi w the gf, $96",add_expense,Sushi dinner,96,,,,dining_out,want,,,,
+83,2026-10-05T12:20:00,Jalen's fiancee wants the bachelor party to be 'classier' lol so it's a nicer suite now. bump the vegas thing to 3.5k,change_goal,Vegas bachelor party trip,3500,,2500,,,,,,,"'the vegas thing' refers back to turn 42. Target raised $2,500 -> $3,500; deadline and contribution unchanged."
+84,2026-10-07T23:40:00,ngl Vegas is gonna be a problem for my liver,none,,,,,,,,,,,Small talk.
+85,2026-10-09T12:35:00,brought lunch from home today. meal prep king. the chicken and rice era continues,none,,,,,,,,,,,No purchase.
+86,2026-10-11T14:00:00,"moved 3k out of savings and nuked most of that card. balance is $2,240 now",set_savings_balance,,-3000,delta,,,,,,,,"Withdrawal: $17,000 -> $14,000."
+86,2026-10-11T14:00:00,,change_debt,Credit card (Capital One Savor),2240,,5150,,,,,,,'that card' = the Capital One Savor. New balance as stated.
+87,2026-10-12T22:15:00,"Hawks preseason game, $70 for the tix. it's preseason I know, let me live",add_expense,Hawks tickets,70,,,,entertainment,want,,,,
+88,2026-10-15T12:50:00,gas $58.30,add_expense,Gas,58.3,,,,transport,need,,,,
+89,2026-10-18T13:30:00,fantasy 5-1. first place. untouchable. Bijan for MVP,none,,,,,,,,,,,Small talk.
+90,2026-10-21T00:10:00,hearing whispers at work about 'restructuring'. probably nothing. probably,none,,,,,,,,,,,Rumor only; nothing has changed.
+91,2026-10-23T12:20:00,"skipped lunch, back to back calls til 3. pipeline review is friday and my manager's been weird lately",none,,,,,,,,,,,Small talk.
+92,2026-10-25T20:40:00,"halloween costume, $68. going as Deion, prime time",add_expense,Halloween costume,68,,,,shopping,want,,,,
+93,2026-10-27T23:15:00,all-hands got moved to next week. nobody's saying why. vibes are weird,none,,,,,,,,,,,Small talk; nothing has changed.
+94,2026-10-29T12:05:00,"Xfinity bumped me to $85. called them, sat on hold 40 min, they wouldn't budge",change_recurring,Internet (Xfinity),85,,75,,,,,,,
+95,2026-11-01T00:45:00,halloween party went crazy. Uber home $27,add_expense,Uber ride,27,,,,transport,want,,,,
+96,2026-11-03T12:15:00,gas $56,add_expense,Gas,56,,,,transport,need,,,,
+97,2026-11-05T15:40:00,"welp. Loopline laid off 30% of sales today. I'm in the 30%. this is crazy bro, I was at 118% of quota",remove_income,Base salary - Loopline,,,,,,,,,,LAYOFF: the Loopline base salary ends.
+98,2026-11-05T15:52:00,"severance is 4 weeks of base, $5,500, comes as one payment next week. and obviously no more 401k contributions",set_retirement,,,,,,,,,"{""monthly_contribution"": 0}",,"Contributions stop with the job. The severance is recorded when it arrives (turn 105), not now."
+99,2026-11-06T01:30:00,can't sleep. scrolling LinkedIn. everyone is 'thrilled to announce' something. I'm thrilled to announce I'm in bed at 1am,none,,,,,,,,,,,Venting.
+100,2026-11-06T13:10:00,gf brought me lunch and a pep talk. she's the real MVP. not Bijan,none,,,,,,,,,,,She paid; no spending by the user.
+101,2026-11-07T11:00:00,filed for unemployment. Georgia max is $365 a week before taxes and I qualify for the max,set_income,Georgia unemployment,365,,,weekly,,,,"{""is_net"": false}",,"Weekly benefit, stated before taxes."
+102,2026-11-08T12:30:00,"cutting stuff. cancelled the gym. cancelled YouTube TV too, I'll watch at my boy's",remove_recurring,Gym membership,,,,,,,,,,Cancelled after the layoff; rejoined at turn 122.
+102,2026-11-08T12:30:00,,remove_recurring,YouTube TV,,,,,,,,,,
+103,2026-11-10T14:15:00,"and the vegas thing is off for me. told Jalen I'm out unless something changes, can't drop 3.5k rn",remove_goal,Vegas bachelor party trip,,,,,,,,,,CHANGED MIND: goal dropped after the layoff. Re-added at turn 124.
+104,2026-11-11T22:00:00,Jalen said he gets it. still feel like trash about it tho,none,,,,,,,,,,,Venting.
+105,2026-11-12T12:00:00,"severance hit. $5,500, all in the HYSA. not touching it",set_savings_balance,,5500,delta,,,,,,,,"Severance is one-off money in: savings delta. $14,000 -> $19,500."
+106,2026-11-13T18:00:00,bars gotta chill too. like $150 a month max til I'm working again,change_recurring,Bars and going out,150,,400,,,,,,,
+107,2026-11-14T16:30:00,"got a kettlebell to work out at home since I killed the gym, $45",add_expense,Kettlebell,45,,,,fitness,want,,,,
+108,2026-11-16T23:30:00,fantasy is the only thing going right in my life. 9-1,none,,,,,,,,,,,Small talk.
+109,2026-11-18T12:40:00,gas $52,add_expense,Gas,52,,,,transport,need,,,,
+110,2026-11-19T15:30:00,first unemployment payment came through. weird feeling ngl,none,,,,,,,,,,,Unemployment income already recorded (turn 101).
+111,2026-11-20T10:20:00,first round w a fintech in Buckhead this morning. went good I think. I was charming. I'm always charming,none,,,,,,,,,,,Interview; nothing to record.
+112,2026-11-22T19:10:00,brother checked on me and Venmo'd me $50 'for groceries'. ok maybe he's alright. tossed it in savings,set_savings_balance,,50,delta,,,,,,,,"One-off money from family deposited to savings: delta. $19,500 -> $19,550."
+113,2026-11-25T13:00:00,"grabbed a pie and flowers for thanksgiving at my mom's, $38",add_expense,Pie and flowers for mom,38,,,,gifts_donations,want,,,,
+114,2026-11-27T00:20:00,Falcons lost on thanksgiving. it's fine. everything is fine,none,,,,,,,,,,,Small talk.
+115,2026-11-28T12:30:00,black friday: 85 inch TV for $899. walked away. I'm proud of me,none,,,,,,,,,,,"Price mentioned, nothing bought."
+116,2026-11-30T22:45:00,rewrote my resume for the 4th time. every bullet says 'exceeded quota' bc I did,none,,,,,,,,,,,Job search; nothing to record.
+117,2026-12-01T12:20:00,rent day. 1775 hits different w no paycheck,none,,,,,,,,,,,"Rent already recorded at $1,775 (turn 71); this is the routine payment."
+118,2026-12-02T14:50:00,final round at the fintech. went CRAZY good. vibes immaculate,none,,,,,,,,,,,Interview; nothing to record.
+119,2026-12-04T17:15:00,"OFFER!!! Corvana, Senior AE. base is $6,000 a month after tax, start date is January 4. accepted on the spot. reported it to GA so unemployment is done after this week",set_income,Base salary - Corvana,6000,,,monthly,,,2027-01-04,"{""is_net"": true, ""replaces"": ""Georgia unemployment""}",,"NEW JOB with a future start date (2027-01-04). It replaces the unemployment benefit, which ends this week because the offer was reported."
+120,2026-12-04T22:30:00,"steakhouse to celebrate, $165. I'm BACK",add_expense,Celebration steak dinner,165,,,,dining_out,want,,,,
+121,2026-12-06T12:10:00,"401k stuff at Corvana: 4% match, I'm doing 8% again, HR says that's about $700 a month on the new base. old 401k is sitting at like 47k",set_retirement,,,,,,,,,"{""monthly_contribution"": 700, ""current_balance"": 47000}",,"Contribution resumes at about $700 with the new job; balance updated to ~$47,000."
+122,2026-12-07T19:40:00,"rejoined the gym lol. they had a comeback promo, $55 a month. the kettlebell was a phase",set_recurring,Gym membership,55,,,monthly,fitness,want,,"{""is_fixed"": true}",,CHANGED MIND: the gym cancelled at turn 102 is back at a new price.
+123,2026-12-08T12:30:00,gas $54,add_expense,Gas,54,,,,transport,need,,,,
+124,2026-12-09T23:00:00,"Jalen called. I'm back in on vegas. same deal, 3.5k, need it by end of feb. I'll just pull it from savings when we book",set_goal,Vegas bachelor party trip,3500,,,,,,2027-02-28,,,"CHANGED MIND AGAIN: the dropped goal (turn 103) is back: $3,500 by 2027-02-28. No monthly contribution stated (he will pull from savings)."
+125,2026-12-11T12:45:00,"Corvana sent a welcome box. hoodie, a yeti, and a notebook I'll never write in. free merch is my love language",none,,,,,,,,,,,Free items; no spending.
+126,2026-12-12T15:00:00,fantasy playoffs. #1 seed means I got a bye. king of the league,none,,,,,,,,,,,Small talk.
+127,2026-12-13T18:20:00,"christmas shopping done in one shot: gf's bag $320, mom's robe $85, brother gets a $50 gift card and a lecture",add_expense,Christmas gifts,455,,,,gifts_donations,want,,,,Sum 320 + 85 + 50 = 455.
+128,2026-12-15T12:30:00,"card's back at $3,010 bc christmas. I know. I KNOW",change_debt,Credit card (Capital One Savor),3010,,2240,,,,,,,
+129,2026-12-16T00:40:00,"can't sleep, lowkey excited for Corvana. territory is the whole southeast",none,,,,,,,,,,,Small talk.
+130,2026-12-18T13:15:00,"laptop bag and a couple shirts for the new gig, $190",add_expense,Work bag and shirts,190,,,,shopping,want,,,,
+131,2026-12-19T12:00:00,thought about getting YouTube TV back. nah. I've survived without it,none,,,,,,,,,,,"Considered, not re-subscribed."
+132,2026-12-20T17:30:00,"Hawks game w my brother, I paid, $110 for both",add_expense,Hawks tickets,110,,,,entertainment,want,,,,
+133,2026-12-21T23:50:00,LOST in the fantasy semis. by 0.4 points. I'm going to lie down forever,none,,,,,,,,,,,Venting.
+134,2026-12-23T12:20:00,"gas $57, heading down to my mom's in Macon",add_expense,Gas,57,,,,transport,need,,,,
+135,2026-12-26T14:00:00,christmas was solid. brother cried at the gift card. or the lecture. unclear,none,,,,,,,,,,,Small talk; gifts already recorded.
+136,2026-12-27T20:30:00,Georgia Power letter says my bill's going to about $145 a month w their new rate thing,change_recurring,Georgia Power (electric),145,,130,,,,,,,"A lasting rate change (not one high bill), so the estimate changes $130 -> $145."
+137,2026-12-28T12:40:00,"post christmas sale, Nike hoodie $65",add_expense,Nike hoodie,65,,,,shopping,want,,,,
+138,2026-12-30T22:15:00,"NYE rooftop tickets for me and the gf, $120 for both",add_expense,New Year's Eve party tickets,120,,,,entertainment,want,,,,
+139,2026-12-31T13:00:00,"2026 recap: promoted, laid off, rehired, vegas on, off, on again. what a year lol",none,,,,,,,,,,,Recap of changes already recorded.
+140,2026-12-31T23:55:00,happy new year from a man w a job lol. Corvana on monday,none,,,,,,,,,,,Small talk.

@@ -1,0 +1,135 @@
+{
+  "scenario": "03_card_overspender",
+  "turns": 61,
+  "as_of": "2026-11-30T09:15:00",
+  "expected_profile": {
+    "income": [
+      {
+        "source": "Brand strategist salary",
+        "amount": 3307.2,
+        "frequency": "biweekly",
+        "is_net": true,
+        "effective_date": "2026-11-14"
+      }
+    ],
+    "recurring_expenses": [
+      {
+        "name": "Rent",
+        "amount": 2350.0,
+        "frequency": "monthly",
+        "category": "housing",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Phone bill",
+        "amount": 85.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Internet",
+        "amount": 60.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "PG&E",
+        "amount": 70.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Equinox membership",
+        "amount": 285.0,
+        "frequency": "monthly",
+        "category": "fitness",
+        "need_or_want": "want"
+      },
+      {
+        "name": "ADHD medication",
+        "amount": 95.0,
+        "frequency": "monthly",
+        "category": "healthcare",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Therapy copay",
+        "amount": 50.0,
+        "frequency": "weekly",
+        "category": "healthcare",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Renter's insurance",
+        "amount": 180.0,
+        "frequency": "annual",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true
+      }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+      {
+        "name": "Pay off Sapphire card",
+        "target_amount": 12261.95,
+        "deadline": "2027-06-30",
+        "contribution": {
+          "type": "amount",
+          "value": 1500,
+          "frequency": "monthly"
+        },
+        "priority": "high"
+      },
+      {
+        "name": "Emergency fund",
+        "target_amount": 10000.0,
+        "deadline": "2027-12-31",
+        "priority": "medium"
+      }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+      {
+        "name": "Sapphire card",
+        "type": "credit_card",
+        "balance": 11959.25,
+        "apr": 27.49,
+        "minimum_payment": 245
+      }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1850.0
+  },
+  "derived": {
+    "monthly_income": 7165.6,
+    "monthly_income_note": "Every recorded source, as stated (net or gross), as the planner's budgets see it.",
+    "income_not_stated_as_net": [],
+    "income_starting_later": [],
+    "monthly_recurring_expenses": 3176.67,
+    "recurring_starting_later": []
+  },
+  "one_off_spending": {
+    "total": 8818.65,
+    "count": 31,
+    "by_category": {
+      "shopping:want": 5773.0,
+      "travel:want": 1170.0,
+      "dining_out:want": 946.4,
+      "groceries:need": 443.05,
+      "personal_care:want": 225.0,
+      "gifts_donations:want": 172.0,
+      "transport:want": 89.2
+    }
+  },
+  "clarifications": []
+}

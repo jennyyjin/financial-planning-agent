@@ -1,0 +1,62 @@
+turn,timestamp,input,operation,item,value,value_type,previous_value,frequency,category,need_or_want,item_date,fields,corrects_turn,notes
+1,2026-08-24T23:41:00,"ok my friend said this thing helps w budgeting so here goes. senior yr starts next week. i work the circ desk at the campus library, 12 hrs a week at $17/hr, paid every friday. thats before taxes",set_income,Campus library job,204,,,weekly,,,,"{""is_net"": false}",,"12 h/week x $17/h = $204/week, computed by the agent. Gross ('before taxes')."
+2,2026-08-24T23:46:00,"rent is $950/mo. 3br off campus w 2 friends, thats my share not the whole thing",set_recurring,Rent,950,,,monthly,housing,need,,"{""is_fixed"": true}",,"The user's share only, not the whole apartment's rent."
+3,2026-08-25T00:02:00,oh and my mom venmos me $400 on the 1st every month for food n stuff. no taxes on that obv lol,set_income,Money from mom,400,,,monthly,,,,"{""is_net"": true}",,"Second income source; a family transfer, so is_net true."
+4,2026-08-25T10:15:00,"utilities split 3 ways, my part is usually ~$55 but it moves around w the AC. wifi is another $22 for my share",set_recurring,Utilities,55,,,monthly,utilities,need,,"{""is_fixed"": false}",,Variable bill; $55 is the typical share.
+4,2026-08-25T10:15:00,,set_recurring,Wifi,22,,,monthly,utilities,need,,"{""is_fixed"": true}",,Second operation from the same message.
+5,2026-08-25T21:30:00,"ok the loans. federal direct loans, just logged into studentaid.gov and its $26,840 total at 6.53%. not paying yet bc im still in school, repayment starts 6 months after i graduate. trying not to think abt it",set_debt,Federal student loan,26840,,,,,,,"{""type"": ""student_loan"", ""apr"": 6.53}",,No minimum payment yet: repayment has not started. It is set at turn 46.
+6,2026-08-26T14:12:00,"textbooks just destroyed me. orgo book $142.50, a used stats book $38, and the econ access code $89.99. why is the access code not even a book",add_expense,Fall textbooks,270.49,,,,education,need,,,,Sum of three items: 142.50 + 38.00 + 89.99 = 270.49.
+7,2026-08-27T08:50:00,coupa iced latte $5.75 bc 8am lab. non negotiable,add_expense,Coupa iced latte,5.75,,,,dining_out,want,,,,'non negotiable' does not make a cafe latte a need.
+8,2026-08-27T19:22:00,"trader joes run, $54. bag ripped on the walk home rip my eggs",add_expense,Trader Joe's groceries,54,,,,groceries,need,,,,Corrected to $45 at turn 9.
+9,2026-08-28T12:01:00,"wait i misread the receipt from yesterday, it was $45 not $54. the numbers were smudged from the egg situation",correct_expense,Trader Joe's groceries,45,,54,,,,,,8,Fixes the Trader Joe's amount from turn 8.
+10,2026-08-29T16:40:00,lowkey want to start saving fr. like 15% of whatever i make. idk if thats realistic but,set_savings_target,,15,percent,,,,,,,,Savings target as a percent of income; the hedging ('idk if thats realistic') still sets it.
+11,2026-08-30T22:10:00,crunchyroll free trial ended and they charged me $7.99. ok fine keeping it for now. its monthly,set_recurring,Crunchyroll,7.99,,,monthly,subscriptions,want,,,,Cancelled at turn 33.
+12,2026-08-31T13:05:00,forgot to say spotify student is $5.99/mo,set_recurring,Spotify Student,5.99,,,monthly,subscriptions,want,,,,
+13,2026-09-01T09:30:00,"savings acct has $1,310 in it rn. basically all my summer internship money",set_savings_balance,,1310,,,,,,,,,
+14,2026-09-02T11:48:00,"overslept AGAIN. missed the free shuttle so lime scooter to class, $4.85",add_expense,Lime scooter,4.85,,,,transport,want,,,,"A free shuttle exists; the scooter is a convenience, so a want."
+15,2026-09-03T08:44:00,coupa. $5.75. i have a problem,add_expense,Coupa iced latte,5.75,,,,dining_out,want,,,,
+16,2026-09-05T23:59:00,roommates bday at the kbbq place!! my part was $38 + tip so like $45 total. so full i cant move,add_expense,Korean BBQ dinner,45,,,,dining_out,want,,,,$38 before tip; the user gives $45 as the total paid.
+17,2026-09-07T15:20:00,"laptop is officially dying. battery lasts like 40 min and the hinge is cracked. gonna get a macbook air w the edu discount, $999, waiting til black friday tho so nov 27",add_one_time,New laptop,999,,,,,,2026-11-27,,,Planned future purchase. Bought early at turn 44 instead.
+18,2026-09-09T19:30:00,tj's $38.62,add_expense,Trader Joe's groceries,38.62,,,,groceries,need,,,,
+19,2026-09-11T17:05:00,first paycheck of the semester hit!! $187.60 after taxes. gross is still the 12 x 17 thing,none,,,,,,,,,,,Take-home of the $204 gross already recorded at turn 1. Not a new income source and not a raise; nothing to add.
+20,2026-09-12T13:00:00,haircut $35 + $7 tip. she did the curtain bangs perfectly,add_expense,Haircut,42,,,,personal_care,need,,,,35 + 7 tip = 42. A basic haircut is a need.
+21,2026-09-14T10:10:00,orgo midterm in 2 wks. im going to fail. goodbye,none,,,,,,,,,,,No financial content.
+22,2026-09-15T21:45:00,uber eats bc i cried over orgo. $32.18. dont judge me,add_expense,Uber Eats,32.18,,,,dining_out,want,,,,Corrected to $23.18 at turn 23.
+23,2026-09-16T09:02:00,"ok correction the uber eats was $23.18 not 32.18, had a promo i forgot about",correct_expense,Uber Eats,23.18,,32.18,,,,,,22,Digits swapped in the original; fixes turn 22.
+24,2026-09-18T18:30:00,"my supervisor asked if i could pick up more shifts and i said yes!! 15 hrs a week starting monday, same $17",scale_income,Campus library job,255,,,,,,2026-09-21,,,New amount 15 x 17 = $255/week (was $204). Effective Monday 2026-09-21.
+25,2026-09-20T14:30:00,coupa $5.75. studying for the orgo midterm here all day,add_expense,Coupa iced latte,5.75,,,,dining_out,want,,,,
+26,2026-09-22T20:00:00,"statement from the loan servicer came. balance is $27,012 now?? i havent borrowed anything. apparently interest accrues on the unsubsidized part even while im in school. cool cool cool",change_debt,Federal student loan,27012,,26840,,,,,,,Balance up from accrued interest; no new borrowing.
+27,2026-09-25T22:30:00,"got phoebe bridgers tix!!! $68 after fees, the show is oct 17",add_expense,Concert ticket,68,,,,entertainment,want,,,,"Already paid today, so a one-off expense, not a planned one-time cost."
+28,2026-09-27T11:15:00,trader joes $41.07,add_expense,Trader Joe's groceries,41.07,,,,groceries,need,,,,
+29,2026-09-28T08:20:00,lime again $3.90 its 8am and i refuse to walk,add_expense,Lime scooter,3.90,,,,transport,want,,,,
+30,2026-10-01T09:05:00,"rent paid, moms venmo came thru. adulting",none,,,,,,,,,,,Routine occurrences of the recorded rent and the recorded monthly transfer; no change.
+31,2026-10-03T23:10:00,halloween costume from amazon $29.99 plus a wig $14.50. going as a sexy orgo textbook (joke) (maybe),add_expense,Halloween costume,44.49,,,,shopping,want,,,,29.99 + 14.50 = 44.49.
+32,2026-10-04T12:00:00,"tj's, receipt says $62.40",add_expense,Trader Joe's groceries,62.40,,,,groceries,need,,,,Corrected to $46.20 at turn 34.
+33,2026-10-06T16:45:00,canceled crunchyroll. havent opened it in 3 weeks lol,remove_recurring,Crunchyroll,,,,,,,,,,
+34,2026-10-07T10:00:00,"ugh the trader joes from saturday was actually $46.20 not $62.40, i was reading the subtotal w my roommates stuff on it",correct_expense,Trader Joe's groceries,46.20,,62.40,,,,,,32,Misread receipt (shared subtotal); fixes turn 32.
+35,2026-10-09T13:30:00,coupa $5.75,add_expense,Coupa iced latte,5.75,,,,dining_out,want,,,,
+36,2026-10-10T19:15:00,"applied to 4 jobs today. one of them is in seattle,,, manifesting",none,,,,,,,,,,,Job applications; no money changes.
+37,2026-10-12T21:00:00,"pumpkin patch trip w the girls, venmod my friend $15 for gas since she drove",add_expense,Gas money for pumpkin patch trip,15,,,,transport,want,,,,"Gas for a leisure outing, so a want even though fuel is transport."
+38,2026-10-14T08:30:00,strep throat :( student health copay $20 + amoxicillin $8.40,add_expense,Strep test and antibiotics,28.40,,,,healthcare,need,,,,20 + 8.40 = 28.40.
+39,2026-10-15T17:50:00,orgo midterm went ok actually?? b+ maybe. crying,none,,,,,,,,,,,No financial content.
+40,2026-10-17T23:45:00,"concert was INSANE. bought a tour tee, $45, worth it",add_expense,Tour t-shirt,45,,,,shopping,want,,,,
+41,2026-10-19T12:20:00,trader joes $39.85,add_expense,Trader Joe's groceries,39.85,,,,groceries,need,,,,
+42,2026-10-21T15:10:00,mom said she can bump it to $450/mo starting in nov bc groceries are insane rn. love her,scale_income,Money from mom,450,,,,,,2026-11-01,,,Monthly transfer $400 -> $450 from November.
+43,2026-10-23T09:00:00,lime $4.10 bc its pouring,add_expense,Lime scooter,4.10,,,,transport,want,,,,
+44,2026-10-24T20:30:00,"laptop died for real in the middle of my essay. couldnt wait til black friday. got the macbook air at the campus store today, $949 w edu pricing + some sale they had",add_expense,New laptop,949,,,,education,need,,,,"Replacement for a dead laptop needed for school, so a need."
+44,2026-10-24T20:30:00,,remove_one_time,New laptop,,,,,,,,,,The planned Nov 27 purchase (turn 17) happened now at a lower price; drop the plan so it is not counted twice.
+45,2026-10-26T11:30:00,coupa $5.75,add_expense,Coupa iced latte,5.75,,,,dining_out,want,,,,
+46,2026-10-28T18:00:00,"got the email from the loan servicer about repayment. estimated payment is $305/mo on the standard 10 yr plan, first one due june 2027. kinda feel sick",change_debt,Federal student loan,,,,,,,,"{""minimum_payment"": 305}",,Minimum set now; repayment starts June 2027 (the format has no effective date for change_debt).
+47,2026-10-31T22:40:00,"halloween party, $12 cover at the door",add_expense,Party cover charge,12,,,,entertainment,want,,,,
+48,2026-11-02T10:05:00,trader joes $44.31,add_expense,Trader Joe's groceries,44.31,,,,groceries,need,,,,
+49,2026-11-03T14:00:00,moved $100 into savings from my paycheck. doing the 15% thing for real now,set_savings_balance,,100,delta,,,,,,,,"Deposit: $1,310 -> $1,410. The 15% target is unchanged."
+50,2026-11-05T19:45:00,"grad stuff already?? cap and gown is $85, they want it paid by dec 10",add_one_time,Cap and gown,85,,,,,,2026-12-10,,,Planned cost with a due date.
+51,2026-11-07T13:15:00,boba w the girls $7.25,add_expense,Boba,7.25,,,,dining_out,want,,,,
+52,2026-11-09T08:40:00,lime $4.45,add_expense,Lime scooter,4.45,,,,transport,want,,,,
+53,2026-11-11T21:00:00,hulu ad free is $18.99/mo?? absolutely not. sticking w my roommates netflix login,none,,,,,,,,,,,A price the user decided not to pay; no subscription is added.
+54,2026-11-13T17:30:00,"follow up at student health for the strep, $20 copay",add_expense,Student health copay,20,,,,healthcare,need,,,,
+55,2026-11-15T12:00:00,tjs $51.16,add_expense,Trader Joe's groceries,51.16,,,,groceries,need,,,,
+56,2026-11-17T20:15:00,"friendsgiving prep, im bringing mac and cheese. cheese $18.47, pasta $3.29, milk $4.19, breadcrumbs $2.99",add_expense,Friendsgiving groceries,28.94,,,,groceries,need,,,,"Sum: 18.47 + 3.29 + 4.19 + 2.99 = 28.94. Grocery ingredients, so groceries/need even though they are for a party."
+57,2026-11-19T19:10:00,"booked my flight home for thanksgiving, $214 round trip, leaving the 25th",add_expense,Flight home for Thanksgiving,214,,,,travel,want,,,,"Paid today, so a one-off expense. Holiday travel is discretionary even when visiting family."
+58,2026-11-21T08:15:00,"last coupa before break, $5.75",add_expense,Coupa iced latte,5.75,,,,dining_out,want,,,,
+59,2026-11-22T15:30:00,"put another $110 in savings from moms money so its $1,520 now. small wins",set_savings_balance,,1520,,,,,,,,,"New balance stated: $1,410 + $110 = $1,520."

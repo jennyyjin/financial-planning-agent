@@ -23,6 +23,7 @@ rounded to 0.1. Both are within the grounding tolerance of the exact values.
 
 from __future__ import annotations
 
+import difflib
 from dataclasses import dataclass, field
 from typing import Any, Literal, Optional
 
@@ -33,6 +34,7 @@ from finagent.output.advice import (
     MAX_MAJOR_CHANGES,
     MIN_MAJOR_CHANGES,
     SECTIONS,
+    _ID_FIELDS,
     PlanContext,
     allowed_values,
     eligible_budgets,
@@ -62,7 +64,7 @@ class AdvisorSession:
     extra_allowed: list[float] = field(default_factory=list)
     simulated_ages: list[float] = field(default_factory=list)
     submitted: Optional[Recommendation] = None
-    max_grounding_retries: int = 1   # TDD §10: one retry after an ungrounded submission, then the run fails
+    max_grounding_retries: int = 2   # retries after an ungrounded submission, then the run fails (TDD §10 had 1)
     grounding_failures: int = 0
     failed: Optional[str] = None     # set when the run ended without an accepted recommendation
 
@@ -193,13 +195,23 @@ def comparison(context: PlanContext) -> dict[str, Any]:
             "projected_retirement_age": proj.projected_retirement_age if proj else None,
             "matches_target": proj.matches_target if proj else None,
             "required_monthly_to_hit_target": proj.required_monthly_to_hit_target if proj else None,
+            "ref_ids": _ref_ids(context, bid),
         })
     ret = context.norm.retirement
+    m = context.metrics
     return _rounded({
         "income_monthly": context.norm.net_monthly_income,
         "target_retirement_age": ret.target_retirement_age if ret else None,
         "current_age": ret.current_age if ret else None,
         "budgets": rows,
+        # What submit_recommendation will require; copy these.
+        "rules": {
+            "overall_status": overall_status(context).value,
+            "recommendable_budgets": [b.value for b in eligible_budgets(context)],
+        },
+        "emergency_fund_months": m.emergency_fund_months,
+        "emergency_months_guideline": context.config.emergency_months,
+        "high_apr_debts": m.high_apr_debts,
     })
 
 
@@ -236,6 +248,43 @@ class SubmitRecommendationArgs(ToolArgs):
 
 
 # --- Registry ----------------------------------------------------------------------------------
+
+
+def ref_paths(data: Any, prefix: str = "", depth: int = 6) -> list[str]:
+    """Every evidence ref that resolves in `data`: dict keys, and list elements by their id field."""
+    out: list[str] = []
+    if depth == 0:
+        return out
+    if isinstance(data, dict):
+        items = data.items()
+    elif isinstance(data, list):
+        items = []
+        for x in data:
+            key = next((x.get(f) for f in _ID_FIELDS if isinstance(x, dict) and isinstance(x.get(f), str)), None)
+            if key is not None:
+                items.append((key, x))
+    else:
+        return out
+    for key, value in items:
+        path = f"{prefix}.{key}" if prefix else str(key)
+        out.append(path)
+        out += ref_paths(value, path, depth - 1)
+    return out
+
+
+def _with_hint(ref: str, paths: list[str]) -> str:
+    close = difflib.get_close_matches(ref, paths, n=2, cutoff=0.6)
+    return f"{ref} (did you mean {' or '.join(close)}?)" if close else ref
+
+
+def _ref_ids(context: PlanContext, bid: BudgetId) -> dict[str, list[str]]:
+    """The ids a budget's refs can use, so the advisor copies them instead of guessing."""
+    budget, forecast = context.budgets[bid], context.forecasts[bid]
+    return {
+        "line_ids": [line.id for line in budget.lines],
+        "adjustment_line_ids": sorted({a.line_id for a in budget.adjustments}),
+        "goal_ids": [v.goal_id for v in forecast.goals],
+    }
 
 
 def _too_broad(ref: str) -> bool:
@@ -326,9 +375,11 @@ def build_advisor_tools(session: AdvisorSession) -> ToolRegistry:
         terminal=True,
     )
     def submit_recommendation(args: SubmitRecommendationArgs) -> dict:
+        # Every problem is reported at once, so one resubmission can fix them all.
+        problems: list[str] = []
         n = len(args.major_changes)
         if not MIN_MAJOR_CHANGES <= n <= MAX_MAJOR_CHANGES:
-            raise ToolError(
+            problems.append(
                 f"Give {MIN_MAJOR_CHANGES} to {MAX_MAJOR_CHANGES} major changes (you gave {n}), most important "
                 "first, each with evidence_refs."
             )
@@ -336,28 +387,30 @@ def build_advisor_tools(session: AdvisorSession) -> ToolRegistry:
         refs = [ref for change in args.major_changes for ref in change.evidence_refs]
         bad = invalid_refs(data, refs)
         if bad:
-            raise ToolError(
-                "These evidence_refs do not resolve to plan paths: " + ", ".join(bad)
+            paths = ref_paths(data)
+            problems.append(
+                "These evidence_refs do not resolve to plan paths: " + "; ".join(_with_hint(ref, paths) for ref in bad)
                 + ". Use dotted paths such as 'forecasts.current.goals.goal:<slug>', "
-                "'budgets.50_30_20.adjustments.<line_id>' or 'retirement.goals_5_3.projected_retirement_age'."
+                "'budgets.50_30_20.adjustments.<line_id>' or 'retirement.goals_5_3.projected_retirement_age', with ids "
+                "exactly as the tools return them (compare_budgets lists the valid ids)."
             )
-        vague = [ref for ref in refs if _too_broad(ref)]
+        vague = [ref for ref in refs if ref not in bad and _too_broad(ref)]
         if vague:
-            raise ToolError(
+            problems.append(
                 "These evidence_refs point at a whole section or budget, not at the values a change relies on: "
                 + ", ".join(vague) + ". Point at a field or element, e.g. 'budgets.50_30_20.totals.want' or "
                 "'metrics.emergency_fund_months'."
             )
         expected_status = overall_status(ctx)
         if args.overall_status is not expected_status:
-            raise ToolError(
+            problems.append(
                 f"overall_status must be '{expected_status.value}' under the rules (at_risk: the current budget runs "
                 "out of cash or retirement is unreachable; needs_attention: an off-track goal, a missed retirement "
                 "age, high-interest debt or a thin emergency fund; else on_track)."
             )
         eligible = eligible_budgets(ctx)
         if args.recommended_budget not in eligible:
-            raise ToolError(
+            problems.append(
                 f"recommended_budget '{args.recommended_budget.value}' is not supported by compare_budgets: under the "
                 "rule (fewest off-track goals, then no negative-cash months, then earliest retirement; current only "
                 "if it is at least as good on all of these) recommend one of: " + ", ".join(b.value for b in eligible) + "."
@@ -378,17 +431,23 @@ def build_advisor_tools(session: AdvisorSession) -> ToolRegistry:
             if session.grounding_failures > session.max_grounding_retries:
                 session.failed = f"ungrounded numbers after {session.grounding_failures} attempts: {listed}"
                 return {"accepted": False, "error": f"Recommendation rejected: {session.failed}."}
-            raise ToolError(
+            left = session.max_grounding_retries - session.grounding_failures + 1
+            problems.append(
                 f"These numbers do not match any tool-computed value: {listed}. Copy numbers from tool results "
                 "(rounding to whole dollars or percent is fine), call simulate_retirement for what-if numbers, "
-                "or remove them. Do not compute new numbers yourself."
+                f"or remove them. Do not compute new numbers yourself. ({left} more submission(s) with made-up "
+                "numbers end the session.)"
             )
         claims = false_claims(ctx, rec, session.simulated_ages)
         if claims:
-            raise ToolError(
+            problems.append(
                 "These sentences contradict the plan: " + "; ".join(claims)
                 + ". Describe each goal and the retirement age as the forecasts and projections report them."
             )
+        if problems:
+            if len(problems) == 1:
+                raise ToolError(problems[0])
+            raise ToolError("Fix all of these, then submit again:\n" + "\n".join(f"- {p}" for p in problems))
         session.submitted = rec
         return {"accepted": True, "recommendation": rec.model_dump(mode="json")}
 

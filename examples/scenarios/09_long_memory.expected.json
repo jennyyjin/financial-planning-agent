@@ -1,0 +1,192 @@
+{
+  "scenario": "09_long_memory",
+  "turns": 147,
+  "as_of": "2026-11-29T20:45:00",
+  "expected_profile": {
+    "income": [
+      {
+        "source": "Salary - Brightwater Engineering",
+        "amount": 3276.0,
+        "frequency": "semimonthly",
+        "is_net": true
+      }
+    ],
+    "recurring_expenses": [
+      {
+        "name": "Renters insurance",
+        "amount": 18.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Internet",
+        "amount": 65.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Phone plan",
+        "amount": 55.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Spotify",
+        "amount": 11.99,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "Netflix",
+        "amount": 17.99,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "iCloud storage",
+        "amount": 2.99,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "Pet insurance (Pickle)",
+        "amount": 35.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "Therapy copay",
+        "amount": 40.0,
+        "frequency": "biweekly",
+        "category": "healthcare",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Patreon (podcast)",
+        "amount": 7.0,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "Rent (Seattle apartment)",
+        "amount": 2150.0,
+        "frequency": "monthly",
+        "category": "housing",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2026-09-15"
+      },
+      {
+        "name": "Electric (Seattle City Light)",
+        "amount": 62.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "ORCA transit pass",
+        "amount": 99.0,
+        "frequency": "monthly",
+        "category": "transport",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Bouldering gym (Seattle)",
+        "amount": 95.0,
+        "frequency": "monthly",
+        "category": "fitness",
+        "need_or_want": "want",
+        "is_fixed": true
+      }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+      {
+        "name": "Iceland trip fund",
+        "target_amount": 4500.0,
+        "deadline": "2027-03-15",
+        "contribution": {
+          "type": "amount",
+          "value": 250,
+          "frequency": "monthly"
+        },
+        "priority": "medium"
+      },
+      {
+        "name": "Emergency fund",
+        "target_amount": 10000.0,
+        "deadline": "2027-08-01",
+        "contribution": {
+          "type": "amount",
+          "value": 400,
+          "frequency": "monthly"
+        },
+        "priority": "high"
+      }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+      {
+        "name": "Student loan",
+        "type": "student_loan",
+        "balance": 20180.0,
+        "apr": 5.5,
+        "minimum_payment": 228
+      }
+    ],
+    "retirement": {
+      "current_age": 29,
+      "target_retirement_age": 60,
+      "current_balance": 31000,
+      "monthly_contribution": 450
+    },
+    "current_savings_balance": 21725.0
+  },
+  "derived": {
+    "monthly_income": 6552.0,
+    "monthly_income_note": "Every recorded source, as stated (net or gross), as the planner's budgets see it.",
+    "income_not_stated_as_net": [],
+    "income_starting_later": [],
+    "monthly_recurring_expenses": 2705.64,
+    "recurring_starting_later": []
+  },
+  "one_off_spending": {
+    "total": 6250.74,
+    "count": 84,
+    "by_category": {
+      "other:need": 2286.69,
+      "groceries:need": 1123.5,
+      "travel:want": 1092.0,
+      "transport:need": 547.95,
+      "dining_out:want": 439.35,
+      "entertainment:want": 212.85,
+      "shopping:need": 158.0,
+      "fitness:want": 137.0,
+      "shopping:want": 97.2,
+      "personal_care:need": 65.0,
+      "groceries:want": 47.6,
+      "healthcare:need": 25.0,
+      "transport:want": 18.6
+    }
+  },
+  "clarifications": []
+}

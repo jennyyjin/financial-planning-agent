@@ -105,8 +105,10 @@ def _check_restructured(g: Grades, plan: PlanOutput, f: Facts, bid: str, tol: fl
                         f.start_month))
             for l in b.one_time if l.monthly_amount > 0]
     o = set_aside_for(kept, f.savings_balance, f.start_month, cfg.horizon_months)
+    # Moving savings between goals (goal_rebalance) uses no surplus, so it doesn't count as allocating.
     nothing_left = t.unallocated <= tol and not any(
-        a.action is AdjustmentAction.allocate and a.line_id != "savings:one-time-costs" for a in b.adjustments)
+        a.action is AdjustmentAction.allocate and a.line_id != "savings:one-time-costs"
+        and a.rule != "surplus.goal_rebalance" for a in b.adjustments)
     g.add(f"{bid}.one_time_set_aside", bid, _close(t.one_time_set_aside, o, tol) or (t.one_time_set_aside < o and nothing_left),
           o, t.one_time_set_aside)
 
@@ -209,9 +211,9 @@ def _check_reprioritize(g: Grades, plan: PlanOutput):
         b = plan.budgets[BudgetId(bid)]
         lines = {l.id: l for l in b.lines + b.one_time}
         reclassified = {a.line_id for a in b.adjustments if a.action is AdjustmentAction.reclassify}
-        # deficit handling lowers savings lines by rule
+        # deficit handling lowers savings lines by rule, and rebalancing moves savings between goals
         cuts = [a for a in b.adjustments if a.action in (AdjustmentAction.reduce, AdjustmentAction.drop)
-                and not a.rule.startswith("deficit.")]
+                and not a.rule.startswith(("deficit.", "surplus.goal_rebalance"))]
         not_wants = [a.line_id for a in cuts if a.line_id not in reclassified
                      and not (lines.get(a.line_id) and lines[a.line_id].bucket and lines[a.line_id].bucket.value == "want")]
         g.add(f"reprioritize.{bid}.cuts_only_wants", "reprioritize", not not_wants, [], not_wants)

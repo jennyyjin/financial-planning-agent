@@ -1,0 +1,182 @@
+{
+  "scenario": "05_young_family",
+  "turns": 54,
+  "as_of": "2026-10-30T00:15:00",
+  "expected_profile": {
+    "income": [
+      {
+        "source": "My paycheck (net)",
+        "amount": 2719.2,
+        "frequency": "biweekly",
+        "is_net": true
+      },
+      {
+        "source": "Sam's paycheck (net)",
+        "amount": 1290.0,
+        "frequency": "semimonthly",
+        "is_net": true,
+        "effective_date": "2026-11-01"
+      }
+    ],
+    "recurring_expenses": [
+      {
+        "name": "Mortgage escrow (property tax + homeowners insurance)",
+        "amount": 470.0,
+        "frequency": "monthly",
+        "category": "housing",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Daycare",
+        "amount": 1250.0,
+        "frequency": "monthly",
+        "category": "childcare",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2026-11-01"
+      },
+      {
+        "name": "Health insurance",
+        "amount": 612.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Car insurance",
+        "amount": 186.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Groceries",
+        "amount": 230.0,
+        "frequency": "weekly",
+        "category": "groceries",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Utilities",
+        "amount": 260.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Internet and phones",
+        "amount": 140.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Disney+",
+        "amount": 15.99,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "Diapers and wipes",
+        "amount": 95.0,
+        "frequency": "monthly",
+        "category": "other",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Term life insurance",
+        "amount": 38.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true
+      }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+      {
+        "name": "June's 529",
+        "target_amount": 60000.0,
+        "deadline": "2042-09-01",
+        "contribution": {
+          "type": "amount",
+          "value": 250,
+          "frequency": "monthly"
+        },
+        "priority": "medium"
+      }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+      {
+        "name": "Mortgage",
+        "type": "mortgage",
+        "balance": 312400.0,
+        "apr": 6.12,
+        "minimum_payment": 2180
+      },
+      {
+        "name": "Auto loan (CR-V)",
+        "type": "auto_loan",
+        "balance": 14120.0,
+        "apr": 5.9,
+        "minimum_payment": 389
+      }
+    ],
+    "retirement": null,
+    "current_savings_balance": 9420.0
+  },
+  "derived": {
+    "monthly_income": 8471.6,
+    "monthly_income_note": "Every recorded source, as stated (net or gross), as the planner's budgets see it.",
+    "income_not_stated_as_net": [],
+    "income_starting_later": [
+      {
+        "source": "Sam's paycheck (net)",
+        "monthly": 2580.0,
+        "effective_date": "2026-11-01"
+      }
+    ],
+    "monthly_recurring_expenses": 4063.66,
+    "recurring_starting_later": [
+      "Daycare"
+    ]
+  },
+  "one_off_spending": {
+    "total": 2481.75,
+    "count": 25,
+    "by_category": {
+      "transport:need": 1603.35,
+      "healthcare:need": 274.95,
+      "dining_out:want": 195.9,
+      "shopping:need": 154.26,
+      "childcare:want": 80.0,
+      "gifts_donations:want": 55.0,
+      "entertainment:want": 46.0,
+      "shopping:want": 29.99,
+      "groceries:want": 24.3,
+      "personal_care:need": 18.0
+    }
+  },
+  "clarifications": [
+    {
+      "turn": 23,
+      "ask_about": "Daycare is going up but no new amount is given. Ask for the new monthly daycare cost (and the start date).",
+      "missing": "amount"
+    },
+    {
+      "turn": 48,
+      "ask_about": "A raise is coming but the size is unknown. Ask how much (percent or new paycheck amount).",
+      "missing": "amount"
+    }
+  ]
+}

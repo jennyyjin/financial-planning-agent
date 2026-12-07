@@ -8,25 +8,19 @@ _Educational guidance computed from the profile you provided; not personalized i
 
 **Status:** At risk · **Recommended budget:** 50/30/20 budget · _written by: fallback_
 
-Overall, your plan is at risk and needs changes soon. In your current budget, your saving goal is off track, cash runs negative in 3 of the next 12 months and you save less than your target of $400/mo. We suggest the 50/30/20 budget, which leaves 0 goals off track and projects retirement around age 65 against your target of 65.
+Overall, your plan is at risk and needs changes soon. In your current budget, your saving goal is off track, cash runs negative in 3 of the next 12 months and you save less than your target of $400/mo. We suggest the 50/30/20 budget (50% of take-home pay for needs, 30% for wants and 20% for savings), which leaves 0 goals off track and projects retirement around age 65 against your target of 65.
 
 ### Major changes
 
-1. **Switch to the 50/30/20 budget**  
-   The 50/30/20 budget sets needs $3,080, wants $0 and savings $520 per month out of $4,000 take-home pay, a savings rate of 13%. It also keeps $400/mo in cash for upcoming one-time costs. It gives a purpose to the $260/mo your current budget leaves unassigned.  
-   _Impact:_ In this budget, off-track goals go from 1 to 0; months with negative cash go from 3 to 0; projected retirement age moves from about 100 to about 65.
+1. **Trim Dining out and Streaming**  
+   A good place to start this month: The 50/30/20 budget trims dining out from $600 to $0; streaming from $60 to $0. Anything cut to $0 is given up entirely; keeping a small amount may be easier to stick to.  
+   _Impact:_ Lowers monthly wants from $660 to $0, freeing $660 per month for savings.
 2. **Pay down Credit card as soon as there is room**  
    Credit card charges 24% APR on a $5,000 balance, far above the 5% real return assumed for investments. None of the budgets has money left for extra payments after essentials, upcoming one-time costs and the savings floor, so only the minimum is paid.  
-   _Impact:_ Projected balance after 12 months: $4,329 in the 50/30/20 budget. Paying more than the minimum, once you can, is a guaranteed saving on interest.
+   _Impact:_ Projected balance after 12 months: $4,329 in the 50/30/20 budget. Paying more than the minimum, once you can, cuts the interest you pay.
 3. **Raise Emergency fund savings to $273/mo**  
    Your current budget sets nothing aside for Emergency fund, so it would be $3,000 short of its $3,000 target by October 2027.  
    _Impact:_ The 50/30/20 budget funds this goal, so it is met.
-4. **Trim Dining out and Streaming**  
-   Dining out from $600 to $0; Streaming from $60 to $0. Rationale: Fallback rule 50_30_20.wants_ceiling: wants were $660.00/mo against a $0.00/mo allowance, so every flexible want is cut by 100% of its reducible amount; Dining out goes from $600.00 to $0.00/mo.  
-   _Impact:_ Lowers monthly wants from $660 to $0, freeing $660 per month for savings.
-5. **Build a 3-month emergency fund**  
-   Your $500 of savings covers 0.2 months of needs; the guideline is 3 months, or $9,240. The 50/30/20 budget sets aside $247/mo toward it.  
-   _Impact:_ A cash cushion keeps an unexpected bill from turning into high-interest debt.
 
 ### Strengths
 

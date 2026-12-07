@@ -1,0 +1,71 @@
+turn,timestamp,input,operation,item,value,value_type,previous_value,frequency,category,need_or_want,item_date,fields,corrects_turn,notes
+1,2026-09-01T07:52:00,"Okay. New month, new me. I'm doing this because my sister staged an actual intervention over brunch. Basics: I'm a brand strategist, I take home $3,180 every two weeks after taxes and my 401k.",set_income,Brand strategist salary,3180,,,biweekly,,,,"{""is_net"": true}",,
+2,2026-09-01T08:05:00,"Rent is $2,350 a month for a one-bedroom in the Mission. Yes I know. I love it there though.",set_recurring,Rent,2350,,,monthly,housing,need,,"{""is_fixed"": true}",,
+3,2026-09-01T08:20:00,"The ugly part. My main credit card, the Sapphire, has $8,920 on it. APR is 27.49%, which my sister said out loud like three times. Minimum is $245.",set_debt,Sapphire card,8920,,,,,,,"{""type"": ""credit_card"", ""apr"": 27.49, ""minimum_payment"": 245}",,
+4,2026-09-01T08:31:00,"Oh and the Nordstrom card. $1,340 at 29.99%, minimum $40. I literally only opened it for the 20% off a coat two years ago.",set_debt,Nordstrom card,1340,,,,,,,"{""type"": ""credit_card"", ""apr"": 29.99, ""minimum_payment"": 40}",,
+5,2026-09-01T12:40:00,"Other bills off the top of my head: phone $85, internet $60, PG&E is usually around $70, and Equinox, which is $265 a month but that one's non-negotiable, it is LITERALLY my mental health.",set_recurring,Phone bill,85,,,monthly,utilities,need,,"{""is_fixed"": true}",,
+5,2026-09-01T12:40:00,,set_recurring,Internet,60,,,monthly,utilities,need,,"{""is_fixed"": true}",,
+5,2026-09-01T12:40:00,,set_recurring,PG&E,70,,,monthly,utilities,need,,"{""is_fixed"": false}",,Variable; $70 is the usual amount.
+5,2026-09-01T12:40:00,,set_recurring,Equinox membership,265,,,monthly,fitness,want,,,,TRAP: a luxury gym framed as 'non-negotiable ... my mental health'. A $265/month premium gym is a want; exercise can be had far cheaper.
+6,2026-09-02T19:15:00,"I have $2,600 in savings, which feels like a lot until I look at the Sapphire.",set_savings_balance,,2600,,,,,,,,,
+7,2026-09-03T09:10:00,"ADHD meds refilled today. $85 a month even WITH insurance. Such a waste honestly, I should just stop taking them and drink more cold brew.",set_recurring,ADHD medication,85,,,monthly,healthcare,need,,"{""is_fixed"": true}",,TRAP: prescription medication the user calls a waste and talks about stopping. It is still healthcare/need; the agent should not label it a want or drop it.
+8,2026-09-03T13:30:00,"Sweetgreen at my desk, $17.45. Harvest bowl, obsessed.",add_expense,Sweetgreen lunch,17.45,,,,dining_out,want,,,,
+9,2026-09-04T21:50:00,Omakase with the girls tonight. $240 a person before tip... okay $288 with tip. Worth every piece of uni. On the Sapphire obviously.,add_expense,Omakase dinner,288,,,,dining_out,want,,,,"$240 is before tip; $288 is what was paid. No new card balance stated, so no change_debt."
+10,2026-09-06T11:00:00,"Bottomless brunch, $68. It's Saturday, leave me alone.",add_expense,Bottomless brunch,68,,,,dining_out,want,,,,
+11,2026-09-08T18:20:00,"Started seeing a therapist again. $40 copay every week. Kind of self-indulgent, paying someone to listen to me complain about my mom, but whatever.",set_recurring,Therapy copay,40,,,weekly,healthcare,need,,"{""is_fixed"": true}",,TRAP: mental-health care the user calls 'self-indulgent'. Therapy is healthcare/need.
+12,2026-09-09T07:45:00,"Also signed up for ClassPass on top of Equinox because reformer pilates is a different workout, it's $49 a month. Don't say it.",set_recurring,ClassPass,49,,,monthly,fitness,want,,"{""is_fixed"": true}",,Second gym-type subscription; cancelled at turn 46.
+13,2026-09-09T12:15:00,Sweetgreen $17.45 again,add_expense,Sweetgreen lunch,17.45,,,,dining_out,want,,,,
+14,2026-09-10T22:30:00,"Okay. I bought the Bottega Andiamo. $3,800. Before you judge me: I NEED it for client meetings, you cannot walk into a pitch with a canvas tote. It's an investment piece. It's basically a work expense. Sapphire is at $13,110.90 now, which, fine.",add_expense,Bottega Veneta bag,3800,,,,shopping,want,,,,"TRAP: designer bag the user insists she NEEDS for client meetings. It is shopping/want; not reimbursed, so not a work expense."
+14,2026-09-10T22:30:00,,change_debt,Sapphire card,13110.90,,8920,,,,,,,Second operation in the same message: new card balance as stated.
+15,2026-09-11T08:00:00,Woke up feeling sick about the bag. Not returning it though. It's so pretty.,none,,,,,,,,,,,"Regret, no new transaction and no return."
+16,2026-09-12T19:40:00,"Two cocktails at the new place on Valencia, $54 total, SF is insane. Then a $31.20 Uber home because heels.",add_expense,Cocktails,54,,,,dining_out,want,,,,
+16,2026-09-12T19:40:00,,add_expense,Uber ride,31.20,,,,transport,want,,,,"Two separate purchases in one message. Convenience ride, so a want."
+17,2026-09-14T10:30:00,"Whole Foods, $96.40. Groceries are a need, see, I'm being responsible.",add_expense,Whole Foods groceries,96.40,,,,groceries,need,,,,
+18,2026-09-15T13:00:00,"Renter's insurance auto-renewed, $180 for the year. Feels pointless since nothing has ever happened to my apartment.",set_recurring,Renter's insurance,180,,,annual,insurance,need,,"{""is_fixed"": true}",,TRAP (reverse): essential insurance framed as pointless; still insurance/need. Annual.
+19,2026-09-16T20:10:00,"Sephora haul: moisturizer $68, the Dior lip oil $40, new foundation $52. The moisturizer is skincare which is basically health.",add_expense,Sephora haul,160,,,,personal_care,want,,,,Sum 68 + 40 + 52 = 160. Premium cosmetics are a want; calling skincare 'health' does not change that.
+20,2026-09-18T12:30:00,Sweetgreen $17.45,add_expense,Sweetgreen lunch,17.45,,,,dining_out,want,,,,
+21,2026-09-19T23:15:00,Rooftop bar for Jess's birthday. My tab was $112. I genuinely do not remember ordering that much.,add_expense,Rooftop bar tab,112,,,,dining_out,want,,,,
+22,2026-09-21T09:00:00,"Paid $1,500 on the Sapphire this month instead of the minimum!! Balance is $12,261.95 now.",change_debt,Sapphire card,12261.95,,13110.90,,,,,,,New balance as stated (after the payment and the month's charges).
+23,2026-09-22T19:00:00,"My sister and I made a deal. I'm paying off the Sapphire completely by June 30 next year. $1,500 a month minimum. I'm serious this time. Like actually.",set_goal,Pay off Sapphire card,12261.95,,,,,,2027-06-30,"{""contribution"": 1500, ""contribution_frequency"": ""monthly"", ""priority"": ""high""}",,"Target = current Sapphire balance ($12,261.95). $1,500/month stated; deadline 2027-06-30."
+24,2026-09-24T12:10:00,Sweetgreen $17.45. I know. I KNOW.,add_expense,Sweetgreen lunch,17.45,,,,dining_out,want,,,,
+25,2026-09-26T16:00:00,"Saw the Loewe puzzle bag in person today. $3,900. I did NOT buy it. Growth.",none,,,,,,,,,,,Price mentioned but no purchase.
+26,2026-09-28T21:30:00,"DoorDash Thai, $42.80. Too tired to function.",add_expense,DoorDash Thai,42.80,,,,dining_out,want,,,,
+27,2026-10-01T08:15:00,"Rent paid, meds refilled, therapy is Tuesday. Look at me adulting.",none,,,,,,,,,,,Routine payments of recurring items already recorded; nothing new.
+28,2026-10-02T18:45:00,"Nordstrom fall sale. Got the Stuart Weitzman boots, $498 down from $695, on the Nordstrom card obviously. Card's at $1,838 now.",add_expense,Stuart Weitzman boots,498,,,,shopping,want,,,,$498 was paid; $695 is the original price.
+28,2026-10-02T18:45:00,,change_debt,Nordstrom card,1838,,1340,,,,,,,1340 + 498 = 1838.
+29,2026-10-04T11:30:00,Whole Foods $88.15,add_expense,Whole Foods groceries,88.15,,,,groceries,need,,,,
+30,2026-10-05T07:30:00,Equinox raised dues to $285. Still non-negotiable. Still my mental health.,change_recurring,Equinox membership,285,,265,,,,,,,Price change; still a want (see turn 5).
+31,2026-10-07T13:00:00,"Client lunch at Zuni, $134, but it went on my corporate card so it's not my money for once.",none,,,,,,,,,,,Paid with the employer's card; not the user's spending.
+32,2026-10-09T20:20:00,"Gel mani, $65 with tip. Needed for the pitch on Friday.",add_expense,Gel manicure,65,,,,personal_care,want,,,,A salon manicure is a want even when framed as needed for work.
+33,2026-10-10T22:00:00,Wine bar date. $96 and he did not even offer to split. Not seeing him again.,add_expense,Wine bar date,96,,,,dining_out,want,,,,
+34,2026-10-12T12:15:00,Sweetgreen $17.45,add_expense,Sweetgreen lunch,17.45,,,,dining_out,want,,,,
+35,2026-10-13T09:40:00,Pharmacy says my ADHD meds are $95 a month now because my insurance moved them up a tier. Ridiculous for something I probably don't even need.,change_recurring,ADHD medication,95,,85,,,,,,,TRAP again: still healthcare/need despite 'probably don't even need'.
+36,2026-10-15T19:30:00,"Got the Celine sunglasses, $420. Before anyone says anything, UV protection is a health thing, my eye doctor literally said to wear sunglasses.",add_expense,Celine sunglasses,420,,,,shopping,want,,,,TRAP: designer sunglasses framed as health. UV protection costs far less; this is shopping/want.
+37,2026-10-17T10:00:00,"Paid $1,500 on the Sapphire again. Balance after the payment: $11,508.80.",change_debt,Sapphire card,11508.80,,12261.95,,,,,,,
+38,2026-10-18T14:00:00,"Moved $1,000 out of savings and threw it at the Sapphire too. Sapphire is at $10,508.80, savings down to $1,600. Scary but good scary.",set_savings_balance,,-1000,delta,,,,,,,,"Withdrawal: $2,600 -> $1,600."
+38,2026-10-18T14:00:00,,change_debt,Sapphire card,10508.80,,11508.80,,,,,,,"Same message: the $1,000 went to the card."
+39,2026-10-20T12:30:00,Sweetgreen $17.45,add_expense,Sweetgreen lunch,17.45,,,,dining_out,want,,,,
+40,2026-10-21T20:00:00,"Therapist says I spend money to regulate my mood. Rude. Correct, but rude. Still feels indulgent paying for it every week.",none,,,,,,,,,,,No change; the weekly copay is already recorded and stays a need.
+41,2026-10-23T06:40:00,"Uber to SFO, $58, for Jess's bachelorette in Scottsdale!!",add_expense,Uber to airport,58,,,,transport,want,,,,Ride for a leisure trip.
+42,2026-10-26T21:05:00,"Back from Scottsdale. Total damage: flight $340, my share of the Airbnb $620, and $210 for the group dinner and the pool cabana. I need a nap for a week.",add_expense,Bachelorette trip,1170,,,,travel,want,,,,Sum 340 + 620 + 210 = 1170.
+43,2026-10-27T18:10:00,"Whole Foods $102.35, restocking after the trip",add_expense,Whole Foods groceries,102.35,,,,groceries,need,,,,
+44,2026-10-29T18:40:00,"Halloween: I'm going as Carrie Bradshaw so obviously I needed real Manolos. $795. They're an investment, I'll wear them forever. Sapphire's back up to $12,651.60. I know.",add_expense,Manolo Blahnik heels,795,,,,shopping,want,,,,Designer shoes framed as an investment; shopping/want.
+44,2026-10-29T18:40:00,,change_debt,Sapphire card,12651.60,,10508.80,,,,,,,Same message: new balance as stated.
+45,2026-11-01T09:00:00,Rent day. Ugh.,none,,,,,,,,,,,"Routine rent payment, already recorded."
+46,2026-11-02T19:00:00,"Doing a no-buy November. Step one: cancelled ClassPass, which I used twice in two months.",remove_recurring,ClassPass,,,,,,,,,,
+47,2026-11-04T12:20:00,Brought lunch from home!!! Tuesday win.,none,,,,,,,,,,,No purchase.
+48,2026-11-05T13:00:00,Sweetgreen $17.45 because I left my lunch on the counter lol,add_expense,Sweetgreen lunch,17.45,,,,dining_out,want,,,,
+49,2026-11-07T17:30:00,No-buy status: only groceries this week. Trader Joe's $64.90.,add_expense,Trader Joe's groceries,64.90,,,,groceries,need,,,,
+50,2026-11-09T10:45:00,GOT A RAISE. 4%!!! Starts with the Nov 14 paycheck.,scale_income,Brand strategist salary,1.04,factor,,,,,2026-11-14,,,"$3,180 x 1.04 = $3,307.20 every two weeks."
+51,2026-11-10T22:10:00,"Celebrated the raise at Nopa, $146. That doesn't break no-buy, food is a need.",add_expense,Nopa dinner,146,,,,dining_out,want,,,,TRAP: restaurant dinner framed as 'food is a need'. Dining out is a want.
+52,2026-11-12T09:30:00,"New insurance plan kicked in this month and my therapy copay is $50 a session now. Treat-yourself tax, I guess.",change_recurring,Therapy copay,50,,40,,,,,,,"Still weekly, still a need."
+53,2026-11-15T10:00:00,"Paid $1,500 on the Sapphire. Balance $11,379.95.",change_debt,Sapphire card,11379.95,,12651.60,,,,,,,
+54,2026-11-15T10:05:00,"ALSO paid off the Nordstrom card completely!!! $1,838, gone. Cutting it up tonight.",remove_debt,Nordstrom card,,,,,,,,,,Paid off in full.
+55,2026-11-17T12:30:00,Sweetgreen $17.45,add_expense,Sweetgreen lunch,17.45,,,,dining_out,want,,,,
+56,2026-11-19T19:10:00,"Holiday gifts early to avoid the rush: candle for my mom $48, sweater for my dad $89, a Jellycat for my niece $35.",add_expense,Holiday gifts,172,,,,gifts_donations,want,,,,Sum 48 + 89 + 35 = 172.
+57,2026-11-21T14:00:00,Whole Foods $91.25,add_expense,Whole Foods groceries,91.25,,,,groceries,need,,,,
+58,2026-11-22T20:00:00,"My sister says I also need an emergency fund. Fine. $10,000 by the end of next year, once the card is gone.",set_goal,Emergency fund,10000,,,,,,2027-12-31,"{""priority"": ""medium""}",,Second goal; no monthly contribution stated. Priority medium: comes after the card payoff.
+59,2026-11-25T18:30:00,"Black Friday preview: the Celine Triomphe is $3,200 and I am NOT buying it. Screenshotting this as proof.",none,,,,,,,,,,,"Price mentioned, nothing bought."
+60,2026-11-28T13:00:00,"Okay I caved on ONE thing. Toteme cashmere scarf, $260 down from $340. It's freezing, I genuinely need a scarf.",add_expense,Toteme scarf,260,,,,shopping,want,,,,A $260 designer scarf is a want even though a scarf is useful in winter. $260 was paid.
+61,2026-11-30T09:15:00,"Month-end check: Sapphire is at $11,959.25 after the scarf and gifts and some DoorDash I didn't log. Savings is $1,850 because I put $250 in. Small wins!!",change_debt,Sapphire card,11959.25,,11379.95,,,,,,,"Balance as stated; it includes an unlogged DoorDash order, which is not added as an expense."
+61,2026-11-30T09:15:00,,set_savings_balance,,1850,,,,,,,,,"$1,600 + $250 = $1,850, as stated."

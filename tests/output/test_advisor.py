@@ -232,6 +232,26 @@ def test_submit_rejects_false_claims_on_overspender():
     assert done and out["accepted"], out
 
 
+def test_submit_lists_every_problem_at_once(session):
+    bad = change("Raise Japan trip savings", "Save $777 more.", "Meets the deadline.",
+                 "forecasts.current.goals.goal:japan_trip")
+    args = submission(bad, JAPAN, SWITCH)
+    args["overall_status"] = "on_track"
+    out, done = run(build_advisor_tools(session), "submit_recommendation", **args)
+    assert not done
+    err = out["error"]
+    assert "Fix all of these" in err and "overall_status" in err and "777" in err
+    assert "did you mean forecasts.current.goals.goal:japan-trip" in err
+
+
+def test_compare_budgets_lists_rules_and_ids(session):
+    out, _ = run(build_advisor_tools(session), "compare_budgets")
+    assert out["rules"]["overall_status"] == "needs_attention"
+    assert "50_30_20" in out["rules"]["recommendable_budgets"]
+    current = next(b for b in out["budgets"] if b["budget_id"] == "current")
+    assert "goal:japan-trip" in current["ref_ids"]["goal_ids"]
+
+
 def test_submit_requires_evidence_refs_per_change(session):
     out, done = run(build_advisor_tools(session), "submit_recommendation",
                     **submission(change("Save more", "Save more.", "Better.")))
@@ -290,8 +310,9 @@ def test_fallback_recommendation_passes_the_submit_checks():
 def test_grounding_failures_beyond_retry_end_the_session(session):
     reg = build_advisor_tools(session)
     invented = submission(summary="Save $777 a month.")
-    out, done = run(reg, "submit_recommendation", **invented)
-    assert not done and "777" in out["error"]
+    for _ in range(session.max_grounding_retries):
+        out, done = run(reg, "submit_recommendation", **invented)
+        assert not done and "777" in out["error"]
     out, done = run(reg, "submit_recommendation", **invented)
     assert done and out["accepted"] is False
     assert session.submitted is None and "777" in session.failed
@@ -358,7 +379,7 @@ def test_advise_with_agent_falls_back_at_max_steps(complete):
 
 def test_advise_with_agent_falls_back_after_repeated_ungrounded(complete):
     invented = submission(summary="Save $777 a month.")
-    model = ScriptedModel([turn(call("submit_recommendation", **invented))] * 2)
+    model = ScriptedModel([turn(call("submit_recommendation", **invented))] * 3)
     rec, result = advise_with_agent(complete, model)
     assert rec.generated_by is GeneratedBy.fallback
     assert result.completed and "777" in result.error

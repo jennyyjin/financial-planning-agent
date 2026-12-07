@@ -1,0 +1,8193 @@
+{
+ "id": "long-03_card_overspender",
+ "source": "handwritten",
+ "archetype": "longform",
+ "tags": [
+  "longform"
+ ],
+ "description": "Hand-written long conversation 03_card_overspender.csv (61 turns).",
+ "seed": null,
+ "turns": [
+  {
+   "timestamp": "2026-09-01T07:52:00",
+   "text": "Okay. New month, new me. I'm doing this because my sister staged an actual intervention over brunch. Basics: I'm a brand strategist, I take home $3,180 every two weeks after taxes and my 401k.",
+   "event": "set_income",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-01T07:52:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "derived.income_monthly",
+     "expected": 6890.0,
+     "expected_text": null,
+     "stale": 0.0,
+     "rel_tol": 0.01,
+     "note": "set_income Brand strategist salary"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-01T08:05:00",
+   "text": "Rent is $2,350 a month for a one-bedroom in the Mission. Yes I know. I love it there though.",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-01T08:05:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "rent"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 2350.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Rent"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-01T08:20:00",
+   "text": "The ugly part. My main credit card, the Sapphire, has $8,920 on it. APR is 27.49%, which my sister said out loud like three times. Minimum is $245.",
+   "event": "set_debt",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-01T08:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 8920.0,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "debts",
+     "match": [
+      "sapphire",
+      "card"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 8920.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_debt Sapphire card"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-01T08:31:00",
+   "text": "Oh and the Nordstrom card. $1,340 at 29.99%, minimum $40. I literally only opened it for the 20% off a coat two years ago.",
+   "event": "set_debt",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-01T08:31:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 8920.0,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "debts",
+     "match": [
+      "nordstrom",
+      "card"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 1340.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_debt Nordstrom card"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-01T12:40:00",
+   "text": "Other bills off the top of my head: phone $85, internet $60, PG&E is usually around $70, and Equinox, which is $265 a month but that one's non-negotiable, it is LITERALLY my mental health.",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-01T12:40:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 8920.0,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "phone"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 85.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Phone bill"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "internet"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 60.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Internet"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "pg&e"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 70.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring PG&E"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "equinox"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 265.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Equinox membership"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-02T19:15:00",
+   "text": "I have $2,600 in savings, which feels like a lot until I look at the Sapphire.",
+   "event": "set_savings_balance",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-02T19:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 8920.0,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "current_savings_balance",
+     "expected": 2600.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_savings_balance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-03T09:10:00",
+   "text": "ADHD meds refilled today. $85 a month even WITH insurance. Such a waste honestly, I should just stop taking them and drink more cold brew.",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-03T09:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 8920.0,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "adhd",
+      "medication"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 85.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring ADHD medication"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-03T13:30:00",
+   "text": "Sweetgreen at my desk, $17.45. Harvest bowl, obsessed.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-03T13:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 8920.0,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-04T21:50:00",
+   "text": "Omakase with the girls tonight. $240 a person before tip... okay $288 with tip. Worth every piece of uni. On the Sapphire obviously.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-04T21:50:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 8920.0,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-06T11:00:00",
+   "text": "Bottomless brunch, $68. It's Saturday, leave me alone.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-06T11:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 8920.0,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-08T18:20:00",
+   "text": "Started seeing a therapist again. $40 copay every week. Kind of self-indulgent, paying someone to listen to me complain about my mom, but whatever.",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-08T18:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 8920.0,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "therapy",
+      "copay"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 173.33,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Therapy copay"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-09T07:45:00",
+   "text": "Also signed up for ClassPass on top of Equinox because reformer pilates is a different workout, it's $49 a month. Don't say it.",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-09T07:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 8920.0,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "classpass"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 49.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring ClassPass"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-09T12:15:00",
+   "text": "Sweetgreen $17.45 again",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-09T12:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 8920.0,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-10T22:30:00",
+   "text": "Okay. I bought the Bottega Andiamo. $3,800. Before you judge me: I NEED it for client meetings, you cannot walk into a pitch with a canvas tote. It's an investment piece. It's basically a work expense. Sapphire is at $13,110.90 now, which, fine.",
+   "event": "change_debt",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-10T22:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 13110.9,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "debts",
+     "match": [
+      "sapphire",
+      "card"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 13110.9,
+     "expected_text": null,
+     "stale": 8920.0,
+     "rel_tol": 0.01,
+     "note": "change_debt Sapphire card"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-11T08:00:00",
+   "text": "Woke up feeling sick about the bag. Not returning it though. It's so pretty.",
+   "event": "none",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-11T08:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 13110.9,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-12T19:40:00",
+   "text": "Two cocktails at the new place on Valencia, $54 total, SF is insane. Then a $31.20 Uber home because heels.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-12T19:40:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 13110.9,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-14T10:30:00",
+   "text": "Whole Foods, $96.40. Groceries are a need, see, I'm being responsible.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-14T10:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 13110.9,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-15T13:00:00",
+   "text": "Renter's insurance auto-renewed, $180 for the year. Feels pointless since nothing has ever happened to my apartment.",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-15T13:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 13110.9,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "renter's"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 15.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Renter's insurance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-16T20:10:00",
+   "text": "Sephora haul: moisturizer $68, the Dior lip oil $40, new foundation $52. The moisturizer is skincare which is basically health.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-16T20:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 13110.9,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-18T12:30:00",
+   "text": "Sweetgreen $17.45",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-18T12:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 13110.9,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-19T23:15:00",
+   "text": "Rooftop bar for Jess's birthday. My tab was $112. I genuinely do not remember ordering that much.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-19T23:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 13110.9,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-21T09:00:00",
+   "text": "Paid $1,500 on the Sapphire this month instead of the minimum!! Balance is $12,261.95 now.",
+   "event": "change_debt",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-21T09:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "debts",
+     "match": [
+      "sapphire",
+      "card"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 12261.95,
+     "expected_text": null,
+     "stale": 13110.9,
+     "rel_tol": 0.01,
+     "note": "change_debt Sapphire card"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-22T19:00:00",
+   "text": "My sister and I made a deal. I'm paying off the Sapphire completely by June 30 next year. $1,500 a month minimum. I'm serious this time. Like actually.",
+   "event": "set_goal",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-22T19:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "savings_goals",
+     "match": [
+      "off",
+      "sapphire",
+      "card"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 12261.95,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_goal Pay off Sapphire card"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-24T12:10:00",
+   "text": "Sweetgreen $17.45. I know. I KNOW.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-24T12:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-26T16:00:00",
+   "text": "Saw the Loewe puzzle bag in person today. $3,900. I did NOT buy it. Growth.",
+   "event": "none",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-26T16:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-28T21:30:00",
+   "text": "DoorDash Thai, $42.80. Too tired to function.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-09-28T21:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-01T08:15:00",
+   "text": "Rent paid, meds refilled, therapy is Tuesday. Look at me adulting.",
+   "event": "none",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-01T08:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1340.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-02T18:45:00",
+   "text": "Nordstrom fall sale. Got the Stuart Weitzman boots, $498 down from $695, on the Nordstrom card obviously. Card's at $1,838 now.",
+   "event": "change_debt",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-02T18:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "debts",
+     "match": [
+      "nordstrom",
+      "card"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 1838.0,
+     "expected_text": null,
+     "stale": 1340.0,
+     "rel_tol": 0.01,
+     "note": "change_debt Nordstrom card"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-10-04T11:30:00",
+   "text": "Whole Foods $88.15",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-04T11:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 265.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-05T07:30:00",
+   "text": "Equinox raised dues to $285. Still non-negotiable. Still my mental health.",
+   "event": "change_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-05T07:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "equinox"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 285.0,
+     "expected_text": null,
+     "stale": 265.0,
+     "rel_tol": 0.01,
+     "note": "change_recurring Equinox membership"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-10-07T13:00:00",
+   "text": "Client lunch at Zuni, $134, but it went on my corporate card so it's not my money for once.",
+   "event": "none",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-07T13:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-09T20:20:00",
+   "text": "Gel mani, $65 with tip. Needed for the pitch on Friday.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-09T20:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-10T22:00:00",
+   "text": "Wine bar date. $96 and he did not even offer to split. Not seeing him again.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-10T22:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-12T12:15:00",
+   "text": "Sweetgreen $17.45",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-12T12:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-13T09:40:00",
+   "text": "Pharmacy says my ADHD meds are $95 a month now because my insurance moved them up a tier. Ridiculous for something I probably don't even need.",
+   "event": "change_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-13T09:40:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "adhd",
+      "medication"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 95.0,
+     "expected_text": null,
+     "stale": 85.0,
+     "rel_tol": 0.01,
+     "note": "change_recurring ADHD medication"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-10-15T19:30:00",
+   "text": "Got the Celine sunglasses, $420. Before anyone says anything, UV protection is a health thing, my eye doctor literally said to wear sunglasses.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-15T19:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12261.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-17T10:00:00",
+   "text": "Paid $1,500 on the Sapphire again. Balance after the payment: $11,508.80.",
+   "event": "change_debt",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-17T10:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 11508.8,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 2600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "debts",
+     "match": [
+      "sapphire",
+      "card"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 11508.8,
+     "expected_text": null,
+     "stale": 12261.95,
+     "rel_tol": 0.01,
+     "note": "change_debt Sapphire card"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-10-18T14:00:00",
+   "text": "Moved $1,000 out of savings and threw it at the Sapphire too. Sapphire is at $10,508.80, savings down to $1,600. Scary but good scary.",
+   "event": "set_savings_balance",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-18T14:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 10508.8,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "current_savings_balance",
+     "expected": 1600.0,
+     "expected_text": null,
+     "stale": 2600.0,
+     "rel_tol": 0.01,
+     "note": "set_savings_balance"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "debts",
+     "match": [
+      "sapphire",
+      "card"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 10508.8,
+     "expected_text": null,
+     "stale": 11508.8,
+     "rel_tol": 0.01,
+     "note": "change_debt Sapphire card"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-10-20T12:30:00",
+   "text": "Sweetgreen $17.45",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-20T12:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 10508.8,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-21T20:00:00",
+   "text": "Therapist says I spend money to regulate my mood. Rude. Correct, but rude. Still feels indulgent paying for it every week.",
+   "event": "none",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-21T20:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 10508.8,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-23T06:40:00",
+   "text": "Uber to SFO, $58, for Jess's bachelorette in Scottsdale!!",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-23T06:40:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 10508.8,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-26T21:05:00",
+   "text": "Back from Scottsdale. Total damage: flight $340, my share of the Airbnb $620, and $210 for the group dinner and the pool cabana. I need a nap for a week.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-26T21:05:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 10508.8,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-27T18:10:00",
+   "text": "Whole Foods $102.35, restocking after the trip",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-27T18:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 10508.8,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-29T18:40:00",
+   "text": "Halloween: I'm going as Carrie Bradshaw so obviously I needed real Manolos. $795. They're an investment, I'll wear them forever. Sapphire's back up to $12,651.60. I know.",
+   "event": "change_debt",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-10-29T18:40:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12651.6,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "debts",
+     "match": [
+      "sapphire",
+      "card"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 12651.6,
+     "expected_text": null,
+     "stale": 10508.8,
+     "rel_tol": 0.01,
+     "note": "change_debt Sapphire card"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-11-01T09:00:00",
+   "text": "Rent day. Ugh.",
+   "event": "none",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-01T09:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "ClassPass",
+      "amount": 49.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12651.6,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-02T19:00:00",
+   "text": "Doing a no-buy November. Step one: cancelled ClassPass, which I used twice in two months.",
+   "event": "remove_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-02T19:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12651.6,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": [
+    {
+     "kind": "item_absent",
+     "in_list": "recurring_expenses",
+     "match": [
+      "classpass"
+     ],
+     "field": null,
+     "path": null,
+     "expected": null,
+     "expected_text": null,
+     "stale": 49.0,
+     "rel_tol": 0.01,
+     "note": "remove_recurring ClassPass"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-11-04T12:20:00",
+   "text": "Brought lunch from home!!! Tuesday win.",
+   "event": "none",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-04T12:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12651.6,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-05T13:00:00",
+   "text": "Sweetgreen $17.45 because I left my lunch on the counter lol",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-05T13:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12651.6,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-07T17:30:00",
+   "text": "No-buy status: only groceries this week. Trader Joe's $64.90.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-07T17:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3180.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12651.6,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-09T10:45:00",
+   "text": "GOT A RAISE. 4%!!! Starts with the Nov 14 paycheck.",
+   "event": "scale_income",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-09T10:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3307.2,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": "2026-11-14"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12651.6,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "derived.income_monthly",
+     "expected": 7165.6,
+     "expected_text": null,
+     "stale": 6890.0,
+     "rel_tol": 0.01,
+     "note": "scale_income Brand strategist salary"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-11-10T22:10:00",
+   "text": "Celebrated the raise at Nopa, $146. That doesn't break no-buy, food is a need.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-10T22:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3307.2,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": "2026-11-14"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 40.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12651.6,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-12T09:30:00",
+   "text": "New insurance plan kicked in this month and my therapy copay is $50 a session now. Treat-yourself tax, I guess.",
+   "event": "change_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-12T09:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3307.2,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": "2026-11-14"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 50.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 12651.6,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "therapy",
+      "copay"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 216.67,
+     "expected_text": null,
+     "stale": 173.33,
+     "rel_tol": 0.01,
+     "note": "change_recurring Therapy copay"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-11-15T10:00:00",
+   "text": "Paid $1,500 on the Sapphire. Balance $11,379.95.",
+   "event": "change_debt",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-15T10:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3307.2,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": "2026-11-14"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 50.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 11379.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     },
+     {
+      "name": "Nordstrom card",
+      "type": "credit_card",
+      "balance": 1838.0,
+      "apr": 29.99,
+      "minimum_payment": 40.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "debts",
+     "match": [
+      "sapphire",
+      "card"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 11379.95,
+     "expected_text": null,
+     "stale": 12651.6,
+     "rel_tol": 0.01,
+     "note": "change_debt Sapphire card"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-11-15T10:05:00",
+   "text": "ALSO paid off the Nordstrom card completely!!! $1,838, gone. Cutting it up tonight.",
+   "event": "remove_debt",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-15T10:05:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3307.2,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": "2026-11-14"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 50.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 11379.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-17T12:30:00",
+   "text": "Sweetgreen $17.45",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-17T12:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3307.2,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": "2026-11-14"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 50.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 11379.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-19T19:10:00",
+   "text": "Holiday gifts early to avoid the rush: candle for my mom $48, sweater for my dad $89, a Jellycat for my niece $35.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-19T19:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3307.2,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": "2026-11-14"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 50.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 11379.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-21T14:00:00",
+   "text": "Whole Foods $91.25",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-21T14:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3307.2,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": "2026-11-14"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 50.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 11379.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-22T20:00:00",
+   "text": "My sister says I also need an emergency fund. Fine. $10,000 by the end of next year, once the card is gone.",
+   "event": "set_goal",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-22T20:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3307.2,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": "2026-11-14"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 50.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     },
+     {
+      "name": "Emergency fund",
+      "target_amount": 10000.0,
+      "deadline": "2027-12-31",
+      "contribution": null,
+      "priority": "medium",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 11379.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "savings_goals",
+     "match": [
+      "emergency"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 10000.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_goal Emergency fund"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-11-25T18:30:00",
+   "text": "Black Friday preview: the Celine Triomphe is $3,200 and I am NOT buying it. Screenshotting this as proof.",
+   "event": "none",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-25T18:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3307.2,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": "2026-11-14"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 50.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     },
+     {
+      "name": "Emergency fund",
+      "target_amount": 10000.0,
+      "deadline": "2027-12-31",
+      "contribution": null,
+      "priority": "medium",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 11379.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-28T13:00:00",
+   "text": "Okay I caved on ONE thing. Toteme cashmere scarf, $260 down from $340. It's freezing, I genuinely need a scarf.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-28T13:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3307.2,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": "2026-11-14"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 50.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     },
+     {
+      "name": "Emergency fund",
+      "target_amount": 10000.0,
+      "deadline": "2027-12-31",
+      "contribution": null,
+      "priority": "medium",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 11379.95,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-30T09:15:00",
+   "text": "Month-end check: Sapphire is at $11,959.25 after the scarf and gifts and some DoorDash I didn't log. Savings is $1,850 because I put $250 in. Small wins!!",
+   "event": "change_debt",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "u_03_card_overspender",
+     "as_of": "2026-11-30T09:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Brand strategist salary",
+      "amount": 3307.2,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": "2026-11-14"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 2350.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Internet",
+      "amount": 60.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "PG&E",
+      "amount": 70.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Equinox membership",
+      "amount": 285.0,
+      "frequency": "monthly",
+      "category": "fitness",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "ADHD medication",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Therapy copay",
+      "amount": 50.0,
+      "frequency": "weekly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Renter's insurance",
+      "amount": 180.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+     {
+      "name": "Pay off Sapphire card",
+      "target_amount": 12261.95,
+      "deadline": "2027-06-30",
+      "contribution": {
+       "type": "amount",
+       "value": 1500.0,
+       "frequency": "monthly"
+      },
+      "priority": "high",
+      "effective_date": null
+     },
+     {
+      "name": "Emergency fund",
+      "target_amount": 10000.0,
+      "deadline": "2027-12-31",
+      "contribution": null,
+      "priority": "medium",
+      "effective_date": null
+     }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Sapphire card",
+      "type": "credit_card",
+      "balance": 11959.25,
+      "apr": 27.49,
+      "minimum_payment": 245.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1850.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "debts",
+     "match": [
+      "sapphire",
+      "card"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 11959.25,
+     "expected_text": null,
+     "stale": 11379.95,
+     "rel_tol": 0.01,
+     "note": "change_debt Sapphire card"
+    },
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "current_savings_balance",
+     "expected": 1850.0,
+     "expected_text": null,
+     "stale": 1600.0,
+     "rel_tol": 0.01,
+     "note": "set_savings_balance"
+    }
+   ]
+  }
+ ]
+}

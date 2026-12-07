@@ -1,0 +1,159 @@
+{
+  "scenario": "11_barista_career_switch",
+  "turns": 120,
+  "as_of": "2027-01-31T21:00:00",
+  "expected_profile": {
+    "income": [
+      {
+        "source": "Summit Ridge Property Management (office coordinator)",
+        "amount": 1725.0,
+        "frequency": "semimonthly",
+        "is_net": true,
+        "effective_date": "2027-01-04"
+      }
+    ],
+    "recurring_expenses": [
+      {
+        "name": "Rent",
+        "amount": 1050.0,
+        "frequency": "monthly",
+        "category": "housing",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2026-11-01"
+      },
+      {
+        "name": "Electric and gas (Xcel)",
+        "amount": 50.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Internet",
+        "amount": 35.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Phone plan",
+        "amount": 45.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Groceries",
+        "amount": 280.0,
+        "frequency": "monthly",
+        "category": "groceries",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Dog food",
+        "amount": 68.0,
+        "frequency": "monthly",
+        "category": "other",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Spotify",
+        "amount": 9.0,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "Eating out",
+        "amount": 150.0,
+        "frequency": "monthly",
+        "category": "dining_out",
+        "need_or_want": "want",
+        "is_fixed": false
+      },
+      {
+        "name": "Car insurance",
+        "amount": 112.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Work parking",
+        "amount": 95.0,
+        "frequency": "monthly",
+        "category": "transport",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Climbing gym membership (Granite Room)",
+        "amount": 69.0,
+        "frequency": "monthly",
+        "category": "fitness",
+        "need_or_want": "want",
+        "is_fixed": true
+      }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [
+      {
+        "name": "Red Rock climbing trip",
+        "target_amount": 1000.0,
+        "deadline": "2027-03-15",
+        "contribution": {
+          "type": "amount",
+          "value": 250,
+          "frequency": "monthly"
+        }
+      }
+    ],
+    "overall_savings_target": null,
+    "debts": [
+      {
+        "name": "Credit card (Discover)",
+        "type": "credit_card",
+        "balance": 2710.0,
+        "apr": 27.99,
+        "minimum_payment": 95
+      }
+    ],
+    "retirement": {
+      "current_age": 27,
+      "current_balance": 4200,
+      "monthly_contribution": 230
+    },
+    "current_savings_balance": 1850.0
+  },
+  "derived": {
+    "monthly_income": 3450.0,
+    "monthly_income_note": "Every recorded source, as stated (net or gross), as the planner's budgets see it.",
+    "income_not_stated_as_net": [],
+    "income_starting_later": [],
+    "monthly_recurring_expenses": 1963.0,
+    "recurring_starting_later": []
+  },
+  "one_off_spending": {
+    "total": 2635.66,
+    "count": 42,
+    "by_category": {
+      "transport:need": 1014.84,
+      "groceries:need": 723.38,
+      "dining_out:want": 265.65,
+      "other:need": 243.0,
+      "shopping:need": 136.99,
+      "gifts_donations:want": 95.0,
+      "shopping:want": 79.8,
+      "fitness:want": 77.0
+    }
+  },
+  "clarifications": []
+}

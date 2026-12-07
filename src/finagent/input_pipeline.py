@@ -35,6 +35,7 @@ from finagent.completeness import (
     follow_up_questions,
 )
 from finagent.diff import ProfileDiff, diff_profiles
+from finagent import removal_guard
 from finagent.extraction import extract_profile
 from finagent.llm import ChatModel, UsageLog, model_from_env
 from finagent.memory import make_memory
@@ -129,8 +130,10 @@ def process_message(
         meta = Meta(user_id=user_id, as_of=timestamp, profile_version=(versions[-1] + 1 if versions else 1),
                     memory_method=method)
         profile = extract_profile(model, memory.extraction_context(), meta, log=log)
+        profile, restored = removal_guard.apply(
+            profile, removal_guard.last_profiles(store, user_id, method, versions), text)
         memory.observe_profile(profile)
-        memory_stats = memory.stats()
+        memory_stats = {**memory.stats(), "restored_items": restored}
         diff = diff_profiles(base, profile) if base is not None else None
 
         missing = find_missing(profile, required)

@@ -8,16 +8,16 @@ _Educational guidance computed from the profile you provided; not personalized i
 
 **Status:** Needs attention · **Recommended budget:** 50/30/20 budget · _written by: fallback_
 
-Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, your saving goal is off track and you save less than your target of $1,240/mo. We suggest the 50/30/20 budget, which leaves 0 goals off track and projects retirement around age 46 against your target of 60.
+Overall, your finances are in reasonable shape but need attention in a few areas. In your current budget, your saving goal is off track and you save less than your target of $1,240/mo. We suggest the 50/30/20 budget (50% of take-home pay for needs, 30% for wants and 20% for savings), which leaves 0 goals off track and projects retirement around age 46 against your target of 60.
 
 ### Major changes
 
-1. **Switch to the 50/30/20 budget**  
+1. **Raise Japan trip savings to $571/mo**  
+   A good place to start this month: At $500/mo in your current budget, Japan trip reaches $3,500 of its $4,000 target by June 2027, $500 short.  
+   _Impact:_ The 50/30/20 budget funds this goal, so it is met.
+2. **Switch to the 50/30/20 budget**  
    The 50/30/20 budget sets needs $2,443, wants $570 and savings $3,187 per month out of $6,200 take-home pay, a savings rate of 51%. It gives a purpose to the $2,287/mo your current budget leaves unassigned.  
    _Impact:_ In this budget, off-track goals go from 1 to 0; projected retirement age moves from about 52 to about 46.
-2. **Raise Japan trip savings to $571/mo**  
-   At $500/mo in your current budget, Japan trip reaches $3,500 of its $4,000 target by June 2027, $500 short.  
-   _Impact:_ The 50/30/20 budget funds this goal, so it is met.
 3. **Build a 3-month emergency fund**  
    Your $6,500 of savings covers 2.7 months of needs; the guideline is 3 months, or $7,330. The 50/30/20 budget sets aside $69/mo toward it.  
    _Impact:_ A cash cushion keeps an unexpected bill from turning into high-interest debt.

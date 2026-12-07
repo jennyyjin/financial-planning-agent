@@ -1,0 +1,188 @@
+{
+  "scenario": "12_night_nurse",
+  "turns": 116,
+  "as_of": "2027-01-15T21:05:00",
+  "expected_profile": {
+    "income": [
+      {
+        "source": "Paycheck - Evanston infusion clinic",
+        "amount": 2850.0,
+        "frequency": "semimonthly",
+        "is_net": true,
+        "effective_date": "2027-01-11"
+      }
+    ],
+    "recurring_expenses": [
+      {
+        "name": "Rent (Logan Square apartment)",
+        "amount": 1735.0,
+        "frequency": "monthly",
+        "category": "housing",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2026-10-01"
+      },
+      {
+        "name": "Electric (ComEd)",
+        "amount": 70.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Gas (Peoples Gas)",
+        "amount": 55.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Internet",
+        "amount": 60.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Phone plan",
+        "amount": 45.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Car insurance",
+        "amount": 124.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Groceries",
+        "amount": 85.0,
+        "frequency": "weekly",
+        "category": "groceries",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Cat food and litter (Biscuit)",
+        "amount": 55.0,
+        "frequency": "monthly",
+        "category": "other",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Spotify",
+        "amount": 11.99,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      },
+      {
+        "name": "Takeout",
+        "amount": 150.0,
+        "frequency": "monthly",
+        "category": "dining_out",
+        "need_or_want": "want",
+        "is_fixed": false
+      },
+      {
+        "name": "Sertraline prescription",
+        "amount": 15.0,
+        "frequency": "monthly",
+        "category": "healthcare",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Renters insurance",
+        "amount": 16.0,
+        "frequency": "monthly",
+        "category": "insurance",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Clinic parking",
+        "amount": 40.0,
+        "frequency": "monthly",
+        "category": "transport",
+        "need_or_want": "need",
+        "is_fixed": true,
+        "effective_date": "2027-01-11"
+      },
+      {
+        "name": "Hulu",
+        "amount": 11.99,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want",
+        "is_fixed": true
+      }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+      {
+        "name": "Auto loan (RAV4)",
+        "type": "auto_loan",
+        "balance": 6850.0,
+        "apr": 6.4,
+        "minimum_payment": 318
+      },
+      {
+        "name": "Student loan (nursing school)",
+        "type": "student_loan",
+        "balance": 18230.0,
+        "apr": 4.99,
+        "minimum_payment": 210
+      }
+    ],
+    "retirement": {
+      "current_age": 34,
+      "target_retirement_age": 62,
+      "current_balance": 41000,
+      "monthly_contribution": 300
+    },
+    "current_savings_balance": 11240.0
+  },
+  "derived": {
+    "monthly_income": 5700.0,
+    "monthly_income_note": "Every recorded source, as stated (net or gross), as the planner's budgets see it.",
+    "income_not_stated_as_net": [],
+    "income_starting_later": [],
+    "monthly_recurring_expenses": 2757.31,
+    "recurring_starting_later": []
+  },
+  "one_off_spending": {
+    "total": 2365.84,
+    "count": 38,
+    "by_category": {
+      "other:need": 799.0,
+      "transport:need": 580.61,
+      "shopping:need": 382.49,
+      "gifts_donations:want": 203.0,
+      "dining_out:want": 150.64,
+      "groceries:want": 117.3,
+      "healthcare:need": 52.8,
+      "entertainment:want": 46.0,
+      "shopping:want": 34.0
+    }
+  },
+  "clarifications": [
+    {
+      "turn": 68,
+      "ask_about": "Severance is coming but no amount. Ask how much it is (after tax) when it arrives.",
+      "missing": "amount"
+    }
+  ]
+}

@@ -301,15 +301,31 @@ class ScriptedModel:
 Transport = Callable[[str, dict[str, str], dict[str, Any]], dict[str, Any]]
 
 
-def _urllib_transport(timeout: float) -> Transport:
+TRANSIENT_HTTP = {408, 429, 500, 502, 503, 504}
+TRANSPORT_ATTEMPTS = 3
+RETRY_WAIT_S = (2.0, 8.0)  # before the 2nd and 3rd attempts
+
+
+def _urllib_transport(timeout: float, sleep: Callable[[float], None] = time.sleep) -> Transport:
+    """POST JSON and parse the reply. Timeouts, dropped connections, rate limits and 5xx are retried."""
+
     def send(url: str, headers: dict[str, str], payload: dict[str, Any]) -> dict[str, Any]:
-        req = urllib.request.Request(url, data=json.dumps(payload).encode(), headers=headers, method="POST")
-        try:
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                return json.loads(resp.read().decode())
-        except urllib.error.HTTPError as exc:
-            body = exc.read().decode(errors="replace")
-            raise RuntimeError(f"LLM request failed ({exc.code}): {body}") from exc
+        data = json.dumps(payload).encode()
+        for attempt in range(TRANSPORT_ATTEMPTS):
+            last = attempt == TRANSPORT_ATTEMPTS - 1
+            req = urllib.request.Request(url, data=data, headers=headers, method="POST")
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    return json.loads(resp.read().decode())
+            except urllib.error.HTTPError as exc:
+                body = exc.read().decode(errors="replace")
+                if exc.code not in TRANSIENT_HTTP or last:
+                    raise RuntimeError(f"LLM request failed ({exc.code}): {body}") from exc
+            except (TimeoutError, urllib.error.URLError, ConnectionError):
+                if last:
+                    raise
+            sleep(RETRY_WAIT_S[min(attempt, len(RETRY_WAIT_S) - 1)])
+        raise AssertionError("unreachable")
 
     return send
 

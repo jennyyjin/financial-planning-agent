@@ -1,0 +1,106 @@
+{
+  "scenario": "02_student_loans",
+  "turns": 59,
+  "as_of": "2026-11-22T15:30:00",
+  "expected_profile": {
+    "income": [
+      {
+        "source": "Campus library job",
+        "amount": 255.0,
+        "frequency": "weekly",
+        "is_net": false,
+        "effective_date": "2026-09-21"
+      },
+      {
+        "source": "Money from mom",
+        "amount": 450.0,
+        "frequency": "monthly",
+        "is_net": true,
+        "effective_date": "2026-11-01"
+      }
+    ],
+    "recurring_expenses": [
+      {
+        "name": "Rent",
+        "amount": 950.0,
+        "frequency": "monthly",
+        "category": "housing",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Utilities",
+        "amount": 55.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": false
+      },
+      {
+        "name": "Wifi",
+        "amount": 22.0,
+        "frequency": "monthly",
+        "category": "utilities",
+        "need_or_want": "need",
+        "is_fixed": true
+      },
+      {
+        "name": "Spotify Student",
+        "amount": 5.99,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want"
+      }
+    ],
+    "one_time_expenses": [
+      {
+        "name": "Cap and gown",
+        "amount": 85.0,
+        "expected_date": "2026-12-10"
+      }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+      "type": "percent_of_income",
+      "value": 15.0,
+      "frequency": "monthly"
+    },
+    "debts": [
+      {
+        "name": "Federal student loan",
+        "type": "student_loan",
+        "balance": 27012.0,
+        "apr": 6.53,
+        "minimum_payment": 305
+      }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1520.0
+  },
+  "derived": {
+    "monthly_income": 1555.0,
+    "monthly_income_note": "Every recorded source, as stated (net or gross), as the planner's budgets see it.",
+    "income_not_stated_as_net": [
+      "Campus library job"
+    ],
+    "income_starting_later": [],
+    "monthly_recurring_expenses": 1032.99,
+    "recurring_starting_later": []
+  },
+  "one_off_spending": {
+    "total": 2170.76,
+    "count": 32,
+    "by_category": {
+      "education:need": 1219.49,
+      "groceries:need": 335.15,
+      "travel:want": 214.0,
+      "dining_out:want": 109.93,
+      "shopping:want": 89.49,
+      "entertainment:want": 80.0,
+      "healthcare:need": 48.4,
+      "personal_care:need": 42.0,
+      "transport:want": 32.3
+    }
+  },
+  "clarifications": []
+}

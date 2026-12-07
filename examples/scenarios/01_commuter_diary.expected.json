@@ -1,0 +1,67 @@
+{
+  "scenario": "01_commuter_diary",
+  "turns": 85,
+  "as_of": null,
+  "expected_profile": {
+    "income": [
+      {
+        "source": "New job (net pay)",
+        "amount": 2346.0,
+        "frequency": "biweekly",
+        "is_net": true
+      }
+    ],
+    "recurring_expenses": [
+      {
+        "name": "Rent",
+        "amount": 1950.0,
+        "frequency": "monthly",
+        "category": "housing",
+        "need_or_want": "need"
+      },
+      {
+        "name": "Spotify Premium",
+        "amount": 11.99,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want"
+      },
+      {
+        "name": "Netflix",
+        "amount": 17.99,
+        "frequency": "monthly",
+        "category": "subscriptions",
+        "need_or_want": "want"
+      }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": null,
+    "current_savings_balance": null
+  },
+  "derived": {
+    "monthly_income": 5083.0,
+    "monthly_income_note": "Every recorded source, as stated (net or gross), as the planner's budgets see it.",
+    "income_not_stated_as_net": [],
+    "income_starting_later": [],
+    "monthly_recurring_expenses": 1979.98,
+    "recurring_starting_later": []
+  },
+  "one_off_spending": {
+    "total": 1818.1,
+    "count": 78,
+    "by_category": {
+      "other:need": 618.0,
+      "dining_out:want": 340.58,
+      "transport:need": 289.8,
+      "groceries:need": 163.12,
+      "transport:want": 147.2,
+      "personal_care:need": 142.6,
+      "shopping:want": 60.0,
+      "healthcare:need": 56.8
+    }
+  },
+  "clarifications": []
+}

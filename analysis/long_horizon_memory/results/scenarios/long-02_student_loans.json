@@ -1,0 +1,5802 @@
+{
+ "id": "long-02_student_loans",
+ "source": "handwritten",
+ "archetype": "long_student_loans",
+ "tags": [
+  "long"
+ ],
+ "description": "Long diary scenario 02_student_loans (59 turns)",
+ "seed": null,
+ "turns": [
+  {
+   "timestamp": "2026-08-24T23:41:00",
+   "text": "ok my friend said this thing helps w budgeting so here goes. senior yr starts next week. i work the circ desk at the campus library, 12 hrs a week at $17/hr, paid every friday. thats before taxes",
+   "event": "set_income",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-08-24T23:41:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "derived.income_monthly",
+     "expected": 884.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_income Campus library job"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-08-24T23:46:00",
+   "text": "rent is $950/mo. 3br off campus w 2 friends, thats my share not the whole thing",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-08-24T23:46:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "rent"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 950.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Rent"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-08-25T00:02:00",
+   "text": "oh and my mom venmos me $400 on the 1st every month for food n stuff. no taxes on that obv lol",
+   "event": "set_income",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-08-25T00:02:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "derived.income_monthly",
+     "expected": 1284.0,
+     "expected_text": null,
+     "stale": 884.0,
+     "rel_tol": 0.01,
+     "note": "set_income Money from mom"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-08-25T10:15:00",
+   "text": "utilities split 3 ways, my part is usually ~$55 but it moves around w the AC. wifi is another $22 for my share",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-08-25T10:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "utilities"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 55.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Utilities"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "wifi"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 22.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Wifi"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-08-25T21:30:00",
+   "text": "ok the loans. federal direct loans, just logged into studentaid.gov and its $26,840 total at 6.53%. not paying yet bc im still in school, repayment starts 6 months after i graduate. trying not to think abt it",
+   "event": "set_debt",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-08-25T21:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "debts",
+     "match": [
+      "federal",
+      "student",
+      "loan"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 26840.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_debt Federal student loan"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-08-26T14:12:00",
+   "text": "textbooks just destroyed me. orgo book $142.50, a used stats book $38, and the econ access code $89.99. why is the access code not even a book",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-08-26T14:12:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-08-27T08:50:00",
+   "text": "coupa iced latte $5.75 bc 8am lab. non negotiable",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-08-27T08:50:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-08-27T19:22:00",
+   "text": "trader joes run, $54. bag ripped on the walk home rip my eggs",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-08-27T19:22:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-08-28T12:01:00",
+   "text": "wait i misread the receipt from yesterday, it was $45 not $54. the numbers were smudged from the egg situation",
+   "event": "correct_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-08-28T12:01:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-08-29T16:40:00",
+   "text": "lowkey want to start saving fr. like 15% of whatever i make. idk if thats realistic but",
+   "event": "set_savings_target",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-08-29T16:40:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "overall_savings_target.value",
+     "expected": 15.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_savings_target"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-08-30T22:10:00",
+   "text": "crunchyroll free trial ended and they charged me $7.99. ok fine keeping it for now. its monthly",
+   "event": "set_recurring",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-08-30T22:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "crunchyroll"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 7.99,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Crunchyroll"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-08-31T13:05:00",
+   "text": "forgot to say spotify student is $5.99/mo",
+   "event": "set_recurring",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-08-31T13:05:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "spotify",
+      "student"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 5.99,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Spotify Student"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-01T09:30:00",
+   "text": "savings acct has $1,310 in it rn. basically all my summer internship money",
+   "event": "set_savings_balance",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-01T09:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "current_savings_balance",
+     "expected": 1310.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_savings_balance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-02T11:48:00",
+   "text": "overslept AGAIN. missed the free shuttle so lime scooter to class, $4.85",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-02T11:48:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-03T08:44:00",
+   "text": "coupa. $5.75. i have a problem",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-03T08:44:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-05T23:59:00",
+   "text": "roommates bday at the kbbq place!! my part was $38 + tip so like $45 total. so full i cant move",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-05T23:59:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-07T15:20:00",
+   "text": "laptop is officially dying. battery lasts like 40 min and the hinge is cracked. gonna get a macbook air w the edu discount, $999, waiting til black friday tho so nov 27",
+   "event": "add_one_time",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-07T15:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "one_time_expenses",
+     "match": [
+      "laptop"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 999.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "add_one_time New laptop"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-09T19:30:00",
+   "text": "tj's $38.62",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-09T19:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-11T17:05:00",
+   "text": "first paycheck of the semester hit!! $187.60 after taxes. gross is still the 12 x 17 thing",
+   "event": "none",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-11T17:05:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-12T13:00:00",
+   "text": "haircut $35 + $7 tip. she did the curtain bangs perfectly",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-12T13:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-14T10:10:00",
+   "text": "orgo midterm in 2 wks. im going to fail. goodbye",
+   "event": "none",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-14T10:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-15T21:45:00",
+   "text": "uber eats bc i cried over orgo. $32.18. dont judge me",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-15T21:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-16T09:02:00",
+   "text": "ok correction the uber eats was $23.18 not 32.18, had a promo i forgot about",
+   "event": "correct_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-16T09:02:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 204.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": null
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-18T18:30:00",
+   "text": "my supervisor asked if i could pick up more shifts and i said yes!! 15 hrs a week starting monday, same $17",
+   "event": "scale_income",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-18T18:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "derived.income_monthly",
+     "expected": 1505.0,
+     "expected_text": null,
+     "stale": 1284.0,
+     "rel_tol": 0.01,
+     "note": "scale_income Campus library job"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-20T14:30:00",
+   "text": "coupa $5.75. studying for the orgo midterm here all day",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-20T14:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 26840.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-22T20:00:00",
+   "text": "statement from the loan servicer came. balance is $27,012 now?? i havent borrowed anything. apparently interest accrues on the unsubsidized part even while im in school. cool cool cool",
+   "event": "change_debt",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-22T20:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-25T22:30:00",
+   "text": "got phoebe bridgers tix!!! $68 after fees, the show is oct 17",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-25T22:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-27T11:15:00",
+   "text": "trader joes $41.07",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-27T11:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-28T08:20:00",
+   "text": "lime again $3.90 its 8am and i refuse to walk",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-09-28T08:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-01T09:05:00",
+   "text": "rent paid, moms venmo came thru. adulting",
+   "event": "none",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-01T09:05:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-03T23:10:00",
+   "text": "halloween costume from amazon $29.99 plus a wig $14.50. going as a sexy orgo textbook (joke) (maybe)",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-03T23:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-04T12:00:00",
+   "text": "tj's, receipt says $62.40",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-04T12:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Crunchyroll",
+      "amount": 7.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-06T16:45:00",
+   "text": "canceled crunchyroll. havent opened it in 3 weeks lol",
+   "event": "remove_recurring",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-06T16:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": [
+    {
+     "kind": "item_absent",
+     "in_list": "recurring_expenses",
+     "match": [
+      "crunchyroll"
+     ],
+     "field": null,
+     "path": null,
+     "expected": null,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "remove_recurring Crunchyroll"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-10-07T10:00:00",
+   "text": "ugh the trader joes from saturday was actually $46.20 not $62.40, i was reading the subtotal w my roommates stuff on it",
+   "event": "correct_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-07T10:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-09T13:30:00",
+   "text": "coupa $5.75",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-09T13:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-10T19:15:00",
+   "text": "applied to 4 jobs today. one of them is in seattle,,, manifesting",
+   "event": "none",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-10T19:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-12T21:00:00",
+   "text": "pumpkin patch trip w the girls, venmod my friend $15 for gas since she drove",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-12T21:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-14T08:30:00",
+   "text": "strep throat :( student health copay $20 + amoxicillin $8.40",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-14T08:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-15T17:50:00",
+   "text": "orgo midterm went ok actually?? b+ maybe. crying",
+   "event": "none",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-15T17:50:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-17T23:45:00",
+   "text": "concert was INSANE. bought a tour tee, $45, worth it",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-17T23:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-19T12:20:00",
+   "text": "trader joes $39.85",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-19T12:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 400.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-21T15:10:00",
+   "text": "mom said she can bump it to $450/mo starting in nov bc groceries are insane rn. love her",
+   "event": "scale_income",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-21T15:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "derived.income_monthly",
+     "expected": 1555.0,
+     "expected_text": null,
+     "stale": 1505.0,
+     "rel_tol": 0.01,
+     "note": "scale_income Money from mom"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-10-23T09:00:00",
+   "text": "lime $4.10 bc its pouring",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-23T09:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "New laptop",
+      "amount": 999.0,
+      "expected_date": "2026-11-27",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-24T20:30:00",
+   "text": "laptop died for real in the middle of my essay. couldnt wait til black friday. got the macbook air at the campus store today, $949 w edu pricing + some sale they had",
+   "event": "multi",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-24T20:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": [
+    {
+     "kind": "item_absent",
+     "in_list": "one_time_expenses",
+     "match": [
+      "laptop"
+     ],
+     "field": null,
+     "path": null,
+     "expected": null,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "remove_one_time New laptop"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-10-26T11:30:00",
+   "text": "coupa $5.75",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-26T11:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": null,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-28T18:00:00",
+   "text": "got the email from the loan servicer about repayment. estimated payment is $305/mo on the standard 10 yr plan, first one due june 2027. kinda feel sick",
+   "event": "change_debt",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-28T18:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": 305.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-31T22:40:00",
+   "text": "halloween party, $12 cover at the door",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-10-31T22:40:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": 305.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-02T10:05:00",
+   "text": "trader joes $44.31",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-11-02T10:05:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": 305.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1310.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-03T14:00:00",
+   "text": "moved $100 into savings from my paycheck. doing the 15% thing for real now",
+   "event": "set_savings_balance",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-11-03T14:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": 305.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1410.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "current_savings_balance",
+     "expected": 1410.0,
+     "expected_text": null,
+     "stale": 1310.0,
+     "rel_tol": 0.01,
+     "note": "set_savings_balance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-11-05T19:45:00",
+   "text": "grad stuff already?? cap and gown is $85, they want it paid by dec 10",
+   "event": "add_one_time",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-11-05T19:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Cap and gown",
+      "amount": 85.0,
+      "expected_date": "2026-12-10",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": 305.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1410.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "one_time_expenses",
+     "match": [
+      "cap",
+      "gown"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 85.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "add_one_time Cap and gown"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-11-07T13:15:00",
+   "text": "boba w the girls $7.25",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-11-07T13:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Cap and gown",
+      "amount": 85.0,
+      "expected_date": "2026-12-10",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": 305.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1410.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-09T08:40:00",
+   "text": "lime $4.45",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-11-09T08:40:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Cap and gown",
+      "amount": 85.0,
+      "expected_date": "2026-12-10",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": 305.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1410.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-11T21:00:00",
+   "text": "hulu ad free is $18.99/mo?? absolutely not. sticking w my roommates netflix login",
+   "event": "none",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-11-11T21:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Cap and gown",
+      "amount": 85.0,
+      "expected_date": "2026-12-10",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": 305.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1410.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-13T17:30:00",
+   "text": "follow up at student health for the strep, $20 copay",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-11-13T17:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Cap and gown",
+      "amount": 85.0,
+      "expected_date": "2026-12-10",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": 305.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1410.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-15T12:00:00",
+   "text": "tjs $51.16",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-11-15T12:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Cap and gown",
+      "amount": 85.0,
+      "expected_date": "2026-12-10",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": 305.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1410.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-17T20:15:00",
+   "text": "friendsgiving prep, im bringing mac and cheese. cheese $18.47, pasta $3.29, milk $4.19, breadcrumbs $2.99",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-11-17T20:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Cap and gown",
+      "amount": 85.0,
+      "expected_date": "2026-12-10",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": 305.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1410.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-19T19:10:00",
+   "text": "booked my flight home for thanksgiving, $214 round trip, leaving the 25th",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-11-19T19:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Cap and gown",
+      "amount": 85.0,
+      "expected_date": "2026-12-10",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": 305.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1410.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-21T08:15:00",
+   "text": "last coupa before break, $5.75",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-11-21T08:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Cap and gown",
+      "amount": 85.0,
+      "expected_date": "2026-12-10",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": 305.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1410.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-22T15:30:00",
+   "text": "put another $110 in savings from moms money so its $1,520 now. small wins",
+   "event": "set_savings_balance",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "02_student_loans",
+     "as_of": "2026-11-22T15:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Campus library job",
+      "amount": 255.0,
+      "frequency": "weekly",
+      "is_net": false,
+      "effective_date": "2026-09-21"
+     },
+     {
+      "source": "Money from mom",
+      "amount": 450.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Rent",
+      "amount": 950.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 55.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Wifi",
+      "amount": 22.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Spotify Student",
+      "amount": 5.99,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": null,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Cap and gown",
+      "amount": 85.0,
+      "expected_date": "2026-12-10",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 15.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Federal student loan",
+      "type": "student_loan",
+      "balance": 27012.0,
+      "apr": 6.53,
+      "minimum_payment": 305.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 1520.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "current_savings_balance",
+     "expected": 1520.0,
+     "expected_text": null,
+     "stale": 1410.0,
+     "rel_tol": 0.01,
+     "note": "set_savings_balance"
+    }
+   ]
+  }
+ ]
+}

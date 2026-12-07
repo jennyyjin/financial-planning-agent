@@ -1,0 +1,10104 @@
+[
+{
+"turn": 1,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-04T07:55:00",
+"profile_version": 1,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 190.0,
+"frequency": "biweekly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4402,
+"completion_tokens": 168,
+"latency_s": 7.753630624967627
+},
+"memory_stats": {
+"context_tokens": 149,
+"current_facts": 2,
+"superseded_facts": 0,
+"removed_facts": 0
+},
+"seconds": 7.76
+},
+{
+"turn": 2,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-04T08:03:00",
+"profile_version": 2,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4518,
+"completion_tokens": 202,
+"latency_s": 3.691616916912608
+},
+"memory_stats": {
+"context_tokens": 239,
+"current_facts": 3,
+"superseded_facts": 2,
+"removed_facts": 0
+},
+"seconds": 3.72
+},
+{
+"turn": 3,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-04T08:11:00",
+"profile_version": 3,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4706,
+"completion_tokens": 357,
+"latency_s": 6.0602871250594035
+},
+"memory_stats": {
+"context_tokens": 399,
+"current_facts": 6,
+"superseded_facts": 2,
+"removed_facts": 0
+},
+"seconds": 6.07
+},
+{
+"turn": 4,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-04T08:20:00",
+"profile_version": 4,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4851,
+"completion_tokens": 553,
+"latency_s": 9.067982416949235
+},
+"memory_stats": {
+"context_tokens": 523,
+"current_facts": 10,
+"superseded_facts": 2,
+"removed_facts": 0
+},
+"seconds": 9.07
+},
+{
+"turn": 5,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-04T08:26:00",
+"profile_version": 5,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 5042,
+"completion_tokens": 700,
+"latency_s": 8.527509666979313
+},
+"memory_stats": {
+"context_tokens": 689,
+"current_facts": 13,
+"superseded_facts": 2,
+"removed_facts": 0
+},
+"seconds": 8.53
+},
+{
+"turn": 6,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-04T08:34:00",
+"profile_version": 6,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5570,
+"completion_tokens": 774,
+"latency_s": 14.791761707980186
+},
+"memory_stats": {
+"context_tokens": 829,
+"current_facts": 15,
+"superseded_facts": 2,
+"removed_facts": 0
+},
+"seconds": 48.76
+},
+{
+"turn": 7,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-05T12:15:00",
+"profile_version": 7,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5645,
+"completion_tokens": 853,
+"latency_s": 14.370295291068032
+},
+"memory_stats": {
+"context_tokens": 890,
+"current_facts": 16,
+"superseded_facts": 2,
+"removed_facts": 0
+},
+"seconds": 14.38
+},
+{
+"turn": 8,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-06T07:48:00",
+"profile_version": 8,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5705,
+"completion_tokens": 846,
+"latency_s": 14.464328041882254
+},
+"memory_stats": {
+"context_tokens": 945,
+"current_facts": 16,
+"superseded_facts": 2,
+"removed_facts": 0
+},
+"seconds": 14.47
+},
+{
+"turn": 9,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-08T18:30:00",
+"profile_version": 9,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Groceries",
+"amount": 112.4,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 3,
+"prompt_tokens": 12017,
+"completion_tokens": 1780,
+"latency_s": 19.124810167122632
+},
+"memory_stats": {
+"context_tokens": 955,
+"current_facts": 17,
+"superseded_facts": 2,
+"removed_facts": 0
+},
+"seconds": 19.13
+},
+{
+"turn": 10,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-11T17:52:00",
+"profile_version": 10,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 48.2,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Groceries",
+"amount": 112.4,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5732,
+"completion_tokens": 938,
+"latency_s": 15.123446958023123
+},
+"memory_stats": {
+"context_tokens": 960,
+"current_facts": 18,
+"superseded_facts": 2,
+"removed_facts": 0
+},
+"seconds": 15.13
+},
+{
+"turn": 11,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-13T13:05:00",
+"profile_version": 11,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 48.2,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Groceries",
+"amount": 112.4,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5806,
+"completion_tokens": 922,
+"latency_s": 15.36009570909664
+},
+"memory_stats": {
+"context_tokens": 1033,
+"current_facts": 18,
+"superseded_facts": 2,
+"removed_facts": 0
+},
+"seconds": 15.37
+},
+{
+"turn": 12,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-17T21:40:00",
+"profile_version": 12,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 48.2,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Groceries",
+"amount": 112.4,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5810,
+"completion_tokens": 906,
+"latency_s": 16.37532558303792
+},
+"memory_stats": {
+"context_tokens": 1028,
+"current_facts": 18,
+"superseded_facts": 2,
+"removed_facts": 0
+},
+"seconds": 16.39
+},
+{
+"turn": 13,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-22T09:10:00",
+"profile_version": 13,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 48.2,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Groceries",
+"amount": 112.4,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5806,
+"completion_tokens": 938,
+"latency_s": 19.920027666026726
+},
+"memory_stats": {
+"context_tokens": 1030,
+"current_facts": 18,
+"superseded_facts": 2,
+"removed_facts": 0
+},
+"seconds": 19.93
+},
+{
+"turn": 14,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-25T18:45:00",
+"profile_version": 14,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 48.2,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Groceries",
+"amount": 96.15,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5785,
+"completion_tokens": 938,
+"latency_s": 11.128753958968446
+},
+"memory_stats": {
+"context_tokens": 1006,
+"current_facts": 18,
+"superseded_facts": 3,
+"removed_facts": 0
+},
+"seconds": 11.14
+},
+{
+"turn": 15,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-05-29T07:50:00",
+"profile_version": 15,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 48.2,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Groceries",
+"amount": 96.15,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5839,
+"completion_tokens": 922,
+"latency_s": 11.288166373968124
+},
+"memory_stats": {
+"context_tokens": 1050,
+"current_facts": 18,
+"superseded_facts": 3,
+"removed_facts": 0
+},
+"seconds": 11.3
+},
+{
+"turn": 16,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-06-01T19:20:00",
+"profile_version": 16,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 48.2,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Groceries",
+"amount": 96.15,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5858,
+"completion_tokens": 975,
+"latency_s": 16.187143165967427
+},
+"memory_stats": {
+"context_tokens": 1071,
+"current_facts": 19,
+"superseded_facts": 3,
+"removed_facts": 0
+},
+"seconds": 16.2
+},
+{
+"turn": 17,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-06-05T17:35:00",
+"profile_version": 17,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Groceries",
+"amount": 96.15,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5890,
+"completion_tokens": 943,
+"latency_s": 10.472047999035567
+},
+"memory_stats": {
+"context_tokens": 1091,
+"current_facts": 19,
+"superseded_facts": 4,
+"removed_facts": 0
+},
+"seconds": 10.48
+},
+{
+"turn": 18,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-06-17T16:05:00",
+"profile_version": 18,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Groceries",
+"amount": 96.15,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5970,
+"completion_tokens": 959,
+"latency_s": 15.936892124009319
+},
+"memory_stats": {
+"context_tokens": 1170,
+"current_facts": 19,
+"superseded_facts": 4,
+"removed_facts": 0
+},
+"seconds": 15.95
+},
+{
+"turn": 19,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-06-19T20:10:00",
+"profile_version": 19,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Groceries",
+"amount": 96.15,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5954,
+"completion_tokens": 959,
+"latency_s": 15.730927000986412
+},
+"memory_stats": {
+"context_tokens": 1152,
+"current_facts": 19,
+"superseded_facts": 4,
+"removed_facts": 0
+},
+"seconds": 15.81
+},
+{
+"turn": 20,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-06-22T18:40:00",
+"profile_version": 20,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Groceries",
+"amount": 88.7,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"For retirement planning, could you tell me your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5961,
+"completion_tokens": 975,
+"latency_s": 15.934605499962345
+},
+"memory_stats": {
+"context_tokens": 1157,
+"current_facts": 19,
+"superseded_facts": 5,
+"removed_facts": 0
+},
+"seconds": 15.94
+},
+{
+"turn": 21,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-06-26T15:22:00",
+"profile_version": 21,
+"memory_method": "structured_temporal"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 88.7,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is your current age and what age would you like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6106,
+"completion_tokens": 923,
+"latency_s": 15.157311458955519
+},
+"memory_stats": {
+"context_tokens": 1227,
+"current_facts": 18,
+"superseded_facts": 5,
+"removed_facts": 1
+},
+"seconds": 15.17
+},
+{
+"turn": 22,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-06-26T22:51:00",
+"profile_version": 22,
+"memory_method": "structured_temporal"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 412.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 88.7,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is your current age and what age would you like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6122,
+"completion_tokens": 955,
+"latency_s": 20.23326124995947
+},
+"memory_stats": {
+"context_tokens": 1239,
+"current_facts": 18,
+"superseded_facts": 5,
+"removed_facts": 1
+},
+"seconds": 20.24
+},
+{
+"turn": 23,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-06-28T10:30:00",
+"profile_version": 23,
+"memory_method": "structured_temporal"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 88.7,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?",
+"What is your current age and what age would you like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6145,
+"completion_tokens": 957,
+"latency_s": 16.18815716682002
+},
+"memory_stats": {
+"context_tokens": 1265,
+"current_facts": 18,
+"superseded_facts": 6,
+"removed_facts": 1
+},
+"seconds": 16.2
+},
+{
+"turn": 24,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-06-28T21:15:00",
+"profile_version": 24,
+"memory_method": "structured_temporal"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 88.7,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?",
+"What is your current age and what age would you like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6179,
+"completion_tokens": 751,
+"latency_s": 12.799284791923128
+},
+"memory_stats": {
+"context_tokens": 1297,
+"current_facts": 14,
+"superseded_facts": 6,
+"removed_facts": 5
+},
+"seconds": 12.81
+},
+{
+"turn": 25,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-06-29T09:40:00",
+"profile_version": 25,
+"memory_method": "structured_temporal"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 88.7,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 9400.0
+},
+"questions": [
+"What is your income, how often are you paid (like weekly or monthly), and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6115,
+"completion_tokens": 643,
+"latency_s": 12.167915541911498
+},
+"memory_stats": {
+"context_tokens": 1314,
+"current_facts": 12,
+"superseded_facts": 6,
+"removed_facts": 7
+},
+"seconds": 12.18
+},
+{
+"turn": 26,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-06-29T14:20:00",
+"profile_version": 26,
+"memory_method": "structured_temporal"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 88.7,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 9400.0
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6113,
+"completion_tokens": 616,
+"latency_s": 10.40429541701451
+},
+"memory_stats": {
+"context_tokens": 1311,
+"current_facts": 12,
+"superseded_facts": 6,
+"removed_facts": 7
+},
+"seconds": 10.41
+},
+{
+"turn": 27,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-07-01T08:05:00",
+"profile_version": 27,
+"memory_method": "structured_temporal"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 88.7,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 9400.0
+},
+"questions": [
+"What is your income, how often are you paid (like weekly or monthly), and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6106,
+"completion_tokens": 660,
+"latency_s": 9.388118416070938
+},
+"memory_stats": {
+"context_tokens": 1300,
+"current_facts": 13,
+"superseded_facts": 6,
+"removed_facts": 7
+},
+"seconds": 9.4
+},
+{
+"turn": 28,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-07-03T11:30:00",
+"profile_version": 28,
+"memory_method": "structured_temporal"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 88.7,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 9400.0
+},
+"questions": [
+"What is your income, how often are you paid (like weekly or monthly), and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6142,
+"completion_tokens": 669,
+"latency_s": 11.482114666025154
+},
+"memory_stats": {
+"context_tokens": 1334,
+"current_facts": 13,
+"superseded_facts": 6,
+"removed_facts": 7
+},
+"seconds": 11.49
+},
+{
+"turn": 29,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-07-05T17:10:00",
+"profile_version": 29,
+"memory_method": "structured_temporal"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 74.3,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 9400.0
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6159,
+"completion_tokens": 664,
+"latency_s": 11.132016125950031
+},
+"memory_stats": {
+"context_tokens": 1346,
+"current_facts": 13,
+"superseded_facts": 7,
+"removed_facts": 7
+},
+"seconds": 11.14
+},
+{
+"turn": 30,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-07-08T10:45:00",
+"profile_version": 30,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": "2026-07-13"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 74.3,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 9400.0
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 5876,
+"completion_tokens": 662,
+"latency_s": 10.699568875017576
+},
+"memory_stats": {
+"context_tokens": 1404,
+"current_facts": 14,
+"superseded_facts": 7,
+"removed_facts": 7
+},
+"seconds": 10.71
+},
+{
+"turn": 31,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-07-09T16:02:00",
+"profile_version": 31,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": "2026-07-13"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 74.3,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 18812.0
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 6003,
+"completion_tokens": 662,
+"latency_s": 10.222321875044145
+},
+"memory_stats": {
+"context_tokens": 1529,
+"current_facts": 14,
+"superseded_facts": 8,
+"removed_facts": 7
+},
+"seconds": 10.23
+},
+{
+"turn": 32,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-07-12T23:40:00",
+"profile_version": 32,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": "2026-07-13"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 74.3,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 18812.0
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 5953,
+"completion_tokens": 662,
+"latency_s": 12.64742966601625
+},
+"memory_stats": {
+"context_tokens": 1451,
+"current_facts": 14,
+"superseded_facts": 8,
+"removed_facts": 7
+},
+"seconds": 12.65
+},
+{
+"turn": 33,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-07-14T09:20:00",
+"profile_version": 33,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": "2026-07-13"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 74.3,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 5937,
+"completion_tokens": 662,
+"latency_s": 11.399699665955268
+},
+"memory_stats": {
+"context_tokens": 1443,
+"current_facts": 14,
+"superseded_facts": 9,
+"removed_facts": 7
+},
+"seconds": 11.41
+},
+{
+"turn": 34,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-07-16T18:25:00",
+"profile_version": 34,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": "2026-07-13"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 39.8,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 74.3,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 5965,
+"completion_tokens": 662,
+"latency_s": 12.795431917067617
+},
+"memory_stats": {
+"context_tokens": 1455,
+"current_facts": 14,
+"superseded_facts": 10,
+"removed_facts": 7
+},
+"seconds": 12.81
+},
+{
+"turn": 35,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-07-18T13:10:00",
+"profile_version": 35,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": "2026-07-13"
+},
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 39.8,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 74.3,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [
+"Is the income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6399,
+"completion_tokens": 731,
+"latency_s": 14.091193999978714
+},
+"memory_stats": {
+"context_tokens": 1539,
+"current_facts": 15,
+"superseded_facts": 10,
+"removed_facts": 7
+},
+"seconds": 14.1
+},
+{
+"turn": 36,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-07-21T15:45:00",
+"profile_version": 36,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Unemployment",
+"amount": 230.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+},
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 39.8,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 74.3,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [
+"Is the income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6441,
+"completion_tokens": 760,
+"latency_s": 14.224264458986
+},
+"memory_stats": {
+"context_tokens": 1574,
+"current_facts": 15,
+"superseded_facts": 11,
+"removed_facts": 7
+},
+"seconds": 14.23
+},
+{
+"turn": 37,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-07-23T12:30:00",
+"profile_version": 37,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 230.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 39.8,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 74.3,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6496,
+"completion_tokens": 718,
+"latency_s": 13.787592917098664
+},
+"memory_stats": {
+"context_tokens": 1620,
+"current_facts": 15,
+"superseded_facts": 12,
+"removed_facts": 7
+},
+"seconds": 13.8
+},
+{
+"turn": 38,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-07-26T19:05:00",
+"profile_version": 38,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 230.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 39.8,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 81.55,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6535,
+"completion_tokens": 718,
+"latency_s": 12.914478208054788
+},
+"memory_stats": {
+"context_tokens": 1647,
+"current_facts": 15,
+"superseded_facts": 13,
+"removed_facts": 7
+},
+"seconds": 12.92
+},
+{
+"turn": 39,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-07-30T20:30:00",
+"profile_version": 39,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 230.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 39.8,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 81.55,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6606,
+"completion_tokens": 718,
+"latency_s": 12.514343166956678
+},
+"memory_stats": {
+"context_tokens": 1711,
+"current_facts": 15,
+"superseded_facts": 13,
+"removed_facts": 7
+},
+"seconds": 12.52
+},
+{
+"turn": 40,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-08-02T22:15:00",
+"profile_version": 40,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 230.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 39.8,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 81.55,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6619,
+"completion_tokens": 718,
+"latency_s": 13.033437374979258
+},
+"memory_stats": {
+"context_tokens": 1729,
+"current_facts": 15,
+"superseded_facts": 13,
+"removed_facts": 7
+},
+"seconds": 13.04
+},
+{
+"turn": 41,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-08-06T11:10:00",
+"profile_version": 41,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 230.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 39.8,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 81.55,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [
+"Is the income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6602,
+"completion_tokens": 718,
+"latency_s": 8.112265291973017
+},
+"memory_stats": {
+"context_tokens": 1708,
+"current_facts": 15,
+"superseded_facts": 13,
+"removed_facts": 7
+},
+"seconds": 8.12
+},
+{
+"turn": 42,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-08-09T18:00:00",
+"profile_version": 42,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 230.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 81.55,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6607,
+"completion_tokens": 718,
+"latency_s": 8.43526366702281
+},
+"memory_stats": {
+"context_tokens": 1706,
+"current_facts": 15,
+"superseded_facts": 14,
+"removed_facts": 7
+},
+"seconds": 8.44
+},
+{
+"turn": 43,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-08-13T19:10:00",
+"profile_version": 43,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 230.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 79.2,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [
+"Is the income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6611,
+"completion_tokens": 718,
+"latency_s": 12.647475834004581
+},
+"memory_stats": {
+"context_tokens": 1716,
+"current_facts": 15,
+"superseded_facts": 15,
+"removed_facts": 7
+},
+"seconds": 12.66
+},
+{
+"turn": 44,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-08-18T16:35:00",
+"profile_version": 44,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 230.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 79.2,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6623,
+"completion_tokens": 718,
+"latency_s": 12.603373373975046
+},
+"memory_stats": {
+"context_tokens": 1724,
+"current_facts": 15,
+"superseded_facts": 15,
+"removed_facts": 7
+},
+"seconds": 12.61
+},
+{
+"turn": 45,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-08-22T21:50:00",
+"profile_version": 45,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 230.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 79.2,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [
+"Is the income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6599,
+"completion_tokens": 718,
+"latency_s": 13.705258917063475
+},
+"memory_stats": {
+"context_tokens": 1701,
+"current_facts": 15,
+"superseded_facts": 16,
+"removed_facts": 7
+},
+"seconds": 13.72
+},
+{
+"turn": 46,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-08-26T23:05:00",
+"profile_version": 46,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 230.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 79.2,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6618,
+"completion_tokens": 718,
+"latency_s": 13.469350624014623
+},
+"memory_stats": {
+"context_tokens": 1725,
+"current_facts": 15,
+"superseded_facts": 16,
+"removed_facts": 7
+},
+"seconds": 13.48
+},
+{
+"turn": 47,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-08-29T13:20:00",
+"profile_version": 47,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 230.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 79.2,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6614,
+"completion_tokens": 718,
+"latency_s": 13.112575832870789
+},
+"memory_stats": {
+"context_tokens": 1718,
+"current_facts": 15,
+"superseded_facts": 16,
+"removed_facts": 7
+},
+"seconds": 13.13
+},
+{
+"turn": 48,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-09-04T17:20:00",
+"profile_version": 48,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 79.2,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 17612.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6620,
+"completion_tokens": 718,
+"latency_s": 10.338299665949307
+},
+"memory_stats": {
+"context_tokens": 1729,
+"current_facts": 15,
+"superseded_facts": 17,
+"removed_facts": 7
+},
+"seconds": 10.35
+},
+{
+"turn": 49,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-09-06T09:15:00",
+"profile_version": 49,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 79.2,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 16112.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6595,
+"completion_tokens": 718,
+"latency_s": 15.758385041961446
+},
+"memory_stats": {
+"context_tokens": 1694,
+"current_facts": 15,
+"superseded_facts": 18,
+"removed_facts": 7
+},
+"seconds": 15.77
+},
+{
+"turn": 50,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-09-09T15:58:00",
+"profile_version": 50,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Halberd Freight",
+"amount": 3260.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": "2026-09-28"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 79.2,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 16112.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6601,
+"completion_tokens": 768,
+"latency_s": 15.053111416986212
+},
+"memory_stats": {
+"context_tokens": 1707,
+"current_facts": 16,
+"superseded_facts": 18,
+"removed_facts": 7
+},
+"seconds": 15.06
+},
+{
+"turn": 51,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-09-09T20:40:00",
+"profile_version": 51,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+},
+{
+"source": "Halberd Freight",
+"amount": 3260.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": "2026-09-28"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Celebration dinner with my sister",
+"amount": 68.4,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 16112.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6631,
+"completion_tokens": 771,
+"latency_s": 13.669170126086101
+},
+"memory_stats": {
+"context_tokens": 1714,
+"current_facts": 16,
+"superseded_facts": 18,
+"removed_facts": 8
+},
+"seconds": 13.68
+},
+{
+"turn": 52,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-09-12T10:12:00",
+"profile_version": 52,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+},
+{
+"source": "Halberd Freight",
+"amount": 3260.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": "2026-09-28"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Celebration dinner with my sister",
+"amount": 68.4,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 16112.0
+},
+"questions": [
+"Is the income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6642,
+"completion_tokens": 771,
+"latency_s": 13.863649916951545
+},
+"memory_stats": {
+"context_tokens": 1730,
+"current_facts": 16,
+"superseded_facts": 18,
+"removed_facts": 8
+},
+"seconds": 13.87
+},
+{
+"turn": 53,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-09-16T18:20:00",
+"profile_version": 53,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+},
+{
+"source": "Halberd Freight",
+"amount": 3260.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": "2026-09-28"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Celebration dinner with my sister",
+"amount": 68.4,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 102.9,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 16112.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6632,
+"completion_tokens": 810,
+"latency_s": 9.793655083980411
+},
+"memory_stats": {
+"context_tokens": 1718,
+"current_facts": 17,
+"superseded_facts": 18,
+"removed_facts": 8
+},
+"seconds": 9.8
+},
+{
+"turn": 54,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-09-28T19:30:00",
+"profile_version": 54,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+},
+{
+"source": "Halberd Freight",
+"amount": 3260.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": "2026-09-28"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Celebration dinner with my sister",
+"amount": 68.4,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 102.9,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": 16112.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6694,
+"completion_tokens": 810,
+"latency_s": 11.152288958081044
+},
+"memory_stats": {
+"context_tokens": 1778,
+"current_facts": 17,
+"superseded_facts": 18,
+"removed_facts": 8
+},
+"seconds": 11.16
+},
+{
+"turn": 55,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-09-29T12:40:00",
+"profile_version": 55,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+},
+{
+"source": "Halberd Freight",
+"amount": 3260.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": "2026-09-28"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Celebration dinner with my sister",
+"amount": 68.4,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 102.9,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 49800.0,
+"monthly_contribution": 565.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 16112.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?",
+"What is your current age and what age would you like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6793,
+"completion_tokens": 876,
+"latency_s": 14.949885417008772
+},
+"memory_stats": {
+"context_tokens": 1780,
+"current_facts": 18,
+"superseded_facts": 18,
+"removed_facts": 8
+},
+"seconds": 14.96
+},
+{
+"turn": 56,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-10-01T08:15:00",
+"profile_version": 56,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+},
+{
+"source": "Halberd Freight",
+"amount": 3260.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": "2026-09-28"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Celebration dinner with my sister",
+"amount": 68.4,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 102.9,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 49800.0,
+"monthly_contribution": 565.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 16112.0
+},
+"questions": [
+"Is the income from Pallet & Pine before or after tax?",
+"What is your current age and what age would you like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6815,
+"completion_tokens": 875,
+"latency_s": 14.60788170795422
+},
+"memory_stats": {
+"context_tokens": 1806,
+"current_facts": 18,
+"superseded_facts": 18,
+"removed_facts": 8
+},
+"seconds": 1030.79
+},
+{
+"turn": 57,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-10-03T21:05:00",
+"profile_version": 57,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+},
+{
+"source": "Halberd Freight",
+"amount": 3260.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": "2026-09-28"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 18.49,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Celebration dinner with my sister",
+"amount": 68.4,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 102.9,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 49800.0,
+"monthly_contribution": 565.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 16112.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?",
+"What is your current age and what age would you like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6824,
+"completion_tokens": 926,
+"latency_s": 15.708963791839778
+},
+"memory_stats": {
+"context_tokens": 1811,
+"current_facts": 19,
+"superseded_facts": 18,
+"removed_facts": 8
+},
+"seconds": 15.72
+},
+{
+"turn": 58,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-10-05T07:52:00",
+"profile_version": 58,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Halberd Freight",
+"amount": 3260.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": "2026-09-28"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 18.49,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Celebration dinner with my sister",
+"amount": 68.4,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 102.9,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 49800.0,
+"monthly_contribution": 565.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 16112.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?",
+"What is your current age and what age would you like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6874,
+"completion_tokens": 910,
+"latency_s": 16.798641457920894
+},
+"memory_stats": {
+"context_tokens": 1855,
+"current_facts": 19,
+"superseded_facts": 18,
+"removed_facts": 8
+},
+"seconds": 16.81
+},
+{
+"turn": 59,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-10-08T11:30:00",
+"profile_version": 59,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Halberd Freight",
+"amount": 3260.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": "2026-09-28"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 42.65,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 18.49,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Celebration dinner with my sister",
+"amount": 68.4,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 102.9,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-09-30",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 49800.0,
+"monthly_contribution": 565.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 16112.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?",
+"What is your current age and what age would you like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6888,
+"completion_tokens": 1005,
+"latency_s": 16.930042624939233
+},
+"memory_stats": {
+"context_tokens": 1870,
+"current_facts": 20,
+"superseded_facts": 18,
+"removed_facts": 8
+},
+"seconds": 16.94
+},
+{
+"turn": 60,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-10-10T17:45:00",
+"profile_version": 60,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+},
+{
+"source": "Halberd Freight",
+"amount": 3260.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": "2026-09-28"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 46.3,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 18.49,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Celebration dinner with my sister",
+"amount": 68.4,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 102.9,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-09-30",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 49800.0,
+"monthly_contribution": 565.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 16112.0
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?",
+"What is your current age and the age you'd like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6942,
+"completion_tokens": 997,
+"latency_s": 16.4780842079781
+},
+"memory_stats": {
+"context_tokens": 1909,
+"current_facts": 20,
+"superseded_facts": 19,
+"removed_facts": 8
+},
+"seconds": 16.49
+},
+{
+"turn": 61,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-10-16T09:00:00",
+"profile_version": 61,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+},
+{
+"source": "Halberd Freight",
+"amount": 3260.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": "2026-09-28"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 18.49,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 46.3,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Celebration dinner with my sister",
+"amount": 68.4,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 102.9,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-09-30",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 49800.0,
+"monthly_contribution": 565.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 16112.0
+},
+"questions": [
+"Is the income from Pallet & Pine before or after tax?",
+"What is your current age and what age would you like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6957,
+"completion_tokens": 967,
+"latency_s": 16.51120125001762
+},
+"memory_stats": {
+"context_tokens": 1923,
+"current_facts": 20,
+"superseded_facts": 19,
+"removed_facts": 8
+},
+"seconds": 16.53
+},
+{
+"turn": 62,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-structured_temporal-83bf4d",
+"as_of": "2026-10-19T19:15:00",
+"profile_version": 62,
+"memory_method": "structured_temporal"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 1050.0,
+"frequency": "biweekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+},
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": null
+},
+{
+"source": "Halberd Freight",
+"amount": 3260.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": "2026-09-28"
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 18.49,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 46.3,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+},
+{
+"name": "Celebration dinner with my sister",
+"amount": 68.4,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 109.25,
+"expected_date": null,
+"category": "groceries",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-09-30",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 20.0,
+"frequency": "monthly"
+},
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 49800.0,
+"monthly_contribution": 565.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 16112.0
+},
+"questions": [
+"Is the income from Pallet & Pine before or after tax?",
+"What is your current age and what age would you like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 6951,
+"completion_tokens": 966,
+"latency_s": 19.723507084068842
+},
+"memory_stats": {
+"context_tokens": 1916,
+"current_facts": 20,
+"superseded_facts": 20,
+"removed_facts": 8
+},
+"seconds": 3627.76
+}
+]

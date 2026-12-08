@@ -4,7 +4,8 @@
 
 | Folder | Contents |
 |---|---|
-| `figures/` | Figures 1–8 as PDF (vector, for LaTeX) and PNG (300 dpi, for slides); `table_main.tex` / `.md`; `stats.json` (CIs and tests); `repair_types.json` |
+| `figures/` | Figures 1–8 as PDF (vector, for LaTeX) and PNG (300 dpi); `table_main.tex` / `.md`; `stats.json` (CIs and tests); `repair_types.json` |
+| `figures/slides/` | Six 16:9 slide figures (PNG 8000×4500 at 600 dpi, plus vector PDF), one message each with a takeaway headline; `no_titles/` has the same figures without headline, for use under the deck's own slide title |
 | `results/` | `turns.csv` (one row per scenario × method × turn); `analysis.json` (probes, final-profile metrics); `scenarios/` (the 10 CSV scenarios converted to the harness format); `run/` (raw per-turn agent output and the harness's case files) |
 | `scripts/` | The pipeline in §8 |
 
@@ -225,7 +226,10 @@ python $A/scripts/run_long.py $A/results/scenarios $A/results/run --workers 40  
 python $A/scripts/analyse.py $A/results/scenarios $A/results/run                 # probes, final-profile metrics
 python $A/scripts/metrics.py $A/results/scenarios $A/results/run examples/scenarios $A/results   # per-turn repairs, replans
 python $A/scripts/figures.py $A/results $A/results/run/analysis.json $A/figures  # figures, tables, stats.json
+python $A/scripts/fig_overview.py $A/results $A/figures                          # overview figure (graphical abstract); needs stats.json
 python $A/scripts/extra_numbers.py $A/results/turns.csv                          # numbers quoted in §3-4
+python $A/scripts/slides.py $A/results $A/figures/slides                          # 16:9 slide figures
+python $A/scripts/slides.py $A/results $A/figures/slides/no_titles --no-titles    # same, without headlines
 ```
 
 `run_long.py` skips cases that already have a file in `results/run/cases/`, so rerunning the same command runs only

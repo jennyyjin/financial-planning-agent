@@ -371,7 +371,9 @@ save(fig, "fig5_update_success")
 fig, ax = plt.subplots(figsize=(3.6, 0.22 * len(SCEN) + 0.9))
 mat = np.array([[METRICS["repair_events"][1](cases[(s, m)]) if (s, m) in cases else np.nan for m in METHODS]
                 for s in SCEN])
-im = ax.imshow(mat, cmap=cmap, aspect="auto", vmin=0)
+cmap_red = mpl.colors.LinearSegmentedColormap.from_list(
+    "seq_red", ["#fde0e0", "#f6a5a5", "#ec4647", "#bf2a2b", "#7a1516"])
+im = ax.imshow(mat, cmap=cmap_red, aspect="auto", vmin=0)
 for i in range(len(SCEN)):
     row_best = np.nanmin(mat[i])
     for j in range(len(METHODS)):

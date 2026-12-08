@@ -34,8 +34,6 @@ from finagent.eval.run import GENERATED_AT
 from finagent.output import generate_plan
 from finagent.schema import FinancialProfile
 
-SCEN, RUN, CSV_DIR, OUT = map(Path, sys.argv[1:5])
-OUT.mkdir(parents=True, exist_ok=True)
 LISTS = ("income", "recurring_expenses", "one_time_expenses", "savings_goals", "debts")
 SCALARS = ("current_savings_balance", "retirement.current_age", "retirement.target_retirement_age",
            "retirement.current_balance", "retirement.monthly_contribution", "retirement.target",
@@ -80,8 +78,8 @@ def repair_keys(pred: FinancialProfile, truth: FinancialProfile, one_off: set) -
     return keys
 
 
-def one_off_amounts(sid: str) -> set:
-    rows = list(csv.DictReader(open(CSV_DIR / f"{sid.removeprefix('long-')}.csv")))
+def one_off_amounts(csv_dir: Path, sid: str) -> set:
+    rows = list(csv.DictReader(open(csv_dir / f"{sid.removeprefix('long-')}.csv")))
     return {round(float(r["value"]), 2) for r in rows if r["operation"] == "add_expense" and r["value"]}
 
 
@@ -97,61 +95,68 @@ def flip(a: dict, b: dict) -> bool:
     return a["recommended"] != b["recommended"] or a["status"] != b["status"]
 
 
-scenarios = {s.id: s for s in load_scenarios(SCEN)}
-truth_cache = {}
-rows = []
-for path in sorted((RUN / "raw").glob("*.json")):
-    sid, method = path.stem.split("__")
-    s = scenarios[sid]
-    raw = json.loads(path.read_text())
-    if len(raw) < len(s.turns):
-        print(f"skip {path.stem}: {len(raw)}/{len(s.turns)} turns", file=sys.stderr)
-        continue
-    one_off = one_off_amounts(sid)
-    if sid not in truth_cache:
-        tp = [t.profile() for t in s.turns]
-        truth_cache[sid] = (tp, [facts(p) for p in tp])
-    t_prof, t_facts = truth_cache[sid]
-    empty = FinancialProfile.model_validate({"meta": s.turns[0].expected_profile["meta"]})
-    prev_p, prev_f, prev_keys = empty, facts(empty), {}
-    n = len(s.turns)
-    for t, (turn, r) in enumerate(zip(s.turns, raw), 1):
-        err = r["status"] == "error"
-        p = prev_p if err else FinancialProfile.model_validate(r["profile"])
-        f = facts(p)
-        keys = repair_keys(p, t_prof[t - 1], one_off)
-        new = {k: v for k, v in keys.items() if k not in prev_keys}
-        tf_prev = t_facts[t - 2] if t > 1 else facts(empty)
-        pred_plan_changed, truth_plan_changed = changed(f, prev_f), changed(t_facts[t - 1], tf_prev)
-        truth_prof_prev = t_prof[t - 2] if t > 1 else empty
-        u = r.get("usage_totals") or {}
-        row = {
-            "scenario": sid, "method": method, "turn": t, "n_turns": n, "pos": (t - 0.5) / n, "event": turn.event,
-            "extraction_error": int(err), "status": r["status"], "expected_status": turn.expected_status,
-            "unneeded_question": int(r["status"] == "needs_clarification" and turn.expected_status == "ready"),
-            "outstanding": len(keys), "repair_events": len(new), "repairs_resolved": len(set(prev_keys) - set(keys)),
-            "pred_profile_changed": int(not diff_profiles(prev_p, p).is_empty),
-            "truth_profile_changed": int(not diff_profiles(truth_prof_prev, t_prof[t - 1]).is_empty),
-            "pred_plan_changed": int(pred_plan_changed), "truth_plan_changed": int(truth_plan_changed),
-            "spurious_replan": int(pred_plan_changed and not truth_plan_changed),
-            "missed_replan": int(truth_plan_changed and not pred_plan_changed),
-            "decision_flip": int(flip(f, prev_f)), "truth_decision_flip": int(flip(t_facts[t - 1], tf_prev)),
-            "plan_errors": sum(c.passed is False for c in compare_plans(f, t_facts[t - 1]).checks),
-            "plan_checks": sum(c.passed is not None for c in compare_plans(f, t_facts[t - 1]).checks),
-            "prompt_tokens": u.get("prompt_tokens", 0), "completion_tokens": u.get("completion_tokens", 0),
-            "llm_calls": u.get("calls", 0), "context_tokens": (r.get("memory_stats") or {}).get("context_tokens"),
-            "seconds": r.get("seconds"),
-        }
-        for kind in ("dropped or missed item", "one-off purchase stored", "spurious item", "wrong amount",
-                     "wrong need/want label", "wrong scalar"):
-            row[f"new:{kind}"] = sum(v == kind for v in new.values())
-            row[f"out:{kind}"] = sum(v == kind for v in keys.values())
-        rows.append(row)
-        prev_p, prev_f, prev_keys = p, f, keys
-    print(f"{path.stem}: {n} turns", file=sys.stderr)
+def main() -> None:
+    SCEN, RUN, CSV_DIR, OUT = map(Path, sys.argv[1:5])
+    OUT.mkdir(parents=True, exist_ok=True)
+    scenarios = {s.id: s for s in load_scenarios(SCEN)}
+    truth_cache = {}
+    rows = []
+    for path in sorted((RUN / "raw").glob("*.json")):
+        sid, method = path.stem.split("__")
+        s = scenarios[sid]
+        raw = json.loads(path.read_text())
+        if len(raw) < len(s.turns):
+            print(f"skip {path.stem}: {len(raw)}/{len(s.turns)} turns", file=sys.stderr)
+            continue
+        one_off = one_off_amounts(CSV_DIR, sid)
+        if sid not in truth_cache:
+            tp = [t.profile() for t in s.turns]
+            truth_cache[sid] = (tp, [facts(p) for p in tp])
+        t_prof, t_facts = truth_cache[sid]
+        empty = FinancialProfile.model_validate({"meta": s.turns[0].expected_profile["meta"]})
+        prev_p, prev_f, prev_keys = empty, facts(empty), {}
+        n = len(s.turns)
+        for t, (turn, r) in enumerate(zip(s.turns, raw), 1):
+            err = r["status"] == "error"
+            p = prev_p if err else FinancialProfile.model_validate(r["profile"])
+            f = facts(p)
+            keys = repair_keys(p, t_prof[t - 1], one_off)
+            new = {k: v for k, v in keys.items() if k not in prev_keys}
+            tf_prev = t_facts[t - 2] if t > 1 else facts(empty)
+            pred_plan_changed, truth_plan_changed = changed(f, prev_f), changed(t_facts[t - 1], tf_prev)
+            truth_prof_prev = t_prof[t - 2] if t > 1 else empty
+            u = r.get("usage_totals") or {}
+            row = {
+                "scenario": sid, "method": method, "turn": t, "n_turns": n, "pos": (t - 0.5) / n, "event": turn.event,
+                "extraction_error": int(err), "status": r["status"], "expected_status": turn.expected_status,
+                "unneeded_question": int(r["status"] == "needs_clarification" and turn.expected_status == "ready"),
+                "outstanding": len(keys), "repair_events": len(new), "repairs_resolved": len(set(prev_keys) - set(keys)),
+                "pred_profile_changed": int(not diff_profiles(prev_p, p).is_empty),
+                "truth_profile_changed": int(not diff_profiles(truth_prof_prev, t_prof[t - 1]).is_empty),
+                "pred_plan_changed": int(pred_plan_changed), "truth_plan_changed": int(truth_plan_changed),
+                "spurious_replan": int(pred_plan_changed and not truth_plan_changed),
+                "missed_replan": int(truth_plan_changed and not pred_plan_changed),
+                "decision_flip": int(flip(f, prev_f)), "truth_decision_flip": int(flip(t_facts[t - 1], tf_prev)),
+                "plan_errors": sum(c.passed is False for c in compare_plans(f, t_facts[t - 1]).checks),
+                "plan_checks": sum(c.passed is not None for c in compare_plans(f, t_facts[t - 1]).checks),
+                "prompt_tokens": u.get("prompt_tokens", 0), "completion_tokens": u.get("completion_tokens", 0),
+                "llm_calls": u.get("calls", 0), "context_tokens": (r.get("memory_stats") or {}).get("context_tokens"),
+                "seconds": r.get("seconds"),
+            }
+            for kind in ("dropped or missed item", "one-off purchase stored", "spurious item", "wrong amount",
+                         "wrong need/want label", "wrong scalar"):
+                row[f"new:{kind}"] = sum(v == kind for v in new.values())
+                row[f"out:{kind}"] = sum(v == kind for v in keys.values())
+            rows.append(row)
+            prev_p, prev_f, prev_keys = p, f, keys
+        print(f"{path.stem}: {n} turns", file=sys.stderr)
 
-with open(OUT / "turns.csv", "w", newline="") as fh:
-    w = csv.DictWriter(fh, fieldnames=list(rows[0]))
-    w.writeheader()
-    w.writerows(rows)
-print(f"{len(rows)} turn rows -> {OUT / 'turns.csv'}")
+    with open(OUT / "turns.csv", "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(rows[0]))
+        w.writeheader()
+        w.writerows(rows)
+    print(f"{len(rows)} turn rows -> {OUT / 'turns.csv'}")
+
+
+if __name__ == "__main__":
+    main()

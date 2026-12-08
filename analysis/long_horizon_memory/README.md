@@ -230,8 +230,51 @@ python $A/scripts/fig_overview.py $A/results $A/figures                         
 python $A/scripts/extra_numbers.py $A/results/turns.csv                          # numbers quoted in §3-4
 python $A/scripts/slides.py $A/results $A/figures/slides                          # 16:9 slide figures
 python $A/scripts/slides.py $A/results $A/figures/slides/no_titles --no-titles    # same, without headlines
+python $A/scripts/replay_dependency_check.py $A/results/scenarios $A/results/run examples/scenarios $A/results/dependency_check  # §9, no LLM calls, ~1.5 min
 ```
 
 `run_long.py` skips cases that already have a file in `results/run/cases/`, so rerunning the same command runs only
 the unfinished case (from its first turn). To start over, pass a new run directory. `results/turns.csv` has one row per
 (scenario, method, turn) with every quantity above, so each number in this document can be recomputed from it.
+
+## 9. RQ2: does a dependency check reduce unnecessary replanning?
+
+**Design.** An offline replay over the saved per-turn profiles (`scripts/replay_dependency_check.py`, no LLM calls).
+The extractor's output is fixed; only the replanning policy changes. Because the planner is deterministic, a check that
+only asks "did a field the plan depends on change in the profile?" can never block a replan: the plan changes only
+when such a field changes. We confirmed this: `profile_diff` matches always-replanning except on 7 of 2,784 turns,
+where the plan changed because the forecast start month (from `meta.as_of`) rolled over, a dependency the
+profile diff ignores. The check therefore records evidence for each fact the plan depends on. The plan is built
+from a *committed* profile, and each change the extractor proposes (an item added, removed or edited; a scalar set) is
+accepted only if the latest user message supports it: it mentions a content word of the item's name, a keyword for its
+section (e.g. "raise" for income), or one of its new numbers. Otherwise the committed fact is kept. The rules were fixed
+before the replay was run. `evidence_w2` uses the last two messages; `oracle_turn` (not deployable) accepts every
+change on turns where the true profile changes and none elsewhere.
+
+**Result** (`evidence_w1` minus always-replanning, paired over the 10 scenarios; full tables in
+`results/dependency_check/summary.md`):
+
+| Per 100 turns unless noted | Structured temporal | Full history | Rolling summary | Transcript retrieval |
+|---|---|---|---|---|
+| Spurious replans | 8.0 → 7.0 (p=0.06) | 34.0 → **10.1** (p=0.002) | 32.6 → **16.1** (p=0.004) | 48.5 → **22.9** (p=0.002) |
+| Missed replans | 3.7 → 4.0 (p=0.50) | 2.7 → 4.1 (p=0.13) | 4.6 → 5.0 (p=0.75) | 2.8 → 3.1 (p=0.56) |
+| Plan checks wrong per turn | 6.4 → 6.6 (p=0.13) | 6.7 → 6.5 (p=0.30) | 8.0 → 7.7 (p=0.30) | 11.0 → **10.1** (p=0.014) |
+| Outstanding repairs per turn | 10.1 → 10.4 (p=0.95) | 9.1 → 10.3 (p=0.014) | 10.0 → 10.7 (p=0.85) | 12.0 → 13.2 (p=0.32) |
+| Repair events | 40.8 → 39.1 (p=0.03) | 102.0 → **44.7** (p=0.002) | 97.3 → **51.1** (p=0.002) | 139.3 → **68.6** (p=0.002) |
+
+* **Yes, for memories that rebuild the profile from text.** The check removes 51–70% of spurious replans for full
+  history, rolling summary and transcript retrieval (lower in 9–10 of 10 scenarios), and roughly halves repair events.
+  With it, full history replans spuriously about as rarely as structured memory without it (10.1 vs. 8.0).
+* **Plans do not get measurably less valid.** Plan checks wrong per turn do not rise for any method (and fall for
+  retrieval). Missed replans rise slightly (+0.3 to +1.5 per 100 turns, none significant): the check sometimes rejects
+  a real update the message expresses indirectly ("4% raise" is caught by "raise"; a change stated one turn late is
+  not). For full history, outstanding profile repairs rise by 1.3 per turn (p=0.014), but these do not reach the plan.
+* **No effect on structured temporal memory** (8.0 → 7.0, n.s.): its ledger already keeps facts unless a message
+  changes them, which is the same check done inside the memory.
+* A wider evidence window (`evidence_w2`) lets more noise through (e.g. full history 13.8 spurious replans). The
+  turn-level oracle reaches 4.1–11.7, so a better check (e.g. an LLM verifier of each change) has headroom left.
+
+**Limitations.** The replay is open-loop: in deployment the committed profile would feed back into the memory, which
+this replay does not model. The evidence rules are lexical and English-only. "Invalid plan" is measured as plan checks
+wrong against the true plan; the any-check-wrong rate is near 90% for every policy, so it is not informative. Same
+caveats as §7 (one extractor, one run, 10 authored scenarios).

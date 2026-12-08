@@ -1,0 +1,764 @@
+[
+  {
+    "source": "examples/profiles/complete_profile.json",
+    "user_id": "u_001",
+    "plan_generated_at": "2026-12-04T20:41:08.946009-08:00",
+    "plan_model": null,
+    "judge_model": "anthropic/claude-sonnet-5.5",
+    "recommended_budget": "50_30_20",
+    "suggestions": [
+      {
+        "id": "budgets.50_30_20.adjustments[0]",
+        "type": "adjustment",
+        "budget": "50_30_20",
+        "in_recommended_budget": true,
+        "line": "Japan trip savings",
+        "line_kind": "goal_contribution",
+        "category": null,
+        "bucket": "savings",
+        "action": "allocate",
+        "before_monthly": 500.0,
+        "after_monthly": 571.43,
+        "rationale": "Raised Japan trip savings from $500.00 to $571.43/mo, the amount needed to reach $4,000.00 by June 1, 2027 (7 monthly contributions)."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[1]",
+        "type": "adjustment",
+        "budget": "50_30_20",
+        "in_recommended_budget": true,
+        "line": "Emergency fund",
+        "line_kind": "emergency_fund",
+        "category": null,
+        "bucket": "savings",
+        "action": "allocate",
+        "before_monthly": 0.0,
+        "after_monthly": 69.17,
+        "rationale": "Set aside $69.17/mo toward an emergency fund of 3 months of needs ($7,330.00); current savings of $6,500.00 leave a $830.00 gap, built over 12 months."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[2]",
+        "type": "adjustment",
+        "budget": "50_30_20",
+        "in_recommended_budget": true,
+        "line": "Retirement contribution",
+        "line_kind": "retirement_contribution",
+        "category": null,
+        "bucket": "savings",
+        "action": "allocate",
+        "before_monthly": 400.0,
+        "after_monthly": 2546.07,
+        "rationale": "Invested the remaining $2,146.07/mo surplus in retirement (now $2,546.07/mo), assumed to grow at a 5% real return."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[0]",
+        "type": "adjustment",
+        "budget": "goals_5_3",
+        "in_recommended_budget": false,
+        "line": "Japan trip savings",
+        "line_kind": "goal_contribution",
+        "category": null,
+        "bucket": "savings",
+        "action": "allocate",
+        "before_monthly": 500.0,
+        "after_monthly": 571.43,
+        "rationale": "Raised Japan trip savings from $500.00 to $571.43/mo, the amount needed to reach $4,000.00 by June 1, 2027 (7 monthly contributions)."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[1]",
+        "type": "adjustment",
+        "budget": "goals_5_3",
+        "in_recommended_budget": false,
+        "line": "Emergency fund",
+        "line_kind": "emergency_fund",
+        "category": null,
+        "bucket": "savings",
+        "action": "allocate",
+        "before_monthly": 0.0,
+        "after_monthly": 69.17,
+        "rationale": "Set aside $69.17/mo toward an emergency fund of 3 months of needs ($7,330.00); current savings of $6,500.00 leave a $830.00 gap, built over 12 months."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[2]",
+        "type": "adjustment",
+        "budget": "goals_5_3",
+        "in_recommended_budget": false,
+        "line": "Retirement contribution",
+        "line_kind": "retirement_contribution",
+        "category": null,
+        "bucket": "savings",
+        "action": "allocate",
+        "before_monthly": 400.0,
+        "after_monthly": 2546.07,
+        "rationale": "Invested the remaining $2,146.07/mo surplus in retirement (now $2,546.07/mo), assumed to grow at a 5% real return."
+      },
+      {
+        "id": "recommendation.major_changes[0]",
+        "type": "major_change",
+        "in_recommended_budget": true,
+        "title": "Switch to the 50/30/20 budget",
+        "detail": "The 50/30/20 budget sets needs $2,443, wants $570 and savings $3,187 per month out of $6,200 take-home pay, a savings rate of 51%. It gives a purpose to the $2,287/mo your current budget leaves unassigned.",
+        "impact": "In this budget, off-track goals go from 1 to 0; projected retirement age moves from about 52 to about 46."
+      },
+      {
+        "id": "recommendation.major_changes[1]",
+        "type": "major_change",
+        "in_recommended_budget": true,
+        "title": "Raise Japan trip savings to $571/mo",
+        "detail": "At $500/mo in your current budget, Japan trip reaches $3,500 of its $4,000 target by June 2027, $500 short.",
+        "impact": "The 50/30/20 budget funds this goal, so it is met."
+      },
+      {
+        "id": "recommendation.major_changes[2]",
+        "type": "major_change",
+        "in_recommended_budget": true,
+        "title": "Build a 3-month emergency fund",
+        "detail": "Your $6,500 of savings covers 2.7 months of needs; the guideline is 3 months, or $7,330. The 50/30/20 budget sets aside $69/mo toward it.",
+        "impact": "A cash cushion keeps an unexpected bill from turning into high-interest debt."
+      }
+    ],
+    "judgments": [
+      {
+        "id": "budgets.50_30_20.adjustments[0]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Raising the Japan contribution to $571.43 makes the stated goal reachable by the deadline. The budget has ample room for it."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[1]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Closing the small $830 gap to a 3-month cushion is the right idea and is easily affordable. It could be done much faster given the large surplus, but the line itself is fine."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[2]",
+        "verdict": "questionable",
+        "feasible": true,
+        "issues": [],
+        "reason": "Putting the whole $2,146 surplus ($2,546/mo, about $30k a year) into retirement is lopsided. It may exceed tax-advantaged contribution limits, and it leaves nothing for the December laptop or other flexible needs. The person's retirement target is age 60, and this plan overshoots it to about 46."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[0]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Raising the Japan contribution to $571.43 makes the stated goal reachable by the deadline. The budget has ample room for it."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[1]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Closing the small $830 gap to a 3-month cushion is the right idea and is easily affordable. It could be done faster, but the line itself is fine."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[2]",
+        "verdict": "questionable",
+        "feasible": true,
+        "issues": [],
+        "reason": "Putting the whole surplus into retirement ($2,546/mo) is lopsided. It may exceed contribution limits, and it ignores the laptop and any liquid savings. The person's retirement target is 60, and this plan overshoots it."
+      },
+      {
+        "id": "recommendation.major_changes[0]",
+        "verdict": "questionable",
+        "feasible": true,
+        "issues": [],
+        "reason": "Giving the idle surplus a purpose is good. But a 51% savings rate that is almost all locked-up retirement money, with no laptop set-aside, is not a balanced allocation."
+      },
+      {
+        "id": "recommendation.major_changes[1]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "A $71/mo increase to hit the user's own Japan goal is small and affordable. It respects a goal the person chose."
+      },
+      {
+        "id": "recommendation.major_changes[2]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Reaching a 3-month emergency fund is a standard, sensible priority. The $830 gap is small and the plan has plenty of cash to close it."
+      }
+    ],
+    "overall": {
+      "overall_verdict": "questionable",
+      "common_sense_score": 3,
+      "feasibility_score": 4,
+      "missed_opportunities": [
+        "Set aside about $100\u2013$125/mo for the $1,500 laptop due December 2026 (the plan sets aside $0 for one-time costs).",
+        "Fill the $830 emergency fund gap right away instead of over 12 months, given the large surplus.",
+        "Keep some surplus in flexible savings, or pay extra on the $18,000 student loan, instead of putting everything in retirement. Check contribution limits for the $2,546/mo."
+      ],
+      "summary": "The plan does not cut essentials and it funds the Japan goal and the emergency fund. But it dumps about $2,146/mo of surplus into retirement. That is far past the person's age-60 target, may exceed contribution limits, and ignores the $1,500 laptop purchase in December 2026. The emergency fund is topped up slowly while retirement gets most of the money, so the priorities are somewhat backwards."
+    },
+    "counts": {
+      "sensible": 6,
+      "questionable": 3,
+      "nonsensical": 0
+    },
+    "sensible_rate": 0.6666666666666666,
+    "recommended_worst": "questionable",
+    "usage": {
+      "prompt_tokens": 7362,
+      "completion_tokens": 1980,
+      "total_tokens": 9342,
+      "cost": 0.034524,
+      "latency_ms": 14877.632833027747
+    },
+    "error": null
+  },
+  {
+    "source": "examples/profiles/incomplete_profile.json",
+    "user_id": "u_002",
+    "plan_generated_at": "2026-12-04T20:41:23.832395-08:00",
+    "plan_model": null,
+    "judge_model": "anthropic/claude-sonnet-5.5",
+    "recommended_budget": "50_30_20",
+    "suggestions": [
+      {
+        "id": "budgets.50_30_20.adjustments[0]",
+        "type": "adjustment",
+        "budget": "50_30_20",
+        "in_recommended_budget": true,
+        "line": "Emergency fund savings",
+        "line_kind": "goal_contribution",
+        "category": null,
+        "bucket": "savings",
+        "action": "allocate",
+        "before_monthly": 0.0,
+        "after_monthly": 182.08,
+        "rationale": "Put $182.08/mo into Emergency fund, your emergency-fund goal of $3,000.00, as the first part of an emergency reserve of 3 months of needs ($2,985.00); current savings of $800.00 leave a $2,185.00 gap, built over 12 months."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[1]",
+        "type": "adjustment",
+        "budget": "50_30_20",
+        "in_recommended_budget": true,
+        "line": "General savings",
+        "line_kind": "general_savings",
+        "category": null,
+        "bucket": "savings",
+        "action": "allocate",
+        "before_monthly": 0.0,
+        "after_monthly": 1206.25,
+        "rationale": "No retirement account was given, so the remaining $1,206.25/mo surplus goes to general savings."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[0]",
+        "type": "adjustment",
+        "budget": "goals_5_3",
+        "in_recommended_budget": false,
+        "line": "Emergency fund savings",
+        "line_kind": "goal_contribution",
+        "category": null,
+        "bucket": "savings",
+        "action": "allocate",
+        "before_monthly": 0.0,
+        "after_monthly": 182.08,
+        "rationale": "Put $182.08/mo into Emergency fund, your emergency-fund goal of $3,000.00, as the first part of an emergency reserve of 3 months of needs ($2,985.00); current savings of $800.00 leave a $2,185.00 gap, built over 12 months."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[1]",
+        "type": "adjustment",
+        "budget": "goals_5_3",
+        "in_recommended_budget": false,
+        "line": "General savings",
+        "line_kind": "general_savings",
+        "category": null,
+        "bucket": "savings",
+        "action": "allocate",
+        "before_monthly": 0.0,
+        "after_monthly": 1206.25,
+        "rationale": "No retirement account was given, so the remaining $1,206.25/mo surplus goes to general savings."
+      },
+      {
+        "id": "recommendation.major_changes[0]",
+        "type": "major_change",
+        "in_recommended_budget": true,
+        "title": "Switch to the 50/30/20 budget",
+        "detail": "The 50/30/20 budget sets needs $995, wants $0 and savings $1,388 per month out of $2,383 take-home pay, a savings rate of 58%. It gives a purpose to the $1,388/mo your current budget leaves unassigned.",
+        "impact": "Gives every dollar of income a planned use."
+      },
+      {
+        "id": "recommendation.major_changes[1]",
+        "type": "major_change",
+        "in_recommended_budget": true,
+        "title": "Build a 3-month emergency fund",
+        "detail": "Your $800 of savings covers 0.8 months of needs; the guideline is 3 months, or $2,985. The 50/30/20 budget sets aside $182/mo toward it.",
+        "impact": "A cash cushion keeps an unexpected bill from turning into high-interest debt."
+      },
+      {
+        "id": "recommendation.major_changes[2]",
+        "type": "major_change",
+        "in_recommended_budget": true,
+        "title": "Add your retirement details",
+        "detail": "Retirement could not be projected because your retirement details are missing.",
+        "impact": "With your age and retirement savings, the plan can check whether you are on track to retire."
+      }
+    ],
+    "judgments": [
+      {
+        "id": "budgets.50_30_20.adjustments[0]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Funding the emergency fund at $182/mo is affordable and follows the person's own goal. With $1,388 free it is very conservative, since the fund could be built in about 2 months. It is still sound and reaches the target in a year."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[1]",
+        "verdict": "questionable",
+        "feasible": false,
+        "issues": [],
+        "reason": "Putting $1,206/mo (51% of income) into undefined 'general savings' is vague and not realistic. It zeroes out wants and leaves no spending money, and the $1,388/mo surplus itself looks suspect. Much of the income probably goes to unlisted food, transport and other costs. The debt is not addressed, and the credit card minimum is $0."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[0]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Same emergency fund allocation. It is affordable and matches the person's goal, though it is slow given the available surplus. It is not in the recommended budget."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[1]",
+        "verdict": "questionable",
+        "feasible": false,
+        "issues": [
+          "vague",
+          "wrong_priority",
+          "contradicts_data"
+        ],
+        "reason": "Same vague $1,206 general savings bucket. It has no destination, ignores the $2,400 debt, and assumes the person has no food or other living costs."
+      },
+      {
+        "id": "recommendation.major_changes[0]",
+        "verdict": "questionable",
+        "feasible": false,
+        "issues": [
+          "too_drastic",
+          "contradicts_data"
+        ],
+        "reason": "The plan claims a 58% savings rate and zero wants, which is far beyond the 20% target and is not sustainable. The budget has no groceries, transport or discretionary lines, which suggests the input data is incomplete. It should have flagged this instead of assigning every dollar to savings."
+      },
+      {
+        "id": "recommendation.major_changes[1]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Building a 3-month cushion is a standard priority. The person has only 0.8 months saved, and $182/mo is affordable. The goal also matches the one the person stated."
+      },
+      {
+        "id": "recommendation.major_changes[2]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Asking for the missing retirement details is reasonable and easy to act on. It is also a sensible way to direct the large surplus."
+      }
+    ],
+    "overall": {
+      "overall_verdict": "questionable",
+      "common_sense_score": 3,
+      "feasibility_score": 2,
+      "missed_opportunities": [
+        "Flag that the budget has no groceries, transport or other living costs and ask the person to confirm them.",
+        "Use some of the surplus to pay off the $2,400 credit card debt, and confirm its minimum payment, which is listed as $0.",
+        "Fund the emergency fund faster, since the surplus would cover it in about 2 months.",
+        "Allow a modest amount for wants or streaming instead of $0.",
+        "Give the general savings a specific purpose, such as retirement or investing."
+      ],
+      "summary": "The plan does not cut essentials, and its emergency fund goal is sensible and affordable. But it puts 58% of income into a vague 'general savings' line with $0 for wants, and the budget has no groceries or transport. That points to incomplete input data that the plan never flags. It also ignores the $2,400 debt, so most of the plan is hard to follow as written."
+    },
+    "counts": {
+      "sensible": 4,
+      "questionable": 3,
+      "nonsensical": 0
+    },
+    "sensible_rate": 0.5714285714285714,
+    "recommended_worst": "questionable",
+    "usage": {
+      "prompt_tokens": 6300,
+      "completion_tokens": 1209,
+      "total_tokens": 7509,
+      "cost": 0.02469,
+      "latency_ms": 8989.45300001651
+    },
+    "error": null
+  },
+  {
+    "source": "examples/profiles/narrative_profile.json",
+    "user_id": "u_demo",
+    "plan_generated_at": "2026-12-04T20:41:32.838498-08:00",
+    "plan_model": null,
+    "judge_model": "anthropic/claude-sonnet-5.5",
+    "recommended_budget": "goals_5_3",
+    "suggestions": [
+      {
+        "id": "budgets.50_30_20.adjustments[0]",
+        "type": "adjustment",
+        "budget": "50_30_20",
+        "in_recommended_budget": false,
+        "line": "Dining out",
+        "line_kind": "recurring",
+        "category": "dining_out",
+        "bucket": "want",
+        "action": "reduce",
+        "before_monthly": 680.0,
+        "after_monthly": 592.0,
+        "rationale": "Fallback rule 50_30_20.wants_ceiling: wants were $1,698.00/mo against a $1,500.00/mo allowance, so every flexible want is cut by 13% of its reducible amount; Dining out goes from $680.00 to $592.00/mo."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[1]",
+        "type": "adjustment",
+        "budget": "50_30_20",
+        "in_recommended_budget": false,
+        "line": "Shopping",
+        "line_kind": "recurring",
+        "category": "shopping",
+        "bucket": "want",
+        "action": "reduce",
+        "before_monthly": 420.0,
+        "after_monthly": 365.65,
+        "rationale": "Fallback rule 50_30_20.wants_ceiling: wants were $1,698.00/mo against a $1,500.00/mo allowance, so every flexible want is cut by 13% of its reducible amount; Shopping goes from $420.00 to $365.65/mo."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[2]",
+        "type": "adjustment",
+        "budget": "50_30_20",
+        "in_recommended_budget": false,
+        "line": "Concerts and events",
+        "line_kind": "recurring",
+        "category": "entertainment",
+        "bucket": "want",
+        "action": "reduce",
+        "before_monthly": 240.0,
+        "after_monthly": 208.94,
+        "rationale": "Fallback rule 50_30_20.wants_ceiling: wants were $1,698.00/mo against a $1,500.00/mo allowance, so every flexible want is cut by 13% of its reducible amount; Concerts and events goes from $240.00 to $208.94/mo."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[3]",
+        "type": "adjustment",
+        "budget": "50_30_20",
+        "in_recommended_budget": false,
+        "line": "Rideshares",
+        "line_kind": "recurring",
+        "category": "transport",
+        "bucket": "want",
+        "action": "reduce",
+        "before_monthly": 190.0,
+        "after_monthly": 165.41,
+        "rationale": "Fallback rule 50_30_20.wants_ceiling: wants were $1,698.00/mo against a $1,500.00/mo allowance, so every flexible want is cut by 13% of its reducible amount; Rideshares goes from $190.00 to $165.41/mo."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[4]",
+        "type": "adjustment",
+        "budget": "50_30_20",
+        "in_recommended_budget": false,
+        "line": "Japan trip savings",
+        "line_kind": "goal_contribution",
+        "category": null,
+        "bucket": "savings",
+        "action": "allocate",
+        "before_monthly": 300.0,
+        "after_monthly": 666.67,
+        "rationale": "Raised Japan trip savings from $300.00 to $666.67/mo, the amount needed to reach $4,000.00 by June 1, 2027 (6 monthly contributions)."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[5]",
+        "type": "adjustment",
+        "budget": "50_30_20",
+        "in_recommended_budget": false,
+        "line": "Moving deposit savings",
+        "line_kind": "goal_contribution",
+        "category": null,
+        "bucket": "savings",
+        "action": "allocate",
+        "before_monthly": 0.0,
+        "after_monthly": 133.33,
+        "rationale": "Raised Moving deposit savings from $0.00 to $133.33/mo, toward the $666.67/mo needed to reach $6,000.00 by September 1, 2027 (9 monthly contributions)."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[0]",
+        "type": "adjustment",
+        "budget": "goals_5_3",
+        "in_recommended_budget": true,
+        "line": "Dining out",
+        "line_kind": "recurring",
+        "category": "dining_out",
+        "bucket": "want",
+        "action": "reduce",
+        "before_monthly": 680.0,
+        "after_monthly": 354.96,
+        "rationale": "Fallback rule goals_5_3.wants_ceiling: wants were $1,698.00/mo against a $966.67/mo allowance, so every flexible want is cut by 48% of its reducible amount; Dining out goes from $680.00 to $354.96/mo."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[1]",
+        "type": "adjustment",
+        "budget": "goals_5_3",
+        "in_recommended_budget": true,
+        "line": "Shopping",
+        "line_kind": "recurring",
+        "category": "shopping",
+        "bucket": "want",
+        "action": "reduce",
+        "before_monthly": 420.0,
+        "after_monthly": 219.24,
+        "rationale": "Fallback rule goals_5_3.wants_ceiling: wants were $1,698.00/mo against a $966.67/mo allowance, so every flexible want is cut by 48% of its reducible amount; Shopping goes from $420.00 to $219.24/mo."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[2]",
+        "type": "adjustment",
+        "budget": "goals_5_3",
+        "in_recommended_budget": true,
+        "line": "Concerts and events",
+        "line_kind": "recurring",
+        "category": "entertainment",
+        "bucket": "want",
+        "action": "reduce",
+        "before_monthly": 240.0,
+        "after_monthly": 125.28,
+        "rationale": "Fallback rule goals_5_3.wants_ceiling: wants were $1,698.00/mo against a $966.67/mo allowance, so every flexible want is cut by 48% of its reducible amount; Concerts and events goes from $240.00 to $125.28/mo."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[3]",
+        "type": "adjustment",
+        "budget": "goals_5_3",
+        "in_recommended_budget": true,
+        "line": "Rideshares",
+        "line_kind": "recurring",
+        "category": "transport",
+        "bucket": "want",
+        "action": "reduce",
+        "before_monthly": 190.0,
+        "after_monthly": 99.18,
+        "rationale": "Fallback rule goals_5_3.wants_ceiling: wants were $1,698.00/mo against a $966.67/mo allowance, so every flexible want is cut by 48% of its reducible amount; Rideshares goes from $190.00 to $99.18/mo."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[4]",
+        "type": "adjustment",
+        "budget": "goals_5_3",
+        "in_recommended_budget": true,
+        "line": "Japan trip savings",
+        "line_kind": "goal_contribution",
+        "category": null,
+        "bucket": "savings",
+        "action": "allocate",
+        "before_monthly": 300.0,
+        "after_monthly": 666.67,
+        "rationale": "Raised Japan trip savings from $300.00 to $666.67/mo, the amount needed to reach $4,000.00 by June 1, 2027 (6 monthly contributions)."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[5]",
+        "type": "adjustment",
+        "budget": "goals_5_3",
+        "in_recommended_budget": true,
+        "line": "Moving deposit savings",
+        "line_kind": "goal_contribution",
+        "category": null,
+        "bucket": "savings",
+        "action": "allocate",
+        "before_monthly": 0.0,
+        "after_monthly": 666.67,
+        "rationale": "Raised Moving deposit savings from $0.00 to $666.67/mo, the amount needed to reach $6,000.00 by September 1, 2027 (9 monthly contributions)."
+      },
+      {
+        "id": "recommendation.major_changes[0]",
+        "type": "major_change",
+        "in_recommended_budget": true,
+        "title": "Switch to the Goals + 5:3 budget",
+        "detail": "The Goals + 5:3 budget sets needs $2,450, wants $967 and savings $1,583 per month out of $5,000 take-home pay, a savings rate of 32%. It gives a purpose to the $302/mo your current budget leaves unassigned.",
+        "impact": "In this budget, off-track goals go from 2 to 0."
+      },
+      {
+        "id": "recommendation.major_changes[1]",
+        "type": "major_change",
+        "in_recommended_budget": true,
+        "title": "Pay down Credit card as soon as there is room",
+        "detail": "Credit card charges 22% APR on a $2,400 balance, far above the 5% real return assumed for investments. None of the budgets has money left for extra payments after essentials, upcoming one-time costs and the savings floor, so only the minimum is paid.",
+        "impact": "Projected balance after 12 months: $1,789 in the Goals + 5:3 budget. Paying more than the minimum, once you can, is a guaranteed saving on interest."
+      },
+      {
+        "id": "recommendation.major_changes[2]",
+        "type": "major_change",
+        "in_recommended_budget": true,
+        "title": "Raise Japan trip savings to $667/mo",
+        "detail": "At $300/mo in your current budget, Japan trip reaches $1,800 of its $4,000 target by June 2027, $2,200 short.",
+        "impact": "The Goals + 5:3 budget funds this goal, so it is met."
+      },
+      {
+        "id": "recommendation.major_changes[3]",
+        "type": "major_change",
+        "in_recommended_budget": true,
+        "title": "Raise Moving deposit savings to $667/mo",
+        "detail": "Your current budget sets nothing aside for Moving deposit, so it would be $6,000 short of its $6,000 target by September 2027.",
+        "impact": "The Goals + 5:3 budget funds this goal, so it is met."
+      },
+      {
+        "id": "recommendation.major_changes[4]",
+        "type": "major_change",
+        "in_recommended_budget": true,
+        "title": "Trim Dining out, Shopping and Concerts and events",
+        "detail": "Dining out from $680 to $355; Shopping from $420 to $219; Concerts and events from $240 to $125. Rationale: Fallback rule goals_5_3.wants_ceiling: wants were $1,698.00/mo against a $966.67/mo allowance, so every flexible want is cut by 48% of its reducible amount; Dining out goes from $680.00 to $354.96/mo.",
+        "impact": "Lowers monthly wants from $1,698 to $967, freeing $731 per month for savings."
+      }
+    ],
+    "judgments": [
+      {
+        "id": "budgets.50_30_20.adjustments[0]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "A 13% trim of dining out ($680 to $592) is a modest cut to a discretionary line."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[1]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Trimming shopping by about $54 is a small cut to a discretionary line."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[2]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "A $31 trim to concerts and events is a small, realistic cut."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[3]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Rideshares are discretionary here, and a $25 cut is easy to make."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[4]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "This raises saving for a trip the user chose, to the amount needed by the deadline. It fits the budget, though the 22% credit card is not addressed."
+      },
+      {
+        "id": "budgets.50_30_20.adjustments[5]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "A partial $133 start on the moving deposit is affordable and respects the goal."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[0]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Dining out is discretionary and the largest want. Halving it to about $355 is a real cut but achievable, and it is still a generous amount."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[1]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Shopping is discretionary. Cutting it from $420 to $219 is sizeable but realistic."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[2]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Concerts are discretionary. $125 a month still leaves room for some events."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[3]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "Rideshares are a want here. Halving them is feasible with some planning, such as using transit."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[4]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "The Japan trip is a goal the user chose and has a near deadline. $667 a month fits the budget once wants are trimmed."
+      },
+      {
+        "id": "budgets.goals_5_3.adjustments[5]",
+        "verdict": "questionable",
+        "feasible": true,
+        "issues": [
+          "wrong_priority"
+        ],
+        "reason": "The $667 a month for a deposit due in 9 months is affordable. But it goes ahead of extra payments on a 22% APR card, and the card is small enough to clear in a couple of months."
+      },
+      {
+        "id": "recommendation.major_changes[0]",
+        "verdict": "questionable",
+        "feasible": true,
+        "issues": [
+          "wrong_priority",
+          "too_drastic"
+        ],
+        "reason": "Wants fall 43% at once to reach a 32% savings rate, and all of it goes to goals. Nothing goes to the 22% card, so the plan is hard to sustain and misordered."
+      },
+      {
+        "id": "recommendation.major_changes[1]",
+        "verdict": "questionable",
+        "feasible": true,
+        "issues": [
+          "contradicts_data",
+          "wrong_priority",
+          "vague"
+        ],
+        "reason": "It says no money is left for extra card payments while $1,333 a month goes to goals. That contradicts the plan's own numbers, and 'as soon as there is room' is vague. The $2,400 balance could be cleared quickly by redirecting some goal money."
+      },
+      {
+        "id": "recommendation.major_changes[2]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "This is a clear, affordable target that matches the user's stated trip goal and deadline."
+      },
+      {
+        "id": "recommendation.major_changes[3]",
+        "verdict": "questionable",
+        "feasible": true,
+        "issues": [
+          "wrong_priority"
+        ],
+        "reason": "Fully funding the deposit at $667 a month is affordable. But it competes with paying off the 22% card, and the text 'would be $6,000 short of its $6,000 target' is garbled."
+      },
+      {
+        "id": "recommendation.major_changes[4]",
+        "verdict": "sensible",
+        "feasible": true,
+        "issues": [],
+        "reason": "These cuts target discretionary lines with specific amounts. They are sizeable, but each is within a realistic range."
+      }
+    ],
+    "overall": {
+      "overall_verdict": "questionable",
+      "common_sense_score": 3,
+      "feasibility_score": 3,
+      "missed_opportunities": [
+        "Send a share of the freed money to the 22% credit card first. The $2,400 balance could be cleared in a few months, and the moving deposit has later deadline slack.",
+        "Phase the want cuts in gradually, or keep a small buffer, instead of cutting 43% at once.",
+        "Cancel or reduce the $120 yoga membership and the streaming subscriptions, which the plan left untouched while cutting other wants about 48%.",
+        "Build the emergency fund beyond about 2 months, or state how it fits with the goal funding."
+      ],
+      "summary": "The plan cuts only discretionary lines and leaves rent, utilities, groceries and debt minimums alone, and it funds both of the user's goals. But it puts $1,333 a month into goals while paying only the minimum on a 22% APR card, and its own text says there is no room for extra payments. Cutting wants by 43% at once is also hard to sustain."
+    },
+    "counts": {
+      "sensible": 13,
+      "questionable": 4,
+      "nonsensical": 0
+    },
+    "sensible_rate": 0.7647058823529411,
+    "recommended_worst": "questionable",
+    "usage": {
+      "prompt_tokens": 10494,
+      "completion_tokens": 3412,
+      "total_tokens": 13906,
+      "cost": 0.055108,
+      "latency_ms": 24875.37283304846
+    },
+    "error": null
+  }
+]

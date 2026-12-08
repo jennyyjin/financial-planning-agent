@@ -1,0 +1,5661 @@
+[
+{
+"turn": 1,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-04T07:55:00",
+"profile_version": 1,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 190.0,
+"frequency": "biweekly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4379,
+"completion_tokens": 168,
+"latency_s": 8.033381041022949
+},
+"memory_stats": {
+"context_tokens": 124,
+"retrieved_turns": [],
+"total_turns": 1
+},
+"seconds": 8.04
+},
+{
+"turn": 2,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-04T08:03:00",
+"profile_version": 2,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 190.0,
+"frequency": "biweekly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4481,
+"completion_tokens": 225,
+"latency_s": 3.8828411248978227
+},
+"memory_stats": {
+"context_tokens": 206,
+"retrieved_turns": [
+1
+],
+"total_turns": 3
+},
+"seconds": 3.89
+},
+{
+"turn": 3,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-04T08:11:00",
+"profile_version": 3,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 190.0,
+"frequency": "biweekly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4567,
+"completion_tokens": 394,
+"latency_s": 6.314188041025773
+},
+"memory_stats": {
+"context_tokens": 265,
+"retrieved_turns": [
+1,
+2,
+3
+],
+"total_turns": 5
+},
+"seconds": 6.32
+},
+{
+"turn": 4,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-04T08:20:00",
+"profile_version": 4,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 190.0,
+"frequency": "biweekly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym Subscription",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "fitness",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix Subscription",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu Subscription",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max Subscription",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4675,
+"completion_tokens": 566,
+"latency_s": 8.812583957915194
+},
+"memory_stats": {
+"context_tokens": 352,
+"retrieved_turns": [
+1,
+2,
+3,
+4,
+5
+],
+"total_turns": 7
+},
+"seconds": 8.82
+},
+{
+"turn": 5,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-04T08:26:00",
+"profile_version": 5,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 190.0,
+"frequency": "biweekly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 389.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": 138.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym Subscription",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "fitness",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix Subscription",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu Subscription",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max Subscription",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": 14200.0,
+"apr": 6.4,
+"minimum_payment": 389.0,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4773,
+"completion_tokens": 713,
+"latency_s": 10.790735666989349
+},
+"memory_stats": {
+"context_tokens": 446,
+"retrieved_turns": [
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"total_turns": 9
+},
+"seconds": 10.8
+},
+{
+"turn": 6,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-04T08:34:00",
+"profile_version": 6,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 190.0,
+"frequency": "biweekly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym Subscription",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix Subscription",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu Subscription",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max Subscription",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": {
+"type": "percent_of_income",
+"value": 6.0,
+"frequency": "monthly"
+},
+"debts": [],
+"retirement": {
+"current_age": 35,
+"target_retirement_age": null,
+"current_balance": 52000.0,
+"monthly_contribution": 520.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": 9400.0
+},
+"questions": [
+"What age would you like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5120,
+"completion_tokens": 713,
+"latency_s": 12.537785541964695
+},
+"memory_stats": {
+"context_tokens": 457,
+"retrieved_turns": [
+1,
+2,
+3,
+6,
+7,
+8,
+9
+],
+"total_turns": 11
+},
+"seconds": 12.54
+},
+{
+"turn": 7,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-05T12:15:00",
+"profile_version": 7,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 190.0,
+"frequency": "biweekly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym Subscription",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "fitness",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix Subscription",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu Subscription",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max Subscription",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4781,
+"completion_tokens": 637,
+"latency_s": 8.321245540981181
+},
+"memory_stats": {
+"context_tokens": 458,
+"retrieved_turns": [
+1,
+2,
+3,
+6,
+7,
+8,
+9
+],
+"total_turns": 13
+},
+"seconds": 8.33
+},
+{
+"turn": 8,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-06T07:48:00",
+"profile_version": 8,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym Subscription",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "fitness",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix Subscription",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu Subscription",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max Subscription",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Coffee",
+"amount": 4.75,
+"frequency": "weekly",
+"category": "other",
+"need_or_want": "want",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": 4500.0,
+"deadline": "2027-05-01",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": "medium",
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4803,
+"completion_tokens": 706,
+"latency_s": 12.352922125020996
+},
+"memory_stats": {
+"context_tokens": 482,
+"retrieved_turns": [
+2,
+3,
+6,
+7,
+8,
+9,
+12,
+13
+],
+"total_turns": 15
+},
+"seconds": 12.36
+},
+{
+"turn": 9,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-08T18:30:00",
+"profile_version": 9,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 6587.0,
+"frequency": "monthly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 190.0,
+"frequency": "biweekly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym Subscription",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix Subscription",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu Subscription",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max Subscription",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 112.4,
+"frequency": "monthly",
+"category": "groceries",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4802,
+"completion_tokens": 687,
+"latency_s": 11.949452082975768
+},
+"memory_stats": {
+"context_tokens": 485,
+"retrieved_turns": [
+1,
+2,
+3,
+6,
+7,
+8,
+9
+],
+"total_turns": 17
+},
+"seconds": 11.96
+},
+{
+"turn": 10,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-11T17:52:00",
+"profile_version": 10,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 190.0,
+"frequency": "biweekly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym Subscription",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix Subscription",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu Subscription",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max Subscription",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 70.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 65.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Electric",
+"amount": 95.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 48.2,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4769,
+"completion_tokens": 609,
+"latency_s": 8.11734145891387
+},
+"memory_stats": {
+"context_tokens": 460,
+"retrieved_turns": [
+1,
+2,
+3,
+6,
+7,
+8,
+9
+],
+"total_turns": 19
+},
+"seconds": 8.13
+},
+{
+"turn": 11,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-13T13:05:00",
+"profile_version": 11,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 190.0,
+"frequency": "biweekly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym Subscription",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 48.2,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Team Lunch",
+"amount": 18.6,
+"frequency": "monthly",
+"category": "dining_out",
+"need_or_want": "want",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4791,
+"completion_tokens": 576,
+"latency_s": 9.636866208049469
+},
+"memory_stats": {
+"context_tokens": 479,
+"retrieved_turns": [
+1,
+2,
+3,
+6,
+7,
+18,
+19
+],
+"total_turns": 21
+},
+"seconds": 9.65
+},
+{
+"turn": 12,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-17T21:40:00",
+"profile_version": 12,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 190.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "fitness",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Team Lunch",
+"amount": 18.6,
+"expected_date": null,
+"category": "dining_out",
+"need_or_want": "want",
+"effective_date": null
+},
+{
+"name": "Beers with the guys",
+"amount": 34.0,
+"expected_date": null,
+"category": "dining_out",
+"need_or_want": "want",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 10364,
+"completion_tokens": 1147,
+"latency_s": 19.34751012502238
+},
+"memory_stats": {
+"context_tokens": 531,
+"retrieved_turns": [
+1,
+2,
+3,
+6,
+7,
+20,
+21
+],
+"total_turns": 23
+},
+"seconds": 19.37
+},
+{
+"turn": 13,
+"status": "ready",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-22T09:10:00",
+"profile_version": 13,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 190.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "fitness",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [],
+"usage_totals": {
+"calls": 1,
+"prompt_tokens": 4830,
+"completion_tokens": 455,
+"latency_s": 6.907751917024143
+},
+"memory_stats": {
+"context_tokens": 521,
+"retrieved_turns": [
+1,
+2,
+3,
+6,
+7,
+20,
+21
+],
+"total_turns": 25
+},
+"seconds": 6.92
+},
+{
+"turn": 14,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-25T18:45:00",
+"profile_version": 14,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "fitness",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": null,
+"apr": null,
+"minimum_payment": null,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is the amount and how often do you pay your Car Payment (for example weekly or monthly)?",
+"What is the amount and how often do you pay your Car Insurance (for example weekly or monthly)?",
+"What is the amount for your Health Insurance?",
+"What is the remaining balance, the interest rate (APR), and the minimum monthly payment for your Car Loan?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5425,
+"completion_tokens": 692,
+"latency_s": 12.476495750015602
+},
+"memory_stats": {
+"context_tokens": 491,
+"retrieved_turns": [
+2,
+3,
+6,
+7,
+20,
+21,
+24,
+25
+],
+"total_turns": 27
+},
+"seconds": 12.49
+},
+{
+"turn": 15,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-05-29T07:50:00",
+"profile_version": 15,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1450.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": null,
+"frequency": null,
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Gym",
+"amount": 49.0,
+"frequency": "monthly",
+"category": "fitness",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Netflix",
+"amount": 17.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Hulu",
+"amount": 9.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Max",
+"amount": 16.99,
+"frequency": "monthly",
+"category": "subscriptions",
+"need_or_want": "want",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": null,
+"frequency": null,
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 96.15,
+"frequency": null,
+"category": "groceries",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Coffee",
+"amount": 4.75,
+"frequency": null,
+"category": "other",
+"need_or_want": "want",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [
+{
+"name": "Car Loan",
+"type": "auto_loan",
+"balance": null,
+"apr": null,
+"minimum_payment": null,
+"effective_date": null
+}
+],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is the amount and how often do you pay for your Car Payment?",
+"What is the amount and how often do you pay for your Car Insurance?",
+"What is the amount and how often do you pay for Gas?",
+"How often do you pay for Groceries?",
+"How often do you pay for Coffee?",
+"What is the remaining balance, the interest rate (APR), and the minimum monthly payment for your Car Loan?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5593,
+"completion_tokens": 819,
+"latency_s": 14.731364292092621
+},
+"memory_stats": {
+"context_tokens": 498,
+"retrieved_turns": [
+2,
+3,
+6,
+7,
+20,
+21,
+26,
+27
+],
+"total_turns": 29
+},
+"seconds": 14.74
+},
+{
+"turn": 16,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-06-01T19:20:00",
+"profile_version": 16,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 96.15,
+"frequency": "monthly",
+"category": "groceries",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Coffee",
+"amount": 4.75,
+"frequency": "weekly",
+"category": "other",
+"need_or_want": "want",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency vet visit for Biscuit",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [
+{
+"name": "Trip to Lisbon",
+"target_amount": null,
+"deadline": null,
+"contribution": null,
+"priority": null,
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?",
+"What is the total amount you want to save for your Trip to Lisbon, and when do you want to reach that goal or how much will you contribute each month?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5327,
+"completion_tokens": 387,
+"latency_s": 7.4184303330257535
+},
+"memory_stats": {
+"context_tokens": 582,
+"retrieved_turns": [
+14,
+15,
+20,
+21,
+26,
+27,
+28,
+29
+],
+"total_turns": 31
+},
+"seconds": 7.43
+},
+{
+"turn": 17,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-06-05T17:35:00",
+"profile_version": 17,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Gas",
+"amount": 51.1,
+"frequency": "weekly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 96.15,
+"frequency": "weekly",
+"category": "groceries",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Coffee",
+"amount": 4.75,
+"frequency": "weekly",
+"category": "other",
+"need_or_want": "want",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency vet visit for Biscuit",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5221,
+"completion_tokens": 356,
+"latency_s": 7.106428749975748
+},
+"memory_stats": {
+"context_tokens": 572,
+"retrieved_turns": [
+20,
+21,
+26,
+27,
+28,
+29,
+30,
+31
+],
+"total_turns": 33
+},
+"seconds": 7.11
+},
+{
+"turn": 18,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-06-17T16:05:00",
+"profile_version": 18,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Gas",
+"amount": 0.0,
+"frequency": null,
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 0.0,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 0.0,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 96.15,
+"frequency": null,
+"category": "groceries",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Coffee",
+"amount": 4.75,
+"frequency": null,
+"category": "other",
+"need_or_want": "want",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency vet visit for Biscuit",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"How often do you pay for Gas (for example weekly or monthly)?",
+"How often do you pay for Internet (for example weekly or monthly)?",
+"How often do you pay for Phone (for example weekly or monthly)?",
+"How often do you pay for Groceries (for example weekly or monthly)?",
+"How often do you pay for Coffee (for example weekly or monthly)?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5543,
+"completion_tokens": 563,
+"latency_s": 9.70127383293584
+},
+"memory_stats": {
+"context_tokens": 561,
+"retrieved_turns": [
+20,
+21,
+26,
+27,
+28,
+29,
+30,
+31
+],
+"total_turns": 35
+},
+"seconds": 9.71
+},
+{
+"turn": 19,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-06-19T20:10:00",
+"profile_version": 19,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Gas",
+"amount": 0.0,
+"frequency": null,
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 0.0,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 0.0,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 96.15,
+"frequency": "weekly",
+"category": "groceries",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Coffee",
+"amount": 4.75,
+"frequency": "weekly",
+"category": "other",
+"need_or_want": "want",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Emergency Vet for Biscuit",
+"amount": 210.0,
+"expected_date": null,
+"category": "healthcare",
+"need_or_want": "need",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"How often do you pay for Gas, like weekly or monthly?",
+"How often do you pay for Internet, like weekly or monthly?",
+"How often do you pay for your Phone, like weekly or monthly?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5467,
+"completion_tokens": 470,
+"latency_s": 8.579267084016465
+},
+"memory_stats": {
+"context_tokens": 626,
+"retrieved_turns": [
+20,
+21,
+26,
+27,
+28,
+29,
+30,
+31
+],
+"total_turns": 37
+},
+"seconds": 8.59
+},
+{
+"turn": 20,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-06-22T18:40:00",
+"profile_version": 20,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Gas",
+"amount": 0.0,
+"frequency": null,
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 0.0,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 0.0,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 88.7,
+"frequency": "weekly",
+"category": "groceries",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"How often do you pay for Gas, like weekly or monthly?",
+"How often do you pay for Internet, like weekly or monthly?",
+"How often do you pay for your Phone, like weekly or monthly?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5437,
+"completion_tokens": 417,
+"latency_s": 7.293141625006683
+},
+"memory_stats": {
+"context_tokens": 592,
+"retrieved_turns": [
+20,
+21,
+26,
+27,
+28,
+29,
+36,
+37
+],
+"total_turns": 39
+},
+"seconds": 7.3
+},
+{
+"turn": 21,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-06-26T15:22:00",
+"profile_version": 21,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Gas",
+"amount": 0.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 0.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 0.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 96.15,
+"frequency": "weekly",
+"category": "groceries",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Coffee",
+"amount": 4.75,
+"frequency": "weekly",
+"category": "other",
+"need_or_want": "want",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5260,
+"completion_tokens": 341,
+"latency_s": 6.467544083134271
+},
+"memory_stats": {
+"context_tokens": 617,
+"retrieved_turns": [
+20,
+21,
+26,
+27,
+28,
+29,
+36,
+37
+],
+"total_turns": 41
+},
+"seconds": 6.48
+},
+{
+"turn": 22,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-06-26T22:51:00",
+"profile_version": 22,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "severance",
+"amount": 0.0,
+"frequency": null,
+"is_net": null,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Gas",
+"amount": 96.15,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 0.0,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 0.0,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"How often is your severance paid, and is that amount before or after tax?",
+"How often do you pay for your Internet?",
+"How often do you pay for your Phone?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5366,
+"completion_tokens": 377,
+"latency_s": 8.19190774904564
+},
+"memory_stats": {
+"context_tokens": 559,
+"retrieved_turns": [
+20,
+21,
+26,
+27,
+28,
+29,
+40,
+41
+],
+"total_turns": 43
+},
+"seconds": 8.2
+},
+{
+"turn": 23,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-06-28T10:30:00",
+"profile_version": 23,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "final paycheck",
+"amount": null,
+"frequency": null,
+"is_net": null,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Gas",
+"amount": 96.15,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 742.0,
+"frequency": "monthly",
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": "2026-07-01"
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is the amount, how often it's paid (like weekly or monthly), and whether that's before or after tax for your final paycheck?",
+"What is the amount and how often it's paid (like weekly or monthly) for your Internet expense?",
+"What is the amount and how often it's paid (like weekly or monthly) for your Phone expense?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5462,
+"completion_tokens": 408,
+"latency_s": 6.867056708084419
+},
+"memory_stats": {
+"context_tokens": 602,
+"retrieved_turns": [
+20,
+21,
+26,
+27,
+28,
+29,
+40,
+41
+],
+"total_turns": 45
+},
+"seconds": 6.88
+},
+{
+"turn": 24,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-06-28T21:15:00",
+"profile_version": 24,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "final paycheck",
+"amount": null,
+"frequency": null,
+"is_net": null,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "want",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is the amount, how often it's paid (like weekly or monthly), and whether that's before or after tax for your final paycheck?",
+"What is the amount and how often it's paid (like weekly or monthly) for your Internet expense?",
+"What is the amount and how often it's paid (like weekly or monthly) for your Phone expense?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5518,
+"completion_tokens": 286,
+"latency_s": 5.3814234170131385
+},
+"memory_stats": {
+"context_tokens": 681,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 47
+},
+"seconds": 5.39
+},
+{
+"turn": 25,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-06-29T09:40:00",
+"profile_version": 25,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Gas",
+"amount": 96.15,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Internet bill and how often do you pay it (like weekly or monthly)?",
+"What is the amount for your Phone bill and how often do you pay it (like weekly or monthly)?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5420,
+"completion_tokens": 277,
+"latency_s": 4.946931166923605
+},
+"memory_stats": {
+"context_tokens": 610,
+"retrieved_turns": [
+20,
+21,
+26,
+27,
+28,
+29,
+40,
+41
+],
+"total_turns": 49
+},
+"seconds": 4.96
+},
+{
+"turn": 26,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-06-29T14:20:00",
+"profile_version": 26,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Gas",
+"amount": 0.0,
+"frequency": "biweekly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 0.0,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 0.0,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 96.15,
+"frequency": null,
+"category": "groceries",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"How often do you pay for your Internet, like weekly or monthly?",
+"How often do you pay for your Phone, like weekly or monthly?",
+"How often do you pay for Groceries, like weekly or monthly?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5440,
+"completion_tokens": 331,
+"latency_s": 5.376357999979518
+},
+"memory_stats": {
+"context_tokens": 594,
+"retrieved_turns": [
+20,
+21,
+26,
+27,
+28,
+29,
+40,
+41
+],
+"total_turns": 51
+},
+"seconds": 5.39
+},
+{
+"turn": 27,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-07-01T08:05:00",
+"profile_version": 27,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Gas",
+"amount": 0.0,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 0.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 0.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 96.15,
+"frequency": "weekly",
+"category": "groceries",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5237,
+"completion_tokens": 290,
+"latency_s": 5.791683874907903
+},
+"memory_stats": {
+"context_tokens": 588,
+"retrieved_turns": [
+20,
+21,
+26,
+27,
+28,
+29,
+40,
+41
+],
+"total_turns": 53
+},
+"seconds": 5.81
+},
+{
+"turn": 28,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-07-03T11:30:00",
+"profile_version": 28,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Gas",
+"amount": 96.15,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Corvane Logistics",
+"amount": 3040.0,
+"frequency": "biweekly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"For your Internet expense, what is the amount and how often is it paid (like weekly or monthly)?",
+"For your Phone expense, what is the amount and how often is it paid (like weekly or monthly)?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5358,
+"completion_tokens": 331,
+"latency_s": 6.243277501082048
+},
+"memory_stats": {
+"context_tokens": 538,
+"retrieved_turns": [
+20,
+21,
+26,
+27,
+28,
+29,
+40,
+41
+],
+"total_turns": 55
+},
+"seconds": 6.25
+},
+{
+"turn": 29,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-07-05T17:10:00",
+"profile_version": 29,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Team Lunch",
+"amount": 18.6,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+},
+{
+"name": "Beers with the guys",
+"amount": null,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?",
+"What is the amount and how often do you pay for your Internet?",
+"What is the amount and how often do you pay for your Phone?",
+"What is the amount for your Beers with the guys?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5594,
+"completion_tokens": 390,
+"latency_s": 6.933751083095558
+},
+"memory_stats": {
+"context_tokens": 661,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 57
+},
+"seconds": 6.95
+},
+{
+"turn": 30,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-07-08T10:45:00",
+"profile_version": 30,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": false,
+"effective_date": "2026-07-13"
+}
+],
+"recurring_expenses": [
+{
+"name": "Gas",
+"amount": 96.15,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": null,
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is the amount and how often do you pay for your Internet?",
+"What is the amount and how often do you pay for your Phone?",
+"What is the amount and how often do you pay for your Health Insurance?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5462,
+"completion_tokens": 356,
+"latency_s": 4.74975341593381
+},
+"memory_stats": {
+"context_tokens": 624,
+"retrieved_turns": [
+20,
+21,
+26,
+27,
+28,
+29,
+40,
+41
+],
+"total_turns": 59
+},
+"seconds": 4.76
+},
+{
+"turn": 31,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-07-09T16:02:00",
+"profile_version": 31,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Severance",
+"amount": 8812.0,
+"frequency": null,
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Gas",
+"amount": 96.15,
+"frequency": "monthly",
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": null,
+"frequency": null,
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": null,
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": 8812.0
+},
+"questions": [
+"How often is your severance paid, like weekly or monthly?",
+"What is the amount for your Internet bill and how often is it paid, like weekly or monthly?",
+"What is the amount for your Phone bill and how often is it paid, like weekly or monthly?",
+"What is the amount for your Car Payment and how often is it paid, like weekly or monthly?",
+"What is the amount for your Car Insurance and how often is it paid, like weekly or monthly?",
+"What is the amount for your Health Insurance and how often is it paid, like weekly or monthly?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5662,
+"completion_tokens": 564,
+"latency_s": 9.923076873994432
+},
+"memory_stats": {
+"context_tokens": 585,
+"retrieved_turns": [
+20,
+21,
+26,
+27,
+28,
+29,
+40,
+41
+],
+"total_turns": 61
+},
+"seconds": 9.94
+},
+{
+"turn": 32,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-07-12T23:40:00",
+"profile_version": 32,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5362,
+"completion_tokens": 88,
+"latency_s": 3.0170251249801368
+},
+"memory_stats": {
+"context_tokens": 733,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 63
+},
+"seconds": 3.03
+},
+{
+"turn": 33,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-07-14T09:20:00",
+"profile_version": 33,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 1200.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "COBRA",
+"amount": null,
+"frequency": null,
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": 0.0
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"For your COBRA expense, what is the amount and how often do you pay it (like weekly or monthly)?",
+"For your Health Insurance expense, what is the amount?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5403,
+"completion_tokens": 274,
+"latency_s": 6.5165961240418255
+},
+"memory_stats": {
+"context_tokens": 619,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 65
+},
+"seconds": 6.53
+},
+{
+"turn": 34,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-07-16T18:25:00",
+"profile_version": 34,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "COBRA",
+"amount": null,
+"frequency": null,
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?",
+"What is the amount and how often is your COBRA payment made (for example weekly or monthly)?",
+"What is the amount and how often is your Internet payment made (for example weekly or monthly)?",
+"What is the amount and how often is your Phone payment made (for example weekly or monthly)?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5597,
+"completion_tokens": 380,
+"latency_s": 5.447574333054945
+},
+"memory_stats": {
+"context_tokens": 638,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 67
+},
+"seconds": 5.46
+},
+{
+"turn": 35,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-07-18T13:10:00",
+"profile_version": 35,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Pallet & Pine",
+"amount": 35.0,
+"frequency": "weekly",
+"is_net": null,
+"effective_date": "2026-07-24"
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": null,
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "COBRA Payment",
+"amount": null,
+"frequency": null,
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"Is your income from Pallet & Pine before or after tax?",
+"What is the amount for your Health Insurance and how often is it paid?",
+"What is the amount for your COBRA Payment and how often is it paid?",
+"What is the amount for your Internet and how often is it paid?",
+"What is the amount for your Phone and how often is it paid?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5691,
+"completion_tokens": 416,
+"latency_s": 7.528800999978557
+},
+"memory_stats": {
+"context_tokens": 720,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 69
+},
+"seconds": 7.54
+},
+{
+"turn": 36,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-07-21T15:45:00",
+"profile_version": 36,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "unemployment",
+"amount": 230.0,
+"frequency": "weekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": null,
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "COBRA Payment",
+"amount": null,
+"frequency": null,
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is the amount and how often is your Health Insurance paid (for example weekly or monthly)?",
+"What is the amount and how often is your COBRA Payment paid (for example weekly or monthly)?",
+"What is the amount and how often is your Internet bill paid (for example weekly or monthly)?",
+"What is the amount and how often is your Phone bill paid (for example weekly or monthly)?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5586,
+"completion_tokens": 412,
+"latency_s": 9.105054874904454
+},
+"memory_stats": {
+"context_tokens": 675,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 71
+},
+"seconds": 9.12
+},
+{
+"turn": 37,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-07-23T12:30:00",
+"profile_version": 37,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Car Insurance",
+"amount": 84.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": null,
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"For your Health Insurance, what is the amount and how often is it paid?",
+"For your Internet, what is the amount and how often is it paid?",
+"For your Phone, what is the amount and how often is it paid?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5574,
+"completion_tokens": 330,
+"latency_s": 6.318089417996816
+},
+"memory_stats": {
+"context_tokens": 692,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 73
+},
+"seconds": 6.33
+},
+{
+"turn": 38,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-07-26T19:05:00",
+"profile_version": 38,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?",
+"What is the amount and how often is your Internet bill paid (for example weekly or monthly)?",
+"What is the amount and how often is your Phone bill paid (for example weekly or monthly)?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5512,
+"completion_tokens": 303,
+"latency_s": 4.761429416947067
+},
+"memory_stats": {
+"context_tokens": 639,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 75
+},
+"seconds": 4.78
+},
+{
+"turn": 39,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-07-30T20:30:00",
+"profile_version": 39,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Running Shoes",
+"amount": 40.0,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?",
+"What is the amount for your Internet, and how often is it paid (for example weekly or monthly)?",
+"What is the amount for your Phone, and how often is it paid (for example weekly or monthly)?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5529,
+"completion_tokens": 358,
+"latency_s": 6.781037459033541
+},
+"memory_stats": {
+"context_tokens": 666,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 77
+},
+"seconds": 6.8
+},
+{
+"turn": 40,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-08-02T22:15:00",
+"profile_version": 40,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 0.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Health Insurance",
+"amount": 0.0,
+"frequency": "monthly",
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": 0.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": 0.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5314,
+"completion_tokens": 288,
+"latency_s": 6.728412957163528
+},
+"memory_stats": {
+"context_tokens": 686,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 79
+},
+"seconds": 6.74
+},
+{
+"turn": 41,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-08-06T11:10:00",
+"profile_version": 41,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5304,
+"completion_tokens": 147,
+"latency_s": 2.7206603339873254
+},
+"memory_stats": {
+"context_tokens": 606,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 81
+},
+"seconds": 2.73
+},
+{
+"turn": 42,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-08-09T18:00:00",
+"profile_version": 42,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "want",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "want",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?",
+"What is the amount and how often do you pay for your Internet?",
+"What is the amount and how often do you pay for your Phone?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5490,
+"completion_tokens": 292,
+"latency_s": 9.395285333972424
+},
+"memory_stats": {
+"context_tokens": 615,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 83
+},
+"seconds": 9.41
+},
+{
+"turn": 43,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-08-13T19:10:00",
+"profile_version": 43,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 79.2,
+"frequency": "weekly",
+"category": "groceries",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?",
+"What is the amount and how often is your Internet bill paid (for example weekly or monthly)?",
+"What is the amount and how often is your Phone bill paid (for example weekly or monthly)?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5519,
+"completion_tokens": 362,
+"latency_s": 6.467584209050983
+},
+"memory_stats": {
+"context_tokens": 649,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 85
+},
+"seconds": 6.49
+},
+{
+"turn": 44,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-08-18T16:35:00",
+"profile_version": 44,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?",
+"What is the amount and how often is your Internet bill paid (for example weekly or monthly)?",
+"What is the amount and how often is your Phone bill paid (for example weekly or monthly)?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5549,
+"completion_tokens": 303,
+"latency_s": 5.611316084163263
+},
+"memory_stats": {
+"context_tokens": 685,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 87
+},
+"seconds": 5.63
+},
+{
+"turn": 45,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-08-22T21:50:00",
+"profile_version": 45,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": null,
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Electric Bill",
+"amount": 128.0,
+"frequency": "monthly",
+"category": "utilities",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"For your Health Insurance, what is the amount and how often is it paid (like weekly or monthly)?",
+"For your Internet, what is the amount and how often is it paid (like weekly or monthly)?",
+"For your Phone, what is the amount and how often is it paid (like weekly or monthly)?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5552,
+"completion_tokens": 372,
+"latency_s": 6.786319207050838
+},
+"memory_stats": {
+"context_tokens": 662,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 89
+},
+"seconds": 6.8
+},
+{
+"turn": 46,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-08-26T23:05:00",
+"profile_version": 46,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?",
+"What is the amount and how often is your Internet bill paid (for example weekly or monthly)?",
+"What is the amount and how often is your Phone bill paid (for example weekly or monthly)?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5551,
+"completion_tokens": 303,
+"latency_s": 4.0014464990235865
+},
+"memory_stats": {
+"context_tokens": 686,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 91
+},
+"seconds": 4.02
+},
+{
+"turn": 47,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-08-29T13:20:00",
+"profile_version": 47,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Haircut",
+"amount": 22.0,
+"expected_date": null,
+"category": "personal_care",
+"need_or_want": "want",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?",
+"What is the amount and how often is your Internet bill paid (for example weekly or monthly)?",
+"What is the amount and how often is your Phone bill paid (for example weekly or monthly)?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5533,
+"completion_tokens": 356,
+"latency_s": 5.077043249970302
+},
+"memory_stats": {
+"context_tokens": 668,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 93
+},
+"seconds": 5.09
+},
+{
+"turn": 48,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-09-04T17:20:00",
+"profile_version": 48,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "unemployment",
+"amount": 480.0,
+"frequency": "weekly",
+"is_net": true,
+"effective_date": null
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is the amount for your Health Insurance?",
+"What is the amount and how often is your Internet bill paid (for example weekly or monthly)?",
+"What is the amount and how often is your Phone bill paid (for example weekly or monthly)?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5473,
+"completion_tokens": 325,
+"latency_s": 6.2212895839475095
+},
+"memory_stats": {
+"context_tokens": 679,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 95
+},
+"seconds": 6.24
+},
+{
+"turn": 49,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-09-06T09:15:00",
+"profile_version": 49,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Rent",
+"amount": 0.0,
+"frequency": "monthly",
+"category": "housing",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "COBRA",
+"amount": 0.0,
+"frequency": "monthly",
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": 0.0,
+"frequency": "monthly",
+"category": "other",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": 1500.0
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5275,
+"completion_tokens": 263,
+"latency_s": 5.3293079159921035
+},
+"memory_stats": {
+"context_tokens": 640,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 97
+},
+"seconds": 5.34
+},
+{
+"turn": 50,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-09-09T15:58:00",
+"profile_version": 50,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Halberd Freight",
+"amount": 3260.0,
+"frequency": "biweekly",
+"is_net": true,
+"effective_date": "2026-09-28"
+}
+],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": null,
+"frequency": null,
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is the amount for your Health Insurance?",
+"What is the amount and how often is your Car Payment made (for example weekly or monthly)?",
+"What is the amount and how often is your Car Insurance paid (for example weekly or monthly)?",
+"What is the amount and how often do you pay for Internet (for example weekly or monthly)?",
+"What is the amount and how often is your Phone bill paid (for example weekly or monthly)?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5621,
+"completion_tokens": 449,
+"latency_s": 7.717116790940054
+},
+"memory_stats": {
+"context_tokens": 647,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 99
+},
+"seconds": 7.73
+},
+{
+"turn": 51,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-09-09T20:40:00",
+"profile_version": 51,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": null,
+"frequency": null,
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": null,
+"frequency": null,
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Celebration dinner with my sister",
+"amount": 68.4,
+"expected_date": null,
+"category": "dining_out",
+"need_or_want": "want",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?",
+"What is the amount and how often do you pay for your Car Payment?",
+"What is the amount and how often do you pay for your Car Insurance?",
+"What is the amount and how often do you pay for your Internet?",
+"What is the amount and how often do you pay for your Phone?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5718,
+"completion_tokens": 495,
+"latency_s": 9.211417791899294
+},
+"memory_stats": {
+"context_tokens": 687,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 101
+},
+"seconds": 9.23
+},
+{
+"turn": 52,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-09-12T10:12:00",
+"profile_version": 52,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 172.0,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": "2026-10-01"
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5323,
+"completion_tokens": 153,
+"latency_s": 3.434622958069667
+},
+"memory_stats": {
+"context_tokens": 691,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 103
+},
+"seconds": 3.45
+},
+{
+"turn": 53,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-09-16T18:20:00",
+"profile_version": 53,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Groceries",
+"amount": 102.9,
+"frequency": null,
+"category": "groceries",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?",
+"What is the amount and how often do you pay for your Internet?",
+"What is the amount and how often do you pay for your Phone?",
+"How often do you pay for Groceries?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5542,
+"completion_tokens": 333,
+"latency_s": 5.429039499023929
+},
+"memory_stats": {
+"context_tokens": 603,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 105
+},
+"seconds": 5.45
+},
+{
+"turn": 54,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-09-28T19:30:00",
+"profile_version": 54,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5305,
+"completion_tokens": 88,
+"latency_s": 2.690007125143893
+},
+"memory_stats": {
+"context_tokens": 677,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 107
+},
+"seconds": 2.71
+},
+{
+"turn": 55,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-09-29T12:40:00",
+"profile_version": 55,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": 0.0,
+"frequency": "monthly",
+"category": "healthcare",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": {
+"current_age": null,
+"target_retirement_age": null,
+"current_balance": 49800.0,
+"monthly_contribution": 565.0,
+"target": null,
+"desired_annual_spending": null
+},
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount of your Car Payment and how often is it paid (for example, weekly or monthly)?",
+"What is the amount of your Car Insurance and how often is it paid (for example, weekly or monthly)?",
+"What is the amount of your Internet bill and how often is it paid (for example, weekly or monthly)?",
+"What is the amount of your Phone bill and how often is it paid (for example, weekly or monthly)?",
+"What is your current age and what age would you like to retire?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5701,
+"completion_tokens": 487,
+"latency_s": 9.25341204192955
+},
+"memory_stats": {
+"context_tokens": 627,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 109
+},
+"seconds": 9.28
+},
+{
+"turn": 56,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-10-01T08:15:00",
+"profile_version": 56,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5411,
+"completion_tokens": 155,
+"latency_s": 3.2317121671512723
+},
+"memory_stats": {
+"context_tokens": 724,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 111
+},
+"seconds": 3.25
+},
+{
+"turn": 57,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-10-03T21:05:00",
+"profile_version": 57,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Max",
+"amount": 18.49,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?",
+"What is the amount for your Health Insurance?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5323,
+"completion_tokens": 209,
+"latency_s": 3.8466591659234837
+},
+"memory_stats": {
+"context_tokens": 624,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 113
+},
+"seconds": 3.86
+},
+{
+"turn": 58,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-10-05T07:52:00",
+"profile_version": 58,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+}
+],
+"one_time_expenses": [
+{
+"name": "Coffee",
+"amount": 5.25,
+"expected_date": null,
+"category": "other",
+"need_or_want": "want",
+"effective_date": null
+}
+],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?",
+"What is the amount for your Health Insurance?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5321,
+"completion_tokens": 209,
+"latency_s": 3.4724376659141853
+},
+"memory_stats": {
+"context_tokens": 623,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 115
+},
+"seconds": 3.49
+},
+{
+"turn": 59,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-10-08T11:30:00",
+"profile_version": 59,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [
+{
+"name": "Lisbon fund",
+"target_amount": null,
+"deadline": "2027-09-30",
+"contribution": {
+"type": "amount",
+"value": 300.0,
+"frequency": "monthly"
+},
+"priority": null,
+"effective_date": null
+}
+],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?",
+"What is the amount and how often do you pay for your Car Payment?",
+"What is the amount and how often do you pay for your Car Insurance?",
+"What is the target amount you want to save for your Lisbon fund?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5577,
+"completion_tokens": 387,
+"latency_s": 6.824866083101369
+},
+"memory_stats": {
+"context_tokens": 638,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 117
+},
+"seconds": 6.85
+},
+{
+"turn": 60,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-10-10T17:45:00",
+"profile_version": 60,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Health Insurance",
+"amount": null,
+"frequency": "monthly",
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": true,
+"effective_date": null
+},
+{
+"name": "Car Payment",
+"amount": null,
+"frequency": null,
+"category": "transport",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Car Insurance",
+"amount": null,
+"frequency": null,
+"category": "insurance",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Internet",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+},
+{
+"name": "Phone",
+"amount": null,
+"frequency": null,
+"category": "other",
+"need_or_want": "need",
+"is_fixed": null,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that before or after tax?",
+"What is the amount for your Health Insurance?",
+"What is the amount and how often do you pay for your Car Payment?",
+"What is the amount and how often do you pay for your Car Insurance?",
+"What is the amount and how often do you pay for your Internet?",
+"What is the amount and how often do you pay for your Phone?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5711,
+"completion_tokens": 434,
+"latency_s": 7.569745333050378
+},
+"memory_stats": {
+"context_tokens": 668,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 119
+},
+"seconds": 7.58
+},
+{
+"turn": 61,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-10-16T09:00:00",
+"profile_version": 61,
+"memory_method": "transcript_retrieval"
+},
+"income": [
+{
+"source": "Halberd",
+"amount": null,
+"frequency": null,
+"is_net": null,
+"effective_date": null
+}
+],
+"recurring_expenses": [],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is the amount you earn from Halberd, how often is it paid (like weekly or monthly), and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5375,
+"completion_tokens": 140,
+"latency_s": 2.5490927080390975
+},
+"memory_stats": {
+"context_tokens": 699,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 121
+},
+"seconds": 2.57
+},
+{
+"turn": 62,
+"status": "needs_clarification",
+"profile": {
+"meta": {
+"user_id": "eval-long-08_job_loss-transcript_retrieval-ccaef2",
+"as_of": "2026-10-19T19:15:00",
+"profile_version": 62,
+"memory_method": "transcript_retrieval"
+},
+"income": [],
+"recurring_expenses": [
+{
+"name": "Groceries",
+"amount": 109.25,
+"frequency": "monthly",
+"category": "groceries",
+"need_or_want": "need",
+"is_fixed": false,
+"effective_date": null
+}
+],
+"one_time_expenses": [],
+"savings_goals": [],
+"overall_savings_target": null,
+"debts": [],
+"retirement": null,
+"current_savings_balance": null
+},
+"questions": [
+"What is your income, how often are you paid, and is that amount before or after tax?"
+],
+"usage_totals": {
+"calls": 2,
+"prompt_tokens": 5268,
+"completion_tokens": 150,
+"latency_s": 2.975762499962002
+},
+"memory_stats": {
+"context_tokens": 626,
+"retrieved_turns": [
+20,
+21,
+24,
+25,
+28,
+29,
+40,
+41
+],
+"total_turns": 123
+},
+"seconds": 3.0
+}
+]

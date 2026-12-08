@@ -1,0 +1,584 @@
+{
+ "summary": {
+  "repair_events": {
+   "structured_temporal": {
+    "mean": 40.76986484401082,
+    "lo": 33.48506688876728,
+    "hi": 48.691890593700506,
+    "n": 10
+   },
+   "full_history": {
+    "mean": 102.01550902881377,
+    "lo": 86.35836009279443,
+    "hi": 117.97231229094858,
+    "n": 10
+   },
+   "rolling_summary": {
+    "mean": 97.26774659372147,
+    "lo": 78.53899099962526,
+    "hi": 114.9776916344328,
+    "n": 10
+   },
+   "transcript_retrieval": {
+    "mean": 139.28263571751302,
+    "lo": 118.66504588258755,
+    "hi": 165.03417732332844,
+    "n": 10
+   }
+  },
+  "spurious_replans": {
+   "structured_temporal": {
+    "mean": 7.999406522266581,
+    "lo": 4.555256626175886,
+    "hi": 11.921555152480199,
+    "n": 10
+   },
+   "full_history": {
+    "mean": 33.98450147294843,
+    "lo": 26.955830267932406,
+    "hi": 41.52612931283172,
+    "n": 10
+   },
+   "rolling_summary": {
+    "mean": 32.62666113719369,
+    "lo": 23.975588364952948,
+    "hi": 41.40055149810465,
+    "n": 10
+   },
+   "transcript_retrieval": {
+    "mean": 48.46558451909368,
+    "lo": 43.73259694106162,
+    "hi": 53.41002108581843,
+    "n": 10
+   }
+  },
+  "outstanding": {
+   "structured_temporal": {
+    "mean": 10.106970124593094,
+    "lo": 7.556084982458477,
+    "hi": 12.69569678268015,
+    "n": 10
+   },
+   "full_history": {
+    "mean": 9.06308300583968,
+    "lo": 7.3378334324314745,
+    "hi": 10.94157633056711,
+    "n": 10
+   },
+   "rolling_summary": {
+    "mean": 10.020903348728943,
+    "lo": 8.12533486008726,
+    "hi": 12.145028049681049,
+    "n": 10
+   },
+   "transcript_retrieval": {
+    "mean": 11.9815885507791,
+    "lo": 9.590637601670148,
+    "hi": 14.520307745422652,
+    "n": 10
+   }
+  },
+  "missed_replans": {
+   "structured_temporal": {
+    "mean": 3.7487972133418013,
+    "lo": 1.974131456813872,
+    "hi": 5.727605308641772,
+    "n": 10
+   },
+   "full_history": {
+    "mean": 2.6662406028305203,
+    "lo": 1.6163450308232428,
+    "hi": 3.865760888161112,
+    "n": 10
+   },
+   "rolling_summary": {
+    "mean": 4.644773731009848,
+    "lo": 1.593536969756011,
+    "hi": 9.042511748535876,
+    "n": 10
+   },
+   "transcript_retrieval": {
+    "mean": 2.8356403262335155,
+    "lo": 1.8119792707517415,
+    "hi": 4.288463779442538,
+    "n": 10
+   }
+  },
+  "plan_changes": {
+   "structured_temporal": {
+    "mean": 28.432480396628147,
+    "lo": 24.034537978196763,
+    "hi": 32.48616845590879,
+    "n": 10
+   },
+   "full_history": {
+    "mean": 55.50013195782128,
+    "lo": 45.53875219061245,
+    "hi": 65.23671709709222,
+    "n": 10
+   },
+   "rolling_summary": {
+    "mean": 52.16375849388722,
+    "lo": 41.9411664451074,
+    "hi": 61.612444650779686,
+    "n": 10
+   },
+   "transcript_retrieval": {
+    "mean": 69.81181528056354,
+    "lo": 63.427235711798104,
+    "hi": 76.00624635241628,
+    "n": 10
+   }
+  },
+  "decision_flips": {
+   "structured_temporal": {
+    "mean": 3.8918576492746935,
+    "lo": 2.5555039491625564,
+    "hi": 5.5328123932673385,
+    "n": 10
+   },
+   "full_history": {
+    "mean": 13.681227788190899,
+    "lo": 7.075547779350209,
+    "hi": 20.771091678751493,
+    "n": 10
+   },
+   "rolling_summary": {
+    "mean": 5.106882947576442,
+    "lo": 2.281771590812351,
+    "hi": 9.00180354674383,
+    "n": 10
+   },
+   "transcript_retrieval": {
+    "mean": 19.991367768115104,
+    "lo": 13.49305728719697,
+    "hi": 27.843487582074285,
+    "n": 10
+   }
+  },
+  "plan_errors": {
+   "structured_temporal": {
+    "mean": 6.397202621791352,
+    "lo": 4.643743594245578,
+    "hi": 7.845940885914615,
+    "n": 10
+   },
+   "full_history": {
+    "mean": 6.665553330318216,
+    "lo": 5.1804182654433095,
+    "hi": 8.056864621135531,
+    "n": 10
+   },
+   "rolling_summary": {
+    "mean": 8.028904528037282,
+    "lo": 6.680490268895597,
+    "hi": 9.234928068915599,
+    "n": 10
+   },
+   "transcript_retrieval": {
+    "mean": 10.968631463802453,
+    "lo": 9.46214903949202,
+    "hi": 12.944850812462064,
+    "n": 10
+   }
+  },
+  "repairs_resolved": {
+   "structured_temporal": {
+    "mean": 15.410320317645864,
+    "lo": 11.228987877512491,
+    "hi": 20.123408511403024,
+    "n": 10
+   },
+   "full_history": {
+    "mean": 79.45108621091653,
+    "lo": 65.2306677337192,
+    "hi": 93.43910152297322,
+    "n": 10
+   },
+   "rolling_summary": {
+    "mean": 73.69094806830749,
+    "lo": 57.926979093821274,
+    "hi": 88.88170959424299,
+    "n": 10
+   },
+   "transcript_retrieval": {
+    "mean": 115.92594965485848,
+    "lo": 93.72601661784118,
+    "hi": 141.15414781685703,
+    "n": 10
+   }
+  },
+  "unneeded_questions": {
+   "structured_temporal": {
+    "mean": 25.06632223751383,
+    "lo": 6.555084745762763,
+    "hi": 47.59490813995991,
+    "n": 10
+   },
+   "full_history": {
+    "mean": 19.749180098635495,
+    "lo": 4.622391329413121,
+    "hi": 37.86139379873898,
+    "n": 10
+   },
+   "rolling_summary": {
+    "mean": 22.233451936769708,
+    "lo": 7.8106476633206485,
+    "hi": 38.66813630656425,
+    "n": 10
+   },
+   "transcript_retrieval": {
+    "mean": 58.676728889644494,
+    "lo": 35.547581399973446,
+    "hi": 78.80865233781094,
+    "n": 10
+   }
+  },
+  "extraction_errors": {
+   "structured_temporal": {
+    "mean": 0.42270392149326774,
+    "lo": 0.0,
+    "hi": 0.9102322661644695,
+    "n": 10
+   },
+   "full_history": {
+    "mean": 1.7563563412320682,
+    "lo": 0.1639344262295082,
+    "hi": 4.142429049885422,
+    "n": 10
+   },
+   "rolling_summary": {
+    "mean": 12.910133431332813,
+    "lo": 3.3370683641437044,
+    "hi": 28.089087048445954,
+    "n": 10
+   },
+   "transcript_retrieval": {
+    "mean": 0.27637721755368816,
+    "lo": 0.0,
+    "hi": 0.6704014939309058,
+    "n": 10
+   }
+  },
+  "tokens_per_turn": {
+   "structured_temporal": {
+    "mean": 6.966588315611487,
+    "lo": 6.705544400239162,
+    "hi": 7.3076731938977595,
+    "n": 10
+   },
+   "full_history": {
+    "mean": 10.004421654386324,
+    "lo": 9.001234413770025,
+    "hi": 11.002932607250449,
+    "n": 10
+   },
+   "rolling_summary": {
+    "mean": 7.37849299843824,
+    "lo": 5.920088367577688,
+    "hi": 8.703571407850538,
+    "n": 10
+   },
+   "transcript_retrieval": {
+    "mean": 5.990974042553853,
+    "lo": 5.857737913333889,
+    "hi": 6.124325397437899,
+    "n": 10
+   }
+  }
+ },
+ "tests_vs_structured": {
+  "repair_events": {
+   "full_history": {
+    "mean_diff": -61.24564418480296,
+    "p": 0.001953125,
+    "n_pairs": 10,
+    "wins": 10,
+    "ties": 0
+   },
+   "rolling_summary": {
+    "mean_diff": -56.49788174971066,
+    "p": 0.00390625,
+    "n_pairs": 10,
+    "wins": 9,
+    "ties": 1
+   },
+   "transcript_retrieval": {
+    "mean_diff": -98.5127708735022,
+    "p": 0.001953125,
+    "n_pairs": 10,
+    "wins": 10,
+    "ties": 0
+   },
+   "friedman_p": 3.594666355132937e-05
+  },
+  "spurious_replans": {
+   "full_history": {
+    "mean_diff": -25.985094950681848,
+    "p": 0.001953125,
+    "n_pairs": 10,
+    "wins": 10,
+    "ties": 0
+   },
+   "rolling_summary": {
+    "mean_diff": -24.627254614927118,
+    "p": 0.001953125,
+    "n_pairs": 10,
+    "wins": 10,
+    "ties": 0
+   },
+   "transcript_retrieval": {
+    "mean_diff": -40.466177996827106,
+    "p": 0.001953125,
+    "n_pairs": 10,
+    "wins": 10,
+    "ties": 0
+   },
+   "friedman_p": 8.862187827753161e-05
+  },
+  "outstanding": {
+   "full_history": {
+    "mean_diff": 1.0438871187534136,
+    "p": 0.375,
+    "n_pairs": 10,
+    "wins": 4,
+    "ties": 0
+   },
+   "rolling_summary": {
+    "mean_diff": 0.08606677586415046,
+    "p": 1.0,
+    "n_pairs": 10,
+    "wins": 5,
+    "ties": 0
+   },
+   "transcript_retrieval": {
+    "mean_diff": -1.8746184261860042,
+    "p": 0.431640625,
+    "n_pairs": 10,
+    "wins": 7,
+    "ties": 0
+   },
+   "friedman_p": 0.20700045733107045
+  },
+  "missed_replans": {
+   "full_history": {
+    "mean_diff": 1.0825566105112807,
+    "p": 0.359375,
+    "n_pairs": 10,
+    "wins": 4,
+    "ties": 1
+   },
+   "rolling_summary": {
+    "mean_diff": -0.8959765176680474,
+    "p": 1.0,
+    "n_pairs": 10,
+    "wins": 5,
+    "ties": 1
+   },
+   "transcript_retrieval": {
+    "mean_diff": 0.9131568871082848,
+    "p": 0.42578125,
+    "n_pairs": 10,
+    "wins": 3,
+    "ties": 1
+   },
+   "friedman_p": 0.8854245353355001
+  },
+  "plan_changes": {
+   "full_history": {
+    "mean_diff": -27.067651561193134,
+    "p": 0.001953125,
+    "n_pairs": 10,
+    "wins": 10,
+    "ties": 0
+   },
+   "rolling_summary": {
+    "mean_diff": -23.73127809725907,
+    "p": 0.00390625,
+    "n_pairs": 10,
+    "wins": 9,
+    "ties": 0
+   },
+   "transcript_retrieval": {
+    "mean_diff": -41.37933488393539,
+    "p": 0.001953125,
+    "n_pairs": 10,
+    "wins": 10,
+    "ties": 0
+   },
+   "friedman_p": 0.0002170148335842207
+  },
+  "decision_flips": {
+   "full_history": {
+    "mean_diff": -9.789370138916206,
+    "p": 0.03125,
+    "n_pairs": 10,
+    "wins": 6,
+    "ties": 4
+   },
+   "rolling_summary": {
+    "mean_diff": -1.2150252983017469,
+    "p": 0.8125,
+    "n_pairs": 10,
+    "wins": 2,
+    "ties": 5
+   },
+   "transcript_retrieval": {
+    "mean_diff": -16.099510118840406,
+    "p": 0.001953125,
+    "n_pairs": 10,
+    "wins": 10,
+    "ties": 0
+   },
+   "friedman_p": 7.3226407146113e-05
+  },
+  "plan_errors": {
+   "full_history": {
+    "mean_diff": -0.2683507085268658,
+    "p": 0.845703125,
+    "n_pairs": 10,
+    "wins": 5,
+    "ties": 0
+   },
+   "rolling_summary": {
+    "mean_diff": -1.63170190624593,
+    "p": 0.048828125,
+    "n_pairs": 10,
+    "wins": 8,
+    "ties": 0
+   },
+   "transcript_retrieval": {
+    "mean_diff": -4.571428842011102,
+    "p": 0.001953125,
+    "n_pairs": 10,
+    "wins": 10,
+    "ties": 0
+   },
+   "friedman_p": 0.0006551600624135178
+  },
+  "repairs_resolved": {
+   "full_history": {
+    "mean_diff": -64.04076589327067,
+    "p": 0.001953125,
+    "n_pairs": 10,
+    "wins": 10,
+    "ties": 0
+   },
+   "rolling_summary": {
+    "mean_diff": -58.28062775066162,
+    "p": 0.001953125,
+    "n_pairs": 10,
+    "wins": 10,
+    "ties": 0
+   },
+   "transcript_retrieval": {
+    "mean_diff": -100.51562933721262,
+    "p": 0.001953125,
+    "n_pairs": 10,
+    "wins": 10,
+    "ties": 0
+   },
+   "friedman_p": 2.2257545964009988e-05
+  },
+  "unneeded_questions": {
+   "full_history": {
+    "mean_diff": 5.317142138878335,
+    "p": 1.0,
+    "n_pairs": 10,
+    "wins": 2,
+    "ties": 6
+   },
+   "rolling_summary": {
+    "mean_diff": 2.8328703007441227,
+    "p": 0.9375,
+    "n_pairs": 10,
+    "wins": 3,
+    "ties": 3
+   },
+   "transcript_retrieval": {
+    "mean_diff": -33.610406652130656,
+    "p": 0.078125,
+    "n_pairs": 10,
+    "wins": 6,
+    "ties": 3
+   },
+   "friedman_p": 0.01579840341296875
+  },
+  "extraction_errors": {
+   "full_history": {
+    "mean_diff": -1.3336524197388004,
+    "p": 0.3125,
+    "n_pairs": 10,
+    "wins": 4,
+    "ties": 4
+   },
+   "rolling_summary": {
+    "mean_diff": -12.487429509839545,
+    "p": 0.00390625,
+    "n_pairs": 10,
+    "wins": 9,
+    "ties": 1
+   },
+   "transcript_retrieval": {
+    "mean_diff": 0.1463267039395796,
+    "p": 0.625,
+    "n_pairs": 10,
+    "wins": 2,
+    "ties": 5
+   },
+   "friedman_p": 0.0005445733514610002
+  },
+  "tokens_per_turn": {
+   "full_history": {
+    "mean_diff": -3.0378333387748344,
+    "p": 0.001953125,
+    "n_pairs": 10,
+    "wins": 10,
+    "ties": 0
+   },
+   "rolling_summary": {
+    "mean_diff": -0.411904682826753,
+    "p": 0.275390625,
+    "n_pairs": 10,
+    "wins": 8,
+    "ties": 0
+   },
+   "transcript_retrieval": {
+    "mean_diff": 0.9756142730576345,
+    "p": 0.001953125,
+    "n_pairs": 10,
+    "wins": 0,
+    "ties": 0
+   },
+   "friedman_p": 2.2257545964009988e-05
+  }
+ },
+ "scenarios": [
+  "long-01_commuter_diary",
+  "long-02_student_loans",
+  "long-03_card_overspender",
+  "long-04_goal_saver",
+  "long-05_young_family",
+  "long-06_freelancer_vague",
+  "long-07_pre_retiree",
+  "long-08_job_loss",
+  "long-09_long_memory",
+  "long-10_label_traps"
+ ],
+ "paired_scenarios": [
+  "long-01_commuter_diary",
+  "long-02_student_loans",
+  "long-03_card_overspender",
+  "long-04_goal_saver",
+  "long-05_young_family",
+  "long-06_freelancer_vague",
+  "long-07_pre_retiree",
+  "long-08_job_loss",
+  "long-09_long_memory",
+  "long-10_label_traps"
+ ],
+ "truth": {
+  "plan_changes": 24.18187108770337,
+  "decision_flips": 5.038058891255665
+ }
+}

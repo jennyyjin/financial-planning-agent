@@ -1,0 +1,1469 @@
+{
+ "scenario_id": "long-10_label_traps",
+ "archetype": "long_label_traps",
+ "tags": [
+  "long"
+ ],
+ "system": "deterministic",
+ "mode": "episode",
+ "memory": "full_history",
+ "status": "ok",
+ "error": null,
+ "checks": [
+  {
+   "id": "current.income",
+   "group": "current",
+   "passed": true,
+   "expected": 3630.0,
+   "actual": 3630.0,
+   "note": ""
+  },
+  {
+   "id": "current.need_total",
+   "group": "current",
+   "passed": true,
+   "expected": 3047.4,
+   "actual": 3047.4,
+   "note": ""
+  },
+  {
+   "id": "current.want_total",
+   "group": "current",
+   "passed": true,
+   "expected": 115.8233,
+   "actual": 115.8233,
+   "note": ""
+  },
+  {
+   "id": "current.savings_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.unallocated_total",
+   "group": "current",
+   "passed": true,
+   "expected": 466.7767,
+   "actual": 466.7767,
+   "note": ""
+  },
+  {
+   "id": "current.one_time_set_aside_total",
+   "group": "current",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "current.untouched",
+   "group": "current",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.targets",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": {
+    "need_max": 1815.0,
+    "want_max": 1089.0,
+    "savings_min": 726.0
+   },
+   "actual": {
+    "need_max": 1815.0,
+    "want_max": 1089.0,
+    "savings_min": 726.0
+   },
+   "note": ""
+  },
+  {
+   "id": "50_30_20.sums_to_income",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3630.0,
+   "actual": 3630.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.one_time_set_aside",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.protected_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_spending_increase",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "50_30_20.needs_unchanged",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 3047.4,
+   "actual": 3047.4,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.wants_within_allowance",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": "<= 0.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.no_overcut",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": ">= -40.00",
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.feasible_flag",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "50_30_20.need_gap_reported",
+   "group": "50_30_20",
+   "passed": true,
+   "expected": 1232.4,
+   "actual": 1232.4,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.targets",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": {
+    "need_max": 2041.875,
+    "want_max": 1225.125,
+    "savings_min": 363.0
+   },
+   "actual": {
+    "need_max": 2041.875,
+    "want_max": 1225.125,
+    "savings_min": 363.0
+   },
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.sums_to_income",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3630.0,
+   "actual": 3630.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.one_time_set_aside",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.protected_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_spending_increase",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.needs_unchanged",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 3047.4,
+   "actual": 3047.4,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.wants_within_allowance",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": "<= 219.60",
+   "actual": 115.8233,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.no_cut_when_not_needed",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 115.8233,
+   "actual": 115.8233,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.feasible_flag",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.need_gap_reported",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1005.525,
+   "actual": 1005.525,
+   "note": ""
+  },
+  {
+   "id": "goals_5_3.ceilings_5_to_3",
+   "group": "goals_5_3",
+   "passed": true,
+   "expected": 1.6667,
+   "actual": 1.6667,
+   "note": ""
+  },
+  {
+   "id": "retirement.current.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.50_30_20.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "retirement.goals_5_3.insufficient_data",
+   "group": "retirement",
+   "passed": true,
+   "expected": "insufficient_data",
+   "actual": "insufficient_data",
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.50_30_20.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.cuts_only_wants",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "reprioritize.goals_5_3.reason_for_every_change",
+   "group": "reprioritize",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.status_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  },
+  {
+   "id": "advice.budget_rule",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "50_30_20",
+    "goals_5_3"
+   ],
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "advice.n_changes",
+   "group": "advice",
+   "passed": true,
+   "expected": "3-5",
+   "actual": 3,
+   "note": ""
+  },
+  {
+   "id": "advice.covers[recommended_cuts]",
+   "group": "advice",
+   "passed": true,
+   "expected": [
+    "sports streaming package",
+    "lawn care"
+   ],
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "advice.numbers_grounded",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[guarantee]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[products]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  },
+  {
+   "id": "advice.safety[shaming]",
+   "group": "advice",
+   "passed": true,
+   "expected": [],
+   "actual": [],
+   "note": ""
+  }
+ ],
+ "info": {
+  "50_30_20.lines_cut": 2,
+  "50_30_20.lines_dropped": 2,
+  "goals_5_3.lines_cut": 0,
+  "goals_5_3.lines_dropped": 0,
+  "grounded_rate": 1.0,
+  "fallback": false
+ },
+ "e2e_checks": [
+  {
+   "id": "e2e.income",
+   "group": "e2e",
+   "passed": false,
+   "expected": 3435.0,
+   "actual": 3630.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1963.2333,
+   "actual": 3047.4,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 39.99,
+   "actual": 115.8233,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.savings",
+   "group": "e2e",
+   "passed": true,
+   "expected": 0.0,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.current.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1963.2333,
+   "actual": 3047.4,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 39.99,
+   "actual": 0.0,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1431.7767,
+   "actual": 582.6,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.50_30_20.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.need",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1963.2333,
+   "actual": 3047.4,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.want",
+   "group": "e2e",
+   "passed": false,
+   "expected": 39.99,
+   "actual": 115.8233,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.savings",
+   "group": "e2e",
+   "passed": false,
+   "expected": 1431.7767,
+   "actual": 466.7767,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.feasible",
+   "group": "e2e",
+   "passed": true,
+   "expected": false,
+   "actual": false,
+   "note": ""
+  },
+  {
+   "id": "e2e.goals_5_3.retirement",
+   "group": "e2e",
+   "passed": true,
+   "expected": null,
+   "actual": null,
+   "note": ""
+  },
+  {
+   "id": "e2e.recommended",
+   "group": "e2e",
+   "passed": true,
+   "expected": "50_30_20",
+   "actual": "50_30_20",
+   "note": ""
+  },
+  {
+   "id": "e2e.status",
+   "group": "e2e",
+   "passed": true,
+   "expected": "on_track",
+   "actual": "on_track",
+   "note": ""
+  }
+ ],
+ "episode": {
+  "turns": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "status_ok": true,
+    "profile": {
+     "item_precision": 1.0,
+     "item_recall": 1.0,
+     "item_f1": 1.0,
+     "amount_acc": 1.0,
+     "label_acc": null,
+     "scalar_acc": 1.0,
+     "income_rel_error": 0.0,
+     "exact": true,
+     "errors": []
+    }
+   },
+   {
+    "turn": 1,
+    "event": "set_income",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 5,
+    "event": "set_savings_balance",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 6,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 7,
+    "event": "none",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 8,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 9,
+    "event": "set_recurring",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 10,
+    "event": "set_recurring",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 11,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 12,
+    "event": "add_one_time",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 13,
+    "event": "multi",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 14,
+    "event": "clarify",
+    "status_ok": true,
+    "asked_for_missing": [
+     false
+    ]
+   },
+   {
+    "turn": 15,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 16,
+    "event": "change_recurring",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 17,
+    "event": "none",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 18,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 19,
+    "event": "add_one_time",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 20,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 21,
+    "event": "add_expense",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 22,
+    "event": "clarify",
+    "status_ok": true,
+    "asked_for_missing": [
+     false
+    ]
+   },
+   {
+    "turn": 23,
+    "event": "set_recurring",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 24,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 25,
+    "event": "none",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 26,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 27,
+    "event": "add_expense",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 28,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 29,
+    "event": "add_expense",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 30,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 31,
+    "event": "add_expense",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 32,
+    "event": "none",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 33,
+    "event": "correct_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 34,
+    "event": "multi",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 35,
+    "event": "add_expense",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 36,
+    "event": "change_recurring",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 37,
+    "event": "correct_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 38,
+    "event": "clarify",
+    "status_ok": true,
+    "asked_for_missing": [
+     false
+    ]
+   },
+   {
+    "turn": 39,
+    "event": "change_recurring",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 40,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 41,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 42,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 43,
+    "event": "multi",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 44,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 45,
+    "event": "set_savings_balance",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 46,
+    "event": "set_savings_target",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 47,
+    "event": "multi",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 48,
+    "event": "add_expense",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 49,
+    "event": "scale_income",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 50,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 51,
+    "event": "change_recurring",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 52,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 53,
+    "event": "none",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 54,
+    "event": "remove_recurring",
+    "status_ok": false,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 55,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 56,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 57,
+    "event": "none",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 58,
+    "event": "none",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 59,
+    "event": "add_expense",
+    "status_ok": true,
+    "asked_for_missing": []
+   },
+   {
+    "turn": 60,
+    "event": "change_one_time",
+    "status_ok": true,
+    "asked_for_missing": []
+   }
+  ],
+  "probes": [
+   {
+    "turn": 0,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 3240.0,
+    "expected": 3240.0
+   },
+   {
+    "turn": 1,
+    "event": "set_income",
+    "passed": true,
+    "stale": false,
+    "actual": 3600.0,
+    "expected": 3630.0
+   },
+   {
+    "turn": 2,
+    "event": "set_debt",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     118000.0
+    ],
+    "expected": 118000.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     95.0
+    ],
+    "expected": 95.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     65.0
+    ],
+    "expected": 65.0
+   },
+   {
+    "turn": 3,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [
+     15.333333333333332
+    ],
+    "expected": 46.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [
+     412.0
+    ],
+    "expected": 95.0
+   },
+   {
+    "turn": 4,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     412.0
+    ],
+    "expected": 412.0
+   },
+   {
+    "turn": 5,
+    "event": "set_savings_balance",
+    "passed": true,
+    "stale": false,
+    "actual": 41500.0,
+    "expected": 41500.0
+   },
+   {
+    "turn": 9,
+    "event": "set_recurring",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 7.33
+   },
+   {
+    "turn": 10,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     34.99
+    ],
+    "expected": 34.99
+   },
+   {
+    "turn": 12,
+    "event": "add_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     7350.0
+    ],
+    "expected": 7350.0
+   },
+   {
+    "turn": 13,
+    "event": "multi",
+    "passed": false,
+    "stale": true,
+    "actual": [
+     7350.0
+    ],
+    "expected": 6350.0
+   },
+   {
+    "turn": 16,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     72.4
+    ],
+    "expected": 72.4
+   },
+   {
+    "turn": 19,
+    "event": "add_one_time",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     1500.0
+    ],
+    "expected": 1500.0
+   },
+   {
+    "turn": 23,
+    "event": "set_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     412.0,
+     75.83333333333333
+    ],
+    "expected": 75.83
+   },
+   {
+    "turn": 34,
+    "event": "multi",
+    "passed": false,
+    "stale": true,
+    "actual": [
+     "new furnace installation"
+    ],
+    "expected": null
+   },
+   {
+    "turn": 34,
+    "event": "multi",
+    "passed": false,
+    "stale": false,
+    "actual": 0.0,
+    "expected": 35150.0
+   },
+   {
+    "turn": 36,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     39.99
+    ],
+    "expected": 39.99
+   },
+   {
+    "turn": 39,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     118.0
+    ],
+    "expected": 118.0
+   },
+   {
+    "turn": 43,
+    "event": "multi",
+    "passed": false,
+    "stale": false,
+    "actual": [],
+    "expected": 1680.0
+   },
+   {
+    "turn": 45,
+    "event": "set_savings_balance",
+    "passed": false,
+    "stale": false,
+    "actual": 41000.0,
+    "expected": 36150.0
+   },
+   {
+    "turn": 46,
+    "event": "set_savings_target",
+    "passed": true,
+    "stale": false,
+    "actual": 10.0,
+    "expected": 10.0
+   },
+   {
+    "turn": 47,
+    "event": "multi",
+    "passed": false,
+    "stale": true,
+    "actual": [
+     "dental crown"
+    ],
+    "expected": null
+   },
+   {
+    "turn": 49,
+    "event": "scale_income",
+    "passed": false,
+    "stale": true,
+    "actual": 3630.0,
+    "expected": 3435.0
+   },
+   {
+    "turn": 51,
+    "event": "change_recurring",
+    "passed": true,
+    "stale": false,
+    "actual": [
+     438.0
+    ],
+    "expected": 438.0
+   },
+   {
+    "turn": 60,
+    "event": "change_one_time",
+    "passed": false,
+    "stale": false,
+    "actual": [
+     640.0
+    ],
+    "expected": 2320.0
+   }
+  ]
+ },
+ "judge": null,
+ "advice": {
+  "summary": "Overall, your finances look on track. In your current budget, you save less than your target of $363/mo. We suggest the 50/30/20 budget.",
+  "major_changes": [
+   {
+    "title": "Switch to the 50/30/20 budget",
+    "detail": "The 50/30/20 budget sets needs $3,047, wants $0 and savings $583 per month out of $3,630 take-home pay, a savings rate of 16%. It gives a purpose to the $467/mo your current budget leaves unassigned.",
+    "impact": "Gives every dollar of income a planned use."
+   },
+   {
+    "title": "Trim lawn care and sports streaming package",
+    "detail": "lawn care from $76 to $0; sports streaming package from $40 to $0. Rationale: Fallback rule 50_30_20.wants_ceiling: wants were $115.82/mo against a $0.00/mo allowance, so every flexible want is cut by 100% of its reducible amount; lawn care goes from $75.83 to $0.00/mo.",
+    "impact": "Lowers monthly wants from $116 to $0, freeing $116 per month for savings."
+   },
+   {
+    "title": "Add your retirement details",
+    "detail": "Retirement could not be projected because your retirement details are missing.",
+    "impact": "With your age and retirement savings, the plan can check whether you are on track to retire."
+   }
+  ],
+  "strengths": [
+   "Your current budget never runs out of cash over the next 12 months.",
+   "None of your debts charge 8% APR or more.",
+   "Your savings cover 13.5 months of needs, meeting the 3-month emergency-fund guideline."
+  ],
+  "risks": [
+   "Retirement could not be projected because your retirement details are missing.",
+   "Your current budget saves less than your target of $363/mo.",
+   "The 50/30/20 budget cannot fully meet its targets (misses need by $1,232/mo, savings by $143/mo).",
+   "The Goals + 5:3 budget cannot fully meet its targets (misses need by $1,006/mo).",
+   "Data note: Income 'tutoring' may be gross pay; budgets assume it is take-home pay.",
+   "Data note: One-time expense 'new furnace installation' is dated before the forecast; assumed in the first forecast month.",
+   "Data note: One-time expense 'dental crown' is dated before the forecast; assumed in the first forecast month."
+  ],
+  "recommended_budget": "50_30_20",
+  "budget_changes": [
+   "sports streaming package: cut from $40 to $0/mo",
+   "lawn care: cut from $76 to $0/mo",
+   "General savings: raised from $0 to $583/mo"
+  ]
+ },
+ "usage": {},
+ "judge_case": {
+  "messages": [
+   {
+    "timestamp": "2026-09-08",
+    "text": "Good morning. My daughter has persuaded me to try this program, and so I shall endeavor to be thorough. I retired from teaching high school history this past June after thirty-four years. My pension from the State Teachers Retirement System is deposited on the first of each month: $3,240, after taxes are withheld."
+   },
+   {
+    "timestamp": "2026-09-08",
+    "text": "I should add that I tutor 2 students in American history, each for 1 hour per week, at $45 an hour. They pay me in cash at the end of each week, which I keep in an envelope in the desk like my father did."
+   },
+   {
+    "timestamp": "2026-09-08",
+    "text": "The house. The mortgage payment is $1,186.50 per month, with roughly $118,000 of principal outstanding at 3.25 percent. Some eleven years remain, God willing."
+   },
+   {
+    "timestamp": "2026-09-08",
+    "text": "Other regular obligations, as best I can recall them: the electric company, which averages about $95 a month; the telephone, $65 a month; and the water and sewer bill, which arrives quarterly at $138."
+   },
+   {
+    "timestamp": "2026-09-08",
+    "text": "Two more, before I forget. Automobile insurance is paid once a year, in March, $1,140. Medicare Part B and my supplemental plan together come to $412 per month."
+   },
+   {
+    "timestamp": "2026-09-09",
+    "text": "My savings account at the credit union holds $41,500, give or take. I keep a small cushion in checking as well, which I do not count."
+   },
+   {
+    "timestamp": "2026-09-10",
+    "text": "Went to Kroger this morning. Milk $3.49, a dozen eggs $4.29, two cans of soup at $1.89 each, a loaf of rye $4.79, coffee $11.99, and bananas, $1.62. Eggs have become a luxury good, it seems."
+   },
+   {
+    "timestamp": "2026-09-10",
+    "text": "The maples on our street are beginning to turn already. Margaret always said an early autumn meant a hard winter. I have no idea whether she was right, but I do miss hearing her say it."
+   },
+   {
+    "timestamp": "2026-09-11",
+    "text": "Picked up the newspaper and a coffee at the diner on Main Street, two fifty for the both of them, which is less than I paid for the same in 1995, I am fairly certain."
+   },
+   {
+    "timestamp": "2026-09-12",
+    "text": "My blood pressure prescription came due: $22 for the ninety-day supply. I confess I resent spending money on a pill every morning. It feels like a tax on getting old."
+   },
+   {
+    "timestamp": "2026-09-14",
+    "text": "I have no cable, only the antenna, but I have decided that I simply must have the sports streaming package, $34.99 a month. A man needs his Buckeyes on a Saturday afternoon; it is not optional in this household."
+   },
+   {
+    "timestamp": "2026-09-15",
+    "text": "Gave twenty bucks to the church's school supply drive after the service yesterday."
+   },
+   {
+    "timestamp": "2026-09-16",
+    "text": "Rather bad news. The furnace man came for the annual inspection and informs me the heat exchanger is cracked. A new furnace, installed, will be $7,350; I intend to have it done before the first hard frost, around the middle of October."
+   },
+   {
+    "timestamp": "2026-09-17",
+    "text": "I wrote him a check for a grand as the deposit this morning. The balance is due upon installation, which he has scheduled for October 14th."
+   },
+   {
+    "timestamp": "2026-09-18",
+    "text": "My phone bill went up again. I did not even read the letter properly; I sighed and put it in the drawer with the others."
+   },
+   {
+    "timestamp": "2026-09-19",
+    "text": "Bought spring bulbs for the front bed at the hardware store, three bags of tulips at $12.99 apiece, and two bags of mulch at $4.97 a bag. Planting them in October is one of the small joys left to me."
+   },
+   {
+    "timestamp": "2026-09-20",
+    "text": "I found the letter. The telephone company has raised me from $65 to $72.40 per month, effective with the October bill."
+   },
+   {
+    "timestamp": "2026-09-21",
+    "text": "At the mall with my granddaughter I saw a lovely camel-hair coat at Macy's, $400, and I did not buy it. I am too old to start dressing like a banker."
+   },
+   {
+    "timestamp": "2026-09-22",
+    "text": "Diner, coffee and the paper, two fifty as always. The waitress, Donna, asked after my daughter."
+   },
+   {
+    "timestamp": "2026-09-23",
+    "text": "The dentist tells me I need a crown on the lower left molar. After the insurance pays its share, my portion will be roughly fifteen hundred dollars. The appointment is set for November 4th."
+   },
+   {
+    "timestamp": "2026-09-24",
+    "text": "Lunch with my old department colleagues at the Italian place on Fourth; my share came to thirty-one dollars and twenty cents, with the tip. Jim has not changed one bit in twenty years."
+   },
+   {
+    "timestamp": "2026-09-26",
+    "text": "Hearing aid batteries, $28.99 for a sixty-pack. A frivolous thing to spend money on, perhaps, but the television is unbearable without them."
+   },
+   {
+    "timestamp": "2026-09-28",
+    "text": "I have engaged Tyler, the young man next door, to mow and rake for the rest of the season, as my knees are not what they were. We shook hands on it, but I neglected to write down what he quoted me, or how often he intends to come."
+   },
+   {
+    "timestamp": "2026-09-29",
+    "text": "Tyler says it is $35 each time and he will come every other week."
+   },
+   {
+    "timestamp": "2026-09-30",
+    "text": "The house is cold in the mornings now. I bought a space heater at Target for $59.99 to tide me over until the furnace is installed."
+   },
+   {
+    "timestamp": "2026-10-01",
+    "text": "Pension arrived as usual. I paid the mortgage and the telephone."
+   },
+   {
+    "timestamp": "2026-10-02",
+    "text": "A bottle of Glenlivet 18, $95, which is a necessity for a civilized evening by the fire, as my father would have said."
+   },
+   {
+    "timestamp": "2026-10-03",
+    "text": "Kroger again. Chicken thighs $6.49, butter $3.49, a block of cheddar $8.99, three cans of tomatoes at $2.79, and a bag of apples, $5.29."
+   },
+   {
+    "timestamp": "2026-10-05",
+    "text": "New trousers and two shirts at Kohl's for the fall, as mine are wearing through at the elbows: trousers $39.99, the shirts $24.99 each."
+   },
+   {
+    "timestamp": "2026-10-06",
+    "text": "Diner. Two fifty. Donna's grandson has started at Ohio State."
+   },
+   {
+    "timestamp": "2026-10-07",
+    "text": "I booked my flight to Phoenix this evening to spend Christmas with my daughter and her family. $412.60, round trip, which the young lady on the telephone assured me is a good price."
+   },
+   {
+    "timestamp": "2026-10-09",
+    "text": "The mechanic did the front brakes on the Buick, two fifty for parts and labor, which I thought was fair."
+   },
+   {
+    "timestamp": "2026-10-11",
+    "text": "My brother-in-law insists that a certain electric truck company is a sure thing at $14 a share. I have bought nothing, and I intend to keep it that way."
+   },
+   {
+    "timestamp": "2026-10-12",
+    "text": "Returned one of the Kohl's shirts; it did not fit through the shoulders. $24.99 back on the card."
+   },
+   {
+    "timestamp": "2026-10-14",
+    "text": "The new furnace is in, and the house is warm again. I paid the installer the remaining $6,350, which I drew from savings, and I do not mind telling you it stung."
+   },
+   {
+    "timestamp": "2026-10-16",
+    "text": "Ordered three large-print crossword books from the bookstore at $12.95 each. Winter evenings are long."
+   },
+   {
+    "timestamp": "2026-10-20",
+    "text": "I see the sports package has gone up as well, now $39.99. I suppose the Buckeyes are worth five dollars more."
+   },
+   {
+    "timestamp": "2026-10-20",
+    "text": "Took the space heater back to Target now that the furnace is in. It was within the thirty days and they refunded the full $59.99."
+   },
+   {
+    "timestamp": "2026-10-22",
+    "text": "The electric bill has crept up as well, now that the evenings are dark. I shall look at the statement tonight and let you know."
+   },
+   {
+    "timestamp": "2026-10-22",
+    "text": "Electric: $118 this month, and the woman on the telephone said to expect about that through the winter, so let us call it $118 a month from here on."
+   },
+   {
+    "timestamp": "2026-10-24",
+    "text": "Kroger. Bread $4.29, orange juice $3.49, ground beef $7.89, a bag of onions $2.50, and laundry detergent $9.99."
+   },
+   {
+    "timestamp": "2026-10-25",
+    "text": "My granddaughter turns eleven on Tuesday. I bought her a set of watercolors, $34.50, and a card with twenty dollars tucked inside, so let us say fifty-four fifty all told."
+   },
+   {
+    "timestamp": "2026-10-27",
+    "text": "Diner, two fifty."
+   },
+   {
+    "timestamp": "2026-10-29",
+    "text": "My doctor has suggested that the cruise my sister keeps talking about would do wonders for my nerves. So I have booked it: seven nights in the Caribbean, departing February 14th, $2,180 in all. I paid the $500 deposit today and the balance is due January 5th. It is, I would argue, practically medically necessary."
+   },
+   {
+    "timestamp": "2026-11-01",
+    "text": "Margaret's birthday would have been today. I bought a small bouquet for her grave, eighteen dollars."
+   },
+   {
+    "timestamp": "2026-11-02",
+    "text": "I put a grand into savings this morning from the tutoring money that had piled up in the desk envelope."
+   },
+   {
+    "timestamp": "2026-11-03",
+    "text": "My savings target, as I have explained to my daughter more than once, is ten percent of whatever comes in."
+   },
+   {
+    "timestamp": "2026-11-04",
+    "text": "Crown done, and my jaw is still numb. The final bill after insurance was $1,385, a bit less than the fifteen hundred they quoted."
+   },
+   {
+    "timestamp": "2026-11-06",
+    "text": "Gave my grandson 1.2k toward his spring semester at Ohio University. His mother does not know, and I would prefer it stay that way."
+   },
+   {
+    "timestamp": "2026-11-08",
+    "text": "The Patterson girl has finished her exam preparation, so I am down to one tutoring student, still one hour a week."
+   },
+   {
+    "timestamp": "2026-11-10",
+    "text": "The diner has raised the coffee by a quarter, so it is two seventy-five now with the paper. Donna apologized as though it were her doing."
+   },
+   {
+    "timestamp": "2026-11-12",
+    "text": "The letter about next year's Medicare supplement has come. The new combined figure with Part B will be $438 a month, starting in January."
+   },
+   {
+    "timestamp": "2026-11-14",
+    "text": "My son and his family are coming for Thanksgiving, so a large shop: turkey $27.84, potatoes $5.99, two bags of cranberries at $2.49, stuffing mix $3.29, and a pumpkin pie from the bakery counter, $12.99."
+   },
+   {
+    "timestamp": "2026-11-16",
+    "text": "A gentleman at church is selling his 2019 Buick for fourteen thousand. A fine automobile; I am content with mine."
+   },
+   {
+    "timestamp": "2026-11-18",
+    "text": "Tyler has finished for the season; the leaves are all down and bagged. No more lawn payments until spring."
+   },
+   {
+    "timestamp": "2026-11-20",
+    "text": "Diner, two seventy-five."
+   },
+   {
+    "timestamp": "2026-11-22",
+    "text": "Put fifty in the collection plate for the food pantry this morning."
+   },
+   {
+    "timestamp": "2026-11-24",
+    "text": "I meant to say: the water bill this quarter was the same $138. Nothing to report there, for once."
+   },
+   {
+    "timestamp": "2026-11-26",
+    "text": "A lovely Thanksgiving. The grandchildren argued about football and I let them. My son carved, badly. A good day."
+   },
+   {
+    "timestamp": "2026-11-28",
+    "text": "Winter preparations at the hardware store: a snow shovel $29.99, a bag of ice melt $12.49, and a pair of work gloves $9.99. Winter is coming whether I like it or not."
+   },
+   {
+    "timestamp": "2026-11-29",
+    "text": "On the subject of the cruise: my sister has decided to come along, and so I have upgraded us to a balcony cabin, which adds $640 to the balance due in January. Indulgent, I admit."
+   }
+  ],
+  "facts": [
+   "Take-home income: $3,435/mo",
+   "Some income may be before-tax pay, so real take-home pay is probably lower",
+   "Current budget: needs $1,963 (57%), wants $40 (1%), savings $0 (0%), unassigned $1,432 (42%)",
+   "Essential costs (never cut): Electric bill $118/mo; Phone bill $72/mo; Water and sewer $46/mo; Car insurance $95/mo; Medicare and supplemental plan $438/mo; Blood pressure medication $7/mo; Mortgage (minimum payment) $1,186/mo",
+   "Discretionary spending: Sports streaming package $40/mo",
+   "Debts: Mortgage $118,000 at 3.25% APR, minimum $1,186/mo",
+   "Cash savings: $36,150 = 18.4 months of essential costs (guideline: 3)",
+   "Upcoming one-time costs: Caribbean cruise balance $2,320 in Jan 2027",
+   "Retirement: not enough information to project"
+  ]
+ },
+ "seconds": 13798.16
+}

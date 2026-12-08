@@ -1,0 +1,7670 @@
+{
+ "id": "long-07_pre_retiree",
+ "source": "handwritten",
+ "archetype": "long_pre_retiree",
+ "tags": [
+  "long"
+ ],
+ "description": "Long diary scenario 07_pre_retiree (47 turns)",
+ "seed": null,
+ "turns": [
+  {
+   "timestamp": "2026-06-08T09:15:00",
+   "text": "Good morning. My daughter set this up for me and suggested I tell it everything, so I will try. I am 58 years old and I have been a civil engineer with the county for twenty-six years. My wife Carol and I have been talking seriously about retirement, and my plan is to retire at 63. My take-home pay is $3,920 every other Friday.",
+   "event": "multi",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-08T09:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": null,
+     "monthly_contribution": null,
+     "target": null,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "derived.income_monthly",
+     "expected": 8493.33,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_income My salary (net)"
+    },
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "retirement.current_age",
+     "expected": 58.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_retirement current_age"
+    },
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "retirement.target_retirement_age",
+     "expected": 63.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_retirement target_retirement_age"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-06-08T09:40:00",
+   "text": "As for the retirement accounts: my 401(k) was $612,400 on the last statement, and I have a Roth IRA with $148,750 in it. I put $2,000 a month into the 401(k). The county also matches 4 percent, but I have never counted the match in my own figures and I would rather not start now.",
+   "event": "set_retirement",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-08T09:40:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": null,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "retirement.current_balance",
+     "expected": 761150.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_retirement current_balance"
+    },
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "retirement.monthly_contribution",
+     "expected": 2000.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_retirement monthly_contribution"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-06-09T19:30:00",
+   "text": "We still have a little left on the house. The balance is about $21,300 at 3.25 percent. The monthly payment is $1,850; $1,240 of that is principal and interest and $610 goes into escrow for the property taxes and the homeowners insurance. We refinanced in 2012 and I have never regretted it.",
+   "event": "multi",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-09T19:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": null,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "debts",
+     "match": [
+      "mortgage"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 21300.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_debt Mortgage"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "mortgage",
+      "escrow",
+      "property",
+      "tax",
+      "homeowners",
+      "insurance"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 610.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Mortgage escrow (property tax + homeowners insurance)"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-06-09T19:45:00",
+   "text": "Our homeowners association dues are $375 a quarter. That covers the common areas and the snow plowing, which at my age I am more grateful for every winter.",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-09T19:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": null,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "hoa",
+      "dues"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 125.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring HOA dues"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-06-10T08:20:00",
+   "text": "The other regular bills, as best I can reckon them. Utilities run about $290 a month. Phone and internet are $140. Cable television is $118, which Carol says is robbery, and she is right. Groceries come to roughly $850 a month for the two of us, more when the grandchildren visit. Car insurance I pay once a year, in March, $1,580 for both cars.",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-10T08:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": null,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "utilities"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 290.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Utilities"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "phone",
+      "internet"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 140.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Phone and internet"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "cable"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 118.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Cable TV"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "groceries"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 850.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Groceries"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "car",
+      "insurance"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 131.67,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Car insurance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-06-10T20:10:00",
+   "text": "Medications. Between my blood pressure pill, my statin, and Carol's thyroid medication, we pay about $85 a month out of pocket.",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-10T20:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": null,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "prescription",
+      "medications"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 85.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Prescription medications"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-06-11T18:00:00",
+   "text": "Savings outside of retirement: $42,600 in our savings account at the credit union, and two CDs of $25,000 each that mature next spring.",
+   "event": "set_savings_balance",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-11T18:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": null,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "current_savings_balance",
+     "expected": 92600.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_savings_balance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-06-12T09:05:00",
+   "text": "Our advisor at the credit union suggested we aim for $1.6 million in the retirement accounts by the time I stop working. That number sounded enormous to me when she said it, but she walked us through it.",
+   "event": "set_retirement",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-12T09:05:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "retirement.target",
+     "expected": 1600000.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_retirement target"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-06-13T16:30:00",
+   "text": "We spent the afternoon at our grandson's T-ball game. He hit the ball off the tee on the fourth try and ran to third base instead of first. Everyone cheered anyway, which I think is the right approach to T-ball.",
+   "event": "none",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-13T16:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-06-15T18:45:00",
+   "text": "Every month we put $50 into a savings account for each of our 3 grandchildren. It isn't much, but my own grandfather did the same for me and I remember what it meant.",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-15T18:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "grandchildren",
+      "savings",
+      "gifts"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 150.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Grandchildren's savings gifts"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-06-17T12:10:00",
+   "text": "Had lunch with two fellows I used to work with in the roads division. My share was $34.80.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-17T12:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-06-19T10:00:00",
+   "text": "Filled the truck this morning, $58.40.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-19T10:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-06-21T20:30:00",
+   "text": "I should mention that we pledge $200 a month to our church. We have done so for many years and do not intend to stop.",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-21T20:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "church",
+      "pledge"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 200.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Church pledge"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-06-23T11:15:00",
+   "text": "Carol turns 65 on October 14th, so she will go onto Medicare on November 1st and come off my county health plan. We have been comparing supplemental policies. The Medigap Plan G quote we like is $168 a month, and a Part D drug plan would be about $32 a month. Both would start November 1st.",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-23T11:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "carol",
+      "medigap"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 168.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Carol's Medigap Plan G"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "carol",
+      "part",
+      "drug"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 32.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Carol's Part D drug plan"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-06-25T19:00:00",
+   "text": "Carol worked twenty years at the gas company before she stayed home with her mother, and she has a pension from them. It begins December 1st: $2,310 a month before taxes.",
+   "event": "set_income",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-25T19:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "derived.income_monthly",
+     "expected": 10803.33,
+     "expected_text": null,
+     "stale": 8493.33,
+     "rel_tol": 0.01,
+     "note": "set_income Carol's pension"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-06-27T14:00:00",
+   "text": "Carol and I went to the garden center and came home with tomato plants, two hydrangeas, and a bag of mulch that nearly put my back out. $112.75.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-27T14:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-06-30T10:30:00",
+   "text": "We have finally decided to take the Alaska cruise we have been talking about for twenty years. It sails next June 14th. The travel agent estimates $9,800 for the two of us, all in.",
+   "event": "add_one_time",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-06-30T10:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 9800.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "one_time_expenses",
+     "match": [
+      "alaska",
+      "cruise"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 9800.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "add_one_time Alaska cruise"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-07-02T08:50:00",
+   "text": "New glasses. Progressive lenses, since apparently my arms are no longer long enough. $420 after the vision insurance paid its part.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-07-02T08:50:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 9800.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-07-05T21:10:00",
+   "text": "Fourth of July at our daughter's house yesterday. All three grandchildren, a lot of hot dogs, and fireworks the neighbors set off that I suspect were not entirely legal. I brought my potato salad, as is my duty.",
+   "event": "none",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-07-05T21:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 9800.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-07-08T13:40:00",
+   "text": "Gas, $61.20.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-07-08T13:40:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3920.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 9800.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2000.0,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-07-10T19:20:00",
+   "text": "I met with HR today and raised my 401(k) contribution to the maximum, including the catch-up contribution they allow after age 50. For 2026 that is $24,500 plus $8,000, so $32,500 a year, or about $2,708 a month. They estimate my take-home pay will go down by about $245 a paycheck.",
+   "event": "multi",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-07-10T19:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 9800.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "retirement.monthly_contribution",
+     "expected": 2708.33,
+     "expected_text": null,
+     "stale": 2000.0,
+     "rel_tol": 0.01,
+     "note": "set_retirement monthly_contribution"
+    },
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "derived.income_monthly",
+     "expected": 10272.5,
+     "expected_text": null,
+     "stale": 10803.33,
+     "rel_tol": 0.01,
+     "note": "scale_income My salary (net)"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-07-13T11:30:00",
+   "text": "Thirty-four years married as of yesterday. We went to the Italian place where we had our first date, which has changed owners three times but still has the same booths. $96.40 with the tip.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-07-13T11:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 9800.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-07-16T09:20:00",
+   "text": "Our granddaughter turns seven on Saturday. We bought her the art set she has been asking about, $75.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-07-16T09:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 9800.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-07-19T17:45:00",
+   "text": "The lawn mower would not start, so I took it to the small engine shop. $86 for a new carburetor and a tune-up. I could have done it myself thirty years ago.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-07-19T17:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 9800.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-07-22T20:00:00",
+   "text": "The homeowners association voted on a dues increase at last night's meeting. I left before the end, and the treasurer has not sent out the new figures yet.",
+   "event": "clarify",
+   "expected_status": "needs_clarification",
+   "expected_missing": [
+    "amount"
+   ],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-07-22T20:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 9800.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-07-24T10:15:00",
+   "text": "Gas, $57.90.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-07-24T10:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 375.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 9800.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-07-27T19:30:00",
+   "text": "The HOA letter came. Dues go from $375 to $410 a quarter starting October 1st. They are repaving the pool deck, which I have never once used.",
+   "event": "change_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-07-27T19:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 9800.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "hoa",
+      "dues"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 136.67,
+     "expected_text": null,
+     "stale": 125.0,
+     "rel_tol": 0.01,
+     "note": "change_recurring HOA dues"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-07-30T15:00:00",
+   "text": "Carol talked me into a balcony cabin for the cruise. I did not need much talking. The new total is $11,200 instead of $9,800.",
+   "event": "change_one_time",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-07-30T15:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 761150.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "one_time_expenses",
+     "match": [
+      "alaska",
+      "cruise"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 11200.0,
+     "expected_text": null,
+     "stale": 9800.0,
+     "rel_tol": 0.01,
+     "note": "change_one_time Alaska cruise"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-08-03T09:45:00",
+   "text": "The market has had a poor few weeks. As of Friday the 401(k) is $588,900 and the Roth is $141,200. I know I am not supposed to look, but I looked.",
+   "event": "set_retirement",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-08-03T09:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "retirement.current_balance",
+     "expected": 730100.0,
+     "expected_text": null,
+     "stale": 761150.0,
+     "rel_tol": 0.01,
+     "note": "set_retirement current_balance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-08-05T18:20:00",
+   "text": "Carol reminded me tonight that we lived through 2000 and 2008 and came out fine both times. She is usually right about these things. I am going to try to check the accounts once a month and no more.",
+   "event": "none",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-08-05T18:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Mortgage escrow (property tax + homeowners insurance)",
+      "amount": 610.0,
+      "frequency": "monthly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 21300.0,
+      "apr": 3.25,
+      "minimum_payment": 1240.0,
+      "effective_date": null
+     }
+    ],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 92600.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-08-14T10:30:00",
+   "text": "We paid off the house this morning. The payoff amount was $19,412.18, and we took it out of the savings account. Carol baked a cake that says FREE AND CLEAR on it in blue icing. I have to admit I got a little choked up.",
+   "event": "multi",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-08-14T10:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 73187.82
+   },
+   "probes": [
+    {
+     "kind": "item_absent",
+     "in_list": "debts",
+     "match": [
+      "mortgage"
+     ],
+     "field": null,
+     "path": null,
+     "expected": null,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "remove_debt Mortgage"
+    },
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "current_savings_balance",
+     "expected": 73187.82,
+     "expected_text": null,
+     "stale": 92600.0,
+     "rel_tol": 0.01,
+     "note": "set_savings_balance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-08-17T19:10:00",
+   "text": "Now that there is no escrow, we pay the property tax and the homeowners insurance ourselves. The county bills the property tax once a year, due in November: $5,640. The insurance renews every February, $1,680 for the year.",
+   "event": "set_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-08-17T19:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 73187.82
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "property",
+      "tax"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 470.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Property tax"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "homeowners",
+      "insurance"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 140.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Homeowners insurance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-08-20T12:00:00",
+   "text": "Lunch at the diner by the courthouse, $28.60.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-08-20T12:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 73187.82
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-08-23T09:30:00",
+   "text": "Gas, $59.75.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-08-23T09:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 63,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 73187.82
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-08-26T18:00:00",
+   "text": "Carol and I talked it over at length. Between the dip in the accounts, the cruise, and the fact that I honestly still enjoy my work, I am going to retire at 64 instead of 63. One more year. It feels like the sensible thing.",
+   "event": "set_retirement",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-08-26T18:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 150.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 64,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 73187.82
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "retirement.target_retirement_age",
+     "expected": 64.0,
+     "expected_text": null,
+     "stale": 63.0,
+     "rel_tol": 0.01,
+     "note": "set_retirement target_retirement_age"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-08-29T16:40:00",
+   "text": "With the mortgage gone, we are raising the grandchildren's accounts to $75 each a month.",
+   "event": "change_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-08-29T16:40:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 225.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 64,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 73187.82
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "grandchildren",
+      "savings",
+      "gifts"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 225.0,
+     "expected_text": null,
+     "stale": 150.0,
+     "rel_tol": 0.01,
+     "note": "change_recurring Grandchildren's savings gifts"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-01T10:00:00",
+   "text": "Savings account plus the CDs now come to $74,850, after the house payoff.",
+   "event": "set_savings_balance",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-09-01T10:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 225.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 64,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 74850.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "current_savings_balance",
+     "expected": 74850.0,
+     "expected_text": null,
+     "stale": 73187.82,
+     "rel_tol": 0.01,
+     "note": "set_savings_balance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-03T14:30:00",
+   "text": "Saw the doctor for my annual physical. The $40 copay surprised me because I thought it was covered.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-09-03T14:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 85.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 225.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 64,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 74850.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-05T11:20:00",
+   "text": "Good news from the pharmacy: my blood pressure medication has a generic now. Our medications should come to about $62 a month instead of $85.",
+   "event": "change_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-09-05T11:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 62.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 225.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 64,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 74850.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "prescription",
+      "medications"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 62.0,
+     "expected_text": null,
+     "stale": 85.0,
+     "rel_tol": 0.01,
+     "note": "change_recurring Prescription medications"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-08T19:00:00",
+   "text": "Our son called to say he has taken a job in Denver. We are happy for him, though it means the grandchildren will be a plane ride away instead of a twenty-minute drive. Carol is already looking at flights for Thanksgiving.",
+   "event": "none",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-09-08T19:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 62.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 225.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 64,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 74850.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-10T09:40:00",
+   "text": "Gas, $56.30.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-09-10T09:40:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Cable TV",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "subscriptions",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 62.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 225.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 64,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 74850.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-12T18:15:00",
+   "text": "We finally cancelled the cable. Carol was right all along. We will watch the ball games at our daughter's house.",
+   "event": "remove_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-09-12T18:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 62.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 225.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 64,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 74850.0
+   },
+   "probes": [
+    {
+     "kind": "item_absent",
+     "in_list": "recurring_expenses",
+     "match": [
+      "cable"
+     ],
+     "field": null,
+     "path": null,
+     "expected": null,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "remove_recurring Cable TV"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-15T20:30:00",
+   "text": "We made a donation of $250 to the hospice that cared for my mother in her last months. They were very good to her.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-09-15T20:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 62.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 225.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 168.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 64,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 74850.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-18T13:00:00",
+   "text": "Carol found a different insurer offering the same Medigap Plan G for $159 a month instead of $168. Same coverage, so she is going with that one. Still starting November 1st.",
+   "event": "change_recurring",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-09-18T13:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 62.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 225.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 159.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 64,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 74850.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "carol",
+      "medigap"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 159.0,
+     "expected_text": null,
+     "stale": 168.0,
+     "rel_tol": 0.01,
+     "note": "change_recurring Carol's Medigap Plan G"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-21T11:45:00",
+   "text": "Oil change and tire rotation on the truck, $79.95.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-09-21T11:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 62.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 225.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 159.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 64,
+     "current_balance": 730100.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 74850.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-24T19:30:00",
+   "text": "My once-a-month look at the accounts: the 401(k) has come back up to $604,300 and the Roth is at $145,900. I turn 59 at the end of October, which my granddaughter finds hilarious.",
+   "event": "set_retirement",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-09-24T19:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 62.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 225.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 159.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 64,
+     "current_balance": 750200.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 74850.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "retirement.current_balance",
+     "expected": 750200.0,
+     "expected_text": null,
+     "stale": 730100.0,
+     "rel_tol": 0.01,
+     "note": "set_retirement current_balance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-26T10:15:00",
+   "text": "We took the whole family out for brunch before our son leaves for Denver. Eleven of us. $214.60, and worth every cent.",
+   "event": "add_expense",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "07_pre_retiree",
+     "as_of": "2026-09-26T10:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "My salary (net)",
+      "amount": 3675.0,
+      "frequency": "biweekly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Carol's pension",
+      "amount": 2310.0,
+      "frequency": "monthly",
+      "is_net": false,
+      "effective_date": "2026-12-01"
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "HOA dues",
+      "amount": 410.0,
+      "frequency": "quarterly",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Utilities",
+      "amount": 290.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone and internet",
+      "amount": 140.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Groceries",
+      "amount": 850.0,
+      "frequency": "monthly",
+      "category": "groceries",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1580.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Prescription medications",
+      "amount": 62.0,
+      "frequency": "monthly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Grandchildren's savings gifts",
+      "amount": 225.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Church pledge",
+      "amount": 200.0,
+      "frequency": "monthly",
+      "category": "gifts_donations",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Carol's Medigap Plan G",
+      "amount": 159.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Carol's Part D drug plan",
+      "amount": 32.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-11-01"
+     },
+     {
+      "name": "Property tax",
+      "amount": 5640.0,
+      "frequency": "annual",
+      "category": "housing",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Homeowners insurance",
+      "amount": 1680.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Alaska cruise",
+      "amount": 11200.0,
+      "expected_date": "2027-06-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": {
+     "current_age": 58,
+     "target_retirement_age": 64,
+     "current_balance": 750200.0,
+     "monthly_contribution": 2708.33,
+     "target": 1600000.0,
+     "desired_annual_spending": null
+    },
+    "current_savings_balance": 74850.0
+   },
+   "probes": []
+  }
+ ]
+}

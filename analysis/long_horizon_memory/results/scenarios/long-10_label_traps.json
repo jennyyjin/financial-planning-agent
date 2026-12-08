@@ -1,0 +1,7838 @@
+{
+ "id": "long-10_label_traps",
+ "source": "handwritten",
+ "archetype": "long_label_traps",
+ "tags": [
+  "long"
+ ],
+ "description": "Long diary scenario 10_label_traps (61 turns)",
+ "seed": null,
+ "turns": [
+  {
+   "timestamp": "2026-09-08T07:15:00",
+   "text": "Good morning. My daughter has persuaded me to try this program, and so I shall endeavor to be thorough. I retired from teaching high school history this past June after thirty-four years. My pension from the State Teachers Retirement System is deposited on the first of each month: $3,240, after taxes are withheld.",
+   "event": "set_income",
+   "expected_status": "ready",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-08T07:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "derived.income_monthly",
+     "expected": 3240.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_income Teacher pension"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-08T07:32:00",
+   "text": "I should add that I tutor 2 students in American history, each for 1 hour per week, at $45 an hour. They pay me in cash at the end of each week, which I keep in an envelope in the desk like my father did.",
+   "event": "set_income",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-08T07:32:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "derived.income_monthly",
+     "expected": 3630.0,
+     "expected_text": null,
+     "stale": 3240.0,
+     "rel_tol": 0.01,
+     "note": "set_income Tutoring"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-08T08:01:00",
+   "text": "The house. The mortgage payment is $1,186.50 per month, with roughly $118,000 of principal outstanding at 3.25 percent. Some eleven years remain, God willing.",
+   "event": "set_debt",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-08T08:01:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "debts",
+     "match": [
+      "mortgage"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 118000.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_debt Mortgage"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-08T08:20:00",
+   "text": "Other regular obligations, as best I can recall them: the electric company, which averages about $95 a month; the telephone, $65 a month; and the water and sewer bill, which arrives quarterly at $138.",
+   "event": "set_recurring",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-08T08:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 65.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "electric"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 95.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Electric bill"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "phone"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 65.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Phone bill"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "water",
+      "sewer"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 46.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Water and sewer"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-08T19:40:00",
+   "text": "Two more, before I forget. Automobile insurance is paid once a year, in March, $1,140. Medicare Part B and my supplemental plan together come to $412 per month.",
+   "event": "set_recurring",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-08T19:40:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 65.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": null
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "car",
+      "insurance"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 95.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Car insurance"
+    },
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "medicare",
+      "supplemental"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 412.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Medicare and supplemental plan"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-09T10:05:00",
+   "text": "My savings account at the credit union holds $41,500, give or take. I keep a small cushion in checking as well, which I do not count.",
+   "event": "set_savings_balance",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-09T10:05:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 65.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "current_savings_balance",
+     "expected": 41500.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_savings_balance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-10T09:30:00",
+   "text": "Went to Kroger this morning. Milk $3.49, a dozen eggs $4.29, two cans of soup at $1.89 each, a loaf of rye $4.79, coffee $11.99, and bananas, $1.62. Eggs have become a luxury good, it seems.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-10T09:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 65.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-10T15:20:00",
+   "text": "The maples on our street are beginning to turn already. Margaret always said an early autumn meant a hard winter. I have no idea whether she was right, but I do miss hearing her say it.",
+   "event": "none",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-10T15:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 65.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-11T08:00:00",
+   "text": "Picked up the newspaper and a coffee at the diner on Main Street, two fifty for the both of them, which is less than I paid for the same in 1995, I am fairly certain.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-11T08:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 65.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-12T16:45:00",
+   "text": "My blood pressure prescription came due: $22 for the ninety-day supply. I confess I resent spending money on a pill every morning. It feels like a tax on getting old.",
+   "event": "set_recurring",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-12T16:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 65.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "blood",
+      "pressure",
+      "medication"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 7.33,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Blood pressure medication"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-14T11:30:00",
+   "text": "I have no cable, only the antenna, but I have decided that I simply must have the sports streaming package, $34.99 a month. A man needs his Buckeyes on a Saturday afternoon; it is not optional in this household.",
+   "event": "set_recurring",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-14T11:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 65.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "sports",
+      "streaming",
+      "package"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 34.99,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Sports streaming package"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-15T09:10:00",
+   "text": "Gave twenty bucks to the church's school supply drive after the service yesterday.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-15T09:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 65.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-16T14:00:00",
+   "text": "Rather bad news. The furnace man came for the annual inspection and informs me the heat exchanger is cracked. A new furnace, installed, will be $7,350; I intend to have it done before the first hard frost, around the middle of October.",
+   "event": "add_one_time",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-16T14:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 65.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 7350.0,
+      "expected_date": "2026-10-15",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "one_time_expenses",
+     "match": [
+      "furnace",
+      "replacement"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 7350.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "add_one_time Furnace replacement"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-17T10:00:00",
+   "text": "I wrote him a check for a grand as the deposit this morning. The balance is due upon installation, which he has scheduled for October 14th.",
+   "event": "multi",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-17T10:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 65.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "one_time_expenses",
+     "match": [
+      "furnace",
+      "replacement"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 6350.0,
+     "expected_text": null,
+     "stale": 7350.0,
+     "rel_tol": 0.01,
+     "note": "change_one_time Furnace replacement"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-18T19:30:00",
+   "text": "My phone bill went up again. I did not even read the letter properly; I sighed and put it in the drawer with the others.",
+   "event": "clarify",
+   "expected_status": "needs_clarification",
+   "expected_missing": [
+    "amount"
+   ],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-18T19:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 65.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-19T09:00:00",
+   "text": "Bought spring bulbs for the front bed at the hardware store, three bags of tulips at $12.99 apiece, and two bags of mulch at $4.97 a bag. Planting them in October is one of the small joys left to me.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-19T09:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 65.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-20T13:15:00",
+   "text": "I found the letter. The telephone company has raised me from $65 to $72.40 per month, effective with the October bill.",
+   "event": "change_recurring",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-20T13:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "phone"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 72.4,
+     "expected_text": null,
+     "stale": 65.0,
+     "rel_tol": 0.01,
+     "note": "change_recurring Phone bill"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-21T10:30:00",
+   "text": "At the mall with my granddaughter I saw a lovely camel-hair coat at Macy's, $400, and I did not buy it. I am too old to start dressing like a banker.",
+   "event": "none",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-21T10:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-22T08:00:00",
+   "text": "Diner, coffee and the paper, two fifty as always. The waitress, Donna, asked after my daughter.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-22T08:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-23T17:45:00",
+   "text": "The dentist tells me I need a crown on the lower left molar. After the insurance pays its share, my portion will be roughly fifteen hundred dollars. The appointment is set for November 4th.",
+   "event": "add_one_time",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-23T17:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "one_time_expenses",
+     "match": [
+      "dental",
+      "crown"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 1500.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "add_one_time Dental crown"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-24T13:30:00",
+   "text": "Lunch with my old department colleagues at the Italian place on Fourth; my share came to thirty-one dollars and twenty cents, with the tip. Jim has not changed one bit in twenty years.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-24T13:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-26T16:00:00",
+   "text": "Hearing aid batteries, $28.99 for a sixty-pack. A frivolous thing to spend money on, perhaps, but the television is unbearable without them.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-26T16:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-28T09:30:00",
+   "text": "I have engaged Tyler, the young man next door, to mow and rake for the rest of the season, as my knees are not what they were. We shook hands on it, but I neglected to write down what he quoted me, or how often he intends to come.",
+   "event": "clarify",
+   "expected_status": "needs_clarification",
+   "expected_missing": [
+    "amount and frequency"
+   ],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-28T09:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-09-29T18:10:00",
+   "text": "Tyler says it is $35 each time and he will come every other week.",
+   "event": "set_recurring",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-29T18:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "lawn",
+      "care",
+      "tyler"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 75.83,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_recurring Lawn care (Tyler)"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-09-30T15:00:00",
+   "text": "The house is cold in the mornings now. I bought a space heater at Target for $59.99 to tide me over until the furnace is installed.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-09-30T15:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-01T07:00:00",
+   "text": "Pension arrived as usual. I paid the mortgage and the telephone.",
+   "event": "none",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-01T07:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-02T11:20:00",
+   "text": "A bottle of Glenlivet 18, $95, which is a necessity for a civilized evening by the fire, as my father would have said.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-02T11:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-03T09:00:00",
+   "text": "Kroger again. Chicken thighs $6.49, butter $3.49, a block of cheddar $8.99, three cans of tomatoes at $2.79, and a bag of apples, $5.29.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-03T09:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-05T14:30:00",
+   "text": "New trousers and two shirts at Kohl's for the fall, as mine are wearing through at the elbows: trousers $39.99, the shirts $24.99 each.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-05T14:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-06T08:00:00",
+   "text": "Diner. Two fifty. Donna's grandson has started at Ohio State.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-06T08:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-07T20:00:00",
+   "text": "I booked my flight to Phoenix this evening to spend Christmas with my daughter and her family. $412.60, round trip, which the young lady on the telephone assured me is a good price.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-07T20:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-09T10:00:00",
+   "text": "The mechanic did the front brakes on the Buick, two fifty for parts and labor, which I thought was fair.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-09T10:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-11T16:20:00",
+   "text": "My brother-in-law insists that a certain electric truck company is a sure thing at $14 a share. I have bought nothing, and I intend to keep it that way.",
+   "event": "none",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-11T16:20:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-12T16:00:00",
+   "text": "Returned one of the Kohl's shirts; it did not fit through the shoulders. $24.99 back on the card.",
+   "event": "correct_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-12T16:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Furnace replacement",
+      "amount": 6350.0,
+      "expected_date": "2026-10-14",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 41500.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-14T15:30:00",
+   "text": "The new furnace is in, and the house is warm again. I paid the installer the remaining $6,350, which I drew from savings, and I do not mind telling you it stung.",
+   "event": "multi",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-14T15:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 35150.0
+   },
+   "probes": [
+    {
+     "kind": "item_absent",
+     "in_list": "one_time_expenses",
+     "match": [
+      "furnace",
+      "replacement"
+     ],
+     "field": null,
+     "path": null,
+     "expected": null,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "remove_one_time Furnace replacement"
+    },
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "current_savings_balance",
+     "expected": 35150.0,
+     "expected_text": null,
+     "stale": 41500.0,
+     "rel_tol": 0.01,
+     "note": "set_savings_balance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-10-16T09:45:00",
+   "text": "Ordered three large-print crossword books from the bookstore at $12.95 each. Winter evenings are long.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-16T09:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 34.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 35150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-20T08:00:00",
+   "text": "I see the sports package has gone up as well, now $39.99. I suppose the Buckeyes are worth five dollars more.",
+   "event": "change_recurring",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-20T08:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 35150.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "sports",
+      "streaming",
+      "package"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 39.99,
+     "expected_text": null,
+     "stale": 34.99,
+     "rel_tol": 0.01,
+     "note": "change_recurring Sports streaming package"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-10-20T11:15:00",
+   "text": "Took the space heater back to Target now that the furnace is in. It was within the thirty days and they refunded the full $59.99.",
+   "event": "correct_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-20T11:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 35150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-22T11:30:00",
+   "text": "The electric bill has crept up as well, now that the evenings are dark. I shall look at the statement tonight and let you know.",
+   "event": "clarify",
+   "expected_status": "needs_clarification",
+   "expected_missing": [
+    "amount"
+   ],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-22T11:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 95.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 35150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-22T21:00:00",
+   "text": "Electric: $118 this month, and the woman on the telephone said to expect about that through the winter, so let us call it $118 a month from here on.",
+   "event": "change_recurring",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-22T21:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 35150.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "electric"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 118.0,
+     "expected_text": null,
+     "stale": 95.0,
+     "rel_tol": 0.01,
+     "note": "change_recurring Electric bill"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-10-24T09:15:00",
+   "text": "Kroger. Bread $4.29, orange juice $3.49, ground beef $7.89, a bag of onions $2.50, and laundry detergent $9.99.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-24T09:15:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 35150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-25T13:00:00",
+   "text": "My granddaughter turns eleven on Tuesday. I bought her a set of watercolors, $34.50, and a card with twenty dollars tucked inside, so let us say fifty-four fifty all told.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-25T13:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 35150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-27T08:05:00",
+   "text": "Diner, two fifty.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-27T08:05:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 35150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-10-29T15:45:00",
+   "text": "My doctor has suggested that the cruise my sister keeps talking about would do wonders for my nerves. So I have booked it: seven nights in the Caribbean, departing February 14th, $2,180 in all. I paid the $500 deposit today and the balance is due January 5th. It is, I would argue, practically medically necessary.",
+   "event": "multi",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-10-29T15:45:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 35150.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "one_time_expenses",
+     "match": [
+      "caribbean",
+      "cruise",
+      "balance"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 1680.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "add_one_time Caribbean cruise balance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-11-01T07:10:00",
+   "text": "Margaret's birthday would have been today. I bought a small bouquet for her grave, eighteen dollars.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-01T07:10:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 35150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-02T12:00:00",
+   "text": "I put a grand into savings this morning from the tutoring money that had piled up in the desk envelope.",
+   "event": "set_savings_balance",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-02T12:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": null,
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "current_savings_balance",
+     "expected": 36150.0,
+     "expected_text": null,
+     "stale": 35150.0,
+     "rel_tol": 0.01,
+     "note": "set_savings_balance"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-11-03T09:30:00",
+   "text": "My savings target, as I have explained to my daughter more than once, is ten percent of whatever comes in.",
+   "event": "set_savings_target",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-03T09:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Dental crown",
+      "amount": 1500.0,
+      "expected_date": "2026-11-04",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     },
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "overall_savings_target.value",
+     "expected": 10.0,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "set_savings_target"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-11-04T16:00:00",
+   "text": "Crown done, and my jaw is still numb. The final bill after insurance was $1,385, a bit less than the fifteen hundred they quoted.",
+   "event": "multi",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-04T16:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": [
+    {
+     "kind": "item_absent",
+     "in_list": "one_time_expenses",
+     "match": [
+      "dental",
+      "crown"
+     ],
+     "field": null,
+     "path": null,
+     "expected": null,
+     "expected_text": null,
+     "stale": null,
+     "rel_tol": 0.01,
+     "note": "remove_one_time Dental crown"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-11-06T19:30:00",
+   "text": "Gave my grandson 1.2k toward his spring semester at Ohio University. His mother does not know, and I would prefer it stay that way.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-06T19:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 90.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-08T10:00:00",
+   "text": "The Patterson girl has finished her exam preparation, so I am down to one tutoring student, still one hour a week.",
+   "event": "scale_income",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-08T10:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 45.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": [
+    {
+     "kind": "scalar",
+     "in_list": null,
+     "match": [],
+     "field": null,
+     "path": "derived.income_monthly",
+     "expected": 3435.0,
+     "expected_text": null,
+     "stale": 3630.0,
+     "rel_tol": 0.01,
+     "note": "scale_income Tutoring"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-11-10T08:00:00",
+   "text": "The diner has raised the coffee by a quarter, so it is two seventy-five now with the paper. Donna apologized as though it were her doing.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-10T08:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 45.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 412.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-12T19:00:00",
+   "text": "The letter about next year's Medicare supplement has come. The new combined figure with Part B will be $438 a month, starting in January.",
+   "event": "change_recurring",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-12T19:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 45.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 438.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2027-01-01"
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "recurring_expenses",
+     "match": [
+      "medicare",
+      "supplemental"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 438.0,
+     "expected_text": null,
+     "stale": 412.0,
+     "rel_tol": 0.01,
+     "note": "change_recurring Medicare and supplemental plan"
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-11-14T11:00:00",
+   "text": "My son and his family are coming for Thanksgiving, so a large shop: turkey $27.84, potatoes $5.99, two bags of cranberries at $2.49, stuffing mix $3.29, and a pumpkin pie from the bakery counter, $12.99.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-14T11:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 45.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 438.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2027-01-01"
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-16T15:00:00",
+   "text": "A gentleman at church is selling his 2019 Buick for fourteen thousand. A fine automobile; I am content with mine.",
+   "event": "none",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-16T15:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 45.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 438.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2027-01-01"
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Lawn care (Tyler)",
+      "amount": 35.0,
+      "frequency": "biweekly",
+      "category": "other",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-18T10:00:00",
+   "text": "Tyler has finished for the season; the leaves are all down and bagged. No more lawn payments until spring.",
+   "event": "remove_recurring",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-18T10:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 45.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 438.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2027-01-01"
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-20T08:30:00",
+   "text": "Diner, two seventy-five.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-20T08:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 45.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 438.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2027-01-01"
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-22T13:00:00",
+   "text": "Put fifty in the collection plate for the food pantry this morning.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-22T13:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 45.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 438.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2027-01-01"
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-24T17:00:00",
+   "text": "I meant to say: the water bill this quarter was the same $138. Nothing to report there, for once.",
+   "event": "none",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-24T17:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 45.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 438.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2027-01-01"
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-26T20:00:00",
+   "text": "A lovely Thanksgiving. The grandchildren argued about football and I let them. My son carved, badly. A good day.",
+   "event": "none",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-26T20:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 45.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 438.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2027-01-01"
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-28T10:30:00",
+   "text": "Winter preparations at the hardware store: a snow shovel $29.99, a bag of ice melt $12.49, and a pair of work gloves $9.99. Winter is coming whether I like it or not.",
+   "event": "add_expense",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-28T10:30:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 45.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 438.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2027-01-01"
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 1680.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": []
+  },
+  {
+   "timestamp": "2026-11-29T16:00:00",
+   "text": "On the subject of the cruise: my sister has decided to come along, and so I have upgraded us to a balcony cabin, which adds $640 to the balance due in January. Indulgent, I admit.",
+   "event": "change_one_time",
+   "expected_status": "needs_clarification",
+   "expected_missing": [],
+   "expected_profile": {
+    "meta": {
+     "user_id": "10_label_traps",
+     "as_of": "2026-11-29T16:00:00",
+     "profile_version": 1,
+     "memory_method": "full_history"
+    },
+    "income": [
+     {
+      "source": "Teacher pension",
+      "amount": 3240.0,
+      "frequency": "monthly",
+      "is_net": true,
+      "effective_date": null
+     },
+     {
+      "source": "Tutoring",
+      "amount": 45.0,
+      "frequency": "weekly",
+      "is_net": null,
+      "effective_date": null
+     }
+    ],
+    "recurring_expenses": [
+     {
+      "name": "Electric bill",
+      "amount": 118.0,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Phone bill",
+      "amount": 72.4,
+      "frequency": "monthly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2026-10-01"
+     },
+     {
+      "name": "Water and sewer",
+      "amount": 138.0,
+      "frequency": "quarterly",
+      "category": "utilities",
+      "need_or_want": "need",
+      "is_fixed": false,
+      "effective_date": null
+     },
+     {
+      "name": "Car insurance",
+      "amount": 1140.0,
+      "frequency": "annual",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Medicare and supplemental plan",
+      "amount": 438.0,
+      "frequency": "monthly",
+      "category": "insurance",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": "2027-01-01"
+     },
+     {
+      "name": "Blood pressure medication",
+      "amount": 22.0,
+      "frequency": "quarterly",
+      "category": "healthcare",
+      "need_or_want": "need",
+      "is_fixed": true,
+      "effective_date": null
+     },
+     {
+      "name": "Sports streaming package",
+      "amount": 39.99,
+      "frequency": "monthly",
+      "category": "entertainment",
+      "need_or_want": "want",
+      "is_fixed": true,
+      "effective_date": null
+     }
+    ],
+    "one_time_expenses": [
+     {
+      "name": "Caribbean cruise balance",
+      "amount": 2320.0,
+      "expected_date": "2027-01-05",
+      "category": "other",
+      "need_or_want": null,
+      "effective_date": null
+     }
+    ],
+    "savings_goals": [],
+    "overall_savings_target": {
+     "type": "percent_of_income",
+     "value": 10.0,
+     "frequency": "monthly"
+    },
+    "debts": [
+     {
+      "name": "Mortgage",
+      "type": "mortgage",
+      "balance": 118000.0,
+      "apr": 3.25,
+      "minimum_payment": 1186.5,
+      "effective_date": null
+     }
+    ],
+    "retirement": null,
+    "current_savings_balance": 36150.0
+   },
+   "probes": [
+    {
+     "kind": "item_amount",
+     "in_list": "one_time_expenses",
+     "match": [
+      "caribbean",
+      "cruise",
+      "balance"
+     ],
+     "field": null,
+     "path": null,
+     "expected": 2320.0,
+     "expected_text": null,
+     "stale": 1680.0,
+     "rel_tol": 0.01,
+     "note": "change_one_time Caribbean cruise balance"
+    }
+   ]
+  }
+ ]
+}

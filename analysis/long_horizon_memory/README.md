@@ -230,6 +230,9 @@ python $A/scripts/fig_overview.py $A/results $A/figures                         
 python $A/scripts/extra_numbers.py $A/results/turns.csv                          # numbers quoted in §3-4
 python $A/scripts/slides.py $A/results $A/figures/slides                          # 16:9 slide figures
 python $A/scripts/slides.py $A/results $A/figures/slides/no_titles --no-titles    # same, without headlines
+python $A/scripts/rq1_validity.py $A/results/scenarios $A/results/run $A/results/analysis.json \
+    $A/results/rq1_validity                                                    # RQ1: plan validity, update probes
+python $A/scripts/slides_rq1.py $A/results/rq1_validity $A/figures/slides       # RQ1 slide figures 7-10 (add --no-titles)
 python $A/scripts/replay_dependency_check.py $A/results/scenarios $A/results/run examples/scenarios $A/results/dependency_check  # §9, no LLM calls, ~1.5 min
 ```
 

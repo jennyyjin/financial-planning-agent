@@ -1,0 +1,774 @@
+{
+ "scenarios": [
+  "long-01_commuter_diary",
+  "long-02_student_loans",
+  "long-03_card_overspender",
+  "long-04_goal_saver",
+  "long-05_young_family",
+  "long-06_freelancer_vague",
+  "long-07_pre_retiree",
+  "long-08_job_loss",
+  "long-09_long_memory",
+  "long-10_label_traps"
+ ],
+ "metrics": {
+  "valid_strict": {
+   "label": "Strictly valid plans (% of turns)",
+   "higher_is_better": true,
+   "n_paired": 10,
+   "methods": {
+    "structured_temporal": {
+     "mean": 12.576593698459842,
+     "lo": 4.458570738598192,
+     "hi": 24.88871870432514,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 12.941176470588236,
+      "long-02_student_loans": 0.0,
+      "long-03_card_overspender": 21.311475409836067,
+      "long-04_goal_saver": 61.40350877192982,
+      "long-05_young_family": 3.7037037037037037,
+      "long-06_freelancer_vague": 9.523809523809524,
+      "long-07_pre_retiree": 4.25531914893617,
+      "long-08_job_loss": 3.225806451612903,
+      "long-09_long_memory": 6.122448979591836,
+      "long-10_label_traps": 3.278688524590164
+     }
+    },
+    "full_history": {
+     "mean": 8.69614168743472,
+     "lo": 3.6203206265525316,
+     "hi": 14.420885341033411,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 7.0588235294117645,
+      "long-02_student_loans": 0.0,
+      "long-03_card_overspender": 21.311475409836067,
+      "long-04_goal_saver": 3.508771929824561,
+      "long-05_young_family": 3.7037037037037037,
+      "long-06_freelancer_vague": 23.80952380952381,
+      "long-07_pre_retiree": 4.25531914893617,
+      "long-08_job_loss": 19.35483870967742,
+      "long-09_long_memory": 0.6802721088435374,
+      "long-10_label_traps": 3.278688524590164
+     },
+     "p_vs_structured": 1.0
+    },
+    "rolling_summary": {
+     "mean": 6.678930132740851,
+     "lo": 4.168282507785416,
+     "hi": 9.316427121757913,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 10.588235294117647,
+      "long-02_student_loans": 0.0,
+      "long-03_card_overspender": 14.754098360655737,
+      "long-04_goal_saver": 7.017543859649122,
+      "long-05_young_family": 11.11111111111111,
+      "long-06_freelancer_vague": 6.349206349206349,
+      "long-07_pre_retiree": 6.382978723404255,
+      "long-08_job_loss": 3.225806451612903,
+      "long-09_long_memory": 4.081632653061225,
+      "long-10_label_traps": 3.278688524590164
+     },
+     "p_vs_structured": 0.375
+    },
+    "transcript_retrieval": {
+     "mean": 4.836596002516352,
+     "lo": 2.9629066360593863,
+     "hi": 6.8049389033912435,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 5.882352941176471,
+      "long-02_student_loans": 0.0,
+      "long-03_card_overspender": 8.19672131147541,
+      "long-04_goal_saver": 10.526315789473685,
+      "long-05_young_family": 3.7037037037037037,
+      "long-06_freelancer_vague": 7.936507936507937,
+      "long-07_pre_retiree": 4.25531914893617,
+      "long-08_job_loss": 3.225806451612903,
+      "long-09_long_memory": 1.3605442176870748,
+      "long-10_label_traps": 3.278688524590164
+     },
+     "p_vs_structured": 0.0625
+    }
+   },
+   "friedman_p": 0.42514874182960005
+  },
+  "valid_decision": {
+   "label": "Decision-valid plans (% of turns)",
+   "higher_is_better": true,
+   "n_paired": 10,
+   "methods": {
+    "structured_temporal": {
+     "mean": 47.044466994584994,
+     "lo": 27.360840974344722,
+     "hi": 67.64654826664244,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 100.0,
+      "long-02_student_loans": 1.694915254237288,
+      "long-03_card_overspender": 36.0655737704918,
+      "long-04_goal_saver": 87.71929824561404,
+      "long-05_young_family": 83.33333333333333,
+      "long-06_freelancer_vague": 23.80952380952381,
+      "long-07_pre_retiree": 65.95744680851064,
+      "long-08_job_loss": 38.70967741935484,
+      "long-09_long_memory": 10.204081632653061,
+      "long-10_label_traps": 22.950819672131146
+     }
+    },
+    "full_history": {
+     "mean": 44.915255057850956,
+     "lo": 28.71617994264134,
+     "hi": 62.23182645271218,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 100.0,
+      "long-02_student_loans": 42.3728813559322,
+      "long-03_card_overspender": 36.0655737704918,
+      "long-04_goal_saver": 12.280701754385966,
+      "long-05_young_family": 48.148148148148145,
+      "long-06_freelancer_vague": 42.857142857142854,
+      "long-07_pre_retiree": 8.51063829787234,
+      "long-08_job_loss": 51.61290322580645,
+      "long-09_long_memory": 84.35374149659864,
+      "long-10_label_traps": 22.950819672131146
+     },
+     "p_vs_structured": 0.9375
+    },
+    "rolling_summary": {
+     "mean": 51.92685263315932,
+     "lo": 33.1387022180413,
+     "hi": 71.25817584680898,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 100.0,
+      "long-02_student_loans": 1.694915254237288,
+      "long-03_card_overspender": 36.0655737704918,
+      "long-04_goal_saver": 50.87719298245614,
+      "long-05_young_family": 94.44444444444444,
+      "long-06_freelancer_vague": 22.22222222222222,
+      "long-07_pre_retiree": 51.06382978723404,
+      "long-08_job_loss": 59.67741935483871,
+      "long-09_long_memory": 80.27210884353741,
+      "long-10_label_traps": 22.950819672131146
+     },
+     "p_vs_structured": 0.84375
+    },
+    "transcript_retrieval": {
+     "mean": 16.471608226487234,
+     "lo": 8.741337434032847,
+     "hi": 25.06804778486149,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 42.35294117647059,
+      "long-02_student_loans": 5.084745762711864,
+      "long-03_card_overspender": 36.0655737704918,
+      "long-04_goal_saver": 10.526315789473685,
+      "long-05_young_family": 9.25925925925926,
+      "long-06_freelancer_vague": 28.571428571428573,
+      "long-07_pre_retiree": 8.51063829787234,
+      "long-08_job_loss": 12.903225806451612,
+      "long-09_long_memory": 8.16326530612245,
+      "long-10_label_traps": 3.278688524590164
+     },
+     "p_vs_structured": 0.0390625
+    }
+   },
+   "friedman_p": 0.08580108740012311
+  },
+  "valid_headline": {
+   "label": "Headline-valid plans (% of turns)",
+   "higher_is_better": true,
+   "n_paired": 10,
+   "methods": {
+    "structured_temporal": {
+     "mean": 87.2339808318612,
+     "lo": 75.89297568549793,
+     "hi": 96.6559052999731,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 100.0,
+      "long-02_student_loans": 98.30508474576271,
+      "long-03_card_overspender": 77.04918032786885,
+      "long-04_goal_saver": 100.0,
+      "long-05_young_family": 100.0,
+      "long-06_freelancer_vague": 68.25396825396825,
+      "long-07_pre_retiree": 85.1063829787234,
+      "long-08_job_loss": 48.38709677419355,
+      "long-09_long_memory": 95.23809523809524,
+      "long-10_label_traps": 100.0
+     }
+    },
+    "full_history": {
+     "mean": 72.25831375999931,
+     "lo": 54.60852082978672,
+     "hi": 87.86830922040764,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 100.0,
+      "long-02_student_loans": 61.016949152542374,
+      "long-03_card_overspender": 95.08196721311475,
+      "long-04_goal_saver": 87.71929824561404,
+      "long-05_young_family": 70.37037037037037,
+      "long-06_freelancer_vague": 47.61904761904762,
+      "long-07_pre_retiree": 12.76595744680851,
+      "long-08_job_loss": 56.45161290322581,
+      "long-09_long_memory": 93.19727891156462,
+      "long-10_label_traps": 98.36065573770492
+     },
+     "p_vs_structured": 0.09765625
+    },
+    "rolling_summary": {
+     "mean": 93.13002192467208,
+     "lo": 86.94661147515711,
+     "hi": 98.27779699450402,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 100.0,
+      "long-02_student_loans": 98.30508474576271,
+      "long-03_card_overspender": 100.0,
+      "long-04_goal_saver": 87.71929824561404,
+      "long-05_young_family": 100.0,
+      "long-06_freelancer_vague": 98.41269841269842,
+      "long-07_pre_retiree": 72.34042553191489,
+      "long-08_job_loss": 80.64516129032258,
+      "long-09_long_memory": 93.87755102040816,
+      "long-10_label_traps": 100.0
+     },
+     "p_vs_structured": 0.4375
+    },
+    "transcript_retrieval": {
+     "mean": 41.53079700138186,
+     "lo": 27.04260540186233,
+     "hi": 58.0673843382855,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 42.35294117647059,
+      "long-02_student_loans": 5.084745762711864,
+      "long-03_card_overspender": 96.72131147540983,
+      "long-04_goal_saver": 14.035087719298245,
+      "long-05_young_family": 27.77777777777778,
+      "long-06_freelancer_vague": 57.142857142857146,
+      "long-07_pre_retiree": 63.829787234042556,
+      "long-08_job_loss": 30.64516129032258,
+      "long-09_long_memory": 36.734693877551024,
+      "long-10_label_traps": 40.98360655737705
+     },
+     "p_vs_structured": 0.009765625
+    }
+   },
+   "friedman_p": 0.0012057397117008703
+  },
+  "valid_decision_change": {
+   "label": "Decision-valid plans on change turns (%)",
+   "higher_is_better": true,
+   "n_paired": 10,
+   "methods": {
+    "structured_temporal": {
+     "mean": 53.69984766695293,
+     "lo": 37.559210526315795,
+     "hi": 71.33766817977344,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 100.0,
+      "long-02_student_loans": 10.0,
+      "long-03_card_overspender": 53.84615384615385,
+      "long-04_goal_saver": 100.0,
+      "long-05_young_family": 68.75,
+      "long-06_freelancer_vague": 36.8421052631579,
+      "long-07_pre_retiree": 55.55555555555556,
+      "long-08_job_loss": 33.333333333333336,
+      "long-09_long_memory": 42.30769230769231,
+      "long-10_label_traps": 36.36363636363637
+     }
+    },
+    "full_history": {
+     "mean": 55.974982619719455,
+     "lo": 42.8125894573263,
+     "hi": 70.4458041958042,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 100.0,
+      "long-02_student_loans": 50.0,
+      "long-03_card_overspender": 53.84615384615385,
+      "long-04_goal_saver": 38.46153846153846,
+      "long-05_young_family": 50.0,
+      "long-06_freelancer_vague": 57.89473684210526,
+      "long-07_pre_retiree": 22.22222222222222,
+      "long-08_job_loss": 62.5,
+      "long-09_long_memory": 88.46153846153847,
+      "long-10_label_traps": 36.36363636363637
+     },
+     "p_vs_structured": 0.8125
+    },
+    "rolling_summary": {
+     "mean": 59.56523228233755,
+     "lo": 43.26637835848362,
+     "hi": 75.05707377417903,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 100.0,
+      "long-02_student_loans": 10.0,
+      "long-03_card_overspender": 53.84615384615385,
+      "long-04_goal_saver": 69.23076923076923,
+      "long-05_young_family": 93.75,
+      "long-06_freelancer_vague": 36.8421052631579,
+      "long-07_pre_retiree": 55.55555555555556,
+      "long-08_job_loss": 70.83333333333333,
+      "long-09_long_memory": 69.23076923076923,
+      "long-10_label_traps": 36.36363636363637
+     },
+     "p_vs_structured": 0.625
+    },
+    "transcript_retrieval": {
+     "mean": 35.21842119868436,
+     "lo": 27.324510285036602,
+     "hi": 43.760296720823035,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 57.142857142857146,
+      "long-02_student_loans": 30.0,
+      "long-03_card_overspender": 53.84615384615385,
+      "long-04_goal_saver": 46.15384615384615,
+      "long-05_young_family": 18.75,
+      "long-06_freelancer_vague": 42.10526315789474,
+      "long-07_pre_retiree": 22.22222222222222,
+      "long-08_job_loss": 29.166666666666668,
+      "long-09_long_memory": 34.61538461538461,
+      "long-10_label_traps": 18.181818181818183
+     },
+     "p_vs_structured": 0.07421875
+    }
+   },
+   "friedman_p": 0.1447435794148555
+  },
+  "valid_headline_change": {
+   "label": "Headline-valid plans on change turns (%)",
+   "higher_is_better": true,
+   "n_paired": 10,
+   "methods": {
+    "structured_temporal": {
+     "mean": 87.88551506972559,
+     "lo": 75.80701754385964,
+     "hi": 96.59919028340082,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 100.0,
+      "long-02_student_loans": 90.0,
+      "long-03_card_overspender": 92.3076923076923,
+      "long-04_goal_saver": 100.0,
+      "long-05_young_family": 100.0,
+      "long-06_freelancer_vague": 73.6842105263158,
+      "long-07_pre_retiree": 88.88888888888889,
+      "long-08_job_loss": 41.666666666666664,
+      "long-09_long_memory": 92.3076923076923,
+      "long-10_label_traps": 100.0
+     }
+    },
+    "full_history": {
+     "mean": 79.37348178137651,
+     "lo": 65.96491228070175,
+     "hi": 90.73886639676114,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 100.0,
+      "long-02_student_loans": 70.0,
+      "long-03_card_overspender": 100.0,
+      "long-04_goal_saver": 84.61538461538461,
+      "long-05_young_family": 87.5,
+      "long-06_freelancer_vague": 63.1578947368421,
+      "long-07_pre_retiree": 33.333333333333336,
+      "long-08_job_loss": 66.66666666666667,
+      "long-09_long_memory": 88.46153846153847,
+      "long-10_label_traps": 100.0
+     },
+     "p_vs_structured": 0.25
+    },
+    "rolling_summary": {
+     "mean": 93.91171839856051,
+     "lo": 89.6097615834458,
+     "hi": 97.67521367521367,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 100.0,
+      "long-02_student_loans": 90.0,
+      "long-03_card_overspender": 100.0,
+      "long-04_goal_saver": 92.3076923076923,
+      "long-05_young_family": 100.0,
+      "long-06_freelancer_vague": 94.73684210526316,
+      "long-07_pre_retiree": 94.44444444444444,
+      "long-08_job_loss": 79.16666666666667,
+      "long-09_long_memory": 88.46153846153847,
+      "long-10_label_traps": 100.0
+     },
+     "p_vs_structured": 0.25
+    },
+    "transcript_retrieval": {
+     "mean": 58.38623291912766,
+     "lo": 47.995215311004785,
+     "hi": 69.87257187257187,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 57.142857142857146,
+      "long-02_student_loans": 30.0,
+      "long-03_card_overspender": 100.0,
+      "long-04_goal_saver": 61.53846153846154,
+      "long-05_young_family": 56.25,
+      "long-06_freelancer_vague": 63.1578947368421,
+      "long-07_pre_retiree": 61.111111111111114,
+      "long-08_job_loss": 33.333333333333336,
+      "long-09_long_memory": 57.69230769230769,
+      "long-10_label_traps": 63.63636363636363
+     },
+     "p_vs_structured": 0.00390625
+    }
+   },
+   "friedman_p": 0.0028915726139057654
+  },
+  "infeasible_recall": {
+   "label": "At-risk detected when truly at risk (%)",
+   "higher_is_better": true,
+   "n_paired": 2,
+   "methods": {
+    "structured_temporal": {
+     "mean": 50.0,
+     "lo": 0.0,
+     "hi": 100.0,
+     "n": 2,
+     "per_scenario": {
+      "long-01_commuter_diary": null,
+      "long-02_student_loans": 0.0,
+      "long-03_card_overspender": null,
+      "long-04_goal_saver": null,
+      "long-05_young_family": null,
+      "long-06_freelancer_vague": null,
+      "long-07_pre_retiree": null,
+      "long-08_job_loss": 100.0,
+      "long-09_long_memory": null,
+      "long-10_label_traps": null
+     }
+    },
+    "full_history": {
+     "mean": 60.0,
+     "lo": 20.0,
+     "hi": 100.0,
+     "n": 2,
+     "per_scenario": {
+      "long-01_commuter_diary": null,
+      "long-02_student_loans": 100.0,
+      "long-03_card_overspender": null,
+      "long-04_goal_saver": null,
+      "long-05_young_family": null,
+      "long-06_freelancer_vague": null,
+      "long-07_pre_retiree": null,
+      "long-08_job_loss": 20.0,
+      "long-09_long_memory": null,
+      "long-10_label_traps": null
+     },
+     "p_vs_structured": 1.0
+    },
+    "rolling_summary": {
+     "mean": 50.0,
+     "lo": 0.0,
+     "hi": 100.0,
+     "n": 2,
+     "per_scenario": {
+      "long-01_commuter_diary": null,
+      "long-02_student_loans": 0.0,
+      "long-03_card_overspender": null,
+      "long-04_goal_saver": null,
+      "long-05_young_family": null,
+      "long-06_freelancer_vague": null,
+      "long-07_pre_retiree": null,
+      "long-08_job_loss": 100.0,
+      "long-09_long_memory": null,
+      "long-10_label_traps": null
+     },
+     "p_vs_structured": 1.0
+    },
+    "transcript_retrieval": {
+     "mean": 85.0,
+     "lo": 70.0,
+     "hi": 100.0,
+     "n": 2,
+     "per_scenario": {
+      "long-01_commuter_diary": null,
+      "long-02_student_loans": 100.0,
+      "long-03_card_overspender": null,
+      "long-04_goal_saver": null,
+      "long-05_young_family": null,
+      "long-06_freelancer_vague": null,
+      "long-07_pre_retiree": null,
+      "long-08_job_loss": 70.0,
+      "long-09_long_memory": null,
+      "long-10_label_traps": null
+     },
+     "p_vs_structured": 1.0
+    }
+   },
+   "friedman_p": 0.9852260581943579
+  },
+  "infeasible_false_alarm": {
+   "label": "At-risk claimed when truly not at risk (%)",
+   "higher_is_better": false,
+   "n_paired": 10,
+   "methods": {
+    "structured_temporal": {
+     "mean": 2.2950819672131146,
+     "lo": 0.0,
+     "hi": 6.885245901639344,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 0.0,
+      "long-02_student_loans": 0.0,
+      "long-03_card_overspender": 22.950819672131146,
+      "long-04_goal_saver": 0.0,
+      "long-05_young_family": 0.0,
+      "long-06_freelancer_vague": 0.0,
+      "long-07_pre_retiree": 0.0,
+      "long-08_job_loss": 0.0,
+      "long-09_long_memory": 0.0,
+      "long-10_label_traps": 0.0
+     }
+    },
+    "full_history": {
+     "mean": 10.084217909260307,
+     "lo": 1.8032786885245902,
+     "hi": 19.51269811360258,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 0.0,
+      "long-02_student_loans": 39.6551724137931,
+      "long-03_card_overspender": 4.918032786885246,
+      "long-04_goal_saver": 0.0,
+      "long-05_young_family": 29.62962962962963,
+      "long-06_freelancer_vague": 0.0,
+      "long-07_pre_retiree": 0.0,
+      "long-08_job_loss": 25.0,
+      "long-09_long_memory": 0.0,
+      "long-10_label_traps": 1.639344262295082
+     },
+     "p_vs_structured": 0.1875
+    },
+    "rolling_summary": {
+     "mean": 1.1538461538461537,
+     "lo": 0.0,
+     "hi": 3.4615384615384612,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 0.0,
+      "long-02_student_loans": 0.0,
+      "long-03_card_overspender": 0.0,
+      "long-04_goal_saver": 0.0,
+      "long-05_young_family": 0.0,
+      "long-06_freelancer_vague": 0.0,
+      "long-07_pre_retiree": 0.0,
+      "long-08_job_loss": 11.538461538461538,
+      "long-09_long_memory": 0.0,
+      "long-10_label_traps": 0.0
+     },
+     "p_vs_structured": 1.0
+    },
+    "transcript_retrieval": {
+     "mean": 33.65947781124903,
+     "lo": 15.35440692573584,
+     "hi": 53.158513462155554,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 0.0,
+      "long-02_student_loans": 91.37931034482759,
+      "long-03_card_overspender": 0.0,
+      "long-04_goal_saver": 0.0,
+      "long-05_young_family": 68.51851851851852,
+      "long-06_freelancer_vague": 36.507936507936506,
+      "long-07_pre_retiree": 2.127659574468085,
+      "long-08_job_loss": 34.61538461538461,
+      "long-09_long_memory": 59.183673469387756,
+      "long-10_label_traps": 44.26229508196721
+     },
+     "p_vs_structured": 0.0234375
+    }
+   },
+   "friedman_p": 0.03135314933765464
+  },
+  "probe_stale": {
+   "label": "Updates left at the old value (% of probes with a previous value)",
+   "higher_is_better": false,
+   "n_paired": 10,
+   "methods": {
+    "structured_temporal": {
+     "mean": 10.56364468864469,
+     "lo": 5.512820512820513,
+     "hi": 15.464285714285714,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 0.0,
+      "long-02_student_loans": 0.0,
+      "long-03_card_overspender": 7.142857142857143,
+      "long-04_goal_saver": 18.75,
+      "long-05_young_family": 16.666666666666668,
+      "long-06_freelancer_vague": 7.6923076923076925,
+      "long-07_pre_retiree": 15.384615384615385,
+      "long-08_job_loss": 0.0,
+      "long-09_long_memory": 20.0,
+      "long-10_label_traps": 20.0
+     }
+    },
+    "full_history": {
+     "mean": 18.100732600732602,
+     "lo": 12.238095238095237,
+     "hi": 23.61904761904762,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 33.333333333333336,
+      "long-02_student_loans": 0.0,
+      "long-03_card_overspender": 7.142857142857143,
+      "long-04_goal_saver": 25.0,
+      "long-05_young_family": 16.666666666666668,
+      "long-06_freelancer_vague": 15.384615384615385,
+      "long-07_pre_retiree": 15.384615384615385,
+      "long-08_job_loss": 21.428571428571427,
+      "long-09_long_memory": 26.666666666666668,
+      "long-10_label_traps": 20.0
+     },
+     "p_vs_structured": 0.0625
+    },
+    "rolling_summary": {
+     "mean": 21.67765567765568,
+     "lo": 16.01098901098901,
+     "hi": 27.501831501831504,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 33.333333333333336,
+      "long-02_student_loans": 20.0,
+      "long-03_card_overspender": 7.142857142857143,
+      "long-04_goal_saver": 25.0,
+      "long-05_young_family": 8.333333333333334,
+      "long-06_freelancer_vague": 38.46153846153846,
+      "long-07_pre_retiree": 23.076923076923077,
+      "long-08_job_loss": 21.428571428571427,
+      "long-09_long_memory": 20.0,
+      "long-10_label_traps": 20.0
+     },
+     "p_vs_structured": 0.078125
+    },
+    "transcript_retrieval": {
+     "mean": 1.5384615384615385,
+     "lo": 0.0,
+     "hi": 3.846153846153846,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 0.0,
+      "long-02_student_loans": 0.0,
+      "long-03_card_overspender": 0.0,
+      "long-04_goal_saver": 0.0,
+      "long-05_young_family": 0.0,
+      "long-06_freelancer_vague": 7.6923076923076925,
+      "long-07_pre_retiree": 7.6923076923076925,
+      "long-08_job_loss": 0.0,
+      "long-09_long_memory": 0.0,
+      "long-10_label_traps": 0.0
+     },
+     "p_vs_structured": 0.03125
+    }
+   },
+   "friedman_p": 0.0011393500648516997
+  },
+  "probe_passed": {
+   "label": "Updates applied correctly (% of probes with a previous value)",
+   "higher_is_better": true,
+   "n_paired": 10,
+   "methods": {
+    "structured_temporal": {
+     "mean": 62.587912087912095,
+     "lo": 50.272893772893774,
+     "hi": 75.05311355311355,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 100.0,
+      "long-02_student_loans": 40.0,
+      "long-03_card_overspender": 85.71428571428571,
+      "long-04_goal_saver": 75.0,
+      "long-05_young_family": 66.66666666666667,
+      "long-06_freelancer_vague": 30.76923076923077,
+      "long-07_pre_retiree": 61.53846153846154,
+      "long-08_job_loss": 42.857142857142854,
+      "long-09_long_memory": 53.333333333333336,
+      "long-10_label_traps": 70.0
+     }
+    },
+    "full_history": {
+     "mean": 52.025183150183146,
+     "lo": 37.86813186813187,
+     "hi": 65.90430402930403,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 66.66666666666667,
+      "long-02_student_loans": 20.0,
+      "long-03_card_overspender": 85.71428571428571,
+      "long-04_goal_saver": 68.75,
+      "long-05_young_family": 66.66666666666667,
+      "long-06_freelancer_vague": 30.76923076923077,
+      "long-07_pre_retiree": 76.92307692307692,
+      "long-08_job_loss": 21.428571428571427,
+      "long-09_long_memory": 33.333333333333336,
+      "long-10_label_traps": 50.0
+     },
+     "p_vs_structured": 0.046875
+    },
+    "rolling_summary": {
+     "mean": 50.46474358974359,
+     "lo": 35.22664835164835,
+     "hi": 64.88232600732601,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 66.66666666666667,
+      "long-02_student_loans": 20.0,
+      "long-03_card_overspender": 85.71428571428571,
+      "long-04_goal_saver": 68.75,
+      "long-05_young_family": 66.66666666666667,
+      "long-06_freelancer_vague": 15.384615384615385,
+      "long-07_pre_retiree": 53.84615384615385,
+      "long-08_job_loss": 14.285714285714286,
+      "long-09_long_memory": 53.333333333333336,
+      "long-10_label_traps": 60.0
+     },
+     "p_vs_structured": 0.015625
+    },
+    "transcript_retrieval": {
+     "mean": 52.50457875457876,
+     "lo": 40.27930402930403,
+     "hi": 64.61813186813187,
+     "n": 10,
+     "per_scenario": {
+      "long-01_commuter_diary": 66.66666666666667,
+      "long-02_student_loans": 20.0,
+      "long-03_card_overspender": 85.71428571428571,
+      "long-04_goal_saver": 62.5,
+      "long-05_young_family": 75.0,
+      "long-06_freelancer_vague": 30.76923076923077,
+      "long-07_pre_retiree": 61.53846153846154,
+      "long-08_job_loss": 42.857142857142854,
+      "long-09_long_memory": 40.0,
+      "long-10_label_traps": 40.0
+     },
+     "p_vs_structured": 0.0625
+    }
+   },
+   "friedman_p": 0.14288585764633877
+  }
+ },
+ "counts": {
+  "turns_per_method": 696,
+  "change_turns": 157,
+  "truly_at_risk_turns": 11,
+  "probes_with_previous_value": {
+   "structured_temporal": 115,
+   "full_history": 115,
+   "rolling_summary": 115,
+   "transcript_retrieval": 115
+  }
+ }
+}
